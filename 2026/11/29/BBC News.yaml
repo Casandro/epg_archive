@@ -8,6 +8,7 @@
   - 1067046
   - 1068481
   - 1089349
+  - 1104519
   - 887820
   start: 2026-11-29T00:00:00Z
   stop: 2026-11-29T00:30:00Z
@@ -26,6 +27,7 @@
   - 1067047
   - 1068482
   - 1089350
+  - 1104520
   - 887821
   start: 2026-11-29T00:30:00Z
   stop: 2026-11-29T01:00:00Z
@@ -44,6 +46,7 @@
   - 1067048
   - 1068483
   - 1089351
+  - 1104521
   - 887822
   start: 2026-11-29T01:00:00Z
   stop: 2026-11-29T01:30:00Z
@@ -62,6 +65,7 @@
   - 1067049
   - 1068484
   - 1089352
+  - 1104522
   - 887823
   start: 2026-11-29T01:30:00Z
   stop: 2026-11-29T02:00:00Z
@@ -80,6 +84,7 @@
   - 1067050
   - 1068485
   - 1089353
+  - 1104523
   - 887824
   start: 2026-11-29T02:00:00Z
   stop: 2026-11-29T02:30:00Z
@@ -98,6 +103,7 @@
   - 1067051
   - 1068486
   - 1089354
+  - 1104524
   - 887825
   start: 2026-11-29T02:30:00Z
   stop: 2026-11-29T03:00:00Z
@@ -115,6 +121,7 @@
   - 1067052
   - 1068487
   - 1089355
+  - 1104504
   - 887826
   start: 2026-11-29T03:00:00Z
   stop: 2026-11-29T03:30:00Z
@@ -133,6 +140,7 @@
   - 1067053
   - 1068488
   - 1089356
+  - 1104505
   - 887827
   start: 2026-11-29T03:30:00Z
   stop: 2026-11-29T04:00:00Z
@@ -151,6 +159,7 @@
   - 1067054
   - 1068489
   - 1089357
+  - 1104506
   - 887828
   start: 2026-11-29T04:00:00Z
   stop: 2026-11-29T04:30:00Z
@@ -169,6 +178,7 @@
   - 1067055
   - 1068490
   - 1089358
+  - 1104507
   - 887829
   start: 2026-11-29T04:30:00Z
   stop: 2026-11-29T05:00:00Z
@@ -176,6 +186,14 @@
   subtitle: 'Documentary, GB 2026. Casablanca: Clive rides with Moroccan female bikers and meets the country''s best young footballers.'
   genre:
   - '35'
+- eventId: 1104508
+  start: 2026-11-29T05:00:00Z
+  stop: 2026-11-29T05:30:00Z
+  title: BBC News
+  subtitle: News, GB 2026. The latest news from the BBC,which is designed to inform you on current affairs.
+  description: The BBC is aims to be a totally impartial public service broadcaster, and was established by Royal Charter. The BBC is funded by a licence fee paid by British households, and is regulated by Ofcom. They aim to create high-quality content, in order to inform and educate, but also entertain, their audience Millions of people from all over the world watch content produced by the BBC, and they are well respected as a media company. It was founded in 1922, with its headquarters in Westminster, London.
+  genre:
+  - '33'
 - eventId: 887830
   start: 2026-11-29T05:00:00Z
   stop: 2026-11-30T05:00:00Z
@@ -184,7 +202,9 @@
   description: The BBC is aims to be a totally impartial public service broadcaster, and was established by Royal Charter. The BBC is funded by a licence fee paid by British households, and is regulated by Ofcom. They aim to create high-quality content, in order to inform and educate, but also entertain, their audience Millions of people from all over the world watch content produced by the BBC, and they are well respected as a media company. It was founded in 1922, with its headquarters in Westminster, London.
   genre:
   - '33'
-- eventId: 887831
+- eventId:
+  - 1104509
+  - 887831
   start: 2026-11-29T05:30:00Z
   stop: 2026-11-29T06:00:00Z
   title: Talking Business
@@ -192,7 +212,9 @@
   description: key issues of the day. Corporate leaders, global investors, top creatives, cutting-edge entrepreneurs and leading intellectuals gather together weekly to discuss and analyse the issues and trends that most affect how business has to work in today's world. Our team of presenters are experts on the issues and developments which are shaping the way we work, consume and live in the 21st Century.
   genre:
   - '32'
-- eventId: 888031
+- eventId:
+  - 1104554
+  - 888031
   start: 2026-11-29T06:00:00Z
   stop: 2026-11-29T06:30:00Z
   title: BBC News
@@ -200,7 +222,9 @@
   description: The BBC is aims to be a totally impartial public service broadcaster, and was established by Royal Charter. The BBC is funded by a licence fee paid by British households, and is regulated by Ofcom. They aim to create high-quality content, in order to inform and educate, but also entertain, their audience Millions of people from all over the world watch content produced by the BBC, and they are well respected as a media company. It was founded in 1922, with its headquarters in Westminster, London.
   genre:
   - '33'
-- eventId: 888510
+- eventId:
+  - 1104555
+  - 888510
   start: 2026-11-29T06:30:00Z
   stop: 2026-11-29T07:00:00Z
   title: The Travel Show
@@ -208,7 +232,9 @@
   description: sampling some hidden gems. The itinerary includes up-and-coming hot spots for holidaymakers and uncovering some lesser-known facts about places on many people's bucket lists. This BBC programme takes you to every corner of the planet, providing an all-round insight into the world of travel. From winter wonderland activities such as eco skiing in Denmark and trekking across glaciers in Iceland, to warmer destinations as diverse as Rwanda and the Great Barrier Reef in Australia, your adventure starts here.
   genre:
   - '148'
-- eventId: 890568
+- eventId:
+  - 1104556
+  - 890568
   start: 2026-11-29T07:00:00Z
   stop: 2026-11-29T07:30:00Z
   title: BBC News
@@ -216,7 +242,9 @@
   description: The BBC is aims to be a totally impartial public service broadcaster, and was established by Royal Charter. The BBC is funded by a licence fee paid by British households, and is regulated by Ofcom. They aim to create high-quality content, in order to inform and educate, but also entertain, their audience Millions of people from all over the world watch content produced by the BBC, and they are well respected as a media company. It was founded in 1922, with its headquarters in Westminster, London.
   genre:
   - '33'
-- eventId: 890569
+- eventId:
+  - 1104557
+  - 890569
   start: 2026-11-29T07:30:00Z
   stop: 2026-11-29T08:00:00Z
   title: Talking Movies
@@ -224,7 +252,9 @@
   description: 'The presenter travels all over the world, attending the greatest festivals and exclusive premieres, interviewing all the biggest stars, which over the years included big names such as Jude Law, Catherine Zeta Jones, Eathan Hawke, Ben Kingsley, Sally Hawkins and many others. The show also explores the newest trends and issues in the world of cinema. '
   genre:
   - '118'
-- eventId: 890570
+- eventId:
+  - 1104558
+  - 890570
   start: 2026-11-29T08:00:00Z
   stop: 2026-11-29T08:30:00Z
   title: BBC News
@@ -235,6 +265,7 @@
 - eventId:
   - 1098485
   - 1103995
+  - 1104392
   - 890576
   start: 2026-11-29T08:30:00Z
   stop: 2026-11-29T09:00:00Z
@@ -251,7 +282,9 @@
   description: The BBC is aims to be a totally impartial public service broadcaster, and was established by Royal Charter. The BBC is funded by a licence fee paid by British households, and is regulated by Ofcom. They aim to create high-quality content, in order to inform and educate, but also entertain, their audience Millions of people from all over the world watch content produced by the BBC, and they are well respected as a media company. It was founded in 1922, with its headquarters in Westminster, London.
   genre:
   - '33'
-- eventId: 891286
+- eventId:
+  - 1104489
+  - 891286
   start: 2026-11-29T10:00:00Z
   stop: 2026-11-29T10:30:00Z
   title: BBC News
@@ -259,14 +292,18 @@
   description: The BBC is aims to be a totally impartial public service broadcaster, and was established by Royal Charter. The BBC is funded by a licence fee paid by British households, and is regulated by Ofcom. They aim to create high-quality content, in order to inform and educate, but also entertain, their audience Millions of people from all over the world watch content produced by the BBC, and they are well respected as a media company. It was founded in 1922, with its headquarters in Westminster, London.
   genre:
   - '33'
-- eventId: 891287
+- eventId:
+  - 1104490
+  - 891287
   start: 2026-11-29T10:30:00Z
   stop: 2026-11-29T11:00:00Z
   title: 'Focus on Africa: The Conversation'
   subtitle: Current events, GB 2026. Are dress codes preserving culture or restricting women's freedom?
   genre:
   - '32'
-- eventId: 891962
+- eventId:
+  - 1104491
+  - 891962
   start: 2026-11-29T11:00:00Z
   stop: 2026-11-29T11:30:00Z
   title: BBC News
@@ -274,14 +311,18 @@
   description: The BBC is aims to be a totally impartial public service broadcaster, and was established by Royal Charter. The BBC is funded by a licence fee paid by British households, and is regulated by Ofcom. They aim to create high-quality content, in order to inform and educate, but also entertain, their audience Millions of people from all over the world watch content produced by the BBC, and they are well respected as a media company. It was founded in 1922, with its headquarters in Westminster, London.
   genre:
   - '33'
-- eventId: 891979
+- eventId:
+  - 1104492
+  - 891979
   start: 2026-11-29T11:30:00Z
   stop: 2026-11-29T12:00:00Z
   title: The President's Path
   subtitle: Politics, GB 2026. A weekly discussion on the US presidency.
   genre:
   - '32'
-- eventId: 892223
+- eventId:
+  - 1104525
+  - 892223
   start: 2026-11-29T12:00:00Z
   stop: 2026-11-29T12:30:00Z
   title: BBC News
@@ -289,7 +330,9 @@
   description: The BBC is aims to be a totally impartial public service broadcaster, and was established by Royal Charter. The BBC is funded by a licence fee paid by British households, and is regulated by Ofcom. They aim to create high-quality content, in order to inform and educate, but also entertain, their audience Millions of people from all over the world watch content produced by the BBC, and they are well respected as a media company. It was founded in 1922, with its headquarters in Westminster, London.
   genre:
   - '33'
-- eventId: 893414
+- eventId:
+  - 1104526
+  - 893414
   start: 2026-11-29T12:30:00Z
   stop: 2026-11-29T13:00:00Z
   title: The Travel Show
@@ -297,7 +340,9 @@
   description: sampling some hidden gems. The itinerary includes up-and-coming hot spots for holidaymakers and uncovering some lesser-known facts about places on many people's bucket lists. This BBC programme takes you to every corner of the planet, providing an all-round insight into the world of travel. From winter wonderland activities such as eco skiing in Denmark and trekking across glaciers in Iceland, to warmer destinations as diverse as Rwanda and the Great Barrier Reef in Australia, your adventure starts here.
   genre:
   - '148'
-- eventId: 896078
+- eventId:
+  - 1104527
+  - 896078
   start: 2026-11-29T13:00:00Z
   stop: 2026-11-29T13:30:00Z
   title: BBC News
@@ -305,14 +350,18 @@
   description: The BBC is aims to be a totally impartial public service broadcaster, and was established by Royal Charter. The BBC is funded by a licence fee paid by British households, and is regulated by Ofcom. They aim to create high-quality content, in order to inform and educate, but also entertain, their audience Millions of people from all over the world watch content produced by the BBC, and they are well respected as a media company. It was founded in 1922, with its headquarters in Westminster, London.
   genre:
   - '33'
-- eventId: 896079
+- eventId:
+  - 1104528
+  - 896079
   start: 2026-11-29T13:30:00Z
   stop: 2026-11-29T14:00:00Z
   title: Tech Now
   subtitle: Information magazine, GB 2026. Ammie Sekhon looks at robotics that could one day help spacecraft act independently.
   genre:
   - '34'
-- eventId: 896080
+- eventId:
+  - 1104529
+  - 896080
   start: 2026-11-29T14:00:00Z
   stop: 2026-11-29T14:30:00Z
   title: BBC News
@@ -320,14 +369,18 @@
   description: The BBC is aims to be a totally impartial public service broadcaster, and was established by Royal Charter. The BBC is funded by a licence fee paid by British households, and is regulated by Ofcom. They aim to create high-quality content, in order to inform and educate, but also entertain, their audience Millions of people from all over the world watch content produced by the BBC, and they are well respected as a media company. It was founded in 1922, with its headquarters in Westminster, London.
   genre:
   - '33'
-- eventId: 897084
+- eventId:
+  - 1104530
+  - 897084
   start: 2026-11-29T14:30:00Z
   stop: 2026-11-29T15:00:00Z
   title: Clive Myrie's African Adventure
   subtitle: 'Documentary, GB 2026. Casablanca: Clive rides with Moroccan female bikers and meets the country''s best young footballers.'
   genre:
   - '35'
-- eventId: 897085
+- eventId:
+  - 1104510
+  - 897085
   start: 2026-11-29T15:00:00Z
   stop: 2026-11-29T15:30:00Z
   title: BBC News
@@ -335,7 +388,9 @@
   description: The BBC is aims to be a totally impartial public service broadcaster, and was established by Royal Charter. The BBC is funded by a licence fee paid by British households, and is regulated by Ofcom. They aim to create high-quality content, in order to inform and educate, but also entertain, their audience Millions of people from all over the world watch content produced by the BBC, and they are well respected as a media company. It was founded in 1922, with its headquarters in Westminster, London.
   genre:
   - '33'
-- eventId: 900820
+- eventId:
+  - 1104511
+  - 900820
   start: 2026-11-29T15:30:00Z
   stop: 2026-11-29T16:00:00Z
   title: Global Eye
@@ -343,7 +398,9 @@
   description: 'critically acclaimed investigative unit, and featuring expert global correspondents getting to the heart of the biggest international stories. In this episode: Nomsa Maseko reports from South Africa, where a series of shocking murders has exposed the dangers that women face. Plus BBC Eye reveals new evidence showing how scouts, agencies and powerful fashion figures helped Jeffrey Epstein gain access to young women after his conviction for sex offences. And BBC Urdu joins women in Pakistan who are challenging traditional barriers by taking to the road on motorbikes, gaining new independence in a country where riding has long been considered off-limits to many women.'
   genre:
   - '35'
-- eventId: 900821
+- eventId:
+  - 1104512
+  - 900821
   start: 2026-11-29T16:00:00Z
   stop: 2026-11-29T16:30:00Z
   title: BBC News
@@ -351,7 +408,9 @@
   description: The BBC is aims to be a totally impartial public service broadcaster, and was established by Royal Charter. The BBC is funded by a licence fee paid by British households, and is regulated by Ofcom. They aim to create high-quality content, in order to inform and educate, but also entertain, their audience Millions of people from all over the world watch content produced by the BBC, and they are well respected as a media company. It was founded in 1922, with its headquarters in Westminster, London.
   genre:
   - '33'
-- eventId: 901934
+- eventId:
+  - 1104513
+  - 901934
   start: 2026-11-29T16:30:00Z
   stop: 2026-11-29T17:00:00Z
   title: Talking Business
@@ -359,7 +418,9 @@
   description: key issues of the day. Corporate leaders, global investors, top creatives, cutting-edge entrepreneurs and leading intellectuals gather together weekly to discuss and analyse the issues and trends that most affect how business has to work in today's world. Our team of presenters are experts on the issues and developments which are shaping the way we work, consume and live in the 21st Century.
   genre:
   - '32'
-- eventId: 901935
+- eventId:
+  - 1104514
+  - 901935
   start: 2026-11-29T17:00:00Z
   stop: 2026-11-29T18:00:00Z
   title: BBC News
@@ -367,7 +428,9 @@
   description: The BBC is aims to be a totally impartial public service broadcaster, and was established by Royal Charter. The BBC is funded by a licence fee paid by British households, and is regulated by Ofcom. They aim to create high-quality content, in order to inform and educate, but also entertain, their audience Millions of people from all over the world watch content produced by the BBC, and they are well respected as a media company. It was founded in 1922, with its headquarters in Westminster, London.
   genre:
   - '33'
-- eventId: 902682
+- eventId:
+  - 1104531
+  - 902682
   start: 2026-11-29T18:00:00Z
   stop: 2026-11-29T18:30:00Z
   title: BBC News
@@ -375,14 +438,18 @@
   description: The BBC is aims to be a totally impartial public service broadcaster, and was established by Royal Charter. The BBC is funded by a licence fee paid by British households, and is regulated by Ofcom. They aim to create high-quality content, in order to inform and educate, but also entertain, their audience Millions of people from all over the world watch content produced by the BBC, and they are well respected as a media company. It was founded in 1922, with its headquarters in Westminster, London.
   genre:
   - '33'
-- eventId: 902683
+- eventId:
+  - 1104532
+  - 902683
   start: 2026-11-29T18:30:00Z
   stop: 2026-11-29T19:00:00Z
   title: 'Focus on Africa: The Conversation'
   subtitle: Current events, GB 2026. Are dress codes preserving culture or restricting women's freedom?
   genre:
   - '32'
-- eventId: 902684
+- eventId:
+  - 1104533
+  - 902684
   start: 2026-11-29T19:00:00Z
   stop: 2026-11-29T19:30:00Z
   title: BBC News
@@ -390,7 +457,9 @@
   description: The BBC is aims to be a totally impartial public service broadcaster, and was established by Royal Charter. The BBC is funded by a licence fee paid by British households, and is regulated by Ofcom. They aim to create high-quality content, in order to inform and educate, but also entertain, their audience Millions of people from all over the world watch content produced by the BBC, and they are well respected as a media company. It was founded in 1922, with its headquarters in Westminster, London.
   genre:
   - '33'
-- eventId: 902723
+- eventId:
+  - 1104534
+  - 902723
   start: 2026-11-29T19:30:00Z
   stop: 2026-11-29T20:00:00Z
   title: Talking Movies
@@ -398,7 +467,9 @@
   description: 'The presenter travels all over the world, attending the greatest festivals and exclusive premieres, interviewing all the biggest stars, which over the years included big names such as Jude Law, Catherine Zeta Jones, Eathan Hawke, Ben Kingsley, Sally Hawkins and many others. The show also explores the newest trends and issues in the world of cinema. '
   genre:
   - '118'
-- eventId: 902896
+- eventId:
+  - 1104535
+  - 902896
   start: 2026-11-29T20:00:00Z
   stop: 2026-11-29T20:30:00Z
   title: BBC News
@@ -406,14 +477,18 @@
   description: The BBC is aims to be a totally impartial public service broadcaster, and was established by Royal Charter. The BBC is funded by a licence fee paid by British households, and is regulated by Ofcom. They aim to create high-quality content, in order to inform and educate, but also entertain, their audience Millions of people from all over the world watch content produced by the BBC, and they are well respected as a media company. It was founded in 1922, with its headquarters in Westminster, London.
   genre:
   - '33'
-- eventId: 903069
+- eventId:
+  - 1104536
+  - 903069
   start: 2026-11-29T20:30:00Z
   stop: 2026-11-29T21:00:00Z
   title: Clive Myrie's African Adventure
   subtitle: 'Documentary, GB 2026. Casablanca: Clive rides with Moroccan female bikers and meets the country''s best young footballers.'
   genre:
   - '35'
-- eventId: 906531
+- eventId:
+  - 1104515
+  - 906531
   start: 2026-11-29T21:00:00Z
   stop: 2026-11-29T22:00:00Z
   title: BBC News
@@ -421,7 +496,9 @@
   description: The BBC is aims to be a totally impartial public service broadcaster, and was established by Royal Charter. The BBC is funded by a licence fee paid by British households, and is regulated by Ofcom. They aim to create high-quality content, in order to inform and educate, but also entertain, their audience Millions of people from all over the world watch content produced by the BBC, and they are well respected as a media company. It was founded in 1922, with its headquarters in Westminster, London.
   genre:
   - '33'
-- eventId: 906532
+- eventId:
+  - 1104516
+  - 906532
   start: 2026-11-29T22:00:00Z
   stop: 2026-11-29T23:00:00Z
   title: BBC News
@@ -429,7 +506,9 @@
   description: The BBC is aims to be a totally impartial public service broadcaster, and was established by Royal Charter. The BBC is funded by a licence fee paid by British households, and is regulated by Ofcom. They aim to create high-quality content, in order to inform and educate, but also entertain, their audience Millions of people from all over the world watch content produced by the BBC, and they are well respected as a media company. It was founded in 1922, with its headquarters in Westminster, London.
   genre:
   - '33'
-- eventId: 906533
+- eventId:
+  - 1104517
+  - 906533
   start: 2026-11-29T23:00:00Z
   stop: 2026-11-29T23:30:00Z
   title: BBC News
@@ -437,7 +516,9 @@
   description: The BBC is aims to be a totally impartial public service broadcaster, and was established by Royal Charter. The BBC is funded by a licence fee paid by British households, and is regulated by Ofcom. They aim to create high-quality content, in order to inform and educate, but also entertain, their audience Millions of people from all over the world watch content produced by the BBC, and they are well respected as a media company. It was founded in 1922, with its headquarters in Westminster, London.
   genre:
   - '33'
-- eventId: 906534
+- eventId:
+  - 1104518
+  - 906534
   start: 2026-11-29T23:30:00Z
   stop: 2026-11-30T00:00:00Z
   title: Global Eye
