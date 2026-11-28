@@ -95,6 +95,7 @@
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 6
 - eventId:
   - 565016
   - 756280
@@ -106,6 +107,7 @@
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 12
 - eventId:
   - 565495
   - 756324
@@ -174,6 +176,8 @@
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '16'
 - eventId:
   - 1625254
   - 554933
@@ -182,7 +186,7 @@
   start: 2026-12-11T13:30:00Z
   stop: 2026-12-11T15:00:00Z
   title: Unser Sandmännchen
-  subtitle: Spielfilm Deutschland 2003
+  subtitle: Fernsehfilm Deutschland/Österreich 2003
   episodeUri: crid://onid-1/e/6ab6f1d78cd1f60a55a2d54d
   widescreen: true
   subtitled: true
@@ -191,6 +195,7 @@
   description: 'Luzi hat richtig schlechte Laune. Panini ist überzeugt: Da hilft nur noch die Blume der Heiterkeit aus dem Märchenwald! Der Moffelzauber bringt Luzi und die Moffel in den Märchenwald. Sogar eine seltsame Fee gibt es hier, die ihnen den Weg weist.'
   genre:
   - '16'
+  ageRating: 6
 - eventId: 756407
   start: 2026-12-11T13:30:00Z
   stop: 2026-12-11T15:00:00Z
@@ -392,7 +397,7 @@
   start: 2026-12-11T23:15:00Z
   stop: 2026-12-12T00:00:00Z
   title: Kim & Klaus (11)
-  subtitle: Talk mit Kim Fisher und Klaus Wowereit
+  subtitle: 'Moderation: Klaus Wowereit und Kim Fischer'
   widescreen: true
   subtitled: true
   hd: true
