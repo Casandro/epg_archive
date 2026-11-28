@@ -701,6 +701,15 @@
   description: Up-to-date news and analysis from around the world.
   genre:
   - '32'
+- eventId: 1104851
+  start: 2026-11-28T15:00:00Z
+  stop: 2026-11-28T16:00:00Z
+  title: 'NEWSHOUR: THE WIDER STORY'
+  subtitle: Journal - 2026. News.
+  description: Journal - 2026. News. A deeper look at the major stories, unpacking the unanswered questions and making sense of the developments shaping the headlines.
+  genre:
+  - '144'
+  subtitled: true
 - eventId:
   - 1000751
   - 1009422
@@ -748,7 +757,9 @@
   - '32'
   subtitle: Live, breaking and in-depth news from Asia, Africa, the Middle East, Europe and the Americas.
   description: Latest news and in-depth analysis from around the world.
-- eventId: 1098494
+- eventId:
+  - 1098494
+  - 1104877
   start: 2026-11-28T16:00:00Z
   stop: 2026-11-28T16:30:00Z
   title: News Live
@@ -783,6 +794,7 @@
   - 1082658
   - 1091746
   - 1098902
+  - 1104878
   - 974128
   - 982201
   - 998680
@@ -804,6 +816,7 @@
   - 1084873
   - 1090967
   - 1098496
+  - 1104879
   - 901117
   start: 2026-11-28T17:00:00Z
   stop: 2026-11-28T17:30:00Z
@@ -838,6 +851,14 @@
   description: Beyond the headlines to the heart of the news of the day. Al Jazeera gets the Inside Story from some of the best minds from around the globe.
   genre:
   - '32'
+- eventId: 1104880
+  start: 2026-11-28T17:30:00Z
+  stop: 2026-11-28T18:00:00Z
+  title: Inside Story
+  subtitle: (katari hírműsor 1511, 2026)
+  description: Beyond the headlines to the heart of the news of the day. Al Jazeera gets the Inside Story from some of the best minds from around the globe.
+  genre:
+  - '128'
 - eventId:
   - 1048334
   - 1053342
@@ -863,6 +884,14 @@
   description: Up-to-date news and analysis from around the world.
   genre:
   - '32'
+- eventId: 1104882
+  start: 2026-11-28T18:00:00Z
+  stop: 2026-11-28T19:00:00Z
+  title: Newshour
+  subtitle: (katari hírműsor, 2026)
+  description: Latest news and in-depth analysis from around the world.
+  genre:
+  - '128'
 - eventId:
   - 1000758
   - 1009450
@@ -910,11 +939,13 @@
   - '32'
   subtitle: Live, breaking and in-depth news from Asia, Africa, the Middle East, Europe and the Americas.
   description: Latest news and in-depth analysis from around the world.
-- eventId: 1098499
+- eventId:
+  - 1098499
+  - 1104883
   start: 2026-11-28T19:00:00Z
   stop: 2026-11-28T19:30:00Z
   title: News Live
-  description: Latest news and in-depth analysis from around the world.
+  description: Live global news coverage bringing you the latest headlines, breaking stories, and in-depth reports from Asia, Africa, the Middle East, Europe, and the Americas. Stay informed with live, breaking, and in-depth coverage from across the globe.
   genre:
   - '32'
   subtitle: Live, breaking and in-depth news from Asia, Africa, the Middle East, Europe and the Americas.
@@ -945,6 +976,7 @@
   - 1082665
   - 1091750
   - 1100780
+  - 1104884
   - 974137
   - 982192
   - 998684
@@ -953,6 +985,9 @@
   stop: 2026-11-28T20:00:00Z
   title: The Listening Post
   subtitle: 'Fast-paced current affairs programme that investigates, analyses and critiques the world''s media and all the important news, explaining how they operate and what are the stories they cover. '
+  description: As Gaza fades from headlines, West Bank violence spikes - and Israeli media wrestle with the idea of 'Jewish terrorism'. Plus, China's rural livestreaming boom.
+  genre:
+  - '128'
 - eventId:
   - 1048337
   - 1053345
