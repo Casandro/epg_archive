@@ -178,7 +178,7 @@
   audiodesc: true
 - eventId: 1080135
   start: 2026-12-25T17:02:00Z
-  stop: 2026-12-25T17:04:00Z
+  stop: 2026-12-25T17:05:00Z
   title: rbb wetter
   subtitle: Die Wetteraussichten für Berlin und Brandenburg
   widescreen: true
@@ -193,7 +193,9 @@
   subtitled: true
   hd: true
   audiodesc: true
-- eventId: 1080136
+- eventId:
+  - 1080136
+  - 1120841
   start: 2026-12-25T17:05:00Z
   stop: 2026-12-25T17:10:00Z
   title: Guck mal Retro - Walddeibel und Gänsegurgel
@@ -230,7 +232,7 @@
   audiodesc: true
 - eventId: 1080172
   start: 2026-12-25T18:30:00Z
-  stop: 2026-12-25T18:59:00Z
+  stop: 2026-12-25T19:00:00Z
   title: rbb24 Abendschau
   widescreen: true
   subtitled: true
@@ -244,7 +246,9 @@
   subtitled: true
   hd: true
   audiodesc: true
-- eventId: 1080173
+- eventId:
+  - 1080173
+  - 1120851
   start: 2026-12-25T19:00:00Z
   stop: 2026-12-25T19:10:00Z
   title: Tagesschau

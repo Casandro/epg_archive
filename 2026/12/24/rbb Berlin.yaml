@@ -9,7 +9,7 @@
   audiodesc: true
 - eventId: 1043279
   start: 2026-12-24T03:30:00Z
-  stop: 2026-12-24T03:35:00Z
+  stop: 2026-12-24T03:45:00Z
   title: Berlin erwacht - Winter
   widescreen: true
   subtitled: true
@@ -213,7 +213,7 @@
   audiodesc: true
 - eventId: 1043504
   start: 2026-12-24T18:30:00Z
-  stop: 2026-12-24T18:59:00Z
+  stop: 2026-12-24T19:00:00Z
   title: rbb24 Abendschau
   widescreen: true
   subtitled: true
@@ -227,7 +227,9 @@
   subtitled: true
   hd: true
   audiodesc: true
-- eventId: 1043505
+- eventId:
+  - 1043505
+  - 1120776
   start: 2026-12-24T19:00:00Z
   stop: 2026-12-24T19:15:00Z
   title: Tagesschau
