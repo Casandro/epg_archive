@@ -93,7 +93,9 @@
   description: "2^ stagione\nCon Richard Long, Peter Breck, Lee Majors, Linda Evans, Barbara Stanwyck \nEpisodio 52"
   genre:
   - '16'
-- eventId: 1118018
+- eventId:
+  - 1118018
+  - 1128437
   start: 2026-12-01T05:00:00Z
   stop: 2026-12-01T06:05:00Z
   title: Radio2 Social Club
@@ -103,7 +105,11 @@
     Un programma di Massimo Martelli
     Produttore esecutivo Barbara Coderoni
     Regia di Mauro Sebastianelli
-- eventId: 1118029
+  genre:
+  - '16'
+- eventId:
+  - 1118029
+  - 1128444
   start: 2026-12-01T06:05:00Z
   stop: 2026-12-01T06:45:00Z
   title: Baywatch La baia della salvezza
@@ -111,7 +117,11 @@
   description: |-
     4^ stagione
     Con David Hasselhoff, Nicole Eggert, David Charvet, Pamela Denise Anderson, Jeremy Jackson, Alexandra Paul
-- eventId: 1118030
+  genre:
+  - '16'
+- eventId:
+  - 1118030
+  - 1128445
   start: 2026-12-01T06:45:00Z
   stop: 2026-12-01T07:30:00Z
   title: Baywatch Una famiglia ritrovata
@@ -119,12 +129,20 @@
   description: |-
     4^ stagione
     Con David Hasselhoff, Nicole Eggert, David Charvet, Pamela Denise Anderson, Jeremy Jackson, Alexandra Paul
-- eventId: 1118031
+  genre:
+  - '16'
+- eventId:
+  - 1118031
+  - 1128446
   start: 2026-12-01T07:30:00Z
   stop: 2026-12-01T07:45:00Z
   title: TG2
   subtitle: NOTIZIARIO.
-- eventId: 1118032
+  genre:
+  - '16'
+- eventId:
+  - 1118032
+  - 1128447
   start: 2026-12-01T07:45:00Z
   stop: 2026-12-01T08:58:00Z
   title: Radio2 Social Club
@@ -134,10 +152,17 @@
     Un programma di Massimo Martelli
     Produttore esecutivo Barbara Coderoni
     Regia di Mauro Sebastianelli
-- eventId: 1118033
+  genre:
+  - '16'
+- eventId:
+  - 1118033
+  - 1128448
   start: 2026-12-01T08:58:00Z
   stop: 2026-12-01T09:00:00Z
   title: Meteo 2
+  subtitle: ' '
+  genre:
+  - '16'
 - eventId:
   - 1118039
   - 1120953
@@ -179,12 +204,18 @@
     Regia di Andrea Ciarlo
   genre:
   - '16'
-- eventId: 1118052
+- eventId:
+  - 1118052
+  - 1128438
   start: 2026-12-01T12:00:00Z
   stop: 2026-12-01T12:30:00Z
   title: TG2 - GIORNO
   subtitle: NOTIZIARIO.
-- eventId: 1118053
+  genre:
+  - '16'
+- eventId:
+  - 1118053
+  - 1128439
   start: 2026-12-01T12:30:00Z
   stop: 2026-12-01T12:50:00Z
   title: TG2 Costume e Società
@@ -192,7 +223,11 @@
   description: |-
     Direttore Antonio Preziosi
     Di Francesco Paolo Cozza
-- eventId: 1118054
+  genre:
+  - '16'
+- eventId:
+  - 1118054
+  - 1128440
   start: 2026-12-01T12:50:00Z
   stop: 2026-12-01T13:00:00Z
   title: TG2 Medicina 33
@@ -200,7 +235,11 @@
   description: |-
     Direttore Antonio Preziosi
     A cura di Laura Berti
-- eventId: 1118055
+  genre:
+  - '16'
+- eventId:
+  - 1118055
+  - 1128441
   start: 2026-12-01T13:00:00Z
   stop: 2026-12-01T13:05:00Z
   title: 2 di Picche
@@ -208,7 +247,11 @@
   description: |
     Un programma di Tommaso Cerno, Alessandro Usai
     Conduce Tommaso Cerno
-- eventId: 1118056
+  genre:
+  - '16'
+- eventId:
+  - 1118056
+  - 1128442
   start: 2026-12-01T13:05:00Z
   stop: 2026-12-01T14:30:00Z
   title: Ore 14
@@ -220,7 +263,11 @@
     Produttore esecutivo Layla Semaan
     A cura di Giulia Sciarra
     Regia di Paola Baccini
-- eventId: 1118057
+  genre:
+  - '16'
+- eventId:
+  - 1118057
+  - 1128443
   start: 2026-12-01T14:30:00Z
   stop: 2026-12-01T15:55:00Z
   title: Bellama'
@@ -234,39 +281,68 @@
     A cura di Claudia Rosati
     Produttore esecutivo Gloria Muzi
     Regia di Salvatore Perfetto
-- eventId: 1118072
+  genre:
+  - '16'
+- eventId:
+  - 1118072
+  - 1128449
   start: 2026-12-01T15:55:00Z
   stop: 2026-12-01T16:05:00Z
   title: Rai Parlamento Telegiornale
   subtitle: NOTIZIARIO.
   description: Direttrice Francesca De Martino
-- eventId: 1118073
+  genre:
+  - '16'
+- eventId:
+  - 1118073
+  - 1128450
   start: 2026-12-01T16:05:00Z
   stop: 2026-12-01T16:20:00Z
   title: TG2
   subtitle: NOTIZIARIO.
-- eventId: 1118074
+  genre:
+  - '16'
+- eventId:
+  - 1118074
+  - 1128451
   start: 2026-12-01T16:20:00Z
   stop: 2026-12-01T17:20:00Z
   title: Finlandia - Italia
   subtitle: SPORT.
-  description: "Calcio. \nQualificazioni al Campionato Mondiale Femminile di Calcio 2027\nPlay Off Girone UEFA - 2 turno - Partita di Andata\nIn diretta dalla Bolt Arena di Helsinki\nTelecronaca Tiziana Alla\nCommento tecnico Katia Serra\nBordocampo Sara Meini\nIn studio a Roma Simona Rolandi\nOpinionista Fabrizio Tumbarello"
-- eventId: 1118075
+  description: "Calcio. \nQualificazioni al Campionato Mondiale Femminile di Calcio 2027\nPlay Off Girone UEFA - 2° turno - Partita di Andata\nIn diretta dalla Bolt Arena di Helsinki\nTelecronaca Tiziana Alla\nCommento tecnico Katia Serra\nBordocampo Sara Meini\nIn studio a Roma Simona Rolandi\nOpinionista Fabrizio Tumbarello"
+  genre:
+  - '16'
+- eventId:
+  - 1118075
+  - 1128452
   start: 2026-12-01T17:20:00Z
   stop: 2026-12-01T17:23:45Z
   title: TG2 L.I.S.
   subtitle: NOTIZIARIO.
-- eventId: 1118076
+  genre:
+  - '16'
+- eventId:
+  - 1118076
+  - 1128453
   start: 2026-12-01T17:23:45Z
   stop: 2026-12-01T17:25:45Z
   title: Meteo 2
-- eventId: 1118077
+  subtitle: ' '
+  genre:
+  - '16'
+- eventId:
+  - 1118077
+  - 1128454
   start: 2026-12-01T17:25:45Z
   stop: 2026-12-01T18:45:00Z
   title: Finlandia - Italia
   subtitle: SPORT.
-  description: "Calcio. \nQualificazioni al Campionato Mondiale Femminile di Calcio 2027\nPlay Off Girone UEFA - 2 turno - Partita di Andata\nIn diretta dalla Bolt Arena di Helsinki\nTelecronaca Tiziana Alla\nCommento tecnico Katia Serra\nBordocampo Sara Meini\nIn studio a Roma Simona Rolandi\nOpinionista Fabrizio Tumbarello"
-- eventId: 1118084
+  description: "Calcio. \nQualificazioni al Campionato Mondiale Femminile di Calcio 2027\nPlay Off Girone UEFA - 2° turno - Partita di Andata\nIn diretta dalla Bolt Arena di Helsinki\nTelecronaca Tiziana Alla\nCommento tecnico Katia Serra\nBordocampo Sara Meini\nIn studio a Roma Simona Rolandi\nOpinionista Fabrizio Tumbarello"
+  genre:
+  - '16'
+- eventId:
+  - 1118084
+  - 1128455
   start: 2026-12-01T18:45:00Z
   stop: 2026-12-01T19:30:00Z
   title: Blue Bloods La dura realtà
@@ -274,18 +350,30 @@
   description: |-
     . - 12^ stagione
     Con Tom Selleck, Bridget Moynahan, Donnie Wahlberg
-- eventId: 1118085
+  genre:
+  - '16'
+- eventId:
+  - 1118085
+  - 1128456
   start: 2026-12-01T19:30:00Z
   stop: 2026-12-01T20:00:00Z
   title: TG2 - 20.30
   subtitle: NOTIZIARIO.
-- eventId: 1118086
+  genre:
+  - '16'
+- eventId:
+  - 1118086
+  - 1128457
   start: 2026-12-01T20:00:00Z
   stop: 2026-12-01T20:20:00Z
   title: TG2 Post
   subtitle: RUBRICA - Rubrica informativa del TG2.
   description: Direttore Antonio Preziosi
-- eventId: 1118087
+  genre:
+  - '16'
+- eventId:
+  - 1118087
+  - 1128458
   start: 2026-12-01T20:20:00Z
   stop: 2026-12-01T22:30:00Z
   title: Belve
@@ -297,18 +385,28 @@
     Scritto con Fabio Pastrello, Giuseppe Bentivegna, Francesca Filiasi, Antonio Pascale
     Con la collaborazione di Chiara Capuani, Michela Morano
     Regia di Mauro Stancati
-- eventId: 1118099
+  genre:
+  - '16'
+- eventId:
+  - 1118099
+  - 1128459
   start: 2026-12-01T22:30:00Z
   stop: 2026-12-01T23:40:00Z
   title: Dentro la truffa
   subtitle: APPROFONDIMENTO - Roberta Bruzzone ed il suo team investigativo, formato da un avvocato penalista, un investigatore privato e un perito di informatica forense, svelano i meccanismi delle truffe più diffuse e danno un aiuto per ri
   description: conoscere i segnali d'allarme ed evitare comportamenti rischiosi... - Un programma realizzato in collaborazione con La Casa Rossa Srl
-- eventId: 1118100
+  genre:
+  - '16'
+- eventId:
+  - 1118100
+  - 1128460
   start: 2026-12-01T23:40:00Z
   stop: 2026-12-02T01:15:00Z
   title: Bar Giuseppe
   subtitle: FILM - Giuseppe è il proprietario di un bar in una stazione di servizio in Puglia. Quando sua moglie muore all'improvviso, deve assumere una cameriera e sceglie Bikira, figlia diciottenne di immigrati africani.
   description: |-
-    ITA, 2020) Drammatico
+    (ITA, 2020) Drammatico
     Regia di Giulio Base
     Con Ivano Marescotti, Virginia Diop, Nicola Nocella, Selene Caramazza
+  genre:
+  - '16'
