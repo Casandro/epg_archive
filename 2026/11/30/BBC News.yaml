@@ -2,6 +2,7 @@
   - 1104537
   - 1108047
   - 1110447
+  - 1132145
   - 906535
   start: 2026-11-30T00:00:00Z
   stop: 2026-11-30T00:30:00Z
@@ -14,17 +15,19 @@
   - 1104538
   - 1108048
   - 1110448
+  - 1132146
   - 909647
   start: 2026-11-30T00:30:00Z
   stop: 2026-11-30T01:00:00Z
   title: The Media Show
-  subtitle: News, GB 2026. A global, topical weekly show that lifts the hood on the entertainment and news business.
+  subtitle: 'News, GB 2026. BBC impartiality and Gaza: Did the BBC get impartiality right when it covered the Israel-Gaza war?'
   genre:
   - '33'
 - eventId:
   - 1104539
   - 1108049
   - 1110449
+  - 1132147
   - 910474
   start: 2026-11-30T01:00:00Z
   stop: 2026-11-30T01:30:00Z
@@ -37,6 +40,7 @@
   - 1104540
   - 1108050
   - 1110450
+  - 1132148
   - 911287
   start: 2026-11-30T01:30:00Z
   stop: 2026-11-30T02:00:00Z
@@ -48,6 +52,7 @@
   - 1104541
   - 1108051
   - 1110451
+  - 1132149
   - 911633
   start: 2026-11-30T02:00:00Z
   stop: 2026-11-30T02:30:00Z
@@ -60,6 +65,7 @@
   - 1104542
   - 1108052
   - 1110452
+  - 1132150
   - 913504
   start: 2026-11-30T02:30:00Z
   stop: 2026-11-30T02:45:00Z
@@ -71,6 +77,7 @@
   - 1104543
   - 1108053
   - 1110453
+  - 1132151
   - 913505
   start: 2026-11-30T02:45:00Z
   stop: 2026-11-30T03:00:00Z
@@ -83,6 +90,7 @@
   - 1105492
   - 1108054
   - 1110454
+  - 1132152
   - 913506
   start: 2026-11-30T03:00:00Z
   stop: 2026-11-30T03:30:00Z
@@ -96,6 +104,7 @@
   - 1105493
   - 1108055
   - 1110455
+  - 1132153
   - 913507
   start: 2026-11-30T03:30:00Z
   stop: 2026-11-30T03:45:00Z
@@ -108,6 +117,7 @@
   - 1105494
   - 1108056
   - 1110456
+  - 1132154
   - 913508
   start: 2026-11-30T03:45:00Z
   stop: 2026-11-30T04:00:00Z
@@ -120,6 +130,7 @@
   - 1105495
   - 1108057
   - 1110457
+  - 1132155
   - 913509
   start: 2026-11-30T04:00:00Z
   stop: 2026-11-30T04:30:00Z
@@ -133,6 +144,7 @@
   - 1105496
   - 1108058
   - 1110458
+  - 1132156
   - 913652
   start: 2026-11-30T04:30:00Z
   stop: 2026-11-30T04:45:00Z
@@ -145,6 +157,7 @@
   - 1105497
   - 1108059
   - 1110459
+  - 1132157
   - 913653
   start: 2026-11-30T04:45:00Z
   stop: 2026-11-30T05:00:00Z
@@ -152,6 +165,14 @@
   subtitle: Information magazine, GB 2026. A round-up of the day's sporting action.
   genre:
   - '34'
+- eventId: 1132158
+  start: 2026-11-30T05:00:00Z
+  stop: 2026-11-30T05:30:00Z
+  title: BBC News
+  subtitle: News, GB 2026. The latest news from the BBC,which is designed to inform you on current affairs.
+  description: The BBC is aims to be a totally impartial public service broadcaster, and was established by Royal Charter. The BBC is funded by a licence fee paid by British households, and is regulated by Ofcom. They aim to create high-quality content, in order to inform and educate, but also entertain, their audience Millions of people from all over the world watch content produced by the BBC, and they are well respected as a media company. It was founded in 1922, with its headquarters in Westminster, London.
+  genre:
+  - '33'
 - eventId: 914072
   start: 2026-11-30T05:00:00Z
   stop: 2026-12-01T05:00:00Z
@@ -160,14 +181,18 @@
   description: The BBC is aims to be a totally impartial public service broadcaster, and was established by Royal Charter. The BBC is funded by a licence fee paid by British households, and is regulated by Ofcom. They aim to create high-quality content, in order to inform and educate, but also entertain, their audience Millions of people from all over the world watch content produced by the BBC, and they are well respected as a media company. It was founded in 1922, with its headquarters in Westminster, London.
   genre:
   - '33'
-- eventId: 914073
+- eventId:
+  - 1132159
+  - 914073
   start: 2026-11-30T05:30:00Z
   stop: 2026-11-30T06:00:00Z
   title: Business Today
   subtitle: Business, GB 2026. The latest business news from London and around the world.
   genre:
   - '32'
-- eventId: 916373
+- eventId:
+  - 1132160
+  - 916373
   start: 2026-11-30T06:00:00Z
   stop: 2026-11-30T06:30:00Z
   title: BBC News
@@ -175,21 +200,27 @@
   description: The BBC is aims to be a totally impartial public service broadcaster, and was established by Royal Charter. The BBC is funded by a licence fee paid by British households, and is regulated by Ofcom. They aim to create high-quality content, in order to inform and educate, but also entertain, their audience Millions of people from all over the world watch content produced by the BBC, and they are well respected as a media company. It was founded in 1922, with its headquarters in Westminster, London.
   genre:
   - '33'
-- eventId: 916374
+- eventId:
+  - 1132161
+  - 916374
   start: 2026-11-30T06:30:00Z
   stop: 2026-11-30T06:55:00Z
   title: Business Today
   subtitle: Business, GB 2026. The latest business news from London and around the world.
   genre:
   - '32'
-- eventId: 916375
+- eventId:
+  - 1132162
+  - 916375
   start: 2026-11-30T06:55:00Z
   stop: 2026-11-30T07:00:00Z
   title: Tech Now
   subtitle: Information magazine, GB 2026. Tech Now explores the latest innovations and technologies shaping our lives.
   genre:
   - '34'
-- eventId: 916376
+- eventId:
+  - 1132163
+  - 916376
   start: 2026-11-30T07:00:00Z
   stop: 2026-11-30T07:30:00Z
   title: BBC News
@@ -197,21 +228,27 @@
   description: The BBC is aims to be a totally impartial public service broadcaster, and was established by Royal Charter. The BBC is funded by a licence fee paid by British households, and is regulated by Ofcom. They aim to create high-quality content, in order to inform and educate, but also entertain, their audience Millions of people from all over the world watch content produced by the BBC, and they are well respected as a media company. It was founded in 1922, with its headquarters in Westminster, London.
   genre:
   - '33'
-- eventId: 916377
+- eventId:
+  - 1132164
+  - 916377
   start: 2026-11-30T07:30:00Z
   stop: 2026-11-30T07:55:00Z
   title: Business Today
   subtitle: Business, GB 2026. The latest business news from London and around the world.
   genre:
   - '32'
-- eventId: 916378
+- eventId:
+  - 1132165
+  - 916378
   start: 2026-11-30T07:55:00Z
   stop: 2026-11-30T08:00:00Z
   title: Africa Enterprise
   subtitle: Economy, GB 2026. CEOs across Africa share their insights about business and the economy.
   genre:
   - '36'
-- eventId: 916941
+- eventId:
+  - 1132166
+  - 916941
   start: 2026-11-30T08:00:00Z
   stop: 2026-11-30T08:30:00Z
   title: BBC News
@@ -219,7 +256,9 @@
   description: The BBC is aims to be a totally impartial public service broadcaster, and was established by Royal Charter. The BBC is funded by a licence fee paid by British households, and is regulated by Ofcom. They aim to create high-quality content, in order to inform and educate, but also entertain, their audience Millions of people from all over the world watch content produced by the BBC, and they are well respected as a media company. It was founded in 1922, with its headquarters in Westminster, London.
   genre:
   - '33'
-- eventId: 916942
+- eventId:
+  - 1132167
+  - 916942
   start: 2026-11-30T08:30:00Z
   stop: 2026-11-30T09:00:00Z
   title: BBC News
@@ -227,7 +266,9 @@
   description: The BBC is aims to be a totally impartial public service broadcaster, and was established by Royal Charter. The BBC is funded by a licence fee paid by British households, and is regulated by Ofcom. They aim to create high-quality content, in order to inform and educate, but also entertain, their audience Millions of people from all over the world watch content produced by the BBC, and they are well respected as a media company. It was founded in 1922, with its headquarters in Westminster, London.
   genre:
   - '33'
-- eventId: 921712
+- eventId:
+  - 1132168
+  - 921712
   start: 2026-11-30T09:00:00Z
   stop: 2026-11-30T09:30:00Z
   title: BBC News
@@ -235,7 +276,9 @@
   description: The BBC is aims to be a totally impartial public service broadcaster, and was established by Royal Charter. The BBC is funded by a licence fee paid by British households, and is regulated by Ofcom. They aim to create high-quality content, in order to inform and educate, but also entertain, their audience Millions of people from all over the world watch content produced by the BBC, and they are well respected as a media company. It was founded in 1922, with its headquarters in Westminster, London.
   genre:
   - '33'
-- eventId: 921713
+- eventId:
+  - 1132169
+  - 921713
   start: 2026-11-30T09:30:00Z
   stop: 2026-11-30T09:55:00Z
   title: BBC News
@@ -243,14 +286,18 @@
   description: The BBC is aims to be a totally impartial public service broadcaster, and was established by Royal Charter. The BBC is funded by a licence fee paid by British households, and is regulated by Ofcom. They aim to create high-quality content, in order to inform and educate, but also entertain, their audience Millions of people from all over the world watch content produced by the BBC, and they are well respected as a media company. It was founded in 1922, with its headquarters in Westminster, London.
   genre:
   - '33'
-- eventId: 921714
+- eventId:
+  - 1132170
+  - 921714
   start: 2026-11-30T09:55:00Z
   stop: 2026-11-30T10:00:00Z
   title: Tech Now
   subtitle: Information magazine, GB 2026. Tech Now explores the latest innovations and technologies shaping our lives.
   genre:
   - '34'
-- eventId: 921715
+- eventId:
+  - 1132171
+  - 921715
   start: 2026-11-30T10:00:00Z
   stop: 2026-11-30T10:30:00Z
   title: BBC News
@@ -258,7 +305,9 @@
   description: The BBC is aims to be a totally impartial public service broadcaster, and was established by Royal Charter. The BBC is funded by a licence fee paid by British households, and is regulated by Ofcom. They aim to create high-quality content, in order to inform and educate, but also entertain, their audience Millions of people from all over the world watch content produced by the BBC, and they are well respected as a media company. It was founded in 1922, with its headquarters in Westminster, London.
   genre:
   - '33'
-- eventId: 921716
+- eventId:
+  - 1132172
+  - 921716
   start: 2026-11-30T10:30:00Z
   stop: 2026-11-30T11:00:00Z
   title: BBC News
@@ -266,7 +315,9 @@
   description: The BBC is aims to be a totally impartial public service broadcaster, and was established by Royal Charter. The BBC is funded by a licence fee paid by British households, and is regulated by Ofcom. They aim to create high-quality content, in order to inform and educate, but also entertain, their audience Millions of people from all over the world watch content produced by the BBC, and they are well respected as a media company. It was founded in 1922, with its headquarters in Westminster, London.
   genre:
   - '33'
-- eventId: 921717
+- eventId:
+  - 1132173
+  - 921717
   start: 2026-11-30T11:00:00Z
   stop: 2026-11-30T11:30:00Z
   title: BBC News
@@ -274,14 +325,18 @@
   description: The BBC is aims to be a totally impartial public service broadcaster, and was established by Royal Charter. The BBC is funded by a licence fee paid by British households, and is regulated by Ofcom. They aim to create high-quality content, in order to inform and educate, but also entertain, their audience Millions of people from all over the world watch content produced by the BBC, and they are well respected as a media company. It was founded in 1922, with its headquarters in Westminster, London.
   genre:
   - '33'
-- eventId: 921718
+- eventId:
+  - 1132174
+  - 921718
   start: 2026-11-30T11:30:00Z
   stop: 2026-11-30T11:45:00Z
   title: Business Today
   subtitle: Business, GB 2026. The latest business news from London and around the world.
   genre:
   - '32'
-- eventId: 921719
+- eventId:
+  - 1132175
+  - 921719
   start: 2026-11-30T11:45:00Z
   stop: 2026-11-30T11:55:00Z
   title: BBC News
@@ -289,119 +344,153 @@
   description: The BBC is aims to be a totally impartial public service broadcaster, and was established by Royal Charter. The BBC is funded by a licence fee paid by British households, and is regulated by Ofcom. They aim to create high-quality content, in order to inform and educate, but also entertain, their audience Millions of people from all over the world watch content produced by the BBC, and they are well respected as a media company. It was founded in 1922, with its headquarters in Westminster, London.
   genre:
   - '33'
-- eventId: 921720
+- eventId:
+  - 1132176
+  - 921720
   start: 2026-11-30T11:55:00Z
   stop: 2026-11-30T12:00:00Z
   title: Africa Enterprise
   subtitle: Economy, GB 2026. CEOs across Africa share their insights about business and the economy.
   genre:
   - '36'
-- eventId: 922199
+- eventId:
+  - 1132177
+  - 922199
   start: 2026-11-30T12:00:00Z
   stop: 2026-11-30T12:30:00Z
   title: BBC News Now
   subtitle: News, GB 2026. All the big stories, live as they happen, presented by Lucy Hockings.
   genre:
   - '33'
-- eventId: 922809
+- eventId:
+  - 1132178
+  - 922809
   start: 2026-11-30T12:30:00Z
   stop: 2026-11-30T13:00:00Z
   title: BBC News Now
   subtitle: News, GB 2026. All the big stories, live as they happen, presented by Lucy Hockings.
   genre:
   - '33'
-- eventId: 923894
+- eventId:
+  - 1132179
+  - 923894
   start: 2026-11-30T13:00:00Z
   stop: 2026-11-30T13:30:00Z
   title: BBC News Now
   subtitle: News, GB 2026. All the big stories, live as they happen, presented by Lucy Hockings.
   genre:
   - '33'
-- eventId: 925704
+- eventId:
+  - 1132180
+  - 925704
   start: 2026-11-30T13:30:00Z
   stop: 2026-11-30T13:55:00Z
   title: BBC News Now
   subtitle: News, GB 2026. All the big stories, live as they happen, presented by Lucy Hockings.
   genre:
   - '33'
-- eventId: 925705
+- eventId:
+  - 1132181
+  - 925705
   start: 2026-11-30T13:55:00Z
   stop: 2026-11-30T14:00:00Z
   title: Tech Now
   subtitle: Information magazine, GB 2026. Tech Now explores the latest innovations and technologies shaping our lives.
   genre:
   - '34'
-- eventId: 925706
+- eventId:
+  - 1132182
+  - 925706
   start: 2026-11-30T14:00:00Z
   stop: 2026-11-30T14:30:00Z
   title: BBC News Now
   subtitle: News, GB 2026. All the big stories, live as they happen, presented by Lucy Hockings.
   genre:
   - '33'
-- eventId: 926011
+- eventId:
+  - 1132183
+  - 926011
   start: 2026-11-30T14:30:00Z
   stop: 2026-11-30T14:45:00Z
   title: Business Today - NYSE Opening Bell
   subtitle: Business, GB 2026. The latest business news from New York and around the world.
   genre:
   - '32'
-- eventId: 926012
+- eventId:
+  - 1132184
+  - 926012
   start: 2026-11-30T14:45:00Z
   stop: 2026-11-30T15:00:00Z
   title: BBC News Now
   subtitle: News, GB 2026. All the big stories, live as they happen, presented by Lucy Hockings.
   genre:
   - '33'
-- eventId: 928003
+- eventId:
+  - 1132185
+  - 928003
   start: 2026-11-30T15:00:00Z
   stop: 2026-11-30T15:30:00Z
   title: Verified Live
   subtitle: News, GB 2026. Matthew Amroliwala presents all the latest global and UK news, live from London.
   genre:
   - '33'
-- eventId: 928382
+- eventId:
+  - 1132186
+  - 928382
   start: 2026-11-30T15:30:00Z
   stop: 2026-11-30T16:00:00Z
   title: Verified Live
   subtitle: News, GB 2026. Matthew Amroliwala presents all the latest global and UK news, live from London.
   genre:
   - '33'
-- eventId: 928684
+- eventId:
+  - 1132187
+  - 928684
   start: 2026-11-30T16:00:00Z
   stop: 2026-11-30T16:30:00Z
   title: Verified Live
   subtitle: News, GB 2026. Matthew Amroliwala presents all the latest global and UK news, live from London.
   genre:
   - '33'
-- eventId: 929328
+- eventId:
+  - 1132188
+  - 929328
   start: 2026-11-30T16:30:00Z
   stop: 2026-11-30T16:45:00Z
   title: Business Today
   subtitle: Business, GB 2026. The latest business news from London and around the world.
   genre:
   - '32'
-- eventId: 929329
+- eventId:
+  - 1132189
+  - 929329
   start: 2026-11-30T16:45:00Z
   stop: 2026-11-30T16:55:00Z
   title: Verified Live
   subtitle: News, GB 2026. Matthew Amroliwala presents all the latest global and UK news, live from London.
   genre:
   - '33'
-- eventId: 929330
+- eventId:
+  - 1132190
+  - 929330
   start: 2026-11-30T16:55:00Z
   stop: 2026-11-30T17:00:00Z
   title: Africa Enterprise
   subtitle: Economy, GB 2026. CEOs across Africa share their insights about business and the economy.
   genre:
   - '36'
-- eventId: 929331
+- eventId:
+  - 1132191
+  - 929331
   start: 2026-11-30T17:00:00Z
   stop: 2026-11-30T17:30:00Z
   title: Verified Live
   subtitle: News, GB 2026. Matthew Amroliwala presents all the latest global and UK news, live from London.
   genre:
   - '33'
-- eventId: 929332
+- eventId:
+  - 1132192
+  - 929332
   start: 2026-11-30T17:30:00Z
   stop: 2026-11-30T18:00:00Z
   title: Focus on Africa
@@ -409,77 +498,99 @@
   description: 'The program used to be presented by Komla Dumor each weekday from its inception until his death in 2014; now it is hosted by Sophie Ikenye, a news presenter from Kenya. The program includes news, sport and business from across Africa and the rest of the globe. Get the top African stories and keep up with the latest international events. '
   genre:
   - '33'
-- eventId: 929472
+- eventId:
+  - 1132043
+  - 929472
   start: 2026-11-30T18:00:00Z
   stop: 2026-11-30T18:30:00Z
   title: The World Today with Maryam Moshiri
   subtitle: News, GB 2026. Watch the best of the BBC's journalism from around the world.
   genre:
   - '33'
-- eventId: 929743
+- eventId:
+  - 1132044
+  - 929743
   start: 2026-11-30T18:30:00Z
   stop: 2026-11-30T19:00:00Z
   title: The World Today with Maryam Moshiri
   subtitle: News, GB 2026. Watch the best of the BBC's journalism from around the world.
   genre:
   - '33'
-- eventId: 931493
+- eventId:
+  - 1132045
+  - 931493
   start: 2026-11-30T19:00:00Z
   stop: 2026-11-30T19:30:00Z
   title: The World Today with Maryam Moshiri
   subtitle: News, GB 2026. Watch the best of the BBC's journalism from around the world.
   genre:
   - '33'
-- eventId: 933860
+- eventId:
+  - 1132046
+  - 933860
   start: 2026-11-30T19:30:00Z
   stop: 2026-11-30T19:55:00Z
   title: The World Today with Maryam Moshiri
   subtitle: News, GB 2026. Watch the best of the BBC's journalism from around the world.
   genre:
   - '33'
-- eventId: 933861
+- eventId:
+  - 1132047
+  - 933861
   start: 2026-11-30T19:55:00Z
   stop: 2026-11-30T20:00:00Z
   title: Tech Now
   subtitle: Information magazine, GB 2026. Tech Now explores the latest innovations and technologies shaping our lives.
   genre:
   - '34'
-- eventId: 933862
+- eventId:
+  - 1132048
+  - 933862
   start: 2026-11-30T20:00:00Z
   stop: 2026-11-30T20:30:00Z
   title: The Context USA
   subtitle: Politics, GB 2026. Special coverage from Washington DC and London, focusing on President Trump's second term.
   genre:
   - '32'
-- eventId: 933863
+- eventId:
+  - 1132049
+  - 933863
   start: 2026-11-30T20:30:00Z
   stop: 2026-11-30T21:00:00Z
   title: The Context USA
   subtitle: Politics, GB 2026. Special coverage from Washington DC and London, focusing on President Trump's second term.
   genre:
   - '32'
-- eventId: 933782
+- eventId:
+  - 1132050
+  - 933782
   start: 2026-11-30T21:00:00Z
   stop: 2026-11-30T21:30:00Z
   title: The Context
   subtitle: Talk show, GB 2026. A regular panel of guests discuss the biggest international stories of the day.
   genre:
   - '51'
-- eventId: 933783
+- eventId:
+  - 1132051
+  - 933783
   start: 2026-11-30T21:30:00Z
   stop: 2026-11-30T21:55:00Z
   title: The Context
   subtitle: Talk show, GB 2026. A regular panel of guests discuss the biggest international stories of the day.
   genre:
   - '51'
-- eventId: 933784
+- eventId:
+  - 1132052
+  - 933784
   start: 2026-11-30T21:55:00Z
   stop: 2026-11-30T22:00:00Z
   title: Africa Enterprise
   subtitle: Economy, GB 2026. CEOs across Africa share their insights about business and the economy.
   genre:
   - '36'
-- eventId: 937621
+- eventId:
+  - 1132053
+  - 937621
   start: 2026-11-30T22:00:00Z
   stop: 2026-11-30T22:30:00Z
   title: BBC World News America
@@ -487,7 +598,9 @@
   description: This world renowned news and current affairs program has been recognised for its exceptional reporting at the Emmy Awards. BBC World News America won two Emmy awards for its coverage of the conflicts in Syria and the Central African Republic. You can catch up with this award winning broadcast team as they air multiple times a day throughout the week.
   genre:
   - '33'
-- eventId: 937622
+- eventId:
+  - 1132054
+  - 937622
   start: 2026-11-30T22:30:00Z
   stop: 2026-11-30T23:00:00Z
   title: Newsnight
@@ -495,7 +608,9 @@
   description: business and union leaders, and analytical reports that delve behind the headlines. Regular presenters cross-examine studio guests on details of policies, priorities, actions and inactions, on a range of domestic UK and international topics. There are weekly features on the arts, sports and the world of technology, and editors are not afraid to venture into niche, specialist and exotic areas from space travel to animal psychology. If the BBC's flagship Radio 4 Today programme sets the early morning news agenda for the day, then its late-night TV equivalent often gives the people in power some sleepless nights.
   genre:
   - '36'
-- eventId: 937748
+- eventId:
+  - 1132055
+  - 937748
   start: 2026-11-30T23:00:00Z
   stop: 2026-12-01T00:00:00Z
   title: BBC World News America
