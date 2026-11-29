@@ -30,6 +30,7 @@
   - 1140168
   - 1140780
   - 1141997
+  - 1144241
   start: 2026-11-30T00:25:00Z
   stop: 2026-11-30T02:15:00Z
   title: Pastel
@@ -180,6 +181,7 @@
   - 1140169
   - 1140781
   - 1141998
+  - 1144242
   start: 2026-11-30T02:15:00Z
   stop: 2026-11-30T02:45:00Z
   title: Voice of America
@@ -255,6 +257,7 @@
   - 1140170
   - 1140782
   - 1141999
+  - 1144243
   start: 2026-11-30T02:45:00Z
   stop: 2026-11-30T03:25:00Z
   title: Çikat n'Trip
@@ -331,6 +334,7 @@
   - 1140171
   - 1140783
   - 1142000
+  - 1144244
   start: 2026-11-30T03:25:00Z
   stop: 2026-11-30T05:30:00Z
   title: Muzike Top 10
@@ -481,6 +485,7 @@
   - 1140172
   - 1140784
   - 1142001
+  - 1144245
   start: 2026-11-30T05:30:00Z
   stop: 2026-11-30T06:00:00Z
   title: Reportazhe
@@ -523,6 +528,14 @@
   - 1142002
   start: 2026-11-30T06:00:00Z
   stop: 2026-11-30T08:05:00Z
+  title: Pastel
+  subtitle: ' '
+  ageRating: 4
+  genre:
+  - '160'
+- eventId: 1144246
+  start: 2026-11-30T06:00:00Z
+  stop: 2026-11-30T08:00:00Z
   title: Pastel
   subtitle: ' '
   ageRating: 4
@@ -713,6 +726,7 @@
   - 1140174
   - 1140786
   - 1142003
+  - 1144247
   start: 2026-11-30T08:05:00Z
   stop: 2026-11-30T10:00:00Z
   title: Programi i mëngjesit
@@ -874,6 +888,14 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1144248
+  start: 2026-11-30T10:00:00Z
+  stop: 2026-11-30T11:10:00Z
+  title: Daily Click
+  subtitle: ' '
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 1057076
   - 1086405
@@ -982,6 +1004,7 @@
   - 1140176
   - 1140739
   - 1142005
+  - 1144249
   start: 2026-11-30T11:15:00Z
   stop: 2026-11-30T11:35:00Z
   title: Muzikë argëtuese
@@ -1024,6 +1047,14 @@
   - 1142006
   start: 2026-11-30T11:35:00Z
   stop: 2026-11-30T12:15:00Z
+  title: Farewell Letter
+  subtitle: Alanur's life, once centered on Ziya, unravels after receiving a letter. Thirty years later, fate reconnects the Y1ld1z and Karl1 families through their children, Asl1 and Mehmet. Despite family...
+  ageRating: 4
+  genre:
+  - '128'
+- eventId: 1144250
+  start: 2026-11-30T11:35:00Z
+  stop: 2026-11-30T12:10:00Z
   title: Farewell Letter
   subtitle: Alanur's life, once centered on Ziya, unravels after receiving a letter. Thirty years later, fate reconnects the Y1ld1z and Karl1 families through their children, Asl1 and Mehmet. Despite family...
   ageRating: 4
@@ -1138,6 +1169,7 @@
   - 1140178
   - 1140741
   - 1142007
+  - 1144251
   start: 2026-11-30T12:15:00Z
   stop: 2026-11-30T13:25:00Z
   title: Reportazhe
@@ -1216,6 +1248,7 @@
   - 1140179
   - 1140742
   - 1142008
+  - 1144252
   start: 2026-11-30T13:25:00Z
   stop: 2026-11-30T13:55:00Z
   title: Muzikë argëtuese
@@ -1294,6 +1327,7 @@
   - 1140180
   - 1140743
   - 1142009
+  - 1144253
   start: 2026-11-30T13:55:00Z
   stop: 2026-11-30T14:00:00Z
   title: Promo
@@ -1341,7 +1375,7 @@
   subtitle: ' ... '
 - eventId: 1057083
   start: 2026-11-30T14:00:00Z
-  stop: 2026-11-30T14:10:00Z
+  stop: 2026-11-30T14:20:00Z
   title: JURNAL SPORT
   subtitle: ' Transmisiune directa  '
   ageRating: 4
@@ -1418,6 +1452,7 @@
   - 1140181
   - 1140744
   - 1142010
+  - 1144254
   start: 2026-11-30T14:20:00Z
   stop: 2026-11-30T15:00:00Z
   title: Promo
@@ -1458,6 +1493,7 @@
   - 1140182
   - 1140745
   - 1142011
+  - 1144255
   start: 2026-11-30T15:00:00Z
   stop: 2026-11-30T15:59:00Z
   title: Preferenca Muzikore
@@ -1548,7 +1584,7 @@
   subtitle: ' ... '
 - eventId: 1057088
   start: 2026-11-30T16:00:00Z
-  stop: 2026-11-30T16:10:00Z
+  stop: 2026-11-30T16:55:00Z
   title: JURNAL SPORT
   subtitle: ' Transmisiune directa  '
   ageRating: 4
@@ -1622,7 +1658,7 @@
   - '32'
 - eventId: 1057092
   start: 2026-11-30T18:00:00Z
-  stop: 2026-11-30T19:00:00Z
+  stop: 2026-11-30T18:10:00Z
   title: MARILE MECIURI Premiera
   subtitle: ' Arhiva TVR  '
   ageRating: 4
@@ -1661,6 +1697,7 @@
   - 1140183
   - 1140746
   - 1142029
+  - 1144256
   start: 2026-11-30T18:10:00Z
   stop: 2026-11-30T18:20:00Z
   title: 10 minuta
@@ -1701,6 +1738,7 @@
   - 1140184
   - 1140747
   - 1142030
+  - 1144257
   start: 2026-11-30T18:20:00Z
   stop: 2026-11-30T18:30:00Z
   title: Promo
@@ -1741,6 +1779,7 @@
   - 1140185
   - 1140748
   - 1142031
+  - 1144258
   start: 2026-11-30T18:30:00Z
   stop: 2026-11-30T19:00:00Z
   title: Live News MK
@@ -1750,7 +1789,7 @@
   - '32'
 - eventId: 1057093
   start: 2026-11-30T19:00:00Z
-  stop: 2026-11-30T19:10:00Z
+  stop: 2026-11-30T20:30:00Z
   title: Film artistik
   subtitle: '  '
   ageRating: 4
@@ -1827,6 +1866,7 @@
   - 1140186
   - 1140749
   - 1142032
+  - 1144259
   start: 2026-11-30T20:30:00Z
   stop: 2026-11-30T21:55:00Z
   title: Click Plus
@@ -1886,7 +1926,7 @@
   - '160'
 - eventId: 1057096
   start: 2026-11-30T22:00:00Z
-  stop: 2026-11-30T23:00:00Z
+  stop: 2026-11-30T22:20:00Z
   title: In prelungiri
   subtitle: ' Preluare TVR Timisoara   (Reluare)'
   ageRating: 4
@@ -1931,7 +1971,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1142033
+- eventId:
+  - 1142033
+  - 1144260
   start: 2026-11-30T22:20:00Z
   stop: 2026-11-30T23:00:00Z
   title: Reportazhe
@@ -2010,6 +2052,7 @@
   - 1140188
   - 1140751
   - 1142034
+  - 1144261
   start: 2026-11-30T23:05:00Z
   stop: 2026-12-01T00:25:00Z
   title: Click Plus
