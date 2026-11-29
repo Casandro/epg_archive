@@ -66,16 +66,24 @@
   description: "autorevole per informare e per aggiornare, grazie a ospiti in studio, collegamenti con gli inviati del Tg1 e i corrispondenti Rai, interviste a grandi personaggi e protagonisti della cronaca. - Conducono Tiberio Timperi e Maria Soave \nRegia di Fabrizio Cofrancesco"
   genre:
   - '16'
-- eventId: 1118013
+- eventId:
+  - 1118013
+  - 1120951
   start: 2026-12-01T05:28:00Z
   stop: 2026-12-01T05:30:00Z
   title: Previsioni sulla viabilità CCISS Viaggia
   subtitle: Previsioni sulla viabilità CCISS Viaggiare informati
-- eventId: 1118014
+  genre:
+  - '16'
+- eventId:
+  - 1118014
+  - 1120952
   start: 2026-12-01T05:30:00Z
   stop: 2026-12-01T06:00:00Z
   title: TG1
   subtitle: NOTIZIARIO.
+  genre:
+  - '16'
 - eventId: 1118020
   start: 2026-12-01T06:00:00Z
   stop: 2026-12-01T06:09:00Z

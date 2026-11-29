@@ -138,24 +138,38 @@
   start: 2026-12-01T08:58:00Z
   stop: 2026-12-01T09:00:00Z
   title: Meteo 2
-- eventId: 1118039
+- eventId:
+  - 1118039
+  - 1120953
   start: 2026-12-01T09:00:00Z
   stop: 2026-12-01T09:55:00Z
   title: TG2 Italia Europa
   subtitle: SPECIALE.
   description: Direttore Antonio Preziosi
-- eventId: 1118040
+  genre:
+  - '16'
+- eventId:
+  - 1118040
+  - 1120954
   start: 2026-12-01T09:55:00Z
   stop: 2026-12-01T10:00:00Z
   title: TG2 Flash
   subtitle: NOTIZIARIO.
-- eventId: 1118041
+  genre:
+  - '16'
+- eventId:
+  - 1118041
+  - 1120955
   start: 2026-12-01T10:00:00Z
   stop: 2026-12-01T10:10:00Z
   title: TG Sport
   subtitle: NOTIZIARIO.
   description: A cura di Rai Sport
-- eventId: 1118042
+  genre:
+  - '16'
+- eventId:
+  - 1118042
+  - 1120956
   start: 2026-12-01T10:10:00Z
   stop: 2026-12-01T12:00:00Z
   title: I Fatti Vostri
@@ -163,6 +177,8 @@
   description: |-
     a. - Conducono Anna Falchi, Flavio Montrucchio
     Regia di Andrea Ciarlo
+  genre:
+  - '16'
 - eventId: 1118052
   start: 2026-12-01T12:00:00Z
   stop: 2026-12-01T12:30:00Z
