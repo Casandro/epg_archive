@@ -111,7 +111,7 @@
   hd: true
 - eventId: 1087164
   start: 2026-12-02T05:15:00Z
-  stop: 2026-12-02T05:50:00Z
+  stop: 2026-12-02T06:00:00Z
   title: A bon entendeur
   description: '(Rediffusion) Parfums : les codes du luxe réinventés L''univers du parfum ne cesse d''évoluer. Les fragrances iconiques ont été reformulées pour répondre aux nouvelles normes ou à la raréfaction de certains ingrédients. Dernière tendance en date : les « dupes », ces parfums à petit prix inspirés des plus grandes marques. Mais que contiennent-ils vraiment ? (Suisse Romande-2026)'
   genre:
@@ -130,7 +130,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 996455
+- eventId:
+  - 1176172
+  - 996455
   start: 2026-12-02T06:00:00Z
   stop: 2026-12-02T07:00:00Z
   title: La Matinale
@@ -220,7 +222,10 @@
   start: 2026-12-02T13:40:00Z
   stop: 2026-12-02T14:30:00Z
   title: Mise au point
-  description: (Suisse Romande-2026)
+  description: |-
+    (Suisse Romande-2026)  - Suisse romande : la presse en péril Les journaux disparaissent les uns après les autres, et les grands groupes médiatiques ne cessent de licencier. La presse fait face à des difficultés existentielles, qui ont poussé les journalistes à manifester sur la place fédérale. Comment sauver ce maillon essentiel de la démocratie ? Reportage.
+     - Viol conjugal : un tabou difficile à lever Contrairement aux idées reçues, les viols sont souvent commis au sein du ménage, par le conjoint, et son crime restera souvent impuni. Témoignages de victimes.
+     - La vie en bleu, troisième et dernier épisode Joane et Valentin, les deux aspirants policiers, sont parvenus au terme de leur formation. Nous les suivons dans leurs premières interventions sur le terrain. Enquêtes, patrouilles, arrestations, ils ont rejoint les rangs des gendarmes assermentés.
   genre:
   - '128'
   widescreen: true
@@ -270,7 +275,7 @@
   hd: true
 - eventId: 1011770
   start: 2026-12-02T17:55:00Z
-  stop: 2026-12-02T20:05:00Z
+  stop: 2026-12-02T20:00:00Z
   title: Football
   subtitle: Coupe de Suisse
   description: En direct. Stade Lausanne Ouchy - FC Sion 8e de finale En direct de Lausanne
@@ -279,12 +284,22 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1011789
-  start: 2026-12-02T20:05:00Z
-  stop: 2026-12-02T20:10:00Z
+- eventId: 1176173
+  start: 2026-12-02T20:00:00Z
+  stop: 2026-12-02T20:05:00Z
   title: PMU
   widescreen: true
   hd: true
+- eventId: 1011789
+  start: 2026-12-02T20:05:00Z
+  stop: 2026-12-02T21:35:00Z
+  title: Documentaires
+  widescreen: true
+  hd: true
+  description: "Légèretés aquatiques Plongez avec le Tessinois Claudio Gazzaroli dans un monde submergé, des glaces alpines aux océans. Un documentaire d'apnée et d'exploration sous-marine spectaculaire. \n (Suisse-2025)"
+  genre:
+  - '128'
+  subtitled: true
 - eventId: 1011790
   start: 2026-12-02T20:10:00Z
   stop: 2026-12-02T21:40:00Z
@@ -295,26 +310,52 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1176174
+  start: 2026-12-02T21:35:00Z
+  stop: 2026-12-02T21:45:00Z
+  title: Swiss Loto
+  widescreen: true
+  hd: true
 - eventId: 1011803
   start: 2026-12-02T21:40:00Z
   stop: 2026-12-02T21:50:00Z
   title: Swiss Loto
   widescreen: true
   hd: true
-- eventId: 1011804
-  start: 2026-12-02T21:50:00Z
-  stop: 2026-12-02T21:55:00Z
+- eventId: 1176175
+  start: 2026-12-02T21:45:00Z
+  stop: 2026-12-02T21:50:00Z
   title: Zap RTS Sport
   genre:
   - '64'
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1011804
+  start: 2026-12-02T21:50:00Z
+  stop: 2026-12-02T23:20:00Z
+  title: Documentaires - Visions du Réel
+  genre:
+  - '64'
+  widescreen: true
+  subtitled: true
+  hd: true
+  description: En terrain neutre Un journaliste et un cinéaste suisses, aux parcours bien différents, mènent une enquête décalée sur la neutralité helvétique. De Vaud à New York, entre histoire, identité et privilèges, ils interrogent ce mythe fondateur d'une Suisse à part. Une odyssée documentaire pleine d'ironie et de lucidité. (Suisse Romande-2026)
 - eventId: 1011805
   start: 2026-12-02T21:55:00Z
   stop: 2026-12-02T23:25:00Z
   title: Documentaires - Visions du Réel
   description: En terrain neutre Un journaliste et un cinéaste suisses, aux parcours bien différents, mènent une enquête décalée sur la neutralité helvétique. De Vaud à New York, entre histoire, identité et privilèges, ils interrogent ce mythe fondateur d'une Suisse à part. Une odyssée documentaire pleine d'ironie et de lucidité. (Suisse Romande-2026)
+  genre:
+  - '128'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1176176
+  start: 2026-12-02T23:20:00Z
+  stop: 2026-12-03T00:20:00Z
+  title: Documentaires
+  description: Unanimal - Les lois de la nature Ce film explore la relation homme-animal en milieu urbain. Comment les animaux s'adaptent-ils à notre monde ? Entre humour et sérieux, il invite à réfléchir sur leur existence et ce qu'elle révèle de nous. (Suède-2024)
   genre:
   - '128'
   widescreen: true
