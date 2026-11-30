@@ -2,6 +2,7 @@
   - 1132056
   - 1156207
   - 1159788
+  - 1165496
   - 940091
   start: 2026-12-01T00:00:00Z
   stop: 2026-12-01T00:30:00Z
@@ -14,6 +15,7 @@
   - 1132057
   - 1156208
   - 1159789
+  - 1165497
   - 947889
   start: 2026-12-01T00:30:00Z
   stop: 2026-12-01T01:00:00Z
@@ -26,6 +28,7 @@
   - 1132058
   - 1156209
   - 1159790
+  - 1165498
   - 947890
   start: 2026-12-01T01:00:00Z
   stop: 2026-12-01T01:30:00Z
@@ -38,6 +41,7 @@
   - 1132059
   - 1156210
   - 1159791
+  - 1165499
   - 947891
   start: 2026-12-01T01:30:00Z
   stop: 2026-12-01T02:00:00Z
@@ -50,6 +54,7 @@
   - 1132060
   - 1156211
   - 1159792
+  - 1165500
   - 947892
   start: 2026-12-01T02:00:00Z
   stop: 2026-12-01T02:30:00Z
@@ -62,6 +67,7 @@
   - 1132061
   - 1156212
   - 1159793
+  - 1165501
   - 947893
   start: 2026-12-01T02:30:00Z
   stop: 2026-12-01T02:45:00Z
@@ -73,6 +79,7 @@
   - 1132062
   - 1156213
   - 1159794
+  - 1165502
   - 947894
   start: 2026-12-01T02:45:00Z
   stop: 2026-12-01T03:00:00Z
@@ -84,6 +91,7 @@
   - 1132063
   - 1156188
   - 1159795
+  - 1165515
   - 947895
   start: 2026-12-01T03:00:00Z
   stop: 2026-12-01T03:30:00Z
@@ -96,6 +104,7 @@
   - 1132064
   - 1156189
   - 1159796
+  - 1165516
   - 947896
   start: 2026-12-01T03:30:00Z
   stop: 2026-12-01T03:45:00Z
@@ -107,6 +116,7 @@
   - 1132065
   - 1156190
   - 1159797
+  - 1165517
   - 947897
   start: 2026-12-01T03:45:00Z
   stop: 2026-12-01T04:00:00Z
@@ -118,6 +128,7 @@
   - 1132066
   - 1156191
   - 1159798
+  - 1165518
   - 955400
   start: 2026-12-01T04:00:00Z
   stop: 2026-12-01T04:30:00Z
@@ -130,6 +141,7 @@
   - 1132067
   - 1156192
   - 1159799
+  - 1165519
   - 955401
   start: 2026-12-01T04:30:00Z
   stop: 2026-12-01T04:45:00Z
@@ -141,6 +153,7 @@
   - 1132068
   - 1156193
   - 1159800
+  - 1165520
   - 955402
   start: 2026-12-01T04:45:00Z
   stop: 2026-12-01T05:00:00Z
@@ -150,20 +163,24 @@
   - '34'
 - eventId: 955403
   start: 2026-12-01T05:00:00Z
-  stop: 2026-12-02T05:00:00Z
+  stop: 2026-12-01T05:30:00Z
   title: BBC NEWS HD
   subtitle: News, GB 2026. The latest news from the BBC,which is designed to inform you on current affairs.
   description: The BBC is aims to be a totally impartial public service broadcaster, and was established by Royal Charter. The BBC is funded by a licence fee paid by British households, and is regulated by Ofcom. They aim to create high-quality content, in order to inform and educate, but also entertain, their audience Millions of people from all over the world watch content produced by the BBC, and they are well respected as a media company. It was founded in 1922, with its headquarters in Westminster, London.
   genre:
   - '33'
-- eventId: 955404
+- eventId:
+  - 1165521
+  - 955404
   start: 2026-12-01T05:30:00Z
   stop: 2026-12-01T06:00:00Z
   title: Business Today
   subtitle: Business, GB 2026. The latest business news from London and around the world.
   genre:
   - '32'
-- eventId: 955405
+- eventId:
+  - 1165522
+  - 955405
   start: 2026-12-01T06:00:00Z
   stop: 2026-12-01T06:30:00Z
   title: BBC News
@@ -171,21 +188,27 @@
   description: The BBC is aims to be a totally impartial public service broadcaster, and was established by Royal Charter. The BBC is funded by a licence fee paid by British households, and is regulated by Ofcom. They aim to create high-quality content, in order to inform and educate, but also entertain, their audience Millions of people from all over the world watch content produced by the BBC, and they are well respected as a media company. It was founded in 1922, with its headquarters in Westminster, London.
   genre:
   - '33'
-- eventId: 955406
+- eventId:
+  - 1165523
+  - 955406
   start: 2026-12-01T06:30:00Z
   stop: 2026-12-01T06:55:00Z
   title: Business Today
   subtitle: Business, GB 2026. The latest business news from London and around the world.
   genre:
   - '32'
-- eventId: 955407
+- eventId:
+  - 1165524
+  - 955407
   start: 2026-12-01T06:55:00Z
   stop: 2026-12-01T07:00:00Z
   title: Clive Myrie's African Adventure
   subtitle: Documentary, GB. Clive Myrie explores the Africa that's rarely seen on TV, living life local-style.
   genre:
   - '35'
-- eventId: 955408
+- eventId:
+  - 1165525
+  - 955408
   start: 2026-12-01T07:00:00Z
   stop: 2026-12-01T07:30:00Z
   title: BBC News
@@ -193,21 +216,27 @@
   description: The BBC is aims to be a totally impartial public service broadcaster, and was established by Royal Charter. The BBC is funded by a licence fee paid by British households, and is regulated by Ofcom. They aim to create high-quality content, in order to inform and educate, but also entertain, their audience Millions of people from all over the world watch content produced by the BBC, and they are well respected as a media company. It was founded in 1922, with its headquarters in Westminster, London.
   genre:
   - '33'
-- eventId: 955409
+- eventId:
+  - 1165526
+  - 955409
   start: 2026-12-01T07:30:00Z
   stop: 2026-12-01T07:55:00Z
   title: Business Today
   subtitle: Business, GB 2026. The latest business news from London and around the world.
   genre:
   - '32'
-- eventId: 955410
+- eventId:
+  - 1165527
+  - 955410
   start: 2026-12-01T07:55:00Z
   stop: 2026-12-01T08:00:00Z
   title: Clive Myrie's African Adventure
   subtitle: Documentary, GB. Clive Myrie explores the Africa that's rarely seen on TV, living life local-style.
   genre:
   - '35'
-- eventId: 955411
+- eventId:
+  - 1165528
+  - 955411
   start: 2026-12-01T08:00:00Z
   stop: 2026-12-01T08:30:00Z
   title: BBC News
@@ -215,7 +244,9 @@
   description: The BBC is aims to be a totally impartial public service broadcaster, and was established by Royal Charter. The BBC is funded by a licence fee paid by British households, and is regulated by Ofcom. They aim to create high-quality content, in order to inform and educate, but also entertain, their audience Millions of people from all over the world watch content produced by the BBC, and they are well respected as a media company. It was founded in 1922, with its headquarters in Westminster, London.
   genre:
   - '33'
-- eventId: 955412
+- eventId:
+  - 1165529
+  - 955412
   start: 2026-12-01T08:30:00Z
   stop: 2026-12-01T09:00:00Z
   title: BBC News
@@ -223,7 +254,9 @@
   description: The BBC is aims to be a totally impartial public service broadcaster, and was established by Royal Charter. The BBC is funded by a licence fee paid by British households, and is regulated by Ofcom. They aim to create high-quality content, in order to inform and educate, but also entertain, their audience Millions of people from all over the world watch content produced by the BBC, and they are well respected as a media company. It was founded in 1922, with its headquarters in Westminster, London.
   genre:
   - '33'
-- eventId: 955413
+- eventId:
+  - 1165536
+  - 955413
   start: 2026-12-01T09:00:00Z
   stop: 2026-12-01T09:30:00Z
   title: BBC News
@@ -231,7 +264,9 @@
   description: The BBC is aims to be a totally impartial public service broadcaster, and was established by Royal Charter. The BBC is funded by a licence fee paid by British households, and is regulated by Ofcom. They aim to create high-quality content, in order to inform and educate, but also entertain, their audience Millions of people from all over the world watch content produced by the BBC, and they are well respected as a media company. It was founded in 1922, with its headquarters in Westminster, London.
   genre:
   - '33'
-- eventId: 955414
+- eventId:
+  - 1165537
+  - 955414
   start: 2026-12-01T09:30:00Z
   stop: 2026-12-01T09:55:00Z
   title: BBC News
@@ -239,14 +274,18 @@
   description: The BBC is aims to be a totally impartial public service broadcaster, and was established by Royal Charter. The BBC is funded by a licence fee paid by British households, and is regulated by Ofcom. They aim to create high-quality content, in order to inform and educate, but also entertain, their audience Millions of people from all over the world watch content produced by the BBC, and they are well respected as a media company. It was founded in 1922, with its headquarters in Westminster, London.
   genre:
   - '33'
-- eventId: 955415
+- eventId:
+  - 1165538
+  - 955415
   start: 2026-12-01T09:55:00Z
   stop: 2026-12-01T10:00:00Z
   title: Clive Myrie's African Adventure
   subtitle: Documentary, GB. Clive Myrie explores the Africa that's rarely seen on TV, living life local-style.
   genre:
   - '35'
-- eventId: 955998
+- eventId:
+  - 1165539
+  - 955998
   start: 2026-12-01T10:00:00Z
   stop: 2026-12-01T10:30:00Z
   title: BBC News
@@ -254,7 +293,9 @@
   description: The BBC is aims to be a totally impartial public service broadcaster, and was established by Royal Charter. The BBC is funded by a licence fee paid by British households, and is regulated by Ofcom. They aim to create high-quality content, in order to inform and educate, but also entertain, their audience Millions of people from all over the world watch content produced by the BBC, and they are well respected as a media company. It was founded in 1922, with its headquarters in Westminster, London.
   genre:
   - '33'
-- eventId: 956281
+- eventId:
+  - 1165540
+  - 956281
   start: 2026-12-01T10:30:00Z
   stop: 2026-12-01T11:00:00Z
   title: BBC News
@@ -262,7 +303,9 @@
   description: The BBC is aims to be a totally impartial public service broadcaster, and was established by Royal Charter. The BBC is funded by a licence fee paid by British households, and is regulated by Ofcom. They aim to create high-quality content, in order to inform and educate, but also entertain, their audience Millions of people from all over the world watch content produced by the BBC, and they are well respected as a media company. It was founded in 1922, with its headquarters in Westminster, London.
   genre:
   - '33'
-- eventId: 958028
+- eventId:
+  - 1165541
+  - 958028
   start: 2026-12-01T11:00:00Z
   stop: 2026-12-01T11:30:00Z
   title: BBC News
@@ -270,14 +313,18 @@
   description: The BBC is aims to be a totally impartial public service broadcaster, and was established by Royal Charter. The BBC is funded by a licence fee paid by British households, and is regulated by Ofcom. They aim to create high-quality content, in order to inform and educate, but also entertain, their audience Millions of people from all over the world watch content produced by the BBC, and they are well respected as a media company. It was founded in 1922, with its headquarters in Westminster, London.
   genre:
   - '33'
-- eventId: 958034
+- eventId:
+  - 1165542
+  - 958034
   start: 2026-12-01T11:30:00Z
   stop: 2026-12-01T11:45:00Z
   title: Business Today
   subtitle: Business, GB 2026. The latest business news from London and around the world.
   genre:
   - '32'
-- eventId: 958035
+- eventId:
+  - 1165543
+  - 958035
   start: 2026-12-01T11:45:00Z
   stop: 2026-12-01T11:55:00Z
   title: BBC News
@@ -285,119 +332,153 @@
   description: The BBC is aims to be a totally impartial public service broadcaster, and was established by Royal Charter. The BBC is funded by a licence fee paid by British households, and is regulated by Ofcom. They aim to create high-quality content, in order to inform and educate, but also entertain, their audience Millions of people from all over the world watch content produced by the BBC, and they are well respected as a media company. It was founded in 1922, with its headquarters in Westminster, London.
   genre:
   - '33'
-- eventId: 958036
+- eventId:
+  - 1165544
+  - 958036
   start: 2026-12-01T11:55:00Z
   stop: 2026-12-01T12:00:00Z
   title: Clive Myrie's African Adventure
   subtitle: Documentary, GB. Clive Myrie explores the Africa that's rarely seen on TV, living life local-style.
   genre:
   - '35'
-- eventId: 958777
+- eventId:
+  - 1165545
+  - 958777
   start: 2026-12-01T12:00:00Z
   stop: 2026-12-01T12:30:00Z
   title: BBC News Now
   subtitle: News, GB 2026. All the big stories, live as they happen, presented by Lucy Hockings.
   genre:
   - '33'
-- eventId: 958778
+- eventId:
+  - 1165546
+  - 958778
   start: 2026-12-01T12:30:00Z
   stop: 2026-12-01T13:00:00Z
   title: BBC News Now
   subtitle: News, GB 2026. All the big stories, live as they happen, presented by Lucy Hockings.
   genre:
   - '33'
-- eventId: 958779
+- eventId:
+  - 1165547
+  - 958779
   start: 2026-12-01T13:00:00Z
   stop: 2026-12-01T13:30:00Z
   title: BBC News Now
   subtitle: News, GB 2026. All the big stories, live as they happen, presented by Lucy Hockings.
   genre:
   - '33'
-- eventId: 958780
+- eventId:
+  - 1165548
+  - 958780
   start: 2026-12-01T13:30:00Z
   stop: 2026-12-01T13:55:00Z
   title: BBC News Now
   subtitle: News, GB 2026. All the big stories, live as they happen, presented by Lucy Hockings.
   genre:
   - '33'
-- eventId: 958781
+- eventId:
+  - 1165549
+  - 958781
   start: 2026-12-01T13:55:00Z
   stop: 2026-12-01T14:00:00Z
   title: Clive Myrie's African Adventure
   subtitle: Documentary, GB. Clive Myrie explores the Africa that's rarely seen on TV, living life local-style.
   genre:
   - '35'
-- eventId: 958782
+- eventId:
+  - 1165550
+  - 958782
   start: 2026-12-01T14:00:00Z
   stop: 2026-12-01T14:30:00Z
   title: BBC News Now
   subtitle: News, GB 2026. All the big stories, live as they happen, presented by Lucy Hockings.
   genre:
   - '33'
-- eventId: 964218
+- eventId:
+  - 1165551
+  - 964218
   start: 2026-12-01T14:30:00Z
   stop: 2026-12-01T14:45:00Z
   title: Business Today - NYSE Opening Bell
   subtitle: Business, GB 2026. The latest business news from New York and around the world.
   genre:
   - '32'
-- eventId: 964219
+- eventId:
+  - 1165552
+  - 964219
   start: 2026-12-01T14:45:00Z
   stop: 2026-12-01T15:00:00Z
   title: BBC News Now
   subtitle: News, GB 2026. All the big stories, live as they happen, presented by Lucy Hockings.
   genre:
   - '33'
-- eventId: 964220
+- eventId:
+  - 1165553
+  - 964220
   start: 2026-12-01T15:00:00Z
   stop: 2026-12-01T15:30:00Z
   title: Verified Live
   subtitle: News, GB 2026. Matthew Amroliwala presents all the latest global and UK news, live from London.
   genre:
   - '33'
-- eventId: 964221
+- eventId:
+  - 1165554
+  - 964221
   start: 2026-12-01T15:30:00Z
   stop: 2026-12-01T16:00:00Z
   title: Verified Live
   subtitle: News, GB 2026. Matthew Amroliwala presents all the latest global and UK news, live from London.
   genre:
   - '33'
-- eventId: 964222
+- eventId:
+  - 1165555
+  - 964222
   start: 2026-12-01T16:00:00Z
   stop: 2026-12-01T16:30:00Z
   title: Verified Live
   subtitle: News, GB 2026. Matthew Amroliwala presents all the latest global and UK news, live from London.
   genre:
   - '33'
-- eventId: 964223
+- eventId:
+  - 1165556
+  - 964223
   start: 2026-12-01T16:30:00Z
   stop: 2026-12-01T16:45:00Z
   title: Business Today
   subtitle: Business, GB 2026. The latest business news from London and around the world.
   genre:
   - '32'
-- eventId: 964224
+- eventId:
+  - 1165557
+  - 964224
   start: 2026-12-01T16:45:00Z
   stop: 2026-12-01T16:55:00Z
   title: Verified Live
   subtitle: News, GB 2026. Matthew Amroliwala presents all the latest global and UK news, live from London.
   genre:
   - '33'
-- eventId: 964225
+- eventId:
+  - 1165558
+  - 964225
   start: 2026-12-01T16:55:00Z
   stop: 2026-12-01T17:00:00Z
   title: Clive Myrie's African Adventure
   subtitle: Documentary, GB. Clive Myrie explores the Africa that's rarely seen on TV, living life local-style.
   genre:
   - '35'
-- eventId: 964226
+- eventId:
+  - 1165559
+  - 964226
   start: 2026-12-01T17:00:00Z
   stop: 2026-12-01T17:30:00Z
   title: Verified Live
   subtitle: News, GB 2026. Matthew Amroliwala presents all the latest global and UK news, live from London.
   genre:
   - '33'
-- eventId: 967641
+- eventId:
+  - 1165560
+  - 967641
   start: 2026-12-01T17:30:00Z
   stop: 2026-12-01T18:00:00Z
   title: Focus on Africa
@@ -405,77 +486,99 @@
   description: 'The program used to be presented by Komla Dumor each weekday from its inception until his death in 2014; now it is hosted by Sophie Ikenye, a news presenter from Kenya. The program includes news, sport and business from across Africa and the rest of the globe. Get the top African stories and keep up with the latest international events. '
   genre:
   - '33'
-- eventId: 967642
+- eventId:
+  - 1165563
+  - 967642
   start: 2026-12-01T18:00:00Z
   stop: 2026-12-01T18:30:00Z
   title: The World Today with Maryam Moshiri
   subtitle: News, GB 2026. Watch the best of the BBC's journalism from around the world.
   genre:
   - '33'
-- eventId: 967643
+- eventId:
+  - 1165564
+  - 967643
   start: 2026-12-01T18:30:00Z
   stop: 2026-12-01T19:00:00Z
   title: The World Today with Maryam Moshiri
   subtitle: News, GB 2026. Watch the best of the BBC's journalism from around the world.
   genre:
   - '33'
-- eventId: 967644
+- eventId:
+  - 1165565
+  - 967644
   start: 2026-12-01T19:00:00Z
   stop: 2026-12-01T19:30:00Z
   title: The World Today with Maryam Moshiri
   subtitle: News, GB 2026. Watch the best of the BBC's journalism from around the world.
   genre:
   - '33'
-- eventId: 967645
+- eventId:
+  - 1165566
+  - 967645
   start: 2026-12-01T19:30:00Z
   stop: 2026-12-01T19:55:00Z
   title: The World Today with Maryam Moshiri
   subtitle: News, GB 2026. Watch the best of the BBC's journalism from around the world.
   genre:
   - '33'
-- eventId: 967646
+- eventId:
+  - 1165567
+  - 967646
   start: 2026-12-01T19:55:00Z
   stop: 2026-12-01T20:00:00Z
   title: Clive Myrie's African Adventure
   subtitle: Documentary, GB. Clive Myrie explores the Africa that's rarely seen on TV, living life local-style.
   genre:
   - '35'
-- eventId: 967647
+- eventId:
+  - 1165568
+  - 967647
   start: 2026-12-01T20:00:00Z
   stop: 2026-12-01T20:30:00Z
   title: The Context USA
   subtitle: Politics, GB 2026. Special coverage from Washington DC and London, focusing on President Trump's second term.
   genre:
   - '32'
-- eventId: 967648
+- eventId:
+  - 1165569
+  - 967648
   start: 2026-12-01T20:30:00Z
   stop: 2026-12-01T21:00:00Z
   title: The Context USA
   subtitle: Politics, GB 2026. Special coverage from Washington DC and London, focusing on President Trump's second term.
   genre:
   - '32'
-- eventId: 968753
+- eventId:
+  - 1165570
+  - 968753
   start: 2026-12-01T21:00:00Z
   stop: 2026-12-01T21:30:00Z
   title: The Context
   subtitle: Talk show, GB 2026. A regular panel of guests discuss the biggest international stories of the day.
   genre:
   - '51'
-- eventId: 968754
+- eventId:
+  - 1165571
+  - 968754
   start: 2026-12-01T21:30:00Z
   stop: 2026-12-01T21:55:00Z
   title: The Context
   subtitle: Talk show, GB 2026. A regular panel of guests discuss the biggest international stories of the day.
   genre:
   - '51'
-- eventId: 968755
+- eventId:
+  - 1165572
+  - 968755
   start: 2026-12-01T21:55:00Z
   stop: 2026-12-01T22:00:00Z
   title: Clive Myrie's African Adventure
   subtitle: Documentary, GB. Clive Myrie explores the Africa that's rarely seen on TV, living life local-style.
   genre:
   - '35'
-- eventId: 968756
+- eventId:
+  - 1165573
+  - 968756
   start: 2026-12-01T22:00:00Z
   stop: 2026-12-01T22:30:00Z
   title: BBC World News America
@@ -483,7 +586,9 @@
   description: This world renowned news and current affairs program has been recognised for its exceptional reporting at the Emmy Awards. BBC World News America won two Emmy awards for its coverage of the conflicts in Syria and the Central African Republic. You can catch up with this award winning broadcast team as they air multiple times a day throughout the week.
   genre:
   - '33'
-- eventId: 969272
+- eventId:
+  - 1165574
+  - 969272
   start: 2026-12-01T22:30:00Z
   stop: 2026-12-01T23:00:00Z
   title: Newsnight
@@ -491,7 +596,9 @@
   description: business and union leaders, and analytical reports that delve behind the headlines. Regular presenters cross-examine studio guests on details of policies, priorities, actions and inactions, on a range of domestic UK and international topics. There are weekly features on the arts, sports and the world of technology, and editors are not afraid to venture into niche, specialist and exotic areas from space travel to animal psychology. If the BBC's flagship Radio 4 Today programme sets the early morning news agenda for the day, then its late-night TV equivalent often gives the people in power some sleepless nights.
   genre:
   - '36'
-- eventId: 976943
+- eventId:
+  - 1165575
+  - 976943
   start: 2026-12-01T23:00:00Z
   stop: 2026-12-02T00:00:00Z
   title: BBC World News America
