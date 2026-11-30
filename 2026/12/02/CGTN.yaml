@@ -363,42 +363,43 @@
   title: Culture Express
   genre:
   - '32'
-- eventId: 1059148
+- eventId:
+  - 1059148
+  - 998329
   start: 2026-12-02T18:00:00Z
   stop: 2026-12-02T19:00:00Z
   title: Global Business
   subtitle: Informativni
   description: Global Business is the flagship business show of CGTN English Channel, bringing you the latest economic data, business trends and policies.
-- eventId: 998329
-  start: 2026-12-02T18:00:00Z
-  stop: 2026-12-02T18:30:00Z
-  title: News Desk
   genre:
   - '32'
+  widescreen: true
 - eventId: 998330
   start: 2026-12-02T18:30:00Z
   stop: 2026-12-02T19:00:00Z
   title: The Heat
   genre:
   - '32'
-- eventId: 1059149
+- eventId:
+  - 1059149
+  - 998331
   start: 2026-12-02T19:00:00Z
   stop: 2026-12-02T19:30:00Z
   title: The World Today
   subtitle: Informativni
   description: The World Today is the core rolling service of CGTN. keep viewers up-to-date with all the world's top stories as they happen.
-- eventId: 998331
-  start: 2026-12-02T19:00:00Z
-  stop: 2026-12-02T20:00:00Z
-  title: Africa Live
   genre:
   - '32'
-- eventId: 1059150
+  widescreen: true
+- eventId:
+  - 1059150
+  - 1161875
   start: 2026-12-02T19:30:00Z
   stop: 2026-12-02T20:00:00Z
   title: World Insight with Tian Wei
   subtitle: Informativni
   description: World Insight with Tian Wei is a long-running international platform for debate and intelligent discussion.
+  widescreen: true
 - eventId: 1059151
   start: 2026-12-02T20:00:00Z
   stop: 2026-12-02T20:30:00Z
@@ -411,6 +412,8 @@
   title: Global Business by CCTV Africa
   genre:
   - '32'
+  description: The World Today is the core rolling service of CGTN. keep viewers up-to-date with all the world's top stories as they happen.
+  widescreen: true
 - eventId:
   - 1059152
   - 998333
@@ -421,6 +424,7 @@
   - '32'
   subtitle: Informativni
   description: It is a prime time daily English talk show on CGTN.
+  widescreen: true
 - eventId: 1059157
   start: 2026-12-02T21:00:00Z
   stop: 2026-12-02T21:30:00Z
