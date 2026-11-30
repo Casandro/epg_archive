@@ -626,19 +626,17 @@
   - '32'
   subtitle: 'Traces the current affairs from china and abroadarts/culture. '
   description: It is a prime time daily English talk show on CGTN.
-- eventId: 1059076
+- eventId:
+  - 1059076
+  - 953744
   start: 2026-12-01T21:00:00Z
   stop: 2026-12-01T21:30:00Z
   title: Global Business
-  subtitle: Informativni
+  subtitle: Entertaining documentary about a group of people exploring the world.
   description: Global Business is the flagship business show of CGTN English Channel, bringing you the latest economic data, business trends and policies.
-- eventId: 953744
-  start: 2026-12-01T21:00:00Z
-  stop: 2026-12-01T21:45:00Z
-  title: On the Way
   genre:
   - '32'
-  subtitle: Entertaining documentary about a group of people exploring the world.
+  widescreen: true
 - eventId:
   - 1085176
   - 1090906
@@ -650,12 +648,15 @@
   title: China 24
   genre:
   - '32'
-- eventId: 1059077
+- eventId:
+  - 1059077
+  - 1161934
   start: 2026-12-01T21:30:00Z
   stop: 2026-12-01T22:00:00Z
   title: The Hub With Wang Guan
   subtitle: Dokumentarni
   description: The Hub with Wang Guan covers hot-button geopolitical and economic issues, as well as interesting stories and trends in culture, education, technology and lifestyle. It aims to connect people, cultures and societies across the East and the West. The program features dynamic designs, fast pace and rich visuals to keep viewers engaged. It also makes use of trending topics online, while focusing on what's relevant in China and the world.
+  widescreen: true
 - eventId:
   - 1082600
   - 1088228
@@ -678,12 +679,15 @@
   stop: 2026-12-01T22:30:00Z
   title: Discoveries
   subtitle: Combining scientific inquiry with human interest, the story will explore major historical, geographical, and cultural discoveries in China, bringing the audience closer to its fascinating tradition and rich national heritage.
-- eventId: 1059078
+- eventId:
+  - 1059078
+  - 1161935
   start: 2026-12-01T22:00:00Z
   stop: 2026-12-01T22:30:00Z
   title: The World Today
   subtitle: Informativni
   description: The World Today is the core rolling service of CGTN. keep viewers up-to-date with all the world's top stories as they happen.
+  widescreen: true
 - eventId:
   - 1085177
   - 1090907
@@ -695,19 +699,17 @@
   title: News Desk
   genre:
   - '32'
-- eventId: 1059079
+- eventId:
+  - 1059079
+  - 953747
   start: 2026-12-01T22:30:00Z
   stop: 2026-12-01T23:00:00Z
   title: Rediscovering China
-  subtitle: Dokumentarni
+  subtitle: This is the first history program of China, this program unveils secrets of important historical events, mega projects and the untold stories behind those crucial decisions of this country.
   description: Rediscovering China is a half-hour documentary program on CGTN. Each edition offers unique insight into various aspects of life in China today. With unrivalled access to the country's people and places, the program aims to show the global audience an inclusive and vigorous China.
-- eventId: 953747
-  start: 2026-12-01T22:30:00Z
-  stop: 2026-12-01T23:00:00Z
-  title: Memory of China
   genre:
   - '32'
-  subtitle: This is the first history program of China, this program unveils secrets of important historical events, mega projects and the untold stories behind those crucial decisions of this country.
+  widescreen: true
 - eventId: 1059080
   start: 2026-12-01T23:00:00Z
   stop: 2026-12-01T23:30:00Z
@@ -721,6 +723,8 @@
   genre:
   - '32'
   subtitle: Around China leads viewers into a fabulous world where they may have a full taste of the excellent personality of the Chinese nation and obtain an intimate understanding of its changes and evolution both in recent time and in future.
+  description: The Heat is a daily talk show anchored from Washington, D.C. It focuses on top stories making news globally.
+  widescreen: true
 - eventId: 1059081
   start: 2026-12-01T23:30:00Z
   stop: 2026-12-02T00:00:00Z
@@ -734,3 +738,5 @@
   genre:
   - '32'
   subtitle: Across the Strait
+  description: The World Today is the core rolling service of CGTN. keep viewers up-to-date with all the world's top stories as they happen.
+  widescreen: true
