@@ -366,6 +366,14 @@
   description: Športová relácia, ktorá nám prináša aktuálne výsledky zo sveta športu. (2026)
   genre:
   - '33'
+- eventId: 1178427
+  start: 2026-12-01T18:55:00Z
+  stop: 2026-12-01T19:10:00Z
+  title: Góly-body-sekundy (335)
+  subtitle: Športová relácia, ktorá nám prináša aktuálne výsledky zo sveta športu.
+  description: Športová relácia, ktorá nám prináša aktuálne výsledky zo sveta športu. (2026)
+  genre:
+  - '33'
 - eventId: 961322
   start: 2026-12-01T19:10:00Z
   stop: 2026-12-01T19:20:00Z
@@ -390,7 +398,9 @@
   description: STRATENÉ ŽIVOTY:V ťažkých chvíľach prichádzajú pacienti na urgentné príjmy s nádejou, že im zdravotníci pomôžu. Vystrašení, často v bolestiach sa im zverujú do rúk. Nie vždy sa však ich príbeh skončí šťastne. V relácii Reportéri sa pozrieme na dva tragické prípady z urgentného príjmu nemocnice v Galante. Rodiny dodnes pochybujú, že zdravotníci urobili všetko pre záchranu ich blízkych. Nemocnica sa bráni a tvrdí, že zdravotníci urobili všetko, čo bonujú na možné zásahy do ľudskej dôstojnosti a riziko ponižujúceho zaobchádzania. Kde sa končí oprávnená ochrana bezpečnosti a začína neprimeraný zásah do práv človeka? Môže obmedzenie zmyslových vnemov dosahovať až hranicu mučenia, alebo ide o nevyhnutné opatrenie pri bezpečnom transporte väznených osôb? (2026)
   genre:
   - '32'
-- eventId: 961324
+- eventId:
+  - 1178428
+  - 961324
   start: 2026-12-01T20:05:00Z
   stop: 2026-12-01T20:30:00Z
   title: Reportéri (32)
@@ -416,7 +426,7 @@
   - '33'
 - eventId: 962467
   start: 2026-12-01T21:25:00Z
-  stop: 2026-12-01T21:30:00Z
+  stop: 2026-12-01T21:35:00Z
   title: Správy - Hírek (206)
   description: ' (2026)'
   genre:
@@ -424,6 +434,14 @@
 - eventId: 1093223
   start: 2026-12-01T21:30:00Z
   stop: 2026-12-01T21:55:00Z
+  title: Svet :24 (235)
+  subtitle: Najdôležitejšie udalosti zo sveta doplnené názormi odborníkov.
+  description: Najdôležitejšie udalosti zo sveta doplnené názormi odborníkov. (2026)
+  genre:
+  - '36'
+- eventId: 1178429
+  start: 2026-12-01T21:35:00Z
+  stop: 2026-12-01T22:05:00Z
   title: Svet :24 (235)
   subtitle: Najdôležitejšie udalosti zo sveta doplnené názormi odborníkov.
   description: Najdôležitejšie udalosti zo sveta doplnené názormi odborníkov. (2026)
@@ -453,9 +471,17 @@
   description: Relácia reaguje na aktuálne alebo nadčasové témy rezonujúce vo verejnom priestore, v politike, na sociálnych sieťach, v médiách. Približuje zaujímavých hostí, osobnosti, ich myšlienky, život. Relevantní respondenti tiež môžu hovoriť o najrôznejších spoločensko-politických otázkach. (2026)
   genre:
   - '36'
+- eventId: 1178430
+  start: 2026-12-01T22:05:00Z
+  stop: 2026-12-01T22:25:00Z
+  title: Interview :24 (223)
+  subtitle: Relácia reaguje na aktuálne alebo nadčasové témy rezonujúce vo verejnom priestore, v politike, na sociálnych sieťach, v médiách. Približuje zaujímavých hostí, osobnosti, ich myšlienky, život.
+  description: Relácia reaguje na aktuálne alebo nadčasové témy rezonujúce vo verejnom priestore, v politike, na sociálnych sieťach, v médiách. Približuje zaujímavých hostí, osobnosti, ich myšlienky, život. Relevantní respondenti tiež môžu hovoriť o najrôznejších spoločensko-politických otázkach. (2026)
+  genre:
+  - '36'
 - eventId: 1093225
   start: 2026-12-01T22:25:00Z
-  stop: 2026-12-01T22:50:00Z
+  stop: 2026-12-01T23:00:00Z
   title: Správy :24 (326)
   subtitle: Správy, rozhovory, živé vstupy, tlačové konferencie. Aktuálne dianie doma i vo svete na spravodajskej 24.
   description: Správy, rozhovory, živé vstupy, tlačové konferencie. Aktuálne dianie doma i vo svete na spravodajskej 24. (2026)
@@ -491,6 +517,21 @@
   description: Aktuálne témy z rôznych uhlov pohľadu. Moderovaná diskusia so zaujímavými hosťami. (2026)
   genre:
   - '33'
+- eventId: 1178431
+  start: 2026-12-01T23:03:00Z
+  stop: 2026-12-01T23:05:00Z
+  title: Hymna SR (14)
+  description: ' (2025)'
+  genre:
+  - '32'
+- eventId: 1178432
+  start: 2026-12-01T23:05:00Z
+  stop: 2026-12-01T23:50:00Z
+  title: Komentáre dňa (142)
+  subtitle: Aktuálne témy z rôznych uhlov pohľadu. Moderovaná diskusia so zaujímavými hosťami.
+  description: Aktuálne témy z rôznych uhlov pohľadu. Moderovaná diskusia so zaujímavými hosťami. (2026)
+  genre:
+  - '33'
 - eventId: 1093227
   start: 2026-12-01T23:40:00Z
   stop: 2026-12-02T00:30:00Z
@@ -503,5 +544,13 @@
   stop: 2026-12-02T00:40:00Z
   title: Správy "N" (335)
   description: ' (2026)'
+  genre:
+  - '33'
+- eventId: 1178433
+  start: 2026-12-01T23:50:00Z
+  stop: 2026-12-02T00:00:00Z
+  title: Počasie (333)
+  subtitle: Každý pracovný deň vám prinášame predpoveď počasia.
+  description: Každý pracovný deň vám prinášame predpoveď počasia. (2026)
   genre:
   - '33'
