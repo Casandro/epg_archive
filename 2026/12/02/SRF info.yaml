@@ -970,11 +970,21 @@
   hd: true
 - eventId: 1011780
   start: 2026-12-02T18:00:00Z
-  stop: 2026-12-02T18:10:00Z
+  stop: 2026-12-02T18:05:00Z
   title: Telesguard
   description: |-
     Wer und was bewegt den Kanton Graubünden und die rätoromanische Schweiz? Den Überblick bietet die tägliche Informationssendung «Telesguard» mit Beiträgen, Nachrichtenblöcken und Livereportagen von aktuellen Schauplätzen in den Regionen. Lokal und regional zuhause.
     Schweiz 2026
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1187565
+  start: 2026-12-02T18:05:00Z
+  stop: 2026-12-02T18:10:00Z
+  title: Tagesschau kompakt
+  subtitle: Vorabendausgabe
   genre:
   - '32'
   widescreen: true
@@ -993,7 +1003,7 @@
 - eventId: 1011782
   start: 2026-12-02T18:15:00Z
   stop: 2026-12-02T18:20:00Z
-  title: Meteo
+  title: Tagesschau kompakt
   subtitle: Vorabendausgabe
   genre:
   - '32'
@@ -1002,6 +1012,19 @@
   hd: true
 - eventId: 1011783
   start: 2026-12-02T18:20:00Z
+  stop: 2026-12-02T18:25:00Z
+  title: Fussball - Schweizer Cup Achtelfinal Männer, FC St. Gallen - FC Lugano
+  subtitle: Vorabendausgabe
+  description: |-
+    Der Schweizer Cup schreibt regelmässig eigene Geschichten - von Volksfesten, aufmüpfigen Underdogs und sensationellen Niederlagen. SRF überträgt in jeder Runde ausgewählte Spiele live. Weitere Partien mit Beteiligung von Super-Ligisten können online im Livestream verfolgt werden.
+    Schweiz 2026
+  genre:
+  - '64'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1187566
+  start: 2026-12-02T18:25:00Z
   stop: 2026-12-02T20:30:00Z
   title: Fussball - Schweizer Cup Achtelfinal Männer, FC St. Gallen - FC Lugano
   subtitle: aus St. Gallen
@@ -1166,7 +1189,7 @@
   hd: true
 - eventId: 1011801
   start: 2026-12-02T23:05:00Z
-  stop: 2026-12-02T23:35:00Z
+  stop: 2026-12-02T23:40:00Z
   title: Schweizer Cup - Highlights Männer
   subtitle: Die besten Spiele, Szenen und Tore
   description: |-

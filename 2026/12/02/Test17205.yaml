@@ -111,7 +111,7 @@
   hd: true
 - eventId: 1087164
   start: 2026-12-02T05:15:00Z
-  stop: 2026-12-02T06:00:00Z
+  stop: 2026-12-02T05:50:00Z
   title: A bon entendeur
   description: '(Rediffusion) Parfums : les codes du luxe réinventés L''univers du parfum ne cesse d''évoluer. Les fragrances iconiques ont été reformulées pour répondre aux nouvelles normes ou à la raréfaction de certains ingrédients. Dernière tendance en date : les « dupes », ces parfums à petit prix inspirés des plus grandes marques. Mais que contiennent-ils vraiment ? (Suisse Romande-2026)'
   genre:
@@ -119,7 +119,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1087165
+- eventId:
+  - 1087165
+  - 1187644
   start: 2026-12-02T05:50:00Z
   stop: 2026-12-02T07:00:00Z
   title: RTS Info
