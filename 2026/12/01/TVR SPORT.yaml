@@ -964,6 +964,7 @@
   - 1205447
   - 1205866
   - 1206957
+  - 1207202
   start: 2026-12-01T10:00:00Z
   stop: 2026-12-01T11:15:00Z
   title: Daily Click
@@ -1109,6 +1110,7 @@
   - 1205034
   - 1205290
   - 1205448
+  - 1207203
   start: 2026-12-01T11:15:00Z
   stop: 2026-12-01T11:35:00Z
   title: Muzikë argëtuese
@@ -1167,6 +1169,7 @@
   - 1205035
   - 1205291
   - 1205449
+  - 1207204
   start: 2026-12-01T11:35:00Z
   stop: 2026-12-01T12:15:00Z
   title: Farewell Letter
@@ -1231,7 +1234,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1205036
+- eventId:
+  - 1205036
+  - 1207205
   start: 2026-12-01T12:15:00Z
   stop: 2026-12-01T13:30:00Z
   title: Reportazhe
@@ -1376,6 +1381,7 @@
   - 1205037
   - 1205293
   - 1205451
+  - 1207206
   start: 2026-12-01T13:35:00Z
   stop: 2026-12-01T13:55:00Z
   title: Promo
@@ -1434,6 +1440,7 @@
   - 1205038
   - 1205294
   - 1205452
+  - 1207207
   start: 2026-12-01T13:55:00Z
   stop: 2026-12-01T14:00:00Z
   title: Promo
@@ -1492,6 +1499,7 @@
   - 1205039
   - 1205295
   - 1205453
+  - 1207208
   start: 2026-12-01T14:00:00Z
   stop: 2026-12-01T14:20:00Z
   title: Lajme ALB
@@ -1550,6 +1558,7 @@
   - 1205040
   - 1205296
   - 1205454
+  - 1207209
   start: 2026-12-01T14:20:00Z
   stop: 2026-12-01T14:30:00Z
   title: Promo
@@ -1608,6 +1617,7 @@
   - 1205041
   - 1205297
   - 1205455
+  - 1207210
   start: 2026-12-01T14:30:00Z
   stop: 2026-12-01T15:00:00Z
   title: Reportazhe
@@ -1666,6 +1676,7 @@
   - 1205042
   - 1205298
   - 1205456
+  - 1207211
   start: 2026-12-01T15:00:00Z
   stop: 2026-12-01T15:59:00Z
   title: Preferenca Muzikore
@@ -1766,7 +1777,7 @@
   subtitle: ' ... '
 - eventId: 1057117
   start: 2026-12-01T16:00:00Z
-  stop: 2026-12-01T16:10:00Z
+  stop: 2026-12-01T16:55:00Z
   title: JURNAL SPORT
   subtitle: ' Transmisiune directa  '
   ageRating: 4
@@ -1866,6 +1877,7 @@
   - 1205043
   - 1205299
   - 1205457
+  - 1207212
   start: 2026-12-01T16:55:00Z
   stop: 2026-12-01T17:00:00Z
   title: Promo
@@ -1924,6 +1936,7 @@
   - 1205044
   - 1205300
   - 1205458
+  - 1207213
   start: 2026-12-01T17:00:00Z
   stop: 2026-12-01T17:30:00Z
   title: Reportazhe
@@ -1984,7 +1997,7 @@
   - '32'
 - eventId: 1057121
   start: 2026-12-01T18:00:00Z
-  stop: 2026-12-01T19:00:00Z
+  stop: 2026-12-01T18:10:00Z
   title: EDITIE SPECIALA 1 DECEMBRIE
   subtitle: ' *Leonard Doroftei *Premiera'
   ageRating: 4
@@ -2042,6 +2055,7 @@
   - 1205045
   - 1205301
   - 1205459
+  - 1207214
   start: 2026-12-01T18:10:00Z
   stop: 2026-12-01T18:20:00Z
   title: 10 minuta
@@ -2101,6 +2115,7 @@
   - 1205046
   - 1205302
   - 1205460
+  - 1207215
   start: 2026-12-01T18:20:00Z
   stop: 2026-12-01T18:30:00Z
   title: Promo
@@ -2160,6 +2175,7 @@
   - 1205047
   - 1205303
   - 1205461
+  - 1207216
   start: 2026-12-01T18:30:00Z
   stop: 2026-12-01T19:00:00Z
   title: Live News MK
@@ -2169,7 +2185,7 @@
   - '32'
 - eventId: 1057122
   start: 2026-12-01T19:00:00Z
-  stop: 2026-12-01T19:10:00Z
+  stop: 2026-12-01T19:45:00Z
   title: Farewell Letter
   subtitle: Alanur's life, once centered on Ziya, unravels after receiving a letter. Thirty years later, fate reconnects the Y1ld1z and Karl1 families through their children, Asl1 and Mehmet. Despite family...
   ageRating: 4
@@ -2269,6 +2285,7 @@
   - 1205048
   - 1205304
   - 1205462
+  - 1207217
   start: 2026-12-01T19:45:00Z
   stop: 2026-12-01T20:30:00Z
   title: Firefly
@@ -2328,6 +2345,7 @@
   - 1205049
   - 1205305
   - 1205463
+  - 1207218
   start: 2026-12-01T20:30:00Z
   stop: 2026-12-01T21:55:00Z
   title: Film artistik
@@ -2391,7 +2409,7 @@
   - '160'
 - eventId: 1057125
   start: 2026-12-01T22:00:00Z
-  stop: 2026-12-01T23:00:00Z
+  stop: 2026-12-01T22:20:00Z
   title: EDITIE SPECIALA 1 DECEMBRIE
   subtitle: ' *Leonard Doroftei   (Reluare)'
   ageRating: 4
@@ -2455,7 +2473,9 @@
   ageRating: 4
   genre:
   - '128'
-- eventId: 1205050
+- eventId:
+  - 1205050
+  - 1207219
   start: 2026-12-01T22:20:00Z
   stop: 2026-12-01T23:00:00Z
   title: Farewell Letter
@@ -2557,6 +2577,7 @@
   - 1205051
   - 1205307
   - 1205465
+  - 1207220
   start: 2026-12-01T23:05:00Z
   stop: 2026-12-02T00:25:00Z
   title: Click Plus
