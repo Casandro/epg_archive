@@ -1310,7 +1310,7 @@
   - 943036
   - 962380
   start: 2026-12-01T18:56:00Z
-  stop: 2026-12-01T19:06:52Z
+  stop: 2026-12-01T19:07:00Z
   title: Branky, body, vteřiny
   description: |-
     HDTV
@@ -1340,7 +1340,7 @@
   - 943037
   - 962381
   start: 2026-12-01T19:07:00Z
-  stop: 2026-12-01T20:30:00Z
+  stop: 2026-12-01T20:30:02Z
   title: 90' ČT24
   subtitle: 'Témata: Státní rozpočet na rok 2027; Ekonomická kondice Česka; Dokument o sterilizaci žen. Hosté: A. Bělohradský, L. Komárek, P. Kubálková, S. Petrucha Pašková, M. Zmeškalová. Moderuje: J. Musil.'
   description: |-
@@ -1351,6 +1351,17 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1219553
+  start: 2026-12-01T19:07:00Z
+  stop: 2026-12-01T20:30:00Z
+  title: 90' ČT24
+  subtitle: 'Témata: Státní rozpočet na rok 2027; Ekonomická kondice Česka; Dokument o sterilizaci žen. Hosté: A. Bělohradský, L. Komárek, P. Kubálková, S. Petrucha Pašková, M. Zmeškalová. Moderuje: J. Musil.'
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '35'
+  widescreen: true
 - eventId:
   - 943038
   - 962382
@@ -1366,7 +1377,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1219132
+- eventId:
+  - 1219132
+  - 1219554
   start: 2026-12-01T20:30:02Z
   stop: 2026-12-01T21:00:00Z
   title: Horizont ČT24
@@ -1431,12 +1444,14 @@
   subtitle: 'Host: Jana Černochová /ODS/, předsedkyně sněmovního výboru pro bezpečnost. Moderuje: Jiří Václavek.'
   description: |-
     HDTV
+    Zvukový popis
     Skryté titulky
   genre:
   - '35'
   widescreen: true
   subtitled: true
   hd: true
+  audiodesc: true
 - eventId:
   - 943239
   - 962391
