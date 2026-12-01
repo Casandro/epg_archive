@@ -600,7 +600,7 @@
   - 1191829
   - 1194317
   start: 2026-12-01T04:46:00Z
-  stop: 2026-12-01T04:53:00Z
+  stop: 2026-12-01T04:52:00Z
   title: Vijesti iz kulture
   subtitle: Vijesti iz kulture svakodnevno prate događaje iz različitih područja kulture i umjetnosti.
   description: Vijesti iz kulture svakodnevno prate događaje iz različitih područja kulture i umjetnosti.
@@ -611,11 +611,15 @@
   - 1181801
   - 1182038
   - 1182100
+  - 1194722
   start: 2026-12-01T04:52:00Z
   stop: 2026-12-01T04:54:00Z
   title: Vrijeme RH danas
-  subtitle: ' '
+  subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
+  ageRating: 4
+  genre:
+  - '32'
 - eventId:
   - 1116366
   - 1180878
@@ -724,7 +728,7 @@
   - 1191832
   - 1194320
   start: 2026-12-01T05:18:00Z
-  stop: 2026-12-01T05:26:00Z
+  stop: 2026-12-01T05:25:00Z
   title: 'Studio 4: Znanost'
   subtitle: Kratki pregled aktualnosti iz svijeta znanosti.
   description: Kratki pregled aktualnosti iz svijeta znanosti.
@@ -746,11 +750,15 @@
   - 1181802
   - 1182039
   - 1182101
+  - 1194723
   start: 2026-12-01T05:25:00Z
   stop: 2026-12-01T05:55:00Z
   title: Otvoreno
-  subtitle: ' '
+  subtitle: Iako je do redovitog roka parlamentarnih izbora ostalo još godinu i pol, stranke već zbijaju redove, predstavljaju programe i motiviraju članstvo za bitku svih bitaka.
   description: 'Iako je do redovitog roka parlamentarnih izbora ostalo još godinu i pol, stranke već zbijaju redove, predstavljaju programe i motiviraju članstvo za bitku svih bitaka. Je li nakon deset godina na vlasti došlo do zamora birača ili HDZ ima snage za novi mandat? Što je okosnica programa SDP-a i Možemo? Hoće li se na izborima pojaviti i Milanovićeva lista? Može li Igor Štimac ujediniti desnicu i kada će predstaviti novu političku opciju? Gosti: Igor Štimac, Duplex Studio Split Nikola Mažar, HDZ Arsen Bauk, SDP Mladen Barać, Domovinski pokret Ivan Vidović, Most'
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 1116374
   - 1180879
@@ -789,6 +797,14 @@
   title: 'Bez komentara: Caracas, Venezuela - Glazbenici postavili Guinnessov svjetski rekord za najveći marširajući orkestar'
   subtitle: ' '
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
+- eventId: 1194724
+  start: 2026-12-01T05:55:00Z
+  stop: 2026-12-01T06:00:00Z
+  title: Bez komentara
+  subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 1116375
   - 1180880
@@ -1116,8 +1132,11 @@
   start: 2026-12-01T14:55:00Z
   stop: 2026-12-01T15:00:00Z
   title: Bez komentara
-  subtitle: ' '
+  subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1116410
   start: 2026-12-01T15:00:00Z
   stop: 2026-12-01T15:15:00Z
