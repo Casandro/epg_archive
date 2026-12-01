@@ -58,6 +58,10 @@
   widescreen: true
   subtitled: true
   hd: true
+  subtitle: Bundesratswahl - Die SVP und ihr umstrittenes Ticket
+  description: |-
+    Chaos-Tage für die SVP: Was bedeutet die Kritik aus den eigenen Reihen? Und: Wenn Feuerwehrleute Brände legen. Zudem: Reportage aus der Frontregion.
+    Schweiz 2026
 - eventId: 1131441
   start: 2026-12-06T03:10:00Z
   stop: 2026-12-06T03:20:00Z
@@ -173,6 +177,8 @@
   widescreen: true
   subtitled: true
   hd: true
+  subtitle: Bundesratswahl - Die SVP und ihr umstrittenes Ticket
+  description: "Chaos-Tage für die SVP: Was bedeutet die Kritik aus den eigenen Reihen? Und: Wenn Feuerwehrleute Brände legen. Zudem: Reportage aus der Frontregion.  \nSchweiz 2026"
 - eventId: 1139714
   start: 2026-12-06T08:15:00Z
   stop: 2026-12-06T08:45:00Z
@@ -434,7 +440,7 @@
   hd: true
 - eventId: 1152249
   start: 2026-12-06T22:15:00Z
-  stop: 2026-12-06T22:50:00Z
+  stop: 2026-12-06T22:45:00Z
   title: Super League - Highlights
   subtitle: Alle Spiele, alle Tore
   description: |-
@@ -442,6 +448,17 @@
     Schweiz 2026
   genre:
   - '64'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1215870
+  start: 2026-12-06T22:45:00Z
+  stop: 2026-12-06T23:15:00Z
+  title: NZZ Format
+  subtitle: Klein Portugal am Matterhorn - wer Zermatt am Laufen hält
+  description: |-
+    Zwei Busse der Linha Regular fahren pro Woche von Zermatt nach Castro Daire im Norden von Portugal. Der Grund: Fast die Hälfte der Menschen in Zermatt stammt aus dem Ausland, die grösste Gruppe aus Portugal. Sie halten den Schweizer Ferienort am Laufen.
+    Schweiz 2026
   widescreen: true
   subtitled: true
   hd: true
@@ -467,6 +484,15 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1215871
+  start: 2026-12-06T23:15:00Z
+  stop: 2026-12-06T23:25:00Z
+  title: Tagesschau
+  subtitle: Spätausgabe
+  genre:
+  - '32'
+  widescreen: true
+  hd: true
 - eventId: 1176201
   start: 2026-12-06T23:20:00Z
   stop: 2026-12-06T23:30:00Z
@@ -476,15 +502,28 @@
   - '32'
   widescreen: true
   hd: true
-- eventId: 1152251
-  start: 2026-12-06T23:30:00Z
-  stop: 2026-12-06T23:35:00Z
-  title: Tagesschau
+- eventId: 1215872
+  start: 2026-12-06T23:25:00Z
+  stop: 2026-12-06T23:30:00Z
+  title: Meteo
   subtitle: Spätausgabe
   genre:
   - '32'
   widescreen: true
   hd: true
+- eventId: 1152251
+  start: 2026-12-06T23:30:00Z
+  stop: 2026-12-07T00:00:00Z
+  title: Super League - Highlights
+  subtitle: Alle Spiele, alle Tore
+  genre:
+  - '32'
+  widescreen: true
+  hd: true
+  description: |-
+    Das Magazin bietet den Komplettservice zur höchsten Schweizer Fussballliga mit den Matchberichten zur aktuellen Runde. Dazu: ausgewählte Highlights aus der Women's Super League, der Challenge League und von Schweizer Akteuren in ausländischen Ligen.
+    Schweiz 2026
+  subtitled: true
 - eventId: 1176202
   start: 2026-12-06T23:35:00Z
   stop: 2026-12-07T00:10:00Z

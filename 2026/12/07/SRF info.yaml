@@ -1,3 +1,10 @@
+- eventId: 1215873
+  start: 2026-12-07T00:00:00Z
+  stop: 2026-12-07T01:10:00Z
+  title: Arena
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1176214
   start: 2026-12-07T00:10:00Z
   stop: 2026-12-07T01:20:00Z
@@ -12,14 +19,33 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1176215
-  start: 2026-12-07T01:20:00Z
-  stop: 2026-12-07T01:30:00Z
+- eventId: 1215874
+  start: 2026-12-07T01:10:00Z
+  stop: 2026-12-07T01:20:00Z
   title: Tagesschau
   subtitle: Spätausgabe
   genre:
   - '32'
   widescreen: true
+  hd: true
+- eventId: 1176215
+  start: 2026-12-07T01:20:00Z
+  stop: 2026-12-07T01:25:00Z
+  title: Tagesschau
+  subtitle: Spätausgabe
+  genre:
+  - '32'
+  widescreen: true
+  hd: true
+- eventId: 1215875
+  start: 2026-12-07T01:25:00Z
+  stop: 2026-12-07T02:25:00Z
+  title: 'Sternstunde Philosophie: Zimmer 42'
+  subtitle: mit Felizitas Ambauen
+  genre:
+  - '112'
+  widescreen: true
+  subtitled: true
   hd: true
 - eventId: 1176216
   start: 2026-12-07T01:30:00Z
@@ -68,14 +94,36 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1176218
-  start: 2026-12-07T02:35:00Z
-  stop: 2026-12-07T02:45:00Z
+- eventId: 1215876
+  start: 2026-12-07T02:25:00Z
+  stop: 2026-12-07T02:35:00Z
   title: Tagesschau
   subtitle: Spätausgabe
   genre:
   - '32'
   widescreen: true
+  hd: true
+- eventId: 1176218
+  start: 2026-12-07T02:35:00Z
+  stop: 2026-12-07T02:40:00Z
+  title: Tagesschau
+  subtitle: Spätausgabe
+  genre:
+  - '32'
+  widescreen: true
+  hd: true
+- eventId: 1215877
+  start: 2026-12-07T02:40:00Z
+  stop: 2026-12-07T03:10:00Z
+  title: Super League - Highlights
+  subtitle: Alle Spiele, alle Tore
+  description: |-
+    Das Magazin bietet den Komplettservice zur höchsten Schweizer Fussballliga mit den Matchberichten zur aktuellen Runde. Dazu: ausgewählte Highlights aus der Women's Super League, der Challenge League und von Schweizer Akteuren in ausländischen Ligen.
+    Schweiz 2026
+  genre:
+  - '64'
+  widescreen: true
+  subtitled: true
   hd: true
 - eventId: 1176219
   start: 2026-12-07T02:45:00Z
@@ -130,15 +178,37 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1176223
-  start: 2026-12-07T03:25:00Z
-  stop: 2026-12-07T03:35:00Z
+- eventId: 1215880
+  start: 2026-12-07T03:10:00Z
+  stop: 2026-12-07T03:20:00Z
   title: Tagesschau
   subtitle: Spätausgabe
   genre:
   - '32'
   widescreen: true
   hd: true
+- eventId: 1215881
+  start: 2026-12-07T03:20:00Z
+  stop: 2026-12-07T03:25:00Z
+  title: Meteo
+  subtitle: Spätausgabe
+  genre:
+  - '32'
+  widescreen: true
+  hd: true
+- eventId: 1176223
+  start: 2026-12-07T03:25:00Z
+  stop: 2026-12-07T04:10:00Z
+  title: Tagesschau
+  subtitle: Bundesratswahl - Die SVP und ihr umstrittenes Ticket
+  genre:
+  - '32'
+  widescreen: true
+  hd: true
+  description: |-
+    Chaos-Tage für die SVP: Was bedeutet die Kritik aus den eigenen Reihen? Und: Wenn Feuerwehrleute Brände legen. Zudem: Reportage aus der Frontregion.
+    Schweiz 2026
+  subtitled: true
 - eventId: 1176224
   start: 2026-12-07T03:35:00Z
   stop: 2026-12-07T03:40:00Z
@@ -166,15 +236,37 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1176226
-  start: 2026-12-07T04:25:00Z
-  stop: 2026-12-07T04:35:00Z
+- eventId: 1215882
+  start: 2026-12-07T04:10:00Z
+  stop: 2026-12-07T04:20:00Z
   title: Tagesschau
   subtitle: Spätausgabe
   genre:
   - '32'
   widescreen: true
   hd: true
+- eventId: 1215883
+  start: 2026-12-07T04:20:00Z
+  stop: 2026-12-07T04:25:00Z
+  title: Meteo
+  subtitle: Spätausgabe
+  genre:
+  - '32'
+  widescreen: true
+  hd: true
+- eventId: 1176226
+  start: 2026-12-07T04:25:00Z
+  stop: 2026-12-07T04:45:00Z
+  title: Super League - Highlights
+  subtitle: Alle Spiele, alle Tore
+  genre:
+  - '32'
+  widescreen: true
+  hd: true
+  description: |-
+    Das Magazin bietet den Komplettservice zur höchsten Schweizer Fussballliga mit den Matchberichten zur aktuellen Runde. Dazu: ausgewählte Highlights aus der Women's Super League, der Challenge League und von Schweizer Akteuren in ausländischen Ligen.
+    Schweiz 2026
+  subtitled: true
 - eventId: 1176227
   start: 2026-12-07T04:35:00Z
   stop: 2026-12-07T04:45:00Z
@@ -289,8 +381,28 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1215887
+  start: 2026-12-07T09:40:00Z
+  stop: 2026-12-07T10:05:00Z
+  title: NZZ Format
+  subtitle: Klein Portugal am Matterhorn - wer Zermatt am Laufen hält
+  description: |-
+    Zwei Busse der Linha Regular fahren pro Woche von Zermatt nach Castro Daire im Norden von Portugal. Der Grund: Fast die Hälfte der Menschen in Zermatt stammt aus dem Ausland, die grösste Gruppe aus Portugal. Sie halten den Schweizer Ferienort am Laufen.
+    Schweiz 2026
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1176245
   start: 2026-12-07T10:05:00Z
+  stop: 2026-12-07T10:35:00Z
+  title: SRFglobal
+  subtitle: Von Hormus bis Panama - wer gewinnt den Kampf um die Seewege?
+  description: "Über 80 Prozent des Welthandels laufen übers Meer. Die Blockade von Hormus zeigt, wie verletzlich die Meerengen sind. Wer gewinnt den Kampf um die Seewege? \nSchweiz 2026"
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1215888
+  start: 2026-12-07T10:10:00Z
   stop: 2026-12-07T10:35:00Z
   title: SRFglobal
   subtitle: Von Hormus bis Panama - wer gewinnt den Kampf um die Seewege?
@@ -309,8 +421,32 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1215889
+  start: 2026-12-07T10:40:00Z
+  stop: 2026-12-07T11:25:00Z
+  title: Mona mittendrin
+  subtitle: Leben mit Sehbeeinträchtigung - Wenn das Augenlicht schwindet
+  description: |-
+    Wenn man blind ist oder nur noch ein winziges Löchlein sieht: Mona Vetsch begegnet Menschen mit einer Sehbeeinträchtigung. Sie erlebt, wie diese ihren Alltag, ihre Träume und ihr Leben prägt und was trotz vieler Einschränkungen möglich bleibt.
+    Deutsche Schweiz 2026
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1176247
   start: 2026-12-07T11:25:00Z
+  stop: 2026-12-07T12:00:00Z
+  title: Super League - Highlights
+  subtitle: Alle Spiele, alle Tore
+  description: |-
+    Das Magazin bietet den Komplettservice zur höchsten Schweizer Fussballliga mit den Matchberichten zur aktuellen Runde. Dazu: ausgewählte Highlights aus der Women's Super League, der Challenge League und von Schweizer Akteuren in ausländischen Ligen.
+    Schweiz 2026
+  genre:
+  - '64'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1215890
+  start: 2026-12-07T11:30:00Z
   stop: 2026-12-07T12:00:00Z
   title: Super League - Highlights
   subtitle: Alle Spiele, alle Tore
