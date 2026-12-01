@@ -83,7 +83,9 @@
   description: "2^ stagione\nCon Richard Long, Peter Breck, Lee Majors, Linda Evans, Barbara Stanwyck \nEpisodio 54"
   genre:
   - '16'
-- eventId: 1193308
+- eventId:
+  - 1193308
+  - 1199209
   start: 2026-12-03T05:00:00Z
   stop: 2026-12-03T06:05:00Z
   title: Radio2 Social Club
@@ -93,6 +95,8 @@
     Un programma di Massimo Martelli
     Produttore esecutivo Barbara Coderoni
     Regia di Mauro Sebastianelli
+  genre:
+  - '16'
 - eventId: 1193319
   start: 2026-12-03T06:05:00Z
   stop: 2026-12-03T06:45:00Z
@@ -128,24 +132,38 @@
   start: 2026-12-03T08:58:00Z
   stop: 2026-12-03T09:00:00Z
   title: Meteo 2
-- eventId: 1193329
+- eventId:
+  - 1193329
+  - 1197821
   start: 2026-12-03T09:00:00Z
   stop: 2026-12-03T09:55:00Z
   title: TG2 Italia Europa
   subtitle: SPECIALE.
   description: Direttore Antonio Preziosi
-- eventId: 1193330
+  genre:
+  - '16'
+- eventId:
+  - 1193330
+  - 1197822
   start: 2026-12-03T09:55:00Z
   stop: 2026-12-03T10:00:00Z
   title: TG2 Flash
   subtitle: NOTIZIARIO.
-- eventId: 1193331
+  genre:
+  - '16'
+- eventId:
+  - 1193331
+  - 1197823
   start: 2026-12-03T10:00:00Z
   stop: 2026-12-03T10:10:00Z
   title: TG Sport
   subtitle: NOTIZIARIO.
   description: A cura di Rai Sport
-- eventId: 1193332
+  genre:
+  - '16'
+- eventId:
+  - 1193332
+  - 1197824
   start: 2026-12-03T10:10:00Z
   stop: 2026-12-03T12:00:00Z
   title: I Fatti Vostri
@@ -153,18 +171,30 @@
   description: |-
     a. - Conducono Anna Falchi, Flavio Montrucchio
     Regia di Andrea Ciarlo
-- eventId: 1193340
+  genre:
+  - '16'
+- eventId:
+  - 1193340
+  - 1199241
   start: 2026-12-03T12:00:00Z
   stop: 2026-12-03T12:30:00Z
   title: TG2 - GIORNO
   subtitle: NOTIZIARIO.
-- eventId: 1193341
+  genre:
+  - '16'
+- eventId:
+  - 1193341
+  - 1199242
   start: 2026-12-03T12:30:00Z
   stop: 2026-12-03T12:50:00Z
   title: TG2 Tutto il bello che c'e'
   subtitle: RUBRICA.
   description: "Direttore Antonio Preziosi\nVicedirettore Alfonso Samengo \nA cura di Silvia Vaccarezza"
-- eventId: 1193342
+  genre:
+  - '16'
+- eventId:
+  - 1193342
+  - 1199243
   start: 2026-12-03T12:50:00Z
   stop: 2026-12-03T13:00:00Z
   title: TG2 Medicina 33
@@ -172,7 +202,11 @@
   description: |-
     Direttore Antonio Preziosi
     A cura di Laura Berti
-- eventId: 1193343
+  genre:
+  - '16'
+- eventId:
+  - 1193343
+  - 1199244
   start: 2026-12-03T13:00:00Z
   stop: 2026-12-03T13:05:00Z
   title: 2 di Picche
@@ -180,7 +214,11 @@
   description: |
     Un programma di Tommaso Cerno, Alessandro Usai
     Conduce Tommaso Cerno
-- eventId: 1193344
+  genre:
+  - '16'
+- eventId:
+  - 1193344
+  - 1199245
   start: 2026-12-03T13:05:00Z
   stop: 2026-12-03T14:30:00Z
   title: Ore 14
@@ -192,7 +230,11 @@
     Produttore esecutivo Layla Semaan
     A cura di Giulia Sciarra
     Regia di Paola Baccini
-- eventId: 1193345
+  genre:
+  - '16'
+- eventId:
+  - 1193345
+  - 1199246
   start: 2026-12-03T14:30:00Z
   stop: 2026-12-03T16:00:00Z
   title: Bellama'
@@ -206,7 +248,11 @@
     A cura di Claudia Rosati
     Produttore esecutivo Gloria Muzi
     Regia di Salvatore Perfetto
-- eventId: 1193260
+  genre:
+  - '16'
+- eventId:
+  - 1193260
+  - 1198147
   start: 2026-12-03T16:00:00Z
   stop: 2026-12-03T17:00:00Z
   title: La Porta magica
@@ -214,33 +260,58 @@
   description: |-
     i. - Conduce Andrea Delogu
     Regia di Leonardo Lo Frano
-- eventId: 1193261
+  genre:
+  - '16'
+- eventId:
+  - 1193261
+  - 1198148
   start: 2026-12-03T17:00:00Z
   stop: 2026-12-03T17:10:00Z
   title: Rai Parlamento Telegiornale
   subtitle: NOTIZIARIO.
   description: Direttrice Francesca De Martino
-- eventId: 1193262
+  genre:
+  - '16'
+- eventId:
+  - 1193262
+  - 1198149
   start: 2026-12-03T17:10:00Z
   stop: 2026-12-03T17:13:00Z
   title: TG2 L.I.S.
   subtitle: NOTIZIARIO.
-- eventId: 1193263
+  genre:
+  - '16'
+- eventId:
+  - 1193263
+  - 1198150
   start: 2026-12-03T17:13:00Z
   stop: 2026-12-03T17:15:00Z
   title: Meteo 2
-- eventId: 1193264
+  subtitle: ' '
+  genre:
+  - '16'
+- eventId:
+  - 1193264
+  - 1198151
   start: 2026-12-03T17:15:00Z
   stop: 2026-12-03T17:35:00Z
   title: TG2
   subtitle: NOTIZIARIO.
-- eventId: 1193265
+  genre:
+  - '16'
+- eventId:
+  - 1193265
+  - 1198152
   start: 2026-12-03T17:35:00Z
   stop: 2026-12-03T17:50:00Z
   title: TG Sport
   subtitle: NOTIZIARIO.
   description: A cura di Rai Sport
-- eventId: 1193266
+  genre:
+  - '16'
+- eventId:
+  - 1193266
+  - 1198153
   start: 2026-12-03T17:50:00Z
   stop: 2026-12-03T19:30:00Z
   title: Discesa maschile
@@ -252,6 +323,8 @@
     Telecronaca Davide Labate
     Commento tecnico Alberto Schieppati
     In studio Sabrina Gandolfi con Paolo De Chiesa
+  genre:
+  - '16'
 - eventId:
   - 1192470
   - 1195143
