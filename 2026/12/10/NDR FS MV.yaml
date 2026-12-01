@@ -215,6 +215,8 @@
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '144'
 - eventId:
   - 576023
   - 732371
@@ -226,6 +228,7 @@
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 12
 - eventId: 576363
   start: 2026-12-10T12:10:00Z
   stop: 2026-12-10T13:00:00Z
@@ -235,6 +238,7 @@
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 12
 - eventId: 732398
   start: 2026-12-10T12:10:00Z
   stop: 2026-12-10T13:00:00Z
@@ -269,7 +273,7 @@
   - 732401
   start: 2026-12-10T14:10:00Z
   stop: 2026-12-10T15:00:00Z
-  title: WaPo Duisburg
+  title: WaPo Duisburg (19)
   subtitle: Super Urlaub
   widescreen: true
   subtitled: true
@@ -406,28 +410,33 @@
   start: 2026-12-10T21:00:00Z
   stop: 2026-12-10T22:30:00Z
   title: 'Harter Brocken: Der Goldrausch'
-  subtitle: DE 2022
+  subtitle: Spielfilm Deutschland 2023
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 12
+  genre:
+  - '16'
 - eventId:
   - 577462
   - 732495
   start: 2026-12-10T22:30:00Z
   stop: 2026-12-10T23:20:00Z
-  title: Großstadtrevier
+  title: Großstadtrevier (507)
   subtitle: Hamburger Delikatessen
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '16'
 - eventId:
   - 577463
   - 740260
   start: 2026-12-10T23:20:00Z
   stop: 2026-12-10T23:45:00Z
-  title: Ein kurzes Leben lang
+  title: Ein kurzes Leben lang (17/28)
   subtitle: Brotlose Kunst
   widescreen: true
   subtitled: true
