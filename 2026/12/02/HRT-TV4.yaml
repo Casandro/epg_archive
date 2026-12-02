@@ -248,14 +248,16 @@
   description: Pregled najnovijih vijesti iz zemlje i svijeta u kratkoj i britkoj formi.
 - eventId: 1148889
   start: 2026-12-02T02:10:00Z
-  stop: 2026-12-02T02:18:00Z
+  stop: 2026-12-02T02:17:00Z
   title: Vijesti na engleskom jeziku
   subtitle: Vijesti na engleskom jeziku namijenjene turistima u Hrvatskoj.
   ageRating: 4
   genre:
   - '32'
   description: Vijesti na engleskom jeziku namijenjene turistima u Hrvatskoj.
-- eventId: 1222195
+- eventId:
+  - 1222195
+  - 1232117
   start: 2026-12-02T02:17:00Z
   stop: 2026-12-02T02:20:00Z
   title: 'Bez komentara: Pula, arena'
@@ -303,7 +305,7 @@
   description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
 - eventId: 1148894
   start: 2026-12-02T02:50:00Z
-  stop: 2026-12-02T02:54:00Z
+  stop: 2026-12-02T02:55:00Z
   title: '#REPORTAŽE: Inspirativna idila Zorana Mrvoša'
   subtitle: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
   ageRating: 4
@@ -323,13 +325,17 @@
   genre:
   - '160'
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
-- eventId: 1222196
+- eventId:
+  - 1222196
+  - 1232118
   start: 2026-12-02T02:55:00Z
   stop: 2026-12-02T02:56:00Z
   title: 'Bez komentara: Mađarska, medenjaci'
   subtitle: ' '
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
-- eventId: 1222197
+- eventId:
+  - 1222197
+  - 1232119
   start: 2026-12-02T02:56:00Z
   stop: 2026-12-02T03:42:00Z
   title: Pregled dana
@@ -348,6 +354,12 @@
   genre:
   - '160'
   description: Pregled sadržaja iz zemlje i svijeta prikazanih u emisiji Studio 4. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života.
+- eventId: 1232120
+  start: 2026-12-02T03:42:00Z
+  stop: 2026-12-02T03:53:00Z
+  title: Vijesti flash
+  subtitle: ' '
+  description: Pregled najnovijih vijesti iz zemlje i svijeta u kratkoj i britkoj formi.
 - eventId:
   - 1148898
   - 1222097
@@ -363,7 +375,7 @@
   description: Pregled najnovijih vijesti iz zemlje i svijeta u kratkoj i britkoj formi.
 - eventId: 1148899
   start: 2026-12-02T03:53:00Z
-  stop: 2026-12-02T04:46:00Z
+  stop: 2026-12-02T04:45:00Z
   title: Vijesti iz kulture
   subtitle: Najvažnije vijesti iz zemlje i svijeta, brojne reportaže, gostovanja istaknutih stručnjaka i komentatora u Dnevniku 2, u najgledanijoj informativnoj emisiji HTV-a.
   ageRating: 4
@@ -398,6 +410,12 @@
   genre:
   - '32'
   description: Najvažnije vijesti iz zemlje i svijeta, brojne reportaže, gostovanja istaknutih stručnjaka i komentatora u Dnevniku 2, u najgledanijoj informativnoj emisiji HTV-a. Uz sportske aktualnosti pogledajte i detaljnu vremensku prognozu za sljedeće dane.
+- eventId: 1232121
+  start: 2026-12-02T04:45:00Z
+  stop: 2026-12-02T04:53:00Z
+  title: Vijesti iz kulture
+  subtitle: ' '
+  description: Vijesti iz kulture svakodnevno prate događaje iz različitih područja kulture i umjetnosti.
 - eventId:
   - 1178410
   - 1178606
@@ -454,14 +472,26 @@
   genre:
   - '32'
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
+- eventId: 1232122
+  start: 2026-12-02T04:56:00Z
+  stop: 2026-12-02T04:57:00Z
+  title: Vrijeme RH danas
+  subtitle: ' '
+  description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
 - eventId: 1148904
   start: 2026-12-02T04:57:00Z
-  stop: 2026-12-02T05:00:00Z
-  title: Bez komentara
+  stop: 2026-12-02T04:59:00Z
+  title: Vrijeme Europa danas
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   ageRating: 4
   genre:
   - '160'
+  description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 40 mjesta u Europi - do 18 sati za taj dan, poslije za idući.
+- eventId: 1232123
+  start: 2026-12-02T04:59:00Z
+  stop: 2026-12-02T05:00:00Z
+  title: 'Bez komentara: Melania Trump'
+  subtitle: ' '
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 1148905
   start: 2026-12-02T05:00:00Z
@@ -475,7 +505,7 @@
 - eventId: 1148906
   start: 2026-12-02T05:08:00Z
   stop: 2026-12-02T05:10:00Z
-  title: Bez komentara
+  title: 'Bez komentara: Bruxelles, advent'
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   ageRating: 4
   genre:
@@ -483,13 +513,19 @@
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 1148907
   start: 2026-12-02T05:10:00Z
-  stop: 2026-12-02T05:18:00Z
+  stop: 2026-12-02T05:17:00Z
   title: Vijesti na engleskom jeziku
   subtitle: Vijesti na engleskom jeziku namijenjene turistima u Hrvatskoj.
   ageRating: 4
   genre:
   - '32'
   description: Vijesti na engleskom jeziku namijenjene turistima u Hrvatskoj.
+- eventId: 1232124
+  start: 2026-12-02T05:17:00Z
+  stop: 2026-12-02T05:20:00Z
+  title: 'Bez komentara: Pula, arena'
+  subtitle: ' '
+  description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId:
   - 1148908
   - 1222100
@@ -505,7 +541,7 @@
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 1148909
   start: 2026-12-02T05:20:00Z
-  stop: 2026-12-02T05:28:00Z
+  stop: 2026-12-02T05:27:00Z
   title: 'Studio 4: Znanost'
   subtitle: Kratki pregled aktualnosti iz svijeta znanosti.
   ageRating: 4
@@ -527,6 +563,12 @@
   title: Bez komentara
   subtitle: ' '
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
+- eventId: 1231919
+  start: 2026-12-02T05:27:00Z
+  stop: 2026-12-02T05:50:00Z
+  title: Regionalni dnevnik
+  subtitle: ' '
+  description: Ekipe HTV-a iz svih hrvatskih županija donose najzanimljivije aktualne događaje i priče iz cijele zemlje, a tu je i detaljna regionalna vremenska prognoza.
 - eventId:
   - 1148910
   - 1214666
@@ -563,6 +605,12 @@
   genre:
   - '32'
   description: Ekipe HTV-a iz svih hrvatskih županija donose najzanimljivije aktualne događaje i priče iz cijele zemlje, a tu je i detaljna regionalna vremenska prognoza.
+- eventId: 1232125
+  start: 2026-12-02T05:50:00Z
+  stop: 2026-12-02T05:54:00Z
+  title: '#REPORTAŽE: Katarina i Dorian'
+  subtitle: ' '
+  description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
 - eventId: 1148912
   start: 2026-12-02T05:52:00Z
   stop: 2026-12-02T05:55:00Z
@@ -583,6 +631,12 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1232126
+  start: 2026-12-02T05:54:00Z
+  stop: 2026-12-02T05:58:00Z
+  title: 'Bez komentara: SAD, pripreme za oluju'
+  subtitle: ' '
+  description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId:
   - 1148913
   - 1222104

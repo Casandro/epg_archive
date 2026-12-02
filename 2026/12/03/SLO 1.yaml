@@ -8,12 +8,20 @@
   - '32'
 - eventId: 1187810
   start: 2026-12-03T05:35:00Z
-  stop: 2026-12-03T05:50:00Z
+  stop: 2026-12-03T05:45:00Z
   title: Kultura
   subtitle: Kultura je kratka aktualna informativna oddaja o kulturi in umetnosti, v kateri se praviloma izpostavljajo osrednji dogodki dneva. V njej najdejo prostor tudi mednarodne novice in problemske teme.
   ageRating: 4
   genre:
   - '160'
+- eventId: 1231910
+  start: 2026-12-03T05:45:00Z
+  stop: 2026-12-03T06:00:00Z
+  title: Šport
+  subtitle: Zadnji pregled športnega dogajanja v dnevu je prelet dneva z vsemi najpomembnejšimi novicami, zlasti popoldanskimi in svežimi večernimi, ter napoved novega tekmovalnega dne.
+  ageRating: 4
+  genre:
+  - '32'
 - eventId: 1187811
   start: 2026-12-03T05:50:00Z
   stop: 2026-12-03T06:00:00Z
@@ -72,9 +80,17 @@
   - '32'
 - eventId: 1187830
   start: 2026-12-03T09:05:00Z
-  stop: 2026-12-03T09:35:00Z
+  stop: 2026-12-03T09:30:00Z
   title: Dnevna soba
   subtitle: V udobju Dnevne sobe gostimo znane osebnosti in cenjene strokovnjake, se z njimi pogovarjamo o dilemah vsakdanjega življenja, svetujemo o različnih življenjskih temah, komentiramo trende in družbene.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId: 1231911
+  start: 2026-12-03T09:30:00Z
+  stop: 2026-12-03T09:50:00Z
+  title: Slastna kuhinja
+  subtitle: Danes bomo pripravili špinačne raviole. Ravioli so italijanske testenine. Spominjajo na žlikrofe, ki jih nadevajo z različnimi nadevi - od klasičnih mesnih do sladkih.
   ageRating: 4
   genre:
   - '160'
@@ -232,7 +248,7 @@
   start: 2026-12-03T16:15:00Z
   stop: 2026-12-03T16:45:00Z
   title: Ugriznimo znanost
-  subtitle: Oddaja Ugriznimo znanost na poljuden, sproščen in duhovit način razlaga znanost.
+  subtitle: Oljčno olje je eden izmed najbolj prepoznavnih pridelkov slovenske Istre. Manj znano pa je, koliko ostankov nastane pri njegovi proizvodnji.
   ageRating: 4
   genre:
   - '160'
@@ -292,7 +308,7 @@
   start: 2026-12-03T19:05:00Z
   stop: 2026-12-03T21:05:00Z
   title: Referendum 2026
-  subtitle: Referendum 2026.
+  subtitle: Zadnje veliko soočenje pred nedeljskim referendumom o Zakonu o interventnih ukrepih za razvoj Slovenije. Bo to odločitev o razvoju ali razkroju Slovenije?
   ageRating: 4
   genre:
   - '160'
@@ -314,7 +330,7 @@
   - '32'
 - eventId: 1187887
   start: 2026-12-03T21:45:00Z
-  stop: 2026-12-03T21:55:00Z
+  stop: 2026-12-03T22:00:00Z
   title: Kultura
   subtitle: Kultura je kratka aktualna informativna oddaja o kulturi in umetnosti, v kateri se praviloma izpostavljajo osrednji dogodki dneva. V njej najdejo prostor tudi mednarodne novice in problemske teme.
   ageRating: 4
@@ -328,7 +344,9 @@
   ageRating: 4
   genre:
   - '32'
-- eventId: 1187888
+- eventId:
+  - 1187888
+  - 1231912
   start: 2026-12-03T22:00:00Z
   stop: 2026-12-03T22:10:00Z
   title: Šport
@@ -346,7 +364,7 @@
   - '160'
 - eventId: 1187890
   start: 2026-12-03T22:40:00Z
-  stop: 2026-12-03T23:10:00Z
+  stop: 2026-12-03T23:15:00Z
   title: 42. Slovenski knjižni sejem
   subtitle: 42. Slovenski knjižni sejem je potekal pod geslom Kalejdoskop (spo)znanj. Letošnja država v fokusu je bila Nemčija, ki je na sejem povabila nemške pisatelje povezane s področjem bivše Jugoslavije.
   ageRating: 4
@@ -357,6 +375,14 @@
   stop: 2026-12-03T23:40:00Z
   title: Ugriznimo znanost
   subtitle: Oddaja Ugriznimo znanost na poljuden, sproščen in duhovit način razlaga znanost.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId: 1231913
+  start: 2026-12-03T23:15:00Z
+  stop: 2026-12-03T23:40:00Z
+  title: Ugriznimo znanost
+  subtitle: Oljčno olje je eden izmed najbolj prepoznavnih pridelkov slovenske Istre. Manj znano pa je, koliko ostankov nastane pri njegovi proizvodnji.
   ageRating: 4
   genre:
   - '160'

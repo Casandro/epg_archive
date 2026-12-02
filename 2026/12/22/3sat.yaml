@@ -257,7 +257,9 @@
   - '144'
   widescreen: true
   subtitled: true
-- eventId: 1225527
+- eventId:
+  - 1225527
+  - 1231825
   start: 2026-12-22T21:00:00Z
   stop: 2026-12-22T21:25:00Z
   title: ZIB 2
@@ -265,7 +267,11 @@
   - '32'
   widescreen: true
   subtitled: true
-- eventId: 1225528
+  hd: true
+  audiodesc: true
+- eventId:
+  - 1225528
+  - 1231826
   start: 2026-12-22T21:25:00Z
   stop: 2026-12-22T22:55:00Z
   title: Das Weihnachtsschnitzel
@@ -274,7 +280,11 @@
   - '16'
   widescreen: true
   subtitled: true
-- eventId: 1225529
+  hd: true
+  audiodesc: true
+- eventId:
+  - 1225529
+  - 1231827
   start: 2026-12-22T22:55:00Z
   stop: 2026-12-22T23:30:00Z
   title: Wir werden Pflegeeltern - Von Hoffnung und Hürden
@@ -282,14 +292,22 @@
   genre:
   - '144'
   widescreen: true
-- eventId: 1230932
+  hd: true
+  audiodesc: true
+- eventId:
+  - 1230932
+  - 1231828
   start: 2026-12-22T23:30:00Z
   stop: 2026-12-22T23:55:00Z
   title: 10 vor 10
   genre:
   - '32'
   widescreen: true
-- eventId: 1230933
+  hd: true
+  audiodesc: true
+- eventId:
+  - 1230933
+  - 1231829
   start: 2026-12-22T23:55:00Z
   stop: 2026-12-23T01:25:00Z
   title: Tief durchatmen, die Familie kommt
@@ -298,3 +316,5 @@
   - '16'
   widescreen: true
   subtitled: true
+  hd: true
+  audiodesc: true
