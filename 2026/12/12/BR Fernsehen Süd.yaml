@@ -287,7 +287,7 @@
   start: 2026-12-12T12:30:00Z
   stop: 2026-12-12T13:00:00Z
   title: Einfach & köstlich
-  subtitle: Björn Freitag kocht mit Clara Hunger
+  subtitle: Anchovis-Carbonara mit Salbei  & Mailänder Hähnchenschnitzel mit Zucchini-Tagliatelle und cremigen Perlgraupen
   widescreen: true
   subtitled: true
   hd: true
@@ -321,7 +321,7 @@
   audiodesc: true
 - eventId: 875903
   start: 2026-12-12T13:00:00Z
-  stop: 2026-12-12T14:45:00Z
+  stop: 2026-12-12T14:58:00Z
   title: Blickpunkt Sport live
   subtitle: 'Fußball 3. Liga: 1. FC Saarbrücken - Würzburger Kickers'
 - eventId:
@@ -369,6 +369,10 @@
   subtitled: true
   hd: true
   audiodesc: true
+- eventId: 1238789
+  start: 2026-12-12T14:58:00Z
+  stop: 2026-12-12T15:00:00Z
+  title: Sternstunden-Adventskalender (12/24)
 - eventId: 713953
   start: 2026-12-12T14:58:00Z
   stop: 2026-12-12T15:00:00Z
@@ -378,7 +382,9 @@
   subtitled: true
   hd: true
   audiodesc: true
-- eventId: 713956
+- eventId:
+  - 1238791
+  - 713956
   start: 2026-12-12T15:00:00Z
   stop: 2026-12-12T15:30:00Z
   title: Deutschlands schönste Weihnachtslieder
@@ -490,7 +496,7 @@
   start: 2026-12-12T19:15:00Z
   stop: 2026-12-12T22:35:00Z
   title: Das Adventsfest der 100.000 Lichter
-  subtitle: Präsentiert von Florian Silbereisen
+  subtitle: Florian Silbereisen präsentiert die große Show zur Eröffnung der Weihnachtsmärkte
   widescreen: true
   subtitled: true
   hd: true
@@ -501,10 +507,11 @@
   start: 2026-12-12T22:35:00Z
   stop: 2026-12-13T00:05:00Z
   title: Zimtstern und Halbmond
-  subtitle: Spielfilm Deutschland 2010
+  subtitle: Fernsehfilm Deutschland 2010
   genre:
   - '16'
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 6
