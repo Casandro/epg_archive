@@ -81,7 +81,16 @@
   widescreen: true
 - eventId: 1014232
   start: 2026-12-03T05:00:00Z
-  stop: 2026-12-03T05:45:00Z
+  stop: 2026-12-03T05:15:00Z
+  title: Echt lecker!
+  subtitle: Echt lecker! - Apfel-Currycremesüppchen mit Crème fraîche
+  description: Heute kocht Ralf Kühler zusammen mit Ralf Pohlmann unter anderem ein Apfel-Currycremesüppchen mit Crème fraîche und vieles mehr.
+  genre:
+  - '165'
+  widescreen: true
+- eventId: 1243751
+  start: 2026-12-03T05:15:00Z
+  stop: 2026-12-03T06:15:00Z
   title: Echt lecker!
   subtitle: Echt lecker! - Apfel-Currycremesüppchen mit Crème fraîche
   description: Heute kocht Ralf Kühler zusammen mit Ralf Pohlmann unter anderem ein Apfel-Currycremesüppchen mit Crème fraîche und vieles mehr.
@@ -103,7 +112,9 @@
   subtitle: Der Wetterbericht - 03.12.2026
   description: Ob Sonne, Regen, Sturm oder Schnee - bei uns sind Sie immer aktuell informiert. Sehen Sie mehrmals tagsüber im Programm den Wetterbericht mit der Vorhersage für ganz Deutschland. Kompakt, schnell und verlässlich!
   widescreen: true
-- eventId: 1019067
+- eventId:
+  - 1019067
+  - 1243752
   start: 2026-12-03T06:20:00Z
   stop: 2026-12-03T06:50:00Z
   title: Teleshopping
@@ -111,7 +122,9 @@
   genre:
   - '166'
   widescreen: true
-- eventId: 1019068
+- eventId:
+  - 1019068
+  - 1243753
   start: 2026-12-03T06:50:00Z
   stop: 2026-12-03T07:00:00Z
   title: Der Wetterbericht
@@ -120,15 +133,33 @@
   widescreen: true
 - eventId: 1019069
   start: 2026-12-03T07:00:00Z
-  stop: 2026-12-03T08:05:00Z
+  stop: 2026-12-03T08:00:00Z
   title: Echt lecker!
   subtitle: Echt lecker! - Gefüllte Avocado an jahreszeitlichen Salaten
   description: Heute kocht Ralf Kühler zusammen mit Dirk Seemann unter anderem eine gefüllte Avocado an jahreszeitlichen Salaten und vieles mehr.
   genre:
   - '165'
   widescreen: true
+- eventId: 1243754
+  start: 2026-12-03T08:00:00Z
+  stop: 2026-12-03T08:20:00Z
+  title: Echt lecker!
+  subtitle: Echt lecker! - Garnelensalat mit Mango und Basmatireis
+  description: Heute kocht Ralf Kühler zusammen mit Sascha Stemberg unter anderem einen Garnelensalat mit Mango und Basmatireis und vieles mehr.
+  genre:
+  - '165'
+  widescreen: true
 - eventId: 1019070
   start: 2026-12-03T08:05:00Z
+  stop: 2026-12-03T09:15:00Z
+  title: Echt lecker!
+  subtitle: Echt lecker! - Nocken von geräuchertem Forellenfilet an Radieschenschmand
+  description: Heute kocht Ralf Kühler zusammen mit Thomas Götz unter anderem Nocken von geräuchertem Forellenfilet an Radieschenschmand, Salat von jungem Stielmus und Ölrauke und vieles mehr.
+  genre:
+  - '165'
+  widescreen: true
+- eventId: 1243755
+  start: 2026-12-03T08:20:00Z
   stop: 2026-12-03T09:15:00Z
   title: Echt lecker!
   subtitle: Echt lecker! - Nocken von geräuchertem Forellenfilet an Radieschenschmand
@@ -146,15 +177,33 @@
   widescreen: true
 - eventId: 1024426
   start: 2026-12-03T09:45:00Z
-  stop: 2026-12-03T11:00:00Z
+  stop: 2026-12-03T10:50:00Z
   title: Echt lecker!
   subtitle: Echt lecker! - Gegrillter Loup de Mer auf Provence-Gemüse
   description: Heute kocht Ralf Kühler zusammen mit Jürgen Reinke unter anderem gegrillter Loup de Mer auf provencalischem Gemüse und vieles mehr.
   genre:
   - '165'
   widescreen: true
+- eventId: 1243776
+  start: 2026-12-03T10:50:00Z
+  stop: 2026-12-03T11:00:00Z
+  title: Echt lecker!
+  subtitle: Echt lecker! - Kartoffel-Curry-Suppe
+  description: Heute kocht Ralf Kühler zusammen mit Yannick Demange unter anderem eine Kartoffel-Curry-Suppe und vieles mehr.
+  genre:
+  - '165'
+  widescreen: true
 - eventId: 1024427
   start: 2026-12-03T11:00:00Z
+  stop: 2026-12-03T11:30:00Z
+  title: Echt lecker!
+  subtitle: Echt lecker! - Zuckerschotensalat mit Erdbeeren, Orangen und gebratenen Scampis
+  description: Heute kocht Ralf Kühler zusammen mit Andreas Schaffrath unter anderem ein Zuckerschotensalat mit Erdbeeren, Orangen und gebratenen Scampis und vieles mehr.
+  genre:
+  - '165'
+  widescreen: true
+- eventId: 1243777
+  start: 2026-12-03T11:30:00Z
   stop: 2026-12-03T12:20:00Z
   title: Echt lecker!
   subtitle: Echt lecker! - Karotten-Ingwer-Suppe
@@ -179,8 +228,26 @@
   genre:
   - '165'
   widescreen: true
+- eventId: 1243784
+  start: 2026-12-03T13:00:00Z
+  stop: 2026-12-03T14:00:00Z
+  title: Echt lecker!
+  subtitle: Echt lecker! - Rote-Bete-Suppe mit Pfannkuchen
+  description: Heute kocht Ralf Kühler zusammen mit Elisabeth Johannliemke unter anderem eine Rote-Bete-Suppe mit Pfannkuchen und vieles mehr.
+  genre:
+  - '165'
+  widescreen: true
 - eventId: 1033962
   start: 2026-12-03T14:00:00Z
+  stop: 2026-12-03T14:25:00Z
+  title: Echt lecker!
+  subtitle: Echt lecker! - Indonesische Suppe mit Basmatireis und Hühnchen
+  description: Heute kocht Ralf Kühler zusammen mit Fabian Schulze unter anderem ein fruchtiges Curryhuhn mit Mandelreis, süßer Klebreis mit Früchten und vieles mehr.
+  genre:
+  - '165'
+  widescreen: true
+- eventId: 1243785
+  start: 2026-12-03T14:25:00Z
   stop: 2026-12-03T15:00:00Z
   title: Echt lecker!
   subtitle: Echt lecker! - Fruchtiges Curryhuhn mit Mandelreis
@@ -198,6 +265,15 @@
   widescreen: true
 - eventId: 1033972
   start: 2026-12-03T15:40:00Z
+  stop: 2026-12-03T16:10:00Z
+  title: Echt lecker!
+  subtitle: Echt lecker! - Westfälische Schlachtfestsuppe mit Reis
+  description: Heute kocht Ralf Kühler zusammen mit Gerhard Rode unter anderem eine westfälische Schlachtfestsuppe mit Reis, Gemüsestreifen und kleinen Rosenkohlröschen und vieles mehr.
+  genre:
+  - '165'
+  widescreen: true
+- eventId: 1243786
+  start: 2026-12-03T16:10:00Z
   stop: 2026-12-03T17:00:00Z
   title: Echt lecker!
   subtitle: Echt lecker! - Westfälische Schlachtfestsuppe mit Reis
@@ -207,14 +283,32 @@
   widescreen: true
 - eventId: 1033973
   start: 2026-12-03T17:00:00Z
-  stop: 2026-12-03T17:40:00Z
+  stop: 2026-12-03T17:35:00Z
   title: Teleshopping
   subtitle: Teleshopping
   genre:
   - '166'
   widescreen: true
+- eventId: 1243787
+  start: 2026-12-03T17:35:00Z
+  stop: 2026-12-03T18:05:00Z
+  title: Echt lecker!
+  subtitle: Echt lecker! - Asiatischer Gemüsesalat mit Garnelen und Basmatireis
+  description: Heute kocht Ralf Kühler zusammen mit Walter Stemberg unter anderem ein asiatischer Gemüsesalat mit Garnelen und Basmatireis und vieles mehr.
+  genre:
+  - '165'
+  widescreen: true
 - eventId: 1033974
   start: 2026-12-03T17:40:00Z
+  stop: 2026-12-03T18:40:00Z
+  title: Echt lecker!
+  subtitle: Echt lecker! - Garnelensalat mit Mango und Basmatireis
+  description: Heute kocht Ralf Kühler zusammen mit Sascha Stemberg unter anderem einen Garnelensalat mit Mango und Basmatireis und vieles mehr.
+  genre:
+  - '165'
+  widescreen: true
+- eventId: 1243790
+  start: 2026-12-03T18:05:00Z
   stop: 2026-12-03T18:40:00Z
   title: Echt lecker!
   subtitle: Echt lecker! - Garnelensalat mit Mango und Basmatireis
@@ -232,10 +326,19 @@
   widescreen: true
 - eventId: 1033993
   start: 2026-12-03T19:15:00Z
-  stop: 2026-12-03T20:25:00Z
+  stop: 2026-12-03T20:20:00Z
   title: So schmeckt die Welt - Dominikanische Republik
   subtitle: So schmeckt die Welt - Dominikanische Republik
   description: Eine kulinarische und kulturelle Expedition durch die Dominikanische Republik. Dieser Film ist karibisches Feeling pur. Vom Rum über den Karneval bis hin zum Merengue. Wer den Rhythmus der Karibik spüren möchte schaut diese Dokumentation an. Sinnlich, temperamentvoll einfühlsam und natürlich auch schmackhaft. Wir entdecken die Menschen und ihre Geschichten und damit auch ihre Seelen.
+  genre:
+  - '129'
+  widescreen: true
+- eventId: 1243791
+  start: 2026-12-03T20:20:00Z
+  stop: 2026-12-03T21:30:00Z
+  title: So schmeckt die Welt - Franken
+  subtitle: So schmeckt die Welt - Franken
+  description: Franken ist mehr als Wein, Wurst und Bier. Aber das sind schon mal die wichtigsten Dinge im Leben eines Franken und das macht er auch besonders gut. Der fränkische Wein zählt zu den Besten weltweit, Franken hat die höchste Brauereidichte und wer einmal in eine Fränkische Wurst gebissen hat beißt keine Andere mehr an. Diese 45 Min. Dokumentation zeigt die Menschen hinter den Produkten und erklärt auch warum es in Franken einfach gemütlicher ist als anderswo.
   genre:
   - '129'
   widescreen: true
@@ -250,12 +353,30 @@
   widescreen: true
 - eventId: 1034010
   start: 2026-12-03T21:30:00Z
-  stop: 2026-12-03T22:50:00Z
+  stop: 2026-12-03T21:55:00Z
+  title: Echt lecker!
+  subtitle: Echt lecker! - Lauwarmer Spargelsalat mit Lachs und Bärlauch
+  description: Heute kocht Ralf Kühler zusammen mit Michael Kammermeier unter anderem ein lauwarmer Spargelsalat mit Lachs und Bärlauch und vieles mehr.
+  genre:
+  - '165'
+  widescreen: true
+- eventId: 1243792
+  start: 2026-12-03T21:55:00Z
+  stop: 2026-12-03T22:45:00Z
   title: Echt lecker!
   subtitle: Echt lecker! - Mangosuppe mit Gambas
   description: Heute kocht Ralf Kühler zusammen mit Peter Höppeler unter anderem eine Mangosuppe mit Gambas und vieles mehr.
   genre:
   - '165'
+  widescreen: true
+- eventId: 1243793
+  start: 2026-12-03T22:45:00Z
+  stop: 2026-12-04T00:00:00Z
+  title: So schmeckt die Welt - Genf
+  subtitle: So schmeckt die Welt - Genf
+  description: Ein kultureller Streifzug durch die stylische Metropole. Genf ist mehr als UN und Ort der politischen Diplomatie. Genf steht vor allem für Uhren aber auch Schokolade und französische Kulinarik. In jeder Gasse in jedem Laden spürt man den französischen Einfluss. Die Dokumentation wirft einen Blick hinter die Kulissen jenseits von Politik, Staatsgästen und pompösen Auftritten. Es sind die kleinen versteckten Geschichten die der Stadt letztlich ihren Charme und Charakter verleihen.
+  genre:
+  - '129'
   widescreen: true
 - eventId: 1046737
   start: 2026-12-03T22:50:00Z

@@ -182,6 +182,7 @@
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 6
 - eventId: 669862
   start: 2026-12-12T09:40:00Z
   stop: 2026-12-12T11:10:00Z
@@ -227,6 +228,7 @@
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 6
 - eventId:
   - 669863
   - 729303
@@ -288,20 +290,17 @@
   subtitled: true
   hd: true
   audiodesc: true
-- eventId: 713949
+- eventId:
+  - 713949
+  - 875906
   start: 2026-12-12T13:00:00Z
-  stop: 2026-12-12T14:43:00Z
+  stop: 2026-12-12T14:58:00Z
   title: Blickpunkt Sport live
   subtitle: 'Fußball 3. Liga: 1. FC Saarbrücken - Würzburger Kickers'
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
-- eventId: 875906
-  start: 2026-12-12T13:00:00Z
-  stop: 2026-12-12T14:58:00Z
-  title: Blickpunkt Sport live
-  subtitle: 'Fußball 3. Liga: 1. FC Saarbrücken - Würzburger Kickers'
 - eventId:
   - 669884
   - 729309
@@ -347,10 +346,16 @@
   subtitled: true
   hd: true
   audiodesc: true
-- eventId: 1238790
+- eventId:
+  - 1238790
+  - 1245113
   start: 2026-12-12T14:58:00Z
   stop: 2026-12-12T15:00:00Z
   title: Sternstunden-Adventskalender (12/24)
+  widescreen: true
+  subtitled: true
+  hd: true
+  audiodesc: true
 - eventId: 713950
   start: 2026-12-12T14:58:00Z
   stop: 2026-12-12T15:00:00Z
@@ -362,6 +367,7 @@
   audiodesc: true
 - eventId:
   - 1238792
+  - 1245115
   - 713955
   start: 2026-12-12T15:00:00Z
   stop: 2026-12-12T15:30:00Z
@@ -492,3 +498,4 @@
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 6
