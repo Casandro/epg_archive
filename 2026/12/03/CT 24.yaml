@@ -370,13 +370,16 @@
   - 1003155
   - 1015258
   start: 2026-12-03T13:30:00Z
-  stop: 2026-12-03T15:00:00Z
+  stop: 2026-12-03T13:33:00Z
   title: Interpelace poslanců na předsedu vlády
-  description: HDTV
+  description: |-
+    16:9
+    Skryté titulky
   genre:
   - '35'
   widescreen: true
   hd: true
+  subtitled: true
 - eventId: 1248926
   start: 2026-12-03T13:30:00Z
   stop: 2026-12-03T13:33:00Z
@@ -393,6 +396,7 @@
   - 1248481
   - 1248487
   - 1248511
+  - 1249345
   start: 2026-12-03T13:33:00Z
   stop: 2026-12-03T14:00:00Z
   title: Studio ČT24
@@ -409,6 +413,7 @@
   - 1248482
   - 1248488
   - 1248512
+  - 1249346
   start: 2026-12-03T14:00:00Z
   stop: 2026-12-03T14:03:00Z
   title: Zprávy
@@ -424,6 +429,7 @@
   - 1248483
   - 1248489
   - 1248513
+  - 1249347
   start: 2026-12-03T14:03:00Z
   stop: 2026-12-03T14:30:00Z
   title: Studio ČT24
@@ -440,6 +446,7 @@
   - 1248484
   - 1248490
   - 1248514
+  - 1249348
   start: 2026-12-03T14:30:00Z
   stop: 2026-12-03T14:33:00Z
   title: Zprávy
@@ -465,7 +472,9 @@
   - '35'
   widescreen: true
   subtitled: true
-- eventId: 1248515
+- eventId:
+  - 1248515
+  - 1249349
   start: 2026-12-03T14:33:00Z
   stop: 2026-12-03T14:40:00Z
   title: Studio ČT24
@@ -477,7 +486,9 @@
   - '35'
   widescreen: true
   subtitled: true
-- eventId: 1248516
+- eventId:
+  - 1248516
+  - 1249350
   start: 2026-12-03T14:40:00Z
   stop: 2026-12-03T15:00:00Z
   title: Ekonomika ČT24
