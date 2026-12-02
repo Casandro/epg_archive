@@ -1240,6 +1240,16 @@
   genre:
   - '32'
   widescreen: true
+- eventId: 1247999
+  start: 2026-12-02T15:20:45Z
+  stop: 2026-12-02T15:23:45Z
+  title: Zprávy
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '32'
+  widescreen: true
 - eventId: 1241755
   start: 2026-12-02T15:21:45Z
   stop: 2026-12-02T15:24:45Z
@@ -1254,6 +1264,17 @@
   - 1242857
   - 1242885
   start: 2026-12-02T15:23:25Z
+  stop: 2026-12-02T15:49:25Z
+  title: Studio ČT24
+  subtitle: 'Témata: Zestátnění ČEZ; Jednání ministrů zahraničí zemí NATO (živý vstup z Bruselu); Studie: Časté procházky jsou zdravější než dlouhý trénink.'
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '35'
+  widescreen: true
+- eventId: 1248016
+  start: 2026-12-02T15:23:45Z
   stop: 2026-12-02T15:49:25Z
   title: Studio ČT24
   subtitle: 'Témata: Zestátnění ČEZ; Jednání ministrů zahraničí zemí NATO (živý vstup z Bruselu); Studie: Časté procházky jsou zdravější než dlouhý trénink.'
@@ -1504,6 +1525,7 @@
   - '32'
   widescreen: true
 - eventId:
+  - 1248017
   - 972460
   - 976150
   start: 2026-12-02T16:55:00Z
@@ -1554,7 +1576,7 @@
   - 972462
   - 976152
   start: 2026-12-02T17:03:00Z
-  stop: 2026-12-02T17:27:50Z
+  stop: 2026-12-02T17:28:00Z
   title: Studio ČT24
   subtitle: Aktuální rozhovory na aktuální témata v ČR i ve světě. Možnost přerušení vysílání v důsledku přímých přenosů z významných akcí.
   description: |-
@@ -1582,6 +1604,17 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1248018
+  start: 2026-12-02T17:28:00Z
+  stop: 2026-12-02T17:55:00Z
+  title: Interview ČT24
+  subtitle: 'Host: Michal Skořepa, ekonom. Moderuje: Daniel Takáč.'
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '35'
+  widescreen: true
 - eventId:
   - 972464
   - 976154
@@ -1623,11 +1656,14 @@
   start: 2026-12-02T18:54:00Z
   stop: 2026-12-02T18:56:00Z
   title: Počasí v evropských metropolích
-  description: HDTV
+  description: |-
+    HDTV
+    Zvukový popis
   genre:
   - '33'
   widescreen: true
   hd: true
+  audiodesc: true
 - eventId:
   - 972566
   - 976377
@@ -1650,7 +1686,7 @@
   start: 2026-12-02T19:07:00Z
   stop: 2026-12-02T20:30:00Z
   title: 90' ČT24
-  subtitle: Podstatná témata, hlavní události dne a jejich aktéři debatují a odpovídají na otázky moderátora a diváků.
+  subtitle: 'Téma: Boj o státní rozpočet na rok 2027 vrcholí: poslanci rozhodují o přesunech za desítky miliard Kč. Moderuje: Mariana Novotná.'
   description: |-
     HDTV
     Skryté titulky
