@@ -1698,7 +1698,7 @@
   - 972564
   - 976375
   start: 2026-12-02T18:00:00Z
-  stop: 2026-12-02T18:54:00Z
+  stop: 2026-12-02T18:54:10Z
   title: Události
   subtitle: Hlavní zpravodajská relace České televize. Souhrn nejdůležitějších událostí dne v ČR i ve světě.
   description: |-
@@ -1727,6 +1727,18 @@
   hd: true
   audiodesc: true
 - eventId:
+  - 1250030
+  - 1250036
+  start: 2026-12-02T18:54:10Z
+  stop: 2026-12-02T18:56:00Z
+  title: Počasí v evropských metropolích
+  description: |-
+    HDTV
+    Zvukový popis
+  genre:
+  - '33'
+  widescreen: true
+- eventId:
   - 972566
   - 976377
   start: 2026-12-02T18:56:00Z
@@ -1746,7 +1758,7 @@
   - 972567
   - 976378
   start: 2026-12-02T19:07:00Z
-  stop: 2026-12-02T20:30:00Z
+  stop: 2026-12-02T20:30:03Z
   title: 90' ČT24
   subtitle: 'Téma: Boj o státní rozpočet na rok 2027 vrcholí: poslanci rozhodují o přesunech za desítky miliard Kč. Moderuje: Mariana Novotná.'
   description: |-
@@ -1774,6 +1786,19 @@
   hd: true
 - eventId: 1249910
   start: 2026-12-02T20:30:03Z
+  stop: 2026-12-02T21:00:00Z
+  title: Horizont ČT24
+  subtitle: Pořad zahraniční redakce o dění ve světě. Klade důraz na původní tvorbu vlastních zpravodajů a bohaté agenturní zpravodajství, využívá nejmodernější postupy, televizní žánry i technologie.
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '35'
+  widescreen: true
+- eventId:
+  - 1250031
+  - 1250044
+  start: 2026-12-02T20:30:13Z
   stop: 2026-12-02T21:00:00Z
   title: Horizont ČT24
   subtitle: Pořad zahraniční redakce o dění ve světě. Klade důraz na původní tvorbu vlastních zpravodajů a bohaté agenturní zpravodajství, využívá nejmodernější postupy, televizní žánry i technologie.
@@ -1837,12 +1862,14 @@
   subtitle: Profilový rozhovor s významnou osobností, která má co říci k aktuálnímu dění v ČR nebo ve světě.
   description: |-
     HDTV
+    Zvukový popis
     Skryté titulky
   genre:
   - '35'
   widescreen: true
   subtitled: true
   hd: true
+  audiodesc: true
 - eventId:
   - 972642
   - 976539
