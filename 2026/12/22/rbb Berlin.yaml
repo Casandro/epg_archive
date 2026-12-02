@@ -158,9 +158,11 @@
   subtitled: true
   hd: true
   audiodesc: true
-- eventId: 1043197
+- eventId:
+  - 1043197
+  - 1223421
   start: 2026-12-22T11:05:00Z
-  stop: 2026-12-22T12:40:00Z
+  stop: 2026-12-22T12:35:00Z
   title: Um Himmels Willen - Weihnachten in Kaltenthal
   subtitle: Spielfilm Deutschland 2008
   genre:
@@ -169,14 +171,6 @@
   subtitled: true
   hd: true
   audiodesc: true
-- eventId: 1223421
-  start: 2026-12-22T11:05:00Z
-  stop: 2026-12-22T12:35:00Z
-  title: Um Himmels Willen - Weihnachten in Kaltenthal
-  subtitle: Spielfilm Deutschland 2008
-  genre:
-  - '16'
-  subtitled: true
 - eventId: 974710
   start: 2026-12-22T11:10:00Z
   stop: 2026-12-22T12:40:00Z
@@ -189,10 +183,16 @@
   subtitled: true
   hd: true
   audiodesc: true
-- eventId: 1223446
+- eventId:
+  - 1223446
+  - 1229097
   start: 2026-12-22T12:35:00Z
   stop: 2026-12-22T12:40:00Z
   title: Landschleicher
+  widescreen: true
+  subtitled: true
+  hd: true
+  audiodesc: true
 - eventId:
   - 1223447
   - 974737
@@ -315,6 +315,7 @@
   - 1120704
   - 1154826
   - 1223540
+  - 1229108
   start: 2026-12-22T19:00:00Z
   stop: 2026-12-22T19:15:00Z
   title: Tagesschau

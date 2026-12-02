@@ -1,8 +1,14 @@
-- eventId: 1218574
+- eventId:
+  - 1218574
+  - 1231195
   start: 2026-12-11T00:00:00Z
   stop: 2026-12-11T00:15:00Z
   title: PULS Startrampe
   subtitle: MilleniumKid
+  widescreen: true
+  subtitled: true
+  hd: true
+  audiodesc: true
 - eventId:
   - 577686
   - 759856
@@ -156,6 +162,8 @@
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '144'
 - eventId:
   - 578001
   - 759912
@@ -192,6 +200,8 @@
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '144'
 - eventId:
   - 578004
   - 759915
@@ -330,6 +340,8 @@
     * Aqua-Fitness - Trainieren gegen den Wasserwiderstand
   subtitle: Immer wieder geht die Sonne auf
   ageRating: 6
+  genre:
+  - '16'
 - eventId:
   - 578320
   - 587644
@@ -342,7 +354,7 @@
   start: 2026-12-11T13:15:00Z
   stop: 2026-12-11T13:25:00Z
   title: Dahoam is Dahoam (3827)
-  subtitle: Der depperte Holzkopf
+  subtitle: 'Moderation: Sandra Bouscarrut'
   widescreen: true
   subtitled: true
   hd: true
@@ -504,6 +516,8 @@
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '144'
 - eventId:
   - 578670
   - 760048
@@ -576,3 +590,5 @@
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '16'
