@@ -151,7 +151,17 @@
   genre:
   - '160'
   description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
-- eventId: 1188520
+- eventId: 1251108
+  start: 2026-12-03T02:50:00Z
+  stop: 2026-12-03T02:54:00Z
+  title: '#REPORTAŽE'
+  subtitle: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId:
+  - 1188520
+  - 1251109
   start: 2026-12-03T02:54:00Z
   stop: 2026-12-03T02:58:00Z
   title: Bez komentara
@@ -160,7 +170,9 @@
   genre:
   - '160'
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
-- eventId: 1188521
+- eventId:
+  - 1188521
+  - 1251110
   start: 2026-12-03T02:58:00Z
   stop: 2026-12-03T03:43:00Z
   title: Pregled dana

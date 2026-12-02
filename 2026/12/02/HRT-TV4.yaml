@@ -1616,7 +1616,9 @@
   genre:
   - '160'
   description: Pregled sadržaja iz zemlje i svijeta prikazanih u emisiji Studio 4. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života.
-- eventId: 1148984
+- eventId:
+  - 1148984
+  - 1251099
   start: 2026-12-02T20:45:00Z
   stop: 2026-12-02T21:15:00Z
   title: turizam.hrt
@@ -1634,11 +1636,20 @@
   genre:
   - '128'
   description: Svaki tjedan donosi dokumentarne priče iz života 22 nacionalne manjine. Predstavlja portrete osoba i zajednica ističući njihov nacionalni, kulturni i povijesni identitet, običaje i tradiciju. Emitira se na manjinskim jezicima.
+- eventId: 1251100
+  start: 2026-12-02T21:15:00Z
+  stop: 2026-12-02T21:29:00Z
+  title: Manjinski mozaik
+  subtitle: Svaki tjedan donosi dokumentarne priče iz života 22 nacionalne manjine. Predstavlja portrete osoba i zajednica ističući njihov nacionalni, kulturni i povijesni identitet, običaje i tradiciju.
+  ageRating: 4
+  genre:
+  - '128'
 - eventId:
   - 1241568
   - 1243470
   - 1247584
   - 1247909
+  - 1251101
   start: 2026-12-02T21:29:00Z
   stop: 2026-12-02T21:43:00Z
   title: 'DW: Shift'
@@ -1669,6 +1680,7 @@
   - 1243471
   - 1247585
   - 1247910
+  - 1251102
   start: 2026-12-02T21:43:00Z
   stop: 2026-12-02T22:03:00Z
   title: 'Studio 4: U fokusu'
@@ -1707,6 +1719,14 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1251103
+  start: 2026-12-02T22:03:00Z
+  stop: 2026-12-02T22:07:00Z
+  title: '#REPORTAŽE'
+  subtitle: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1148988
   start: 2026-12-02T22:04:00Z
   stop: 2026-12-02T22:07:00Z
@@ -1731,7 +1751,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1148989
+- eventId:
+  - 1148989
+  - 1251104
   start: 2026-12-02T22:07:00Z
   stop: 2026-12-02T22:10:00Z
   title: Bez komentara
@@ -1784,6 +1806,7 @@
   - 1243474
   - 1247588
   - 1247913
+  - 1251105
   start: 2026-12-02T22:29:00Z
   stop: 2026-12-02T22:49:00Z
   title: 'Studio 4: Jutarnji intervju'
@@ -1822,6 +1845,14 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1251106
+  start: 2026-12-02T22:49:00Z
+  stop: 2026-12-02T22:56:00Z
+  title: '#REPORTAŽE'
+  subtitle: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1148993
   start: 2026-12-02T22:50:00Z
   stop: 2026-12-02T22:56:00Z
@@ -1846,7 +1877,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1148994
+- eventId:
+  - 1148994
+  - 1251107
   start: 2026-12-02T22:56:00Z
   stop: 2026-12-02T23:00:00Z
   title: Bez komentara
