@@ -261,7 +261,7 @@
   description: Vijesti na engleskom jeziku namijenjene turistima u Hrvatskoj.
 - eventId: 1188553
   start: 2026-12-03T05:18:00Z
-  stop: 2026-12-03T05:25:00Z
+  stop: 2026-12-03T05:26:00Z
   title: 'Studio 4: Znanost'
   subtitle: Kratki pregled aktualnosti iz svijeta znanosti.
   ageRating: 4
@@ -279,6 +279,7 @@
   - 1238752
   - 1239286
   - 1240601
+  - 1242928
   start: 2026-12-03T05:26:00Z
   stop: 2026-12-03T05:56:00Z
   title: Otvoreno
@@ -298,6 +299,7 @@
   - 1238753
   - 1239287
   - 1240602
+  - 1242929
   start: 2026-12-03T05:56:00Z
   stop: 2026-12-03T06:00:00Z
   title: Bez komentara
@@ -523,13 +525,17 @@
   genre:
   - '160'
   description: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života. Prvi, najbrži i najrelevantniji - Studio 4.
-- eventId: 1241576
+- eventId:
+  - 1241576
+  - 1242947
   start: 2026-12-03T12:43:00Z
   stop: 2026-12-03T12:48:00Z
   title: Poslovne vijesti
   subtitle: ' '
   description: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
-- eventId: 1241577
+- eventId:
+  - 1241577
+  - 1242948
   start: 2026-12-03T12:48:00Z
   stop: 2026-12-03T12:56:00Z
   title: 'Studio 4: Znanost'
@@ -548,7 +554,9 @@
   genre:
   - '160'
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
-- eventId: 1241578
+- eventId:
+  - 1241578
+  - 1242949
   start: 2026-12-03T12:56:00Z
   stop: 2026-12-03T13:00:00Z
   title: Bez komentara
