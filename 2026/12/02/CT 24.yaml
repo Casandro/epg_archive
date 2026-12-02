@@ -895,7 +895,7 @@
   - 1238788
   - 1239035
   start: 2026-12-02T12:05:04Z
-  stop: 2026-12-02T12:30:00Z
+  stop: 2026-12-02T12:31:04Z
   title: Studio ČT24
   subtitle: Aktuální rozhovory na aktuální témata v ČR i ve světě. Možnost přerušení vysílání v důsledku přímých přenosů z významných akcí.
   description: |-
@@ -918,7 +918,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1239251
+- eventId:
+  - 1239251
+  - 1239488
   start: 2026-12-02T12:31:04Z
   stop: 2026-12-02T12:36:59Z
   title: Zprávy
@@ -943,9 +945,11 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1239252
+- eventId:
+  - 1239252
+  - 1239489
   start: 2026-12-02T12:36:59Z
-  stop: 2026-12-02T13:00:00Z
+  stop: 2026-12-02T13:02:59Z
   title: Studio ČT24
   subtitle: Aktuální rozhovory na aktuální témata v ČR i ve světě. Možnost přerušení vysílání v důsledku přímých přenosů z významných akcí.
   description: |-
@@ -969,6 +973,18 @@
   subtitled: true
   hd: true
 - eventId:
+  - 1239479
+  - 1239490
+  start: 2026-12-02T13:02:59Z
+  stop: 2026-12-02T13:09:04Z
+  title: Zprávy
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '32'
+  widescreen: true
+- eventId:
   - 972311
   - 975935
   start: 2026-12-02T13:03:00Z
@@ -984,6 +1000,21 @@
   subtitled: true
   hd: true
 - eventId:
+  - 1239480
+  - 1239491
+  start: 2026-12-02T13:09:04Z
+  stop: 2026-12-02T13:30:00Z
+  title: Studio ČT24
+  subtitle: Aktuální rozhovory na aktuální témata v ČR i ve světě. Možnost přerušení vysílání v důsledku přímých přenosů z významných akcí.
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '35'
+  widescreen: true
+- eventId:
+  - 1239487
+  - 1239805
   - 972312
   - 975936
   start: 2026-12-02T13:30:00Z
