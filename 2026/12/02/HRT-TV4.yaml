@@ -1151,6 +1151,7 @@
   - 1240657
   - 1242912
   - 1245930
+  - 1247192
   start: 2026-12-02T15:55:00Z
   stop: 2026-12-02T16:03:00Z
   title: 'Studio 4: Kultura'
@@ -1174,6 +1175,7 @@
   - 1240658
   - 1242913
   - 1245931
+  - 1247193
   start: 2026-12-02T16:03:00Z
   stop: 2026-12-02T16:11:00Z
   title: 'Studio 4: Znanost'
@@ -1206,6 +1208,7 @@
   - 1240659
   - 1242914
   - 1245932
+  - 1247194
   start: 2026-12-02T16:12:00Z
   stop: 2026-12-02T16:13:00Z
   title: Vrijeme Europa danas
@@ -1238,6 +1241,7 @@
   - 1240660
   - 1242915
   - 1245933
+  - 1247195
   start: 2026-12-02T16:15:00Z
   stop: 2026-12-02T16:20:00Z
   title: Bez komentara
@@ -1296,6 +1300,7 @@
   - 1240661
   - 1242916
   - 1245934
+  - 1247196
   start: 2026-12-02T16:48:00Z
   stop: 2026-12-02T16:55:00Z
   title: 'Studio 4: Sport'
@@ -1319,6 +1324,7 @@
   - 1240662
   - 1242917
   - 1245935
+  - 1247197
   start: 2026-12-02T16:55:00Z
   stop: 2026-12-02T17:00:00Z
   title: Bez komentara
@@ -1385,7 +1391,9 @@
   genre:
   - '32'
   description: Ekipe HTV-a iz svih hrvatskih županija donose najzanimljivije aktualne događaje i priče iz cijele zemlje, a tu je i detaljna regionalna vremenska prognoza.
-- eventId: 1240663
+- eventId:
+  - 1240663
+  - 1247198
   start: 2026-12-02T17:30:00Z
   stop: 2026-12-02T17:52:00Z
   title: Regionalni dnevnik
@@ -1408,6 +1416,7 @@
   - 1240664
   - 1242919
   - 1245937
+  - 1247199
   start: 2026-12-02T17:53:00Z
   stop: 2026-12-02T17:54:00Z
   title: Vrijeme RH sutra
@@ -1477,6 +1486,7 @@
   - 1240593
   - 1242920
   - 1245938
+  - 1247200
   start: 2026-12-02T18:58:00Z
   stop: 2026-12-02T18:59:00Z
   title: HAK - promet info
@@ -1527,6 +1537,7 @@
   - 1240594
   - 1242921
   - 1245939
+  - 1247201
   start: 2026-12-02T19:54:00Z
   stop: 2026-12-02T20:00:00Z
   title: Bez komentara
@@ -1563,7 +1574,7 @@
   description: Ovotjedni turizam.hrt istražuje kako putnici i gosti doživljavaju promidžbene aktivnosti naših destinacija. Je li angažman poznatih osoba jamac uspješnosti? Zašto se varaždinski advent predstavio u Ljubljani i kada će Jadrolinija opet zaploviti prema Italiji?!
 - eventId: 1148985
   start: 2026-12-02T21:15:00Z
-  stop: 2026-12-02T21:30:00Z
+  stop: 2026-12-02T21:29:00Z
   title: 'Manjinski mozaik: Matija'
   subtitle: Svaki tjedan donosi dokumentarne priče iz života 22 nacionalne manjine. Predstavlja portrete osoba i zajednica ističući njihov nacionalni, kulturni i povijesni identitet, običaje i tradiciju.
   ageRating: 4
@@ -1593,6 +1604,14 @@
   genre:
   - '160'
   description: Emisija Deutsche Wellea donosi odgovore na pitanje kako živjeti u digitalno doba.
+- eventId: 1247202
+  start: 2026-12-02T21:30:00Z
+  stop: 2026-12-02T21:43:00Z
+  title: 'DW: Shift'
+  subtitle: Emisija Deutsche Wellea donosi odgovore na pitanje kako živjeti u digitalno doba.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 1241569
   - 1243471
@@ -1616,6 +1635,14 @@
   genre:
   - '160'
   description: U fokusu razgovaramo o temama koje zaokupljaju život. Od društvenih zbivanja do kulturnih događaja, naši sugovornici progovorit će i odgovoriti na sva ponekad osjetljiva pitanja o kojima se inače možda tek šapuće na kavi s prijateljima.
+- eventId: 1247203
+  start: 2026-12-02T21:44:00Z
+  stop: 2026-12-02T22:03:00Z
+  title: 'Studio 4: U fokusu'
+  subtitle: U fokusu razgovaramo o temama koje zaokupljaju život.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 1241570
   - 1243472
@@ -1639,6 +1666,7 @@
   - 1240597
   - 1242924
   - 1245942
+  - 1247204
   start: 2026-12-02T22:04:00Z
   stop: 2026-12-02T22:07:00Z
   title: '#REPORTAŽE'
@@ -1679,6 +1707,7 @@
   - 1240598
   - 1242925
   - 1245943
+  - 1247205
   start: 2026-12-02T22:20:00Z
   stop: 2026-12-02T22:30:00Z
   title: Vijesti na španjolskom jeziku
@@ -1710,6 +1739,14 @@
   genre:
   - '160'
   description: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života. Prvi, najbrži i najrelevantniji - Studio 4.
+- eventId: 1247206
+  start: 2026-12-02T22:30:00Z
+  stop: 2026-12-02T22:49:00Z
+  title: 'Studio 4: Jutarnji intervju'
+  subtitle: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 1241573
   - 1243475
@@ -1733,6 +1770,7 @@
   - 1240600
   - 1242927
   - 1245945
+  - 1247207
   start: 2026-12-02T22:50:00Z
   stop: 2026-12-02T22:56:00Z
   title: '#REPORTAŽE'
