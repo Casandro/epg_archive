@@ -1960,6 +1960,12 @@
   title: 'Bez komentara: Bolivija - advent'
   subtitle: ' '
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
+- eventId: 1253468
+  start: 2026-12-02T22:59:00Z
+  stop: 2026-12-02T23:09:00Z
+  title: Vijesti flash
+  subtitle: ' '
+  description: Pregled najnovijih vijesti iz zemlje i svijeta u kratkoj i britkoj formi.
 - eventId: 1148995
   start: 2026-12-02T23:00:00Z
   stop: 2026-12-02T23:10:00Z
@@ -1969,7 +1975,9 @@
   genre:
   - '32'
   description: Pregled najnovijih vijesti iz zemlje i svijeta u kratkoj i britkoj formi.
-- eventId: 1148996
+- eventId:
+  - 1148996
+  - 1253320
   start: 2026-12-02T23:10:00Z
   stop: 2026-12-02T23:17:00Z
   title: Vijesti iz kulture
