@@ -259,7 +259,7 @@
   - '160'
 - eventId: 1100051
   start: 2026-12-02T06:30:00Z
-  stop: 2026-12-02T07:07:00Z
+  stop: 2026-12-02T07:05:00Z
   title: 'SAT tv: Prva društva u Bijelom Polju'
   subtitle: Početkom 20. vijeka u Bijelom Polju su osnovana kulturno-prosvjetna društva "Sloga" i "Gajret". Popularizujući obrazovanje, prosvećivanje, čitanje i knjigu, podstičući unaprijeđenje muzičkog i...
   ageRating: 4
@@ -393,7 +393,7 @@
   - 1231410
   - 1232623
   start: 2026-12-02T11:12:00Z
-  stop: 2026-12-02T12:12:00Z
+  stop: 2026-12-02T12:10:00Z
   title: Dobro jutro Crna Goro
   subtitle: Počnite dan sa nama! Savršen spoj za dobro jutro!
   ageRating: 4
@@ -407,7 +407,9 @@
   ageRating: 4
   genre:
   - '128'
-- eventId: 1232573
+- eventId:
+  - 1232573
+  - 1236523
   start: 2026-12-02T12:10:00Z
   stop: 2026-12-02T12:40:00Z
   title: Oko svijeta sa Edinom
@@ -431,6 +433,11 @@
   ageRating: 4
   genre:
   - '128'
+- eventId: 1236524
+  start: 2026-12-02T12:40:00Z
+  stop: 2026-12-02T13:09:00Z
+  title: Njemačka princeza na crnogorskom dvoru 1.dio, Dokumentarni program
+  subtitle: Dokumentarni
 - eventId:
   - 1231412
   - 1232625
@@ -454,6 +461,7 @@
 - eventId:
   - 1101093
   - 1232575
+  - 1236525
   start: 2026-12-02T13:10:00Z
   stop: 2026-12-02T13:30:00Z
   title: 'Naučno - obrazovni program: Palate Dobrote 5'
@@ -464,6 +472,7 @@
 - eventId:
   - 1101094
   - 1232576
+  - 1236526
   start: 2026-12-02T13:30:00Z
   stop: 2026-12-02T13:50:00Z
   title: 'SAT tv: Portret Rajka Kujundžijević'
@@ -484,6 +493,7 @@
 - eventId:
   - 1101095
   - 1232577
+  - 1236527
   start: 2026-12-02T13:50:00Z
   stop: 2026-12-02T14:00:00Z
   title: Istorijski album
