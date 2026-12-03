@@ -937,7 +937,7 @@
   - 1276477
   - 1276497
   start: 2026-12-03T14:05:00Z
-  stop: 2026-12-03T14:30:00Z
+  stop: 2026-12-03T14:31:00Z
   title: Studio ČT24
   subtitle: Aktuální rozhovory na aktuální témata v ČR i ve světě. Možnost přerušení vysílání v důsledku přímých přenosů z významných akcí.
   description: |-
@@ -1003,7 +1003,9 @@
   - '35'
   widescreen: true
   subtitled: true
-- eventId: 1277165
+- eventId:
+  - 1277165
+  - 1277281
   start: 2026-12-03T14:36:55Z
   stop: 2026-12-03T14:43:55Z
   title: Studio ČT24
@@ -1031,6 +1033,17 @@
   subtitled: true
 - eventId: 1277166
   start: 2026-12-03T14:43:55Z
+  stop: 2026-12-03T15:02:55Z
+  title: Ekonomika ČT24
+  subtitle: Nejdůležitější zprávy ze světa peněz každý všední den.
+  description: |-
+    16:9
+    Skryté titulky
+  genre:
+  - '128'
+  widescreen: true
+- eventId: 1277282
+  start: 2026-12-03T14:43:55Z
   stop: 2026-12-03T15:00:00Z
   title: Ekonomika ČT24
   subtitle: Nejdůležitější zprávy ze světa peněz každý všední den.
@@ -1056,6 +1069,18 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1277304
+  start: 2026-12-03T15:02:55Z
+  stop: 2026-12-03T15:30:00Z
+  title: Zprávy v 16
+  subtitle: Nejdůležitější události dne v ČR i ve světě.
+  description: |-
+    HDTV
+    Znakový jazyk
+    Skryté titulky
+  genre:
+  - '32'
+  widescreen: true
 - eventId:
   - 1003157
   - 1015262
