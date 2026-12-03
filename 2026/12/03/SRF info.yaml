@@ -172,13 +172,17 @@
   hd: true
 - eventId: 1176191
   start: 2026-12-03T02:10:00Z
-  stop: 2026-12-03T02:35:00Z
-  title: 10 vor 10
+  stop: 2026-12-03T03:05:00Z
+  title: Schweizer Cup - Highlights Männer
   genre:
   - '32'
   widescreen: true
   subtitled: true
   hd: true
+  subtitle: Die besten Spiele, Szenen und Tore
+  description: |-
+    Runde für Runde schreibt der Schweizer Fussballcup seine eigenen Geschichten. Eine Sensation liegt in der Luft, wenn ein unterklassiger Verein einem Super-Ligisten ein Bein zu stellen versucht. Das Magazin bietet den Rundumservice mit den besten Spielen, Szenen und Toren der aktuellen Cup-Runde.
+    Schweiz 2026
 - eventId: 1011817
   start: 2026-12-03T02:20:00Z
   stop: 2026-12-03T02:25:00Z
@@ -267,6 +271,24 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1266102
+  start: 2026-12-03T03:05:00Z
+  stop: 2026-12-03T03:10:00Z
+  title: Newsflash SRF 1
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1266191
+  start: 2026-12-03T03:10:00Z
+  stop: 2026-12-03T03:38:00Z
+  title: 10 vor 10
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1176203
   start: 2026-12-03T03:20:00Z
   stop: 2026-12-03T03:25:00Z
@@ -307,6 +329,16 @@
   - '64'
   widescreen: true
   hd: true
+- eventId: 1266192
+  start: 2026-12-03T03:38:00Z
+  stop: 2026-12-03T03:40:00Z
+  title: Meteo
+  subtitle: Spätausgabe
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1021471
   start: 2026-12-03T03:40:00Z
   stop: 2026-12-03T04:10:00Z
@@ -320,10 +352,31 @@
   widescreen: true
   hd: true
   subtitled: true
+- eventId: 1266193
+  start: 2026-12-03T03:40:00Z
+  stop: 2026-12-03T03:45:00Z
+  title: Sportflash
+  subtitle: Die Sportnews des Tages
+  description: |-
+    Aktionen, Reaktionen, Emotionen - der «Sportflash» bringt das Sportgeschehen aus aller Welt in wenigen Minuten auf den Punkt. Immer mit den wichtigsten News und den besten Bildern des Tages.
+    Schweiz 2026
+  genre:
+  - '64'
+  widescreen: true
+  hd: true
+- eventId: 1266194
+  start: 2026-12-03T03:45:00Z
+  stop: 2026-12-03T03:50:00Z
+  title: Newsflash SRF 1
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1176205
   start: 2026-12-03T03:50:00Z
-  stop: 2026-12-03T03:55:00Z
-  title: Meteo
+  stop: 2026-12-03T04:17:00Z
+  title: 10 vor 10
   subtitle: Spätausgabe
   genre:
   - '32'
@@ -373,6 +426,49 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1266195
+  start: 2026-12-03T04:17:00Z
+  stop: 2026-12-03T04:20:00Z
+  title: Meteo
+  subtitle: Spätausgabe
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1266196
+  start: 2026-12-03T04:20:00Z
+  stop: 2026-12-03T04:25:00Z
+  title: Sportflash
+  subtitle: Die Sportnews des Tages
+  description: |-
+    Aktionen, Reaktionen, Emotionen - der «Sportflash» bringt das Sportgeschehen aus aller Welt in wenigen Minuten auf den Punkt. Immer mit den wichtigsten News und den besten Bildern des Tages.
+    Schweiz 2026
+  genre:
+  - '64'
+  widescreen: true
+  hd: true
+- eventId: 1266197
+  start: 2026-12-03T04:25:00Z
+  stop: 2026-12-03T04:30:00Z
+  title: Newsflash SRF 1
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1266198
+  start: 2026-12-03T04:30:00Z
+  stop: 2026-12-03T04:40:00Z
+  title: Telesguard
+  description: |-
+    Wer und was bewegt den Kanton Graubünden und die rätoromanische Schweiz? Den Überblick bietet die tägliche Informationssendung «Telesguard» mit Beiträgen, Nachrichtenblöcken und Livereportagen von aktuellen Schauplätzen in den Regionen. Lokal und regional zuhause.
+    Schweiz 2026
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1176208
   start: 2026-12-03T04:35:00Z
   stop: 2026-12-03T04:45:00Z
@@ -390,6 +486,20 @@
   stop: 2026-12-03T04:45:00Z
   title: Meteo
   subtitle: Spätausgabe
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1266199
+  start: 2026-12-03T04:40:00Z
+  stop: 2026-12-03T05:00:00Z
+  title: Schweiz aktuell
+  description: |-
+    Turbulente Zeiten
+    Grosser Empfang
+    Immer grösser
+    Schweiz 2026
   genre:
   - '32'
   widescreen: true
@@ -420,6 +530,18 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1266200
+  start: 2026-12-03T05:00:00Z
+  stop: 2026-12-03T05:05:00Z
+  title: Sportflash
+  subtitle: Die Sportnews des Tages
+  description: |-
+    Aktionen, Reaktionen, Emotionen - der «Sportflash» bringt das Sportgeschehen aus aller Welt in wenigen Minuten auf den Punkt. Immer mit den wichtigsten News und den besten Bildern des Tages.
+    Schweiz 2026
+  genre:
+  - '64'
+  widescreen: true
+  hd: true
 - eventId: 1021477
   start: 2026-12-03T05:05:00Z
   stop: 2026-12-03T05:25:00Z
@@ -431,16 +553,17 @@
   hd: true
 - eventId: 1234768
   start: 2026-12-03T05:05:00Z
-  stop: 2026-12-03T05:10:00Z
-  title: Sportflash
-  subtitle: Die Sportnews des Tages
+  stop: 2026-12-03T06:00:00Z
+  title: Schweizer Cup - Highlights Männer
+  subtitle: Die besten Spiele, Szenen und Tore
   description: |-
-    Aktionen, Reaktionen, Emotionen - der «Sportflash» bringt das Sportgeschehen aus aller Welt in wenigen Minuten auf den Punkt. Immer mit den wichtigsten News und den besten Bildern des Tages.
+    Runde für Runde schreibt der Schweizer Fussballcup seine eigenen Geschichten. Eine Sensation liegt in der Luft, wenn ein unterklassiger Verein einem Super-Ligisten ein Bein zu stellen versucht. Das Magazin bietet den Rundumservice mit den besten Spielen, Szenen und Toren der aktuellen Cup-Runde.
     Schweiz 2026
   genre:
   - '64'
   widescreen: true
   hd: true
+  subtitled: true
 - eventId: 1234769
   start: 2026-12-03T05:10:00Z
   stop: 2026-12-03T05:45:00Z
@@ -522,7 +645,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1021485
+- eventId:
+  - 1021485
+  - 1266205
   start: 2026-12-03T06:00:00Z
   stop: 2026-12-03T06:20:00Z
   title: Schweiz aktuell
@@ -531,6 +656,11 @@
   widescreen: true
   subtitled: true
   hd: true
+  description: |-
+    Turbulente Zeiten
+    Grosser Empfang
+    Immer grösser
+    Schweiz 2026
 - eventId: 1234771
   start: 2026-12-03T06:05:00Z
   stop: 2026-12-03T06:40:00Z
@@ -569,6 +699,18 @@
   widescreen: true
   hd: true
   subtitled: true
+- eventId: 1266206
+  start: 2026-12-03T06:20:00Z
+  stop: 2026-12-03T06:25:00Z
+  title: Sportflash
+  subtitle: Die Sportnews des Tages
+  description: |-
+    Aktionen, Reaktionen, Emotionen - der «Sportflash» bringt das Sportgeschehen aus aller Welt in wenigen Minuten auf den Punkt. Immer mit den wichtigsten News und den besten Bildern des Tages.
+    Schweiz 2026
+  genre:
+  - '64'
+  widescreen: true
+  hd: true
 - eventId: 1021487
   start: 2026-12-03T06:25:00Z
   stop: 2026-12-03T06:55:00Z
@@ -582,12 +724,35 @@
   widescreen: true
   hd: true
   subtitled: true
+- eventId: 1266207
+  start: 2026-12-03T06:25:00Z
+  stop: 2026-12-03T06:40:00Z
+  title: Schweiz aktuell
+  description: |-
+    Turbulente Zeiten
+    Grosser Empfang
+    Immer grösser
+    Schweiz 2026
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1234772
   start: 2026-12-03T06:40:00Z
   stop: 2026-12-03T07:00:00Z
   title: Schweiz aktuell
   genre:
   - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1266208
+  start: 2026-12-03T06:45:00Z
+  stop: 2026-12-03T07:35:00Z
+  title: Rundschau in Gebärdensprache
+  subtitle: Bundesratswahl - Die SVP und ihr umstrittenes Ticket
+  description: "Chaos-Tage für die SVP: Was bedeutet die Kritik aus den eigenen Reihen? Und: Wenn Feuerwehrleute Brände legen. Zudem: Reportage aus der Frontregion.  \nSchweiz 2026"
   widescreen: true
   subtitled: true
   hd: true
@@ -627,6 +792,17 @@
   hd: true
   subtitle: Bundesratswahl - Die SVP und ihr umstrittenes Ticket
   description: "Chaos-Tage für die SVP: Was bedeutet die Kritik aus den eigenen Reihen? Und: Wenn Feuerwehrleute Brände legen. Zudem: Reportage aus der Frontregion.  \nSchweiz 2026"
+- eventId: 1266209
+  start: 2026-12-03T07:35:00Z
+  stop: 2026-12-03T08:10:00Z
+  title: Puls in Gebärdensprache
+  subtitle: Hospital at Home - Lieber zu Hause krank als im Spital?
+  description: |-
+    Menschen, die man eigentlich im Spital vermuten würde, werden immer häufiger in den eigenen vier Wänden behandelt. Das Konzept dahinter: «Hospital at Home» - Spital zu Hause. «Puls» begleitet Patientinnen und Patienten, Angehörige und Fachpersonen und fragt: Welche Zukunft hat das Konzept?
+    Schweiz 2026
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1234774
   start: 2026-12-03T07:50:00Z
   stop: 2026-12-03T08:24:00Z
@@ -646,6 +822,25 @@
   description: |-
     Menschen, die man eigentlich im Spital vermuten würde, werden immer häufiger in den eigenen vier Wänden behandelt. Das Konzept dahinter: «Hospital at Home» - Spital zu Hause. «Puls» begleitet Patientinnen und Patienten, Angehörige und Fachpersonen und fragt: Welche Zukunft hat das Konzept?
     Schweiz 2026
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1266210
+  start: 2026-12-03T08:10:00Z
+  stop: 2026-12-03T08:15:00Z
+  title: mitenand in Gebärdensprache
+  subtitle: Sport für Menschen in sozialer oder psychischer Notlage
+  description: |-
+    Der Verein Sport'ouverte hilft Menschen in sozialen oder psychischen Notlagen sowie Menschen mit Suchterkrankungen dabei, aktiv zu werden und zu sich selbst zu finden. Von Fitness bis zum Skifahren - die Aktivitäten setzen auf soziale Verbundenheit. Ein Bericht von Céline Thurre-Millius.
+    Schweiz 2026
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1266211
+  start: 2026-12-03T08:15:00Z
+  stop: 2026-12-03T08:50:00Z
+  title: Reporter in Gebärdensprache
+  subtitle: Zurück hinter Gittern - Normales Leben unmöglich? (Teil 2)
   widescreen: true
   subtitled: true
   hd: true
@@ -698,6 +893,17 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1266212
+  start: 2026-12-03T08:50:00Z
+  stop: 2026-12-03T09:45:00Z
+  title: Rundschau
+  subtitle: Bundesratswahl - Die SVP und ihr umstrittenes Ticket
+  description: |-
+    Chaos-Tage für die SVP: Was bedeutet die Kritik aus den eigenen Reihen? Und: Wenn Feuerwehrleute Brände legen. Zudem: Reportage aus der Frontregion.
+    Schweiz 2026
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1234777
   start: 2026-12-03T09:00:00Z
   stop: 2026-12-03T09:50:00Z
@@ -731,6 +937,17 @@
   description: |-
     Chaos-Tage für die SVP: Was bedeutet die Kritik aus den eigenen Reihen? Und: Wenn Feuerwehrleute Brände legen. Zudem: Reportage aus der Frontregion.
     Schweiz 2026
+- eventId: 1266213
+  start: 2026-12-03T09:45:00Z
+  stop: 2026-12-03T10:20:00Z
+  title: Reporter
+  subtitle: Wir werden Pflegeeltern - Von Hoffnung und Hürden
+  description: |-
+    Pflegefamilien geben Kindern ein Zuhause, wenn sie nicht bei ihren leiblichen Eltern aufwachsen können. Diese Reportage begleitet ein Paar auf dem langen Weg zur Pflegeelternschaft und zeigt, wie aus einem Pflegeverhältnis über Jahre eine Familie werden kann.
+    Schweiz 2026
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1234778
   start: 2026-12-03T09:50:00Z
   stop: 2026-12-03T10:25:00Z
@@ -764,6 +981,18 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1266214
+  start: 2026-12-03T10:20:00Z
+  stop: 2026-12-03T10:45:00Z
+  title: Cuntrasts
+  subtitle: Musik von klein auf - Die nächste Generation Scherrer
+  description: |-
+    Zum ersten Mal vereint ein Projekt alle Generationen der Familie Scherrer - drei Tage lang treffen sich Mütter, Tanten, der Vater und Cousinen im Haus der Scherrers in Trun GR, um das zu tun, was sie am meisten lieben: Musik.
+    Schweiz 2025
+  genre:
+  - '112'
+  widescreen: true
+  hd: true
 - eventId: 1234779
   start: 2026-12-03T10:25:00Z
   stop: 2026-12-03T10:50:00Z
@@ -787,6 +1016,17 @@
   genre:
   - '112'
   widescreen: true
+  hd: true
+- eventId: 1266215
+  start: 2026-12-03T10:45:00Z
+  stop: 2026-12-03T11:55:00Z
+  title: Club
+  subtitle: 'Aeschi und Graber: Wie wild wird die Bundesratswahl?'
+  description: |-
+    Kein Romand, keine Frau: Die SVP provoziert mit ihrem Bundesratsticket über Partei- und Sprachgrenzen hinweg.
+    Schweiz 2026
+  widescreen: true
+  subtitled: true
   hd: true
 - eventId: 1234780
   start: 2026-12-03T10:50:00Z
@@ -824,6 +1064,17 @@
 - eventId: 1234781
   start: 2026-12-03T11:55:00Z
   stop: 2026-12-03T12:46:00Z
+  title: Rundschau
+  subtitle: Bundesratswahl - Die SVP und ihr umstrittenes Ticket
+  description: |-
+    Chaos-Tage für die SVP: Was bedeutet die Kritik aus den eigenen Reihen? Und: Wenn Feuerwehrleute Brände legen. Zudem: Reportage aus der Frontregion.
+    Schweiz 2026
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1266216
+  start: 2026-12-03T11:55:00Z
+  stop: 2026-12-03T12:50:00Z
   title: Rundschau
   subtitle: Bundesratswahl - Die SVP und ihr umstrittenes Ticket
   description: |-
@@ -927,7 +1178,7 @@
   hd: true
 - eventId: 1248328
   start: 2026-12-03T13:05:00Z
-  stop: 2026-12-03T13:36:00Z
+  stop: 2026-12-03T13:35:00Z
   title: Reporter
   subtitle: Wir werden Pflegeeltern - Von Hoffnung und Hürden
   description: |-
@@ -950,6 +1201,16 @@
 - eventId: 1234785
   start: 2026-12-03T13:30:00Z
   stop: 2026-12-03T13:36:00Z
+  title: Tagesschau kompakt
+  subtitle: Mittagsausgabe
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1266217
+  start: 2026-12-03T13:35:00Z
+  stop: 2026-12-03T13:40:00Z
   title: Tagesschau kompakt
   subtitle: Mittagsausgabe
   genre:
@@ -984,14 +1245,17 @@
   - 1027876
   - 1248329
   start: 2026-12-03T13:45:00Z
-  stop: 2026-12-03T13:50:00Z
+  stop: 2026-12-03T14:40:00Z
   title: Meteo
-  subtitle: Mittagsausgabe
+  subtitle: 'Nach MWST-Nein: Wie finanzieren wir jetzt die AHV?'
   genre:
   - '32'
   widescreen: true
   subtitled: true
   hd: true
+  description: |-
+    Im «Forum» diskutiert Radio SRF 1 mit Gästen und dem Publikum über aktuelle Themen aus Gesellschaft, Politik, Wirtschaft und Kultur. In die Live-Sendung fliessen Meinungen und Fragen ein, die das Moderationsteam per Telefon, E-Mail oder Online-Kommentar erreichen.
+    Schweiz 2026
 - eventId: 1027877
   start: 2026-12-03T13:50:00Z
   stop: 2026-12-03T14:45:00Z
@@ -1024,6 +1288,16 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1266218
+  start: 2026-12-03T14:40:00Z
+  stop: 2026-12-03T14:45:00Z
+  title: Tagesschau kompakt
+  subtitle: Mittagsausgabe
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1234788
   start: 2026-12-03T14:41:00Z
   stop: 2026-12-03T14:45:00Z
@@ -1049,14 +1323,15 @@
   - 1027879
   - 1248331
   start: 2026-12-03T14:50:00Z
-  stop: 2026-12-03T14:55:00Z
-  title: Meteo
-  subtitle: Mittagsausgabe
+  stop: 2026-12-03T15:24:00Z
+  title: Kassensturz
+  subtitle: Neue Reparierbarkeits-Etikette für Haushaltsgeräte
   genre:
   - '32'
   widescreen: true
   subtitled: true
   hd: true
+  description: "Haushaltsgeräte erhalten ab Januar 2027 die neue Reparierbarkeits-Etikette: «Kassensturz» zeigt, was das neue Label taugt. \nSchweiz 2026"
 - eventId: 1027880
   start: 2026-12-03T14:55:00Z
   stop: 2026-12-03T15:25:00Z
