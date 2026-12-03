@@ -2441,7 +2441,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1188723
+- eventId:
+  - 1188723
+  - 1289697
   start: 2026-12-03T20:00:00Z
   stop: 2026-12-03T20:45:00Z
   title: Pregled dana
@@ -2471,6 +2473,14 @@
   genre:
   - '160'
   description: Osam milijardi ljudi živi na Zemlji i povezani smo bolje no što je to bilo ikada prije. Nove ideje o tome kako to najbolje iskoristiti, donosi Global Us.
+- eventId: 1289698
+  start: 2026-12-03T20:45:00Z
+  stop: 2026-12-03T21:12:00Z
+  title: Global 3000
+  subtitle: Osam milijardi ljudi živi na Zemlji i povezani smo bolje no što je to bilo ikada prije. Nove ideje o tome kako to najbolje iskoristiti, donosi Global Us.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1289272
   start: 2026-12-03T20:47:00Z
   stop: 2026-12-03T21:15:00Z
@@ -2496,7 +2506,9 @@
   title: Svijet znanosti
   subtitle: ' '
   description: Emisija donosi aktualnosti, nova znanstvena otkrića, zanimljivosti iz životinjskog i biljnog svijeta te društvene fenomene. Zavirit ćemo u sve kutke Zemlje, a nećemo zaboraviti ni ostatak svemira. Donosimo ozbiljnu, ali i onu ležerniju, zabavnu stranu znanosti.
-- eventId: 1194671
+- eventId:
+  - 1194671
+  - 1289699
   start: 2026-12-03T21:12:00Z
   stop: 2026-12-03T21:44:00Z
   title: Svijet znanosti
@@ -2530,7 +2542,9 @@
   title: 'Studio 4: Zelena linija'
   subtitle: ' '
   description: Tjednih 20 zelenih minuta razgovora o svim aspektima zaštite okoliša, prirode i održivog razvoja.
-- eventId: 1194672
+- eventId:
+  - 1194672
+  - 1289700
   start: 2026-12-03T21:44:00Z
   stop: 2026-12-03T22:04:00Z
   title: 'Studio 4: Zelena linija'
@@ -2568,13 +2582,23 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1289701
+  start: 2026-12-03T22:04:00Z
+  stop: 2026-12-03T22:07:00Z
+  title: '#REPORTAŽE'
+  subtitle: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1289275
   start: 2026-12-03T22:06:00Z
   stop: 2026-12-03T22:10:00Z
   title: '#REPORTAŽE: Karla Kordić'
   subtitle: ' '
   description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
-- eventId: 1188776
+- eventId:
+  - 1188776
+  - 1289702
   start: 2026-12-03T22:07:00Z
   stop: 2026-12-03T22:10:00Z
   title: Bez komentara
@@ -2603,7 +2627,7 @@
   description: Vijesti na španjolskom jeziku namijenjene turistima u Hrvatskoj.
 - eventId: 1188779
   start: 2026-12-03T22:30:00Z
-  stop: 2026-12-03T22:54:00Z
+  stop: 2026-12-03T22:50:00Z
   title: 'Studio 4: Jutarnji intervju'
   subtitle: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja.
   ageRating: 4
@@ -2619,6 +2643,14 @@
   genre:
   - '160'
   description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+- eventId: 1289703
+  start: 2026-12-03T22:50:00Z
+  stop: 2026-12-03T22:55:00Z
+  title: '#REPORTAŽE'
+  subtitle: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1289276
   start: 2026-12-03T22:54:00Z
   stop: 2026-12-03T23:00:00Z
@@ -2629,6 +2661,7 @@
   - 1190916
   - 1193495
   - 1194674
+  - 1289704
   start: 2026-12-03T22:55:00Z
   stop: 2026-12-03T23:00:00Z
   title: Bez komentara
