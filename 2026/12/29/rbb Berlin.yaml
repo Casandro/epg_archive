@@ -220,14 +220,16 @@
   audiodesc: true
 - eventId: 1228885
   start: 2026-12-29T17:12:00Z
-  stop: 2026-12-29T17:15:00Z
+  stop: 2026-12-29T17:14:00Z
   title: rbb wetter
   subtitle: Die Wetteraussichten für Berlin und Brandenburg
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
-- eventId: 1243324
+- eventId:
+  - 1243324
+  - 1270580
   start: 2026-12-29T17:14:00Z
   stop: 2026-12-29T17:45:00Z
   title: TAGE IN BERLIN & BRANDENBURG
@@ -272,7 +274,9 @@
   subtitled: true
   hd: true
   audiodesc: true
-- eventId: 1243349
+- eventId:
+  - 1243349
+  - 1270589
   start: 2026-12-29T18:59:00Z
   stop: 2026-12-29T19:15:00Z
   title: Tagesschau

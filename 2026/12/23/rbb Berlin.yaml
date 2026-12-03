@@ -309,7 +309,9 @@
   subtitled: true
   hd: true
   audiodesc: true
-- eventId: 1006998
+- eventId:
+  - 1006998
+  - 1258040
   start: 2026-12-23T18:30:00Z
   stop: 2026-12-23T18:59:00Z
   title: rbb24 Abendschau
@@ -317,11 +319,6 @@
   subtitled: true
   hd: true
   audiodesc: true
-- eventId: 1258040
-  start: 2026-12-23T18:30:00Z
-  stop: 2026-12-23T19:00:00Z
-  title: rbb24 Abendschau
-  subtitled: true
 - eventId:
   - 1006999
   - 1066059
@@ -330,6 +327,8 @@
   - 1172980
   - 1206265
   - 1243177
+  - 1270387
+  - 1270545
   start: 2026-12-23T18:59:00Z
   stop: 2026-12-23T19:15:00Z
   title: Tagesschau
