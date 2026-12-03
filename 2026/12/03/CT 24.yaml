@@ -1650,7 +1650,7 @@
   - 1003168
   - 1014611
   start: 2026-12-03T18:00:00Z
-  stop: 2026-12-03T18:54:00Z
+  stop: 2026-12-03T18:54:08Z
   title: Události
   subtitle: Hlavní zpravodajská relace České televize. Souhrn nejdůležitějších událostí dne v ČR i ve světě.
   description: |-
@@ -1679,10 +1679,22 @@
   hd: true
   audiodesc: true
 - eventId:
+  - 1288309
+  - 1288315
+  start: 2026-12-03T18:54:08Z
+  stop: 2026-12-03T18:56:00Z
+  title: Počasí v evropských metropolích
+  description: |-
+    HDTV
+    Zvukový popis
+  genre:
+  - '33'
+  widescreen: true
+- eventId:
   - 1003170
   - 1014613
   start: 2026-12-03T18:56:00Z
-  stop: 2026-12-03T19:06:51Z
+  stop: 2026-12-03T19:07:00Z
   title: Branky, body, vteřiny
   description: |-
     HDTV
@@ -1711,6 +1723,8 @@
 - eventId:
   - 1003171
   - 1014614
+  - 1288310
+  - 1288333
   start: 2026-12-03T19:07:00Z
   stop: 2026-12-03T20:30:00Z
   title: 90' ČT24
@@ -1738,6 +1752,7 @@
 - eventId:
   - 1003172
   - 1014615
+  - 1288311
   start: 2026-12-03T20:30:00Z
   stop: 2026-12-03T21:00:00Z
   title: Horizont ČT24
@@ -1804,12 +1819,14 @@
   subtitle: Profilový rozhovor s významnou osobností, která má co říci k aktuálnímu dění v ČR nebo ve světě.
   description: |-
     HDTV
+    Zvukový popis
     Skryté titulky
   genre:
   - '35'
   widescreen: true
   subtitled: true
   hd: true
+  audiodesc: true
 - eventId:
   - 1003177
   - 1014688
