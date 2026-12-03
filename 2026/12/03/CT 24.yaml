@@ -1752,6 +1752,8 @@
   - 1014614
   - 1288310
   - 1288333
+  - 1288798
+  - 1288839
   start: 2026-12-03T19:07:00Z
   stop: 2026-12-03T20:30:00Z
   title: 90' ČT24
@@ -1791,6 +1793,7 @@
   - 1003172
   - 1014615
   - 1288311
+  - 1288799
   start: 2026-12-03T20:30:00Z
   stop: 2026-12-03T21:00:00Z
   title: Horizont ČT24
@@ -1822,7 +1825,7 @@
   - 1003174
   - 1014685
   start: 2026-12-03T22:00:00Z
-  stop: 2026-12-03T22:05:00Z
+  stop: 2026-12-03T22:07:19Z
   title: Předpověď počasí
   subtitle: Souhrn meteorologických informací.
   description: |-
@@ -1849,6 +1852,19 @@
   subtitled: true
   hd: true
 - eventId:
+  - 1288824
+  - 1288829
+  start: 2026-12-03T22:07:19Z
+  stop: 2026-12-03T22:33:16Z
+  title: Zprávy ve 23
+  subtitle: Nejdůležitější události dne v ČR i ve světě.
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '32'
+  widescreen: true
+- eventId:
   - 1003176
   - 1014687
   start: 2026-12-03T22:32:00Z
@@ -1866,8 +1882,23 @@
   hd: true
   audiodesc: true
 - eventId:
+  - 1288876
+  - 1289097
+  start: 2026-12-03T22:33:16Z
+  stop: 2026-12-03T23:00:00Z
+  title: Interview ČT24
+  subtitle: 'Host: Tomáš Doležal /SPD/, poslanec. Moderuje: Jiří Václavek.'
+  description: |-
+    HDTV
+    Zvukový popis
+    Skryté titulky
+  genre:
+  - '35'
+  widescreen: true
+- eventId:
   - 1003177
   - 1014688
+  - 1288877
   start: 2026-12-03T23:00:00Z
   stop: 2026-12-03T23:10:00Z
   title: Zprávy
@@ -1882,6 +1913,8 @@
 - eventId:
   - 1003178
   - 1014689
+  - 1288878
+  - 1289098
   start: 2026-12-03T23:10:00Z
   stop: 2026-12-04T00:00:00Z
   title: Studio ČT24
