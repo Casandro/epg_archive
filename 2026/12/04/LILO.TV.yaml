@@ -81,10 +81,19 @@
   widescreen: true
 - eventId: 1049062
   start: 2026-12-04T05:00:00Z
-  stop: 2026-12-04T05:25:00Z
+  stop: 2026-12-04T05:10:00Z
   title: Echt lecker!
   subtitle: Echt lecker! - Filet von der Dorade mit Mini-Pack Choi und Safrankartoffeln
   description: Heute kocht Ralf Kühler zusammen mit Sven Heinroth unter anderem ein Filet von der Dorade in der Scezuan-Pfefferkruste auf Kerbelbutter mit Mini-Pack Choi und Safrankartoffeln und vieles mehr.
+  genre:
+  - '165'
+  widescreen: true
+- eventId: 1278978
+  start: 2026-12-04T05:10:00Z
+  stop: 2026-12-04T06:20:00Z
+  title: Echt lecker!
+  subtitle: Echt lecker! - Waffeln
+  description: Heute kocht Ralf Kühler zusammen mit Frank Wiehoff unter anderem Waffeln und vieles mehr.
   genre:
   - '165'
   widescreen: true
@@ -105,7 +114,9 @@
   genre:
   - '166'
   widescreen: true
-- eventId: 1049071
+- eventId:
+  - 1049071
+  - 1278979
   start: 2026-12-04T06:20:00Z
   stop: 2026-12-04T06:50:00Z
   title: Teleshopping
@@ -120,7 +131,9 @@
   subtitle: Der Wetterbericht - 04.12.2026
   description: Ob Sonne, Regen, Sturm oder Schnee - bei uns sind Sie immer aktuell informiert. Sehen Sie mehrmals tagsüber im Programm den Wetterbericht mit der Vorhersage für ganz Deutschland. Kompakt, schnell und verlässlich!
   widescreen: true
-- eventId: 1049072
+- eventId:
+  - 1049072
+  - 1278980
   start: 2026-12-04T06:50:00Z
   stop: 2026-12-04T07:00:00Z
   title: Der Wetterbericht
@@ -129,15 +142,33 @@
   widescreen: true
 - eventId: 1049073
   start: 2026-12-04T07:00:00Z
-  stop: 2026-12-04T08:05:00Z
+  stop: 2026-12-04T08:00:00Z
   title: Echt lecker!
   subtitle: Echt lecker! - Rote-Bete-Schaumsüppchen mit Zanderfilet
   description: Heute kocht Ralf Kühler zusammen mit Egbert Zeitler unter anderem ein Rote-Bete-Schaumsüppchen mit Zanderfilet und vieles mehr.
   genre:
   - '165'
   widescreen: true
+- eventId: 1278981
+  start: 2026-12-04T08:00:00Z
+  stop: 2026-12-04T08:20:00Z
+  title: Echt lecker!
+  subtitle: Echt lecker! - Grüner Spargel mit Entenbrust an weißem Balsamicodressing
+  description: Heute kocht Ralf Kühler zusammen mit Andreas Völkel unter anderem einen Salat von grünem Spargel mit Orangenfilets, geräucherter Entenbrust und gerösteten Pinienkernen auf Rauke an weißem Balsamicodressing und vieles mehr.
+  genre:
+  - '165'
+  widescreen: true
 - eventId: 1061187
   start: 2026-12-04T08:05:00Z
+  stop: 2026-12-04T09:15:00Z
+  title: Echt lecker!
+  subtitle: Echt lecker! - Saarländische Spezialitäten
+  description: Heute kocht Ralf Kühler zusammen mit Horst Adam unter anderem Saarländische Spezialitäten und vieles mehr.
+  genre:
+  - '165'
+  widescreen: true
+- eventId: 1278982
+  start: 2026-12-04T08:20:00Z
   stop: 2026-12-04T09:15:00Z
   title: Echt lecker!
   subtitle: Echt lecker! - Saarländische Spezialitäten
@@ -155,15 +186,33 @@
   widescreen: true
 - eventId: 1061198
   start: 2026-12-04T09:45:00Z
-  stop: 2026-12-04T11:00:00Z
+  stop: 2026-12-04T10:45:00Z
   title: Echt lecker!
   subtitle: Echt lecker! - Monschauer Senf-Sauerkraut-Suppe
   description: Heute kocht Ralf Kühler zusammen mit Heinrich Leipold unter anderem eine Monschauer Senf-Sauerkrautsuppe und vieles mehr.
   genre:
   - '165'
   widescreen: true
+- eventId: 1278983
+  start: 2026-12-04T10:45:00Z
+  stop: 2026-12-04T11:00:00Z
+  title: Echt lecker!
+  subtitle: Echt lecker! - Zuckerschotensalat mit Erdbeeren, Orangen und gebratenen Scampis
+  description: Heute kocht Ralf Kühler zusammen mit Andreas Schaffrath unter anderem ein Zuckerschotensalat mit Erdbeeren, Orangen und gebratenen Scampis und vieles mehr.
+  genre:
+  - '165'
+  widescreen: true
 - eventId: 1061199
   start: 2026-12-04T11:00:00Z
+  stop: 2026-12-04T11:30:00Z
+  title: Echt lecker!
+  subtitle: Echt lecker! - Lammkotletts an Speckbohnen und Würfelkartoffeln
+  description: Heute kocht Ralf Kühler zusammen mit Sandro Santoriello unter anderem gefüllte Riesenchampignons - Funghi Ripieni und vieles mehr.
+  genre:
+  - '165'
+  widescreen: true
+- eventId: 1278984
+  start: 2026-12-04T11:30:00Z
   stop: 2026-12-04T12:20:00Z
   title: Echt lecker!
   subtitle: Echt lecker! - Lammkotletts an Speckbohnen und Würfelkartoffeln
@@ -181,6 +230,15 @@
   widescreen: true
 - eventId: 1061109
   start: 2026-12-04T12:55:00Z
+  stop: 2026-12-04T13:15:00Z
+  title: Echt lecker!
+  subtitle: Echt lecker! - Mediterrane Küche
+  description: Heute kocht Ralf Kühler zusammen mit Markus Gradel aus der mediteranen Küche und vieles mehr.
+  genre:
+  - '165'
+  widescreen: true
+- eventId: 1278985
+  start: 2026-12-04T13:15:00Z
   stop: 2026-12-04T14:00:00Z
   title: Echt lecker!
   subtitle: Echt lecker! - Rievkooche
@@ -190,6 +248,15 @@
   widescreen: true
 - eventId: 1061110
   start: 2026-12-04T14:00:00Z
+  stop: 2026-12-04T14:20:00Z
+  title: Echt lecker!
+  subtitle: Echt lecker! - Asiatischer Gemüsesalat mit Garnelen und Basmatireis
+  description: Heute kocht Ralf Kühler zusammen mit Walter Stemberg unter anderem ein asiatischer Gemüsesalat mit Garnelen und Basmatireis und vieles mehr.
+  genre:
+  - '165'
+  widescreen: true
+- eventId: 1278986
+  start: 2026-12-04T14:20:00Z
   stop: 2026-12-04T15:00:00Z
   title: Echt lecker!
   subtitle: Echt lecker! - Schneller Basmati-Kokos-Reis
