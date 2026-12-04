@@ -1,7 +1,7 @@
 - eventId: 1193615
   start: 2026-12-28T00:45:00Z
   stop: 2026-12-28T01:35:00Z
-  title: Charité (3)
+  title: Charité (21)
   subtitle: Hoffnung
   ageRating: 12
   widescreen: true
@@ -11,13 +11,15 @@
 - eventId: 1193616
   start: 2026-12-28T01:35:00Z
   stop: 2026-12-28T02:25:00Z
-  title: Charité (4)
+  title: Charité (22)
   subtitle: Mut
   ageRating: 12
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '16'
 - eventId: 1193617
   start: 2026-12-28T02:25:00Z
   stop: 2026-12-28T02:50:00Z
@@ -90,33 +92,38 @@
   start: 2026-12-28T06:30:00Z
   stop: 2026-12-28T08:00:00Z
   title: Sehnsucht nach Rimini
-  subtitle: Spielfilm Deutschland 2007
+  subtitle: Fernsehfilm Deutschland 2007
   genre:
   - '16'
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 6
 - eventId: 1193669
   start: 2026-12-28T08:00:00Z
   stop: 2026-12-28T09:05:00Z
-  title: Zur See (5)
+  title: Zur See (5/9)
   subtitle: Ruf an Rügenradio
   ageRating: 6
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '16'
 - eventId: 1193691
   start: 2026-12-28T09:05:00Z
   stop: 2026-12-28T09:35:00Z
-  title: Spuk von draußen (5)
+  title: Spuk von draußen (5/9)
   subtitle: Der Kampf beginnt
   ageRating: 6
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '16'
 - eventId: 1193692
   start: 2026-12-28T09:35:00Z
   stop: 2026-12-28T09:58:00Z
@@ -137,8 +144,8 @@
 - eventId: 1193694
   start: 2026-12-28T10:00:00Z
   stop: 2026-12-28T11:30:00Z
-  title: Utta Danella - Der blaue Vogel (1)
-  subtitle: Spielfilm Deutschland 2001
+  title: Utta Danella - Der blaue Vogel (1/2)
+  subtitle: Fernsehfilm Deutschland 2001
   ageRating: 6
   genre:
   - '16'
@@ -149,8 +156,8 @@
 - eventId: 1193695
   start: 2026-12-28T11:30:00Z
   stop: 2026-12-28T12:58:00Z
-  title: Utta Danella - Der blaue Vogel (2)
-  subtitle: Spielfilm Deutschland 2001
+  title: Utta Danella - Der blaue Vogel (2/2)
+  subtitle: Fernsehfilm Deutschland 2001
   ageRating: 12
   genre:
   - '16'
@@ -290,11 +297,12 @@
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 12
 - eventId: 1193798
   start: 2026-12-28T22:40:00Z
   stop: 2026-12-29T00:05:00Z
   title: 'Tatort: Ein Fall für Ehrlicher'
-  subtitle: Spielfilm Deutschland 1992
+  subtitle: Fernsehfilm Deutschland 1992
   ageRating: 12
   genre:
   - '16'
