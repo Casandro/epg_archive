@@ -2442,6 +2442,7 @@
 - eventId:
   - 1290936
   - 1303582
+  - 1324947
   start: 2026-12-04T21:29:00Z
   stop: 2026-12-04T23:20:00Z
   title: Arlington Road
@@ -2518,6 +2519,20 @@
   genre:
   - '32'
   widescreen: true
+- eventId: 1324946
+  start: 2026-12-04T23:20:00Z
+  stop: 2026-12-04T23:46:00Z
+  title: 10 vor 10
+  description: |-
+    "10 vor 10" ist eine Informationssendung von Schweizer Radio und Fernsehen (SRF).
+
+    Vertiefende Berichte, Reportagen, Porträts und Live-Gespräche informieren über die wichtigsten Themen des Tages aus der Schweiz und der Welt.
+    HD-Produktion
+  genre:
+  - '32'
+  widescreen: true
+  hd: true
+  audiodesc: true
 - eventId:
   - 621538
   - 655701
@@ -2556,7 +2571,9 @@
 
     "extra 3" bietet skurrile Realsatiren und jede Menge Politiker am Rande des Nervenzusammenbruchs.
     HD-Produktion
-- eventId: 1324859
+- eventId:
+  - 1324859
+  - 1324945
   start: 2026-12-04T23:46:00Z
   stop: 2026-12-05T00:32:00Z
   title: extra 3
@@ -2570,6 +2587,8 @@
   - '112'
   widescreen: true
   subtitled: true
+  hd: true
+  audiodesc: true
 - eventId:
   - 1290937
   - 1303583
