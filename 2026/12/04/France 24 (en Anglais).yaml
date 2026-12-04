@@ -1009,7 +1009,9 @@
   description: 'Pres: Annie Gasnier. Annie Gasnier et ses invitØs se penchent chaque semaine sur l''actualitØ de la planŁte football et reviennent sur le parcours des stars d''hier et d''aujourd''hui.  '
   genre:
   - '47'
-- eventId: 1325145
+- eventId:
+  - 1325145
+  - 1325269
   start: 2026-12-04T22:15:00Z
   stop: 2026-12-04T22:30:00Z
   title: SCOOP
@@ -1029,6 +1031,26 @@
     et l'volution du secteur.
   genre:
   - '111'
+  widescreen: true
+  subtitled: true
+- eventId: 1325270
+  start: 2026-12-04T22:30:00Z
+  stop: 2026-12-04T22:45:00Z
+  title: LE JOURNAL FRANCE 24 (EN)
+  subtitle: |-
+    Journal - 2026.
+    Emission du 04 dc.
+    2026.
+  description: |-
+    Journal - 2026.
+    Emission du 04 dc.
+    2026.
+    Soyez au courant et retrouvez toutes les
+    informations sur le sujet politique, sur
+    l'conomie, la socit, la culture et la
+    sant.
+  genre:
+  - '144'
   widescreen: true
   subtitled: true
 - eventId: 1325024
