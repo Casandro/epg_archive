@@ -2,13 +2,14 @@
   start: 2026-12-26T01:15:00Z
   stop: 2026-12-26T02:45:00Z
   title: Spurlos in Marseille
-  subtitle: Spielfilm Deutschland 2020
+  subtitle: Fernsehfilm Deutschland 2020
   genre:
   - '16'
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 12
 - eventId: 1120811
   start: 2026-12-26T02:45:00Z
   stop: 2026-12-26T03:15:00Z
@@ -58,7 +59,7 @@
   start: 2026-12-26T05:00:00Z
   stop: 2026-12-26T06:25:00Z
   title: Solo für Martina
-  subtitle: Spielfilm DDR 1980
+  subtitle: Fernsehfilm DDR 1980
   ageRating: 12
   genre:
   - '16'
@@ -74,6 +75,8 @@
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '112'
 - eventId: 1120552
   start: 2026-12-26T06:30:00Z
   stop: 2026-12-26T08:00:00Z
@@ -88,7 +91,7 @@
 - eventId: 1120553
   start: 2026-12-26T08:00:00Z
   stop: 2026-12-26T09:00:00Z
-  title: Zur See (3)
+  title: Zur See (3/9)
   subtitle: Der Ladungsbrand
   widescreen: true
   subtitled: true
@@ -97,13 +100,15 @@
 - eventId: 1120589
   start: 2026-12-26T09:00:00Z
   stop: 2026-12-26T09:30:00Z
-  title: Spuk von draußen (3)
+  title: Spuk von draußen (3/9)
   subtitle: Die Landung
   ageRating: 6
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '16'
 - eventId: 1120590
   start: 2026-12-26T09:30:00Z
   stop: 2026-12-26T11:05:00Z
@@ -113,6 +118,8 @@
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '16'
 - eventId: 1120591
   start: 2026-12-26T11:05:00Z
   stop: 2026-12-26T11:55:00Z
@@ -162,6 +169,9 @@
   subtitled: true
   hd: true
   audiodesc: true
+  subtitle: Spielfilm DDR 1988
+  genre:
+  - '16'
 - eventId: 1120671
   start: 2026-12-26T16:20:00Z
   stop: 2026-12-26T16:25:00Z
