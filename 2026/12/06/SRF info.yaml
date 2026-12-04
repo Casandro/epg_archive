@@ -444,7 +444,7 @@
   hd: true
 - eventId: 1152249
   start: 2026-12-06T22:15:00Z
-  stop: 2026-12-06T22:45:00Z
+  stop: 2026-12-06T22:40:00Z
   title: Super League - Highlights
   subtitle: Alle Spiele, alle Tore
   description: |-
@@ -454,6 +454,18 @@
   - '64'
   widescreen: true
   subtitled: true
+  hd: true
+- eventId: 1322964
+  start: 2026-12-06T22:40:00Z
+  stop: 2026-12-06T22:45:00Z
+  title: Sportflash
+  subtitle: Die Sportnews des Tages
+  description: |-
+    Aktionen, Reaktionen, Emotionen - der «Sportflash» bringt das Sportgeschehen aus aller Welt in wenigen Minuten auf den Punkt. Immer mit den wichtigsten News und den besten Bildern des Tages.
+    Schweiz 2026
+  genre:
+  - '64'
+  widescreen: true
   hd: true
 - eventId: 1215870
   start: 2026-12-06T22:45:00Z
@@ -508,13 +520,17 @@
   hd: true
 - eventId: 1215872
   start: 2026-12-06T23:25:00Z
-  stop: 2026-12-06T23:30:00Z
-  title: Meteo
-  subtitle: Spätausgabe
+  stop: 2026-12-06T23:55:00Z
+  title: Super League - Highlights
+  subtitle: Alle Spiele, alle Tore
   genre:
   - '32'
   widescreen: true
   hd: true
+  description: |-
+    Das Magazin bietet den Komplettservice zur höchsten Schweizer Fussballliga mit den Matchberichten zur aktuellen Runde. Dazu: ausgewählte Highlights aus der Women's Super League, der Challenge League und von Schweizer Akteuren in ausländischen Ligen.
+    Schweiz 2026
+  subtitled: true
 - eventId: 1152251
   start: 2026-12-06T23:30:00Z
   stop: 2026-12-07T00:00:00Z
@@ -562,4 +578,16 @@
   - '64'
   widescreen: true
   subtitled: true
+  hd: true
+- eventId: 1322965
+  start: 2026-12-06T23:55:00Z
+  stop: 2026-12-07T00:05:00Z
+  title: Sportflash
+  subtitle: Die Sportnews des Tages
+  description: |-
+    Aktionen, Reaktionen, Emotionen - der «Sportflash» bringt das Sportgeschehen aus aller Welt in wenigen Minuten auf den Punkt. Immer mit den wichtigsten News und den besten Bildern des Tages.
+    Schweiz 2026
+  genre:
+  - '64'
+  widescreen: true
   hd: true

@@ -271,8 +271,20 @@
   hd: true
 - eventId: 1092683
   start: 2026-12-05T04:35:00Z
-  stop: 2026-12-05T05:00:00Z
+  stop: 2026-12-05T04:55:00Z
   title: 10 vor 10
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1322942
+  start: 2026-12-05T04:55:00Z
+  stop: 2026-12-05T05:00:00Z
+  title: Telesguard
+  description: |-
+    Wer und was bewegt den Kanton Graubünden und die rätoromanische Schweiz? Den Überblick bietet die tägliche Informationssendung «Telesguard» mit Beiträgen, Nachrichtenblöcken und Livereportagen von aktuellen Schauplätzen in den Regionen. Lokal und regional zuhause.
+    Schweiz 2026
   genre:
   - '32'
   widescreen: true
@@ -293,8 +305,8 @@
   subtitle: Spätausgabe
 - eventId: 1282876
   start: 2026-12-05T05:05:00Z
-  stop: 2026-12-05T05:15:00Z
-  title: Telesguard
+  stop: 2026-12-05T05:30:00Z
+  title: Schweiz aktuell
   description: |-
     Wer und was bewegt den Kanton Graubünden und die rätoromanische Schweiz? Den Überblick bietet die tägliche Informationssendung «Telesguard» mit Beiträgen, Nachrichtenblöcken und Livereportagen von aktuellen Schauplätzen in den Regionen. Lokal und regional zuhause.
     Schweiz 2026
@@ -333,9 +345,9 @@
   - '64'
   widescreen: true
   hd: true
-- eventId: 1282878
-  start: 2026-12-05T05:35:00Z
-  stop: 2026-12-05T05:40:00Z
+- eventId: 1322943
+  start: 2026-12-05T05:30:00Z
+  stop: 2026-12-05T05:35:00Z
   title: Sportflash
   subtitle: Die Sportnews des Tages
   description: |-
@@ -345,6 +357,19 @@
   - '64'
   widescreen: true
   hd: true
+- eventId: 1282878
+  start: 2026-12-05T05:35:00Z
+  stop: 2026-12-05T05:55:00Z
+  title: Schweiz aktuell
+  subtitle: Die Sportnews des Tages
+  description: |-
+    Aktionen, Reaktionen, Emotionen - der «Sportflash» bringt das Sportgeschehen aus aller Welt in wenigen Minuten auf den Punkt. Immer mit den wichtigsten News und den besten Bildern des Tages.
+    Schweiz 2026
+  genre:
+  - '64'
+  widescreen: true
+  hd: true
+  subtitled: true
 - eventId: 1092687
   start: 2026-12-05T05:40:00Z
   stop: 2026-12-05T06:00:00Z
@@ -353,6 +378,18 @@
   - '32'
   widescreen: true
   subtitled: true
+  hd: true
+- eventId: 1322955
+  start: 2026-12-05T05:55:00Z
+  stop: 2026-12-05T06:05:00Z
+  title: Sportflash
+  subtitle: Die Sportnews des Tages
+  description: |-
+    Aktionen, Reaktionen, Emotionen - der «Sportflash» bringt das Sportgeschehen aus aller Welt in wenigen Minuten auf den Punkt. Immer mit den wichtigsten News und den besten Bildern des Tages.
+    Schweiz 2026
+  genre:
+  - '64'
+  widescreen: true
   hd: true
 - eventId: 1092689
   start: 2026-12-05T06:00:00Z
@@ -366,6 +403,15 @@
   - '64'
   widescreen: true
   hd: true
+- eventId: 1322956
+  start: 2026-12-05T06:05:00Z
+  stop: 2026-12-05T06:25:00Z
+  title: Schweiz aktuell
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1092690
   start: 2026-12-05T06:10:00Z
   stop: 2026-12-05T06:30:00Z
@@ -374,6 +420,18 @@
   - '32'
   widescreen: true
   subtitled: true
+  hd: true
+- eventId: 1322957
+  start: 2026-12-05T06:25:00Z
+  stop: 2026-12-05T06:35:00Z
+  title: Sportflash
+  subtitle: Die Sportnews des Tages
+  description: |-
+    Aktionen, Reaktionen, Emotionen - der «Sportflash» bringt das Sportgeschehen aus aller Welt in wenigen Minuten auf den Punkt. Immer mit den wichtigsten News und den besten Bildern des Tages.
+    Schweiz 2026
+  genre:
+  - '64'
+  widescreen: true
   hd: true
 - eventId: 1093617
   start: 2026-12-05T06:30:00Z
@@ -387,6 +445,18 @@
   - '64'
   widescreen: true
   hd: true
+- eventId: 1322958
+  start: 2026-12-05T06:35:00Z
+  stop: 2026-12-05T07:25:00Z
+  title: Gottesdienst
+  subtitle: Katholischer Gottesdienst aus St. Peter in Wil/SG
+  description: |-
+    Der Advent ist eine Zeit der Sehnsucht: nach Licht, Geborgenheit, Wärme und Zuversicht. Im Gottesdienst greift die Gemeinde diese Sehnsüchte auf und verbindet sie mit der adventlichen Aufforderung, wachsam und hoffnungsvoll zu bleiben.
+    Schweiz 2026
+  genre:
+  - '112'
+  widescreen: true
+  hd: true
 - eventId: 1093618
   start: 2026-12-05T06:40:00Z
   stop: 2026-12-05T07:30:00Z
@@ -394,6 +464,18 @@
   subtitle: Katholischer Gottesdienst aus St. Peter in Wil/SG
   description: |-
     Der Advent ist eine Zeit der Sehnsucht: nach Licht, Geborgenheit, Wärme und Zuversicht. Im Gottesdienst greift die Gemeinde diese Sehnsüchte auf und verbindet sie mit der adventlichen Aufforderung, wachsam und hoffnungsvoll zu bleiben.
+    Schweiz 2026
+  genre:
+  - '112'
+  widescreen: true
+  hd: true
+- eventId: 1322959
+  start: 2026-12-05T07:25:00Z
+  stop: 2026-12-05T07:35:00Z
+  title: Nachgefragt
+  subtitle: 800 Jahre Geschichte von Wil
+  description: |-
+    Vom heiligen Nikolaus bis zum Defensionale von Wil: Stadtführer Ruedi Schär erzählt, wie Wil die Geschichte der Ostschweiz geprägt hat.
     Schweiz 2026
   genre:
   - '112'
@@ -411,6 +493,19 @@
   - '112'
   widescreen: true
   hd: true
+- eventId: 1322960
+  start: 2026-12-05T07:35:00Z
+  stop: 2026-12-05T08:30:00Z
+  title: Sternstunde Philosophie
+  subtitle: Star Wars - Die Bewaffnung des Weltalls
+  description: |-
+    Spionagesatelliten, GPS-Jammer und Weltraumwaffen: Was nach «Star Wars» klingt, wird Realität. Was ist da los? Und kann das irgendwie geregelt werden?
+    Schweiz 2026
+  genre:
+  - '112'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1096896
   start: 2026-12-05T07:40:00Z
   stop: 2026-12-05T08:35:00Z
@@ -421,6 +516,17 @@
     Schweiz 2026
   genre:
   - '112'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1322961
+  start: 2026-12-05T08:30:00Z
+  stop: 2026-12-05T09:40:00Z
+  title: Arena
+  subtitle: Chaos vor Bundesratswahl - oder alles halb so wild?
+  description: |-
+    Nächste Woche wählt das Parlament die Nachfolge von Bundesrat Guy Parmelin. Die Kritik am SVP-Ticket ist gross - die Wahl sorgt für Hochspannung im Bundeshaus.
+    Schweiz 2026
   widescreen: true
   subtitled: true
   hd: true
@@ -435,6 +541,17 @@
   description: |-
     Nächste Woche wählt das Parlament die Nachfolge von Bundesrat Guy Parmelin. Die Kritik am SVP-Ticket ist gross - die Wahl sorgt für Hochspannung im Bundeshaus.
     Schweiz 2026
+- eventId: 1322962
+  start: 2026-12-05T09:40:00Z
+  stop: 2026-12-05T11:00:00Z
+  title: Club
+  subtitle: 'Aeschi und Graber: Wie wild wird die Bundesratswahl?'
+  description: |-
+    Kein Romand, keine Frau: Die SVP provoziert mit ihrem Bundesratsticket über Partei- und Sprachgrenzen hinweg.
+    Schweiz 2026
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1096902
   start: 2026-12-05T09:45:00Z
   stop: 2026-12-05T11:00:00Z

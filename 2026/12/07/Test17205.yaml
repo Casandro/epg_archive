@@ -91,7 +91,7 @@
   hd: true
 - eventId: 1282913
   start: 2026-12-07T05:00:00Z
-  stop: 2026-12-07T05:30:00Z
+  stop: 2026-12-07T06:00:00Z
   title: 19h30 - Signé
   description: (Rediffusion)  "Langue des signes"
   genre:
@@ -110,7 +110,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1176229
+- eventId:
+  - 1176229
+  - 1322833
   start: 2026-12-07T06:00:00Z
   stop: 2026-12-07T07:00:00Z
   title: La Matinale
@@ -144,9 +146,19 @@
   hd: true
 - eventId: 1176232
   start: 2026-12-07T08:50:00Z
-  stop: 2026-12-07T09:20:00Z
+  stop: 2026-12-07T09:15:00Z
   title: basik - Signé
-  description: basik 2026 - Signé basik explore et explique l'économie. Modes de vie, pouvoir d'achat, rapport à l'argent... Salarié ou patron, accro au boulot ou adepte du temps partiel, basik raconte les romand.e.s qui façonnent l'économie et cherchent des solutions face aux défis sociétaux et environnementaux. Chaque lundi, la rédaction investit les rues, les usines et les commerces. Avec un grand reportage, un feuilleton, une interview et une chronique un peu décalée, jamais l'économie n'a été aussi proche de vous !  "Langue des signes"
+  description: Ça dépasse les bornes - Signé basik explore et explique l'économie. Modes de vie, pouvoir d'achat, rapport à l'argent... Salarié ou patron, accro au boulot ou adepte du temps partiel, basik raconte les romand.e.s qui façonnent l'économie et cherchent des solutions face aux défis sociétaux et environnementaux. Chaque lundi, la rédaction investit les rues, les usines et les commerces. Avec un grand reportage, un feuilleton, une interview et une chronique un peu décalée, jamais l'économie n'a été aussi proche de vous !  "Langue des signes"
+  genre:
+  - '128'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1322858
+  start: 2026-12-07T09:15:00Z
+  stop: 2026-12-07T09:55:00Z
+  title: A bon entendeur - Signé
+  description: 'Parfums : les codes du luxe réinventés - Signé L''univers du parfum ne cesse d''évoluer. Les fragrances iconiques ont été reformulées pour répondre aux nouvelles normes ou à la raréfaction de certains ingrédients. Dernière tendance en date : les « dupes », ces parfums à petit prix inspirés des plus grandes marques. Mais que contiennent-ils vraiment ? (Suisse Romande-2026)  "Langue des signes"'
   genre:
   - '128'
   widescreen: true
@@ -168,7 +180,7 @@
   title: Signes
   description: |-
     Stéphane Faustinelli : de l'écran à l'engagement Stéphane Faustinelli est une figure emblématique de la communauté sourde en Suisse romande. En 1982, il fut le premier présentateur de l'émission Signes, qui s'appelait « Ecoutez-voir ». Cette émission pionnière a marqué un tournant historique pour l'accessibilité des personnes sourdes et malentendantes à la télévision.
-     (Suisse Romande-2026)  "Langue des signes"
+     (Suisse Romande-2026)  "Audio description"  "Langue des signes"
   genre:
   - '128'
   widescreen: true
@@ -246,7 +258,7 @@
   start: 2026-12-07T13:55:00Z
   stop: 2026-12-07T14:45:00Z
   title: Mise au point
-  description: (Suisse Romande-2026)
+  description: "(Suisse Romande-2026)  - Le ticket de la discorde Le duo Aeschi/Graber appelé à remplacer le conseiller fédéral UDC Guy Parmelin est loin de faire l'unanimité jusque dans son propre camp. Le Palais fédéral bruisse d'une candidature sauvage entre luttes intestines à l'UDC et colère des Romands, reportage.\n - Souveraineté numérique E-mail, cloud, app, la majorité de nos données n'est pas stockée en Suisse mais à l'étranger. La confédération et plusieurs administrations cherchent pourtant à s'affranchir des géants américains, et reprendre le contrôle de notre vie numérique, enquête. \n - Le roi des revues romandes Jean-Luc Barbezat met la dernière main à la pâte de la revue neuchâteloise, alors que la vaudoise, la fribourgeoise et la genevoise sont déjà sur les rails depuis quelques semaines. 4 revues pour un seul homme, qui court entre les scènes romandes, portrait"
   genre:
   - '128'
   widescreen: true
@@ -342,6 +354,17 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1322918
+  start: 2026-12-07T19:40:00Z
+  stop: 2026-12-07T21:00:00Z
+  title: Documentaires
+  description: Saydnaya, le bagne de la terreur des Assad Saydnaya, prison emblématique de la terreur des Assad, fut un véritable abattoir humain. À travers des témoignages glaçants et des archives secrètes, ce film révèle les rouages bureaucratiques d'une machine de mort inspirée des totalitarismes du XXe siècle, de sa création en 1987 à la chute du régime en décembre 2024. (France-2026)
+  ageRating: 16
+  genre:
+  - '128'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1187602
   start: 2026-12-07T21:00:00Z
   stop: 2026-12-07T22:45:00Z
@@ -372,7 +395,7 @@
   hd: true
 - eventId: 1187604
   start: 2026-12-07T22:50:00Z
-  stop: 2026-12-08T00:30:00Z
+  stop: 2026-12-08T00:35:00Z
   title: La bûche
   description: La fête obligée de Noël sonne l'heure de vérité pour 3 soeurs, Louba la chanteuse, Sonia la bourgeoise et Milla la rebelle, mais aussi pour leurs parents, Stanilas, violoniste tzigane à la retraite, et Yvette, veuve toute récente de son 2ème mari. Rancunes enfouies et tendresses inévitables vont révèler des secrets et dénouer des crises... (France-1999)
   genre:

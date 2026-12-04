@@ -10,7 +10,7 @@
   hd: true
 - eventId: 1320715
   start: 2026-12-08T00:35:00Z
-  stop: 2026-12-08T00:50:00Z
+  stop: 2026-12-08T00:55:00Z
   title: Couleurs locales
   description: (Rediffusion)
   genre:
@@ -320,7 +320,7 @@
   title: Signes
   description: |-
     Stéphane Faustinelli : de l'écran à l'engagement Stéphane Faustinelli est une figure emblématique de la communauté sourde en Suisse romande. En 1982, il fut le premier présentateur de l'émission Signes, qui s'appelait « Ecoutez-voir ». Cette émission pionnière a marqué un tournant historique pour l'accessibilité des personnes sourdes et malentendantes à la télévision.
-     (Suisse Romande-2026)  "Langue des signes"
+     (Suisse Romande-2026)  "Audio description"  "Langue des signes"
   genre:
   - '128'
   widescreen: true
@@ -370,12 +370,33 @@
   hd: true
 - eventId: 1234701
   start: 2026-12-08T16:20:00Z
-  stop: 2026-12-08T18:10:00Z
+  stop: 2026-12-08T17:00:00Z
   title: Handball
   subtitle: Euro Cup
   description: En direct. Suisse - Roumanie En direct de Cluj-Napoca (ROU)
   genre:
   - '64'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1322925
+  start: 2026-12-08T17:00:00Z
+  stop: 2026-12-08T18:05:00Z
+  title: Forum
+  description: En direct. Forum du 08.12.2026
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1322927
+  start: 2026-12-08T18:05:00Z
+  stop: 2026-12-08T18:30:00Z
+  title: RTS Info
+  subtitle: L'actualité en continu
+  description: En direct.
+  genre:
+  - '32'
   widescreen: true
   subtitled: true
   hd: true
@@ -402,6 +423,12 @@
   hd: true
 - eventId: 1234713
   start: 2026-12-08T19:00:00Z
+  stop: 2026-12-08T19:10:00Z
+  title: PMU
+  widescreen: true
+  hd: true
+- eventId: 1322928
+  start: 2026-12-08T19:05:00Z
   stop: 2026-12-08T19:10:00Z
   title: PMU
   widescreen: true
