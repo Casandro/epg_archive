@@ -838,7 +838,9 @@
   title: Newshour
   genre:
   - '32'
-- eventId: 1324895
+- eventId:
+  - 1324895
+  - 1325020
   start: 2026-12-04T22:00:00Z
   stop: 2026-12-04T22:30:00Z
   title: NEWS LIVE
@@ -857,6 +859,30 @@
     in-depth coverage from across the globe.
   genre:
   - '144'
+  widescreen: true
+  subtitled: true
+- eventId: 1325021
+  start: 2026-12-04T22:30:00Z
+  stop: 2026-12-04T23:00:00Z
+  title: UPFRONT
+  subtitle: |-
+    Mag.
+    Actualits - 2026.
+    News magazine.
+    Prsent par : Marc Lamont Hill.
+  description: |-
+    Mag.
+    Actualits - 2026.
+    News magazine.
+    Prsent par : Marc Lamont Hill.
+    Journalist Mehdi Hasan presents this
+    informational magazine in which he goes
+    through the biggest newspaper headlines.
+    He reads into the stories behind them to
+    uncover the true meanings, often running
+    into contradictions along the way.
+  genre:
+  - '111'
   widescreen: true
   subtitled: true
 - eventId: 1049494
