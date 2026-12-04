@@ -18,7 +18,7 @@
   - '32'
 - eventId: 1228076
   start: 2026-12-05T00:59:00Z
-  stop: 2026-12-05T01:00:00Z
+  stop: 2026-12-05T01:01:00Z
   title: Vrijeme Europa danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 40 mjesta u Europi - do 18 sati za taj dan, poslije za idući.
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 40 mjesta u Europi - do 18 sati za taj dan, poslije za idući.
@@ -74,6 +74,14 @@
   title: Vrijeme svijet danas
   subtitle: ' '
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
+- eventId: 1315360
+  start: 2026-12-05T01:01:00Z
+  stop: 2026-12-05T01:03:00Z
+  title: Vrijeme Svijet danas
+  subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
+  ageRating: 4
+  genre:
+  - '32'
 - eventId:
   - 1228078
   - 1291187
@@ -117,11 +125,15 @@
   - 1311052
   - 1311499
   - 1314664
+  - 1315361
   start: 2026-12-05T01:03:00Z
   stop: 2026-12-05T01:22:00Z
   title: 'Studio 4: Jutarnji intervju'
-  subtitle: ' '
+  subtitle: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja.
   description: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života. Prvi, najbrži i najrelevantniji - Studio 4.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1228079
   start: 2026-12-05T01:22:00Z
   stop: 2026-12-05T01:27:00Z
@@ -171,6 +183,14 @@
   title: '#REPORTAŽE: Stolci'
   subtitle: ' '
   description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+- eventId: 1315362
+  start: 2026-12-05T01:23:00Z
+  stop: 2026-12-05T01:27:00Z
+  title: '#REPORTAŽE'
+  subtitle: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1228080
   start: 2026-12-05T01:27:00Z
   stop: 2026-12-05T01:30:00Z
@@ -200,7 +220,7 @@
   - '160'
 - eventId: 1228083
   start: 2026-12-05T01:55:00Z
-  stop: 2026-12-05T02:00:00Z
+  stop: 2026-12-05T01:59:00Z
   title: Poslovne vijesti
   subtitle: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
   description: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
@@ -218,11 +238,15 @@
   - 1311054
   - 1311501
   - 1314666
+  - 1315363
   start: 2026-12-05T01:59:00Z
   stop: 2026-12-05T02:09:00Z
   title: Vijesti flash
-  subtitle: ' '
+  subtitle: Pregled najnovijih vijesti iz zemlje i svijeta u kratkoj i britkoj formi.
   description: Pregled najnovijih vijesti iz zemlje i svijeta u kratkoj i britkoj formi.
+  ageRating: 4
+  genre:
+  - '32'
 - eventId:
   - 1228084
   - 1291189
@@ -260,11 +284,15 @@
   - 1311055
   - 1311502
   - 1314667
+  - 1315364
   start: 2026-12-05T02:09:00Z
   stop: 2026-12-05T02:17:00Z
   title: Vijesti na engleskom jeziku
-  subtitle: ' '
+  subtitle: Vijesti na engleskom jeziku namijenjene turistima u Hrvatskoj.
   description: Vijesti na engleskom jeziku namijenjene turistima u Hrvatskoj.
+  ageRating: 4
+  genre:
+  - '32'
 - eventId:
   - 1228085
   - 1291190
@@ -302,11 +330,15 @@
   - 1311056
   - 1311503
   - 1314668
+  - 1315365
   start: 2026-12-05T02:17:00Z
   stop: 2026-12-05T02:19:00Z
   title: Bez komentara
-  subtitle: ' '
+  subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 1228086
   - 1291191
@@ -344,11 +376,15 @@
   - 1311057
   - 1311504
   - 1314669
+  - 1315366
   start: 2026-12-05T02:19:00Z
   stop: 2026-12-05T02:27:00Z
   title: Vijesti na španjolskom jeziku
-  subtitle: ' '
+  subtitle: Vijesti na španjolskom jeziku namijenjene turistima u Hrvatskoj.
   description: Vijesti na španjolskom jeziku namijenjene turistima u Hrvatskoj.
+  ageRating: 4
+  genre:
+  - '32'
 - eventId:
   - 1228087
   - 1291192
@@ -386,11 +422,15 @@
   - 1311058
   - 1311505
   - 1314670
+  - 1315367
   start: 2026-12-05T02:27:00Z
   stop: 2026-12-05T02:29:00Z
   title: Bez komentara
-  subtitle: ' '
+  subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 1228088
   - 1291193
@@ -433,6 +473,14 @@
   title: 'Studio 4: Sportske minute'
   subtitle: ' '
   description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
+- eventId: 1315368
+  start: 2026-12-05T02:29:00Z
+  stop: 2026-12-05T02:49:00Z
+  title: Sportske minute
+  subtitle: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1228089
   start: 2026-12-05T02:30:00Z
   stop: 2026-12-05T02:50:00Z
@@ -489,6 +537,14 @@
   title: '#REPORTAŽE: Parfemi Hrvoje'
   subtitle: ' '
   description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+- eventId: 1315369
+  start: 2026-12-05T02:49:00Z
+  stop: 2026-12-05T02:53:00Z
+  title: '#REPORTAŽE'
+  subtitle: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1228090
   start: 2026-12-05T02:50:00Z
   stop: 2026-12-05T02:54:00Z
@@ -533,11 +589,15 @@
   - 1311061
   - 1311508
   - 1314673
+  - 1315370
   start: 2026-12-05T02:53:00Z
   stop: 2026-12-05T02:57:00Z
   title: Bez komentara
-  subtitle: ' '
+  subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 1228091
   - 1291196
@@ -575,11 +635,15 @@
   - 1311062
   - 1311509
   - 1314674
+  - 1315371
   start: 2026-12-05T02:57:00Z
   stop: 2026-12-05T03:42:00Z
   title: Pregled dana
-  subtitle: ' '
+  subtitle: Pregled sadržaja iz zemlje i svijeta prikazanih u emisiji Studio 4. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja.
   description: Pregled sadržaja iz zemlje i svijeta prikazanih u emisiji Studio 4. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 1228092
   - 1291197
@@ -624,11 +688,15 @@
   - 1311063
   - 1311510
   - 1314675
+  - 1315372
   start: 2026-12-05T03:42:00Z
   stop: 2026-12-05T03:52:00Z
   title: Vijesti flash
-  subtitle: ' '
+  subtitle: Pregled najnovijih vijesti iz zemlje i svijeta u kratkoj i britkoj formi.
   description: Pregled najnovijih vijesti iz zemlje i svijeta u kratkoj i britkoj formi.
+  ageRating: 4
+  genre:
+  - '32'
 - eventId:
   - 1228093
   - 1291198
@@ -665,11 +733,15 @@
   - 1311064
   - 1311511
   - 1314676
+  - 1315373
   start: 2026-12-05T03:52:00Z
   stop: 2026-12-05T03:59:00Z
   title: Vijesti iz kulture
-  subtitle: ' '
+  subtitle: Vijesti iz kulture svakodnevno prate događaje iz različitih područja kulture i umjetnosti.
   description: Vijesti iz kulture svakodnevno prate događaje iz različitih područja kulture i umjetnosti.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 1228094
   - 1291199
@@ -707,11 +779,15 @@
   - 1311065
   - 1311512
   - 1314677
+  - 1315374
   start: 2026-12-05T03:59:00Z
   stop: 2026-12-05T04:52:00Z
   title: Dnevnik 2
-  subtitle: ' '
+  subtitle: Najvažnije vijesti iz zemlje i svijeta, brojne reportaže, gostovanja istaknutih stručnjaka i komentatora u Dnevniku 2, u najgledanijoj informativnoj emisiji HTV-a.
   description: Najvažnije vijesti iz zemlje i svijeta, brojne reportaže, gostovanja istaknutih stručnjaka i komentatora u Dnevniku 2, u najgledanijoj informativnoj emisiji HTV-a. Uz sportske aktualnosti pogledajte i detaljnu vremensku prognozu za sljedeće dane.
+  ageRating: 4
+  genre:
+  - '32'
 - eventId: 1228095
   start: 2026-12-05T04:00:00Z
   stop: 2026-12-05T04:53:00Z
@@ -749,11 +825,14 @@
   start: 2026-12-05T04:52:00Z
   stop: 2026-12-05T04:53:00Z
   title: Vrijeme RH danas
-  subtitle: ' '
+  subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
+  ageRating: 4
+  genre:
+  - '32'
 - eventId: 1228096
   start: 2026-12-05T04:53:00Z
-  stop: 2026-12-05T04:54:00Z
+  stop: 2026-12-05T04:55:00Z
   title: Vrijeme Europa danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
@@ -797,7 +876,7 @@
   - '32'
 - eventId: 1228099
   start: 2026-12-05T04:57:00Z
-  stop: 2026-12-05T05:00:00Z
+  stop: 2026-12-05T04:59:00Z
   title: Bez komentara
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
@@ -815,11 +894,15 @@
   - 1311066
   - 1311513
   - 1314678
+  - 1315375
   start: 2026-12-05T04:59:00Z
   stop: 2026-12-05T05:07:00Z
   title: Vijesti na španjolskom jeziku
-  subtitle: ' '
+  subtitle: Vijesti na španjolskom jeziku namijenjene turistima u Hrvatskoj.
   description: Vijesti na španjolskom jeziku namijenjene turistima u Hrvatskoj.
+  ageRating: 4
+  genre:
+  - '32'
 - eventId:
   - 1228100
   - 1291202
@@ -857,11 +940,15 @@
   - 1311067
   - 1311514
   - 1314679
+  - 1315376
   start: 2026-12-05T05:07:00Z
   stop: 2026-12-05T05:09:00Z
   title: Bez komentara
-  subtitle: ' '
+  subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 1228101
   - 1291203
@@ -899,11 +986,15 @@
   - 1311068
   - 1311515
   - 1314680
+  - 1315377
   start: 2026-12-05T05:09:00Z
   stop: 2026-12-05T05:17:00Z
   title: Vijesti na engleskom jeziku
-  subtitle: ' '
+  subtitle: Vijesti na engleskom jeziku namijenjene turistima u Hrvatskoj.
   description: Vijesti na engleskom jeziku namijenjene turistima u Hrvatskoj.
+  ageRating: 4
+  genre:
+  - '32'
 - eventId:
   - 1228102
   - 1291204
@@ -941,11 +1032,15 @@
   - 1311069
   - 1311516
   - 1314681
+  - 1315378
   start: 2026-12-05T05:17:00Z
   stop: 2026-12-05T05:19:00Z
   title: Bez komentara
-  subtitle: ' '
+  subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 1228103
   - 1291205
@@ -991,11 +1086,15 @@
   - 1311070
   - 1311517
   - 1314682
+  - 1315379
   start: 2026-12-05T05:19:00Z
   stop: 2026-12-05T05:27:00Z
   title: 'Studio 4: Znanost'
-  subtitle: ' '
+  subtitle: Kratki pregled aktualnosti iz svijeta znanosti.
   description: Kratki pregled aktualnosti iz svijeta znanosti.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 1283518
   - 1286331
@@ -1072,11 +1171,15 @@
   - 1311071
   - 1311518
   - 1314683
+  - 1315380
   start: 2026-12-05T05:27:00Z
   stop: 2026-12-05T05:55:00Z
   title: Priče iz Hrvatske
-  subtitle: ' '
+  subtitle: Može li se od sitnih komadića plastike napraviti pravo malo remek-djelo? Kako izgleda kad mandarina postane glavna zvijezda škole?
   description: Može li se od sitnih komadića plastike napraviti pravo malo remek-djelo? Kako izgleda kad mandarina postane glavna zvijezda škole? I što čovjeka natjera da sam na jet-skiju krene u dvomjesečnu pustolovinu po Jadranu? To su samo neka od pitanja na koja ćemo danas potražiti odgovore.  A počinjemo nešto mirnijim tempom. Vodimo vas u šetnju istočnom obalom Istre. Budite s nama.
+  ageRating: 4
+  genre:
+  - '128'
 - eventId:
   - 1283519
   - 1286332

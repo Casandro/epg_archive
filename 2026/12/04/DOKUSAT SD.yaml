@@ -182,7 +182,7 @@
   widescreen: true
 - eventId: 1268900
   start: 2026-12-04T18:35:00Z
-  stop: 2026-12-04T19:10:00Z
+  stop: 2026-12-04T19:15:00Z
   title: Teleshopping
   subtitle: Teleshopping
   genre:
@@ -204,7 +204,9 @@
   genre:
   - '166'
   widescreen: true
-- eventId: 1088355
+- eventId:
+  - 1088355
+  - 1312333
   start: 2026-12-04T19:15:00Z
   stop: 2026-12-04T19:45:00Z
   title: Münzengalerie Reppa
@@ -212,11 +214,6 @@
   subtitle: Münzengalerie Reppa
   genre:
   - '166'
-- eventId: 1312333
-  start: 2026-12-04T19:15:00Z
-  stop: 2026-12-04T19:40:00Z
-  title: Münzengalerie Reppa
-  widescreen: true
 - eventId: 1268902
   start: 2026-12-04T19:40:00Z
   stop: 2026-12-04T20:30:00Z
