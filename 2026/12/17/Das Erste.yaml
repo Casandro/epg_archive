@@ -367,7 +367,7 @@
   - 1032768
   - 1035045
   start: 2026-12-17T22:20:00Z
-  stop: 2026-12-17T23:05:00Z
+  stop: 2026-12-17T22:50:00Z
   title: Eine halbe Stunde ist viel Zeit
   subtitle: Die Hochzeit Kurzfilm-Komödie mit Anke Engelke und Michael Ostrowski
   widescreen: true
@@ -385,12 +385,19 @@
   subtitled: true
   hd: true
   audiodesc: true
-- eventId: 1282047
+- eventId:
+  - 1282047
+  - 1302929
   start: 2026-12-17T22:50:00Z
   stop: 2026-12-17T23:00:00Z
   title: Tagesschau
   subtitled: true
-- eventId: 1282048
+  widescreen: true
+  hd: true
+  audiodesc: true
+- eventId:
+  - 1282048
+  - 1302930
   start: 2026-12-17T23:00:00Z
   stop: 2026-12-18T00:33:00Z
   title: 'Der Zürich-Krimi: Borchert und der Tod auf dem Gleis'
@@ -398,6 +405,9 @@
   genre:
   - '16'
   subtitled: true
+  widescreen: true
+  hd: true
+  audiodesc: true
 - eventId:
   - 1035046
   - 817316

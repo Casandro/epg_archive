@@ -270,19 +270,24 @@
   - 1008389
   - 1254864
   start: 2026-12-23T22:00:00Z
-  stop: 2026-12-23T22:35:00Z
+  stop: 2026-12-23T22:20:00Z
   title: Tagesthemen
   subtitle: mit Wetter
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
-- eventId: 1280883
+- eventId:
+  - 1280883
+  - 1302914
   start: 2026-12-23T22:20:00Z
   stop: 2026-12-23T23:50:00Z
   title: Grönemeyer - Alles bleibt anders
   subtitle: Film von Robert Bohrer
   subtitled: true
+  widescreen: true
+  hd: true
+  audiodesc: true
 - eventId:
   - 1008390
   - 1254865
@@ -294,12 +299,19 @@
   subtitled: true
   hd: true
   audiodesc: true
-- eventId: 1280884
+- eventId:
+  - 1280884
+  - 1302915
   start: 2026-12-23T23:50:00Z
   stop: 2026-12-23T23:55:00Z
   title: Tagesschau
   subtitled: true
-- eventId: 1280885
+  widescreen: true
+  hd: true
+  audiodesc: true
+- eventId:
+  - 1280885
+  - 1302916
   start: 2026-12-23T23:55:00Z
   stop: 2026-12-24T01:28:00Z
   title: Die schönste Bescherung
@@ -307,3 +319,6 @@
   genre:
   - '16'
   subtitled: true
+  widescreen: true
+  hd: true
+  audiodesc: true
