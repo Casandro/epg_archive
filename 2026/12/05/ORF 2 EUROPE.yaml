@@ -83,7 +83,7 @@
   - '144'
 - eventId: 1310176
   start: 2026-12-05T04:55:48Z
-  stop: 2026-12-05T05:11:05Z
+  stop: 2026-12-05T05:15:48Z
   title: Mayrs Magazin - Wissen für alle
   genre:
   - '144'
@@ -241,6 +241,13 @@
   description: In der Wochenzusammenfassung der Seitenblicke-Redaktion sehen Sie nochmals die besten Beiträge der vergangenen Fernsehwoche.
   genre:
   - '35'
+- eventId: 1317413
+  start: 2026-12-05T12:49:26Z
+  stop: 2026-12-05T13:03:16Z
+  title: Seitenblicke Weekend
+  description: In der Wochenzusammenfassung der Seitenblicke-Redaktion sehen Sie nochmals die besten Beiträge der vergangenen Fernsehwoche.
+  genre:
+  - '35'
 - eventId: 1122731
   start: 2026-12-05T13:45:00Z
   stop: 2026-12-05T15:10:43Z
@@ -255,6 +262,17 @@
 - eventId: 1310247
   start: 2026-12-05T13:49:48Z
   stop: 2026-12-05T15:15:30Z
+  title: Ausgerechnet Weihnachten
+  description: |-
+    (Fernsehfilm, DEU/AUT 2005)
+    Ausgerechnet am Heiligen Abend bleibt auf der Strecke zwischen Salzburg und München, am Rande der Alpen, ein Zug im Schneegestöber stecken. Unter den Passagieren herrscht helle Aufregung. Sina trifft im Bahnabteil ausgerechnet jenen Menschen, den Sie am allerwenigsten vermisst hat - ihren künftigen Ex-Mann Carl. Während des Wartens auf die Weiterfahrt kommt es zu heftigen zwischenmenschlichen Verwicklungen und Verstrickungen, in denen vor allem die Liebe eine große Rolle spielt.
+    Mit Aglaia Szyszkowitz (Sina), Ulrich Noethen (Carl), Young Shin-Kim (Min Wang), Florian David Fitz (Fritz), Peter Lerchbaumer (Franz), Dagmar Schwarz (Lisl), Dany Sigel (Hilde-Omi), Moritz Basilico (Felix) u.a.
+    Buch: Andrea Stoll und Gabriela Zerhau
+    Regie: Gabriela Zerhau
+    86:17
+- eventId: 1317414
+  start: 2026-12-05T13:49:49Z
+  stop: 2026-12-05T15:15:31Z
   title: Ausgerechnet Weihnachten
   description: |-
     (Fernsehfilm, DEU/AUT 2005)
@@ -307,7 +325,9 @@
     *) Mehr als ein Symbol? Religionen gegen Gewalt an Frauen.
   genre:
   - '115'
-- eventId: 1310252
+- eventId:
+  - 1310252
+  - 1317347
   start: 2026-12-05T15:45:36Z
   stop: 2026-12-05T15:59:36Z
   title: Prisma
@@ -352,6 +372,13 @@
 - eventId: 1310255
   start: 2026-12-05T16:57:45Z
   stop: 2026-12-05T17:50:45Z
+  title: Bürgeranwalt
+  description: "- Schotterstraße - ein Sicherheitsrisiko? Warum wird eine Straße ohne Asphalt mitten in Wien tatsächlich nicht asphaltiert? Seit rund 25 Jahren warten einige Anrainerinnen und Anrainer auf eine längst fällige Asphaltierung der Straße, die zu ihren Häusern führt. \n- Sitzkissen nun doch erlaubt: Frau R. hat sich im letzten Jahr an die Volksanwaltschaft gewandt. Die Pensionistin wollte die Wiener Kammerspiele besuchen. Nach einem Bandscheibenvorfall kann sie jedoch nur mit einem speziellen Keilkissen über einen längeren Zeitraum sitzen. Trotz gültiger Eintrittskarte wurde ihr der Zutritt mit dem Kissen untersagt. \n- Aufschüttung verschärft Hochwassergefahr: Wurde rund um den Bau des Veldener Casinos und die Casino-Garage Bauschutt und Aushubmaterial ohne behördliche Bewilligungen auf einem Grundstück am Ortsrand deponiert? Herr R. will das anhand vieler Fotos beweisen und geht gegen die, seiner Meinung nach, illegale Deponie vor."
+  genre:
+  - '130'
+- eventId: 1317348
+  start: 2026-12-05T16:57:46Z
+  stop: 2026-12-05T17:50:46Z
   title: Bürgeranwalt
   description: "- Schotterstraße - ein Sicherheitsrisiko? Warum wird eine Straße ohne Asphalt mitten in Wien tatsächlich nicht asphaltiert? Seit rund 25 Jahren warten einige Anrainerinnen und Anrainer auf eine längst fällige Asphaltierung der Straße, die zu ihren Häusern führt. \n- Sitzkissen nun doch erlaubt: Frau R. hat sich im letzten Jahr an die Volksanwaltschaft gewandt. Die Pensionistin wollte die Wiener Kammerspiele besuchen. Nach einem Bandscheibenvorfall kann sie jedoch nur mit einem speziellen Keilkissen über einen längeren Zeitraum sitzen. Trotz gültiger Eintrittskarte wurde ihr der Zutritt mit dem Kissen untersagt. \n- Aufschüttung verschärft Hochwassergefahr: Wurde rund um den Bau des Veldener Casinos und die Casino-Garage Bauschutt und Aushubmaterial ohne behördliche Bewilligungen auf einem Grundstück am Ortsrand deponiert? Herr R. will das anhand vieler Fotos beweisen und geht gegen die, seiner Meinung nach, illegale Deponie vor."
   genre:
@@ -437,9 +464,29 @@
   title: ZIB
   genre:
   - '33'
+- eventId: 1317349
+  start: 2026-12-05T22:20:14Z
+  stop: 2026-12-05T22:25:14Z
+  title: ZIB
+  genre:
+  - '33'
 - eventId: 1310260
   start: 2026-12-05T22:28:53Z
   stop: 2026-12-05T23:56:06Z
+  title: Das Glück ist ein Vogerl
+  description: |-
+    (Fernsehfilm, AUT/DEU 2020)
+    Kurz vor Weihnachten läuft es für Franz nicht gut. In der Ehe mit Linn kriselt es, der Job nervt und Tochter Julie pubertiert. Dann wird er auch noch Zeuge eines Autounfalls, bei dem ein alter Mann ums Leben kommt. Kurz darauf begegnet Franz dem Geist des Unfallopfers Egon! Egon braucht Franz, um einer alten, unausgelebten Liebe doch noch sein Herz auszuschütten. Die Dame, Mali, liegt im Krankenhaus im Wachkoma. Die Zeit drängt.
+    Mit Simon Schwarz (Franz), Nikolaus Paryla (Egon), Patricia Aulitzky (Linn), Lucy Gartner (Julie), Julia Edtmeier (Tessa), Lino Gaier (Johannes), Stipe Erceg (Sebastian), Inge Maux (Frau Meier), Maria Hofstätter (Anke), Petra Morzé (Susanne Fleischhacker) u.a.
+    Gast: Waltraut Haas (Mali)
+    Regie: Catalina Molina
+    Drehbuch: Ingrid Kaltenegger
+    Bearbeitung: Christiane Kalss (nach dem Roman von Ingrid Kaltenegger)
+    Koproduktion ORF/BR
+    87.13
+- eventId: 1317350
+  start: 2026-12-05T22:28:54Z
+  stop: 2026-12-05T23:56:07Z
   title: Das Glück ist ein Vogerl
   description: |-
     (Fernsehfilm, AUT/DEU 2020)
@@ -468,6 +515,13 @@
 - eventId: 1310261
   start: 2026-12-05T23:57:23Z
   stop: 2026-12-06T01:25:52Z
+  title: Mein Schwiegervater, der Stinkstiefel
+  description: |-
+    (Komödie, DEU 2015)
+    88.29
+- eventId: 1317351
+  start: 2026-12-05T23:57:24Z
+  stop: 2026-12-06T01:25:53Z
   title: Mein Schwiegervater, der Stinkstiefel
   description: |-
     (Komödie, DEU 2015)
