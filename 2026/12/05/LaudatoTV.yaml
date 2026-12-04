@@ -345,7 +345,7 @@
   - '128'
 - eventId: 1314719
   start: 2026-12-05T07:05:00Z
-  stop: 2026-12-05T07:31:00Z
+  stop: 2026-12-05T07:32:00Z
   title: Superknjiga
   subtitle: Luka se suočava s nevjerojatnim izazovom kada ga tata ostavi upravljati važnim projektom.
   ageRating: 4
@@ -361,7 +361,7 @@
   - '128'
 - eventId: 1314720
   start: 2026-12-05T07:32:00Z
-  stop: 2026-12-05T08:00:00Z
+  stop: 2026-12-05T08:01:00Z
   title: Moje vrijeme s Isusom
   subtitle: 'Crtana serija prati zgode četvero djece, Eve, Josepha, Christine i Enriquea, koji su krenuli na put otkrića. Naši junaci putuju u prošlost kako bi oživjeli svoje omiljene priče iz Evanđelja. '
   ageRating: 4
@@ -418,7 +418,7 @@
   - '128'
 - eventId: 1314723
   start: 2026-12-05T08:21:00Z
-  stop: 2026-12-05T08:49:00Z
+  stop: 2026-12-05T08:50:00Z
   title: Babičini recepti
   subtitle: Uključite se i doživite šarm općine Petrijanec kroz priču babice Nadice Pintarić, miris pečenih zelnih štrukli i slatke žemleače koja mami osmijeh već na prvi zalogaj.
   ageRating: 4
@@ -443,7 +443,7 @@
   - '128'
 - eventId: 1314724
   start: 2026-12-05T08:50:00Z
-  stop: 2026-12-05T09:44:00Z
+  stop: 2026-12-05T09:45:00Z
   title: Neka nam Bog pomogne
   subtitle: Neočekivani povratci i odlasci uzrujali su život u samostanu.
   ageRating: 4
@@ -471,6 +471,14 @@
   title: Oasis in tempore
   subtitle: Najvrijednije što nam je darovano osim života je vrijeme. Smisao postojanja je upoznati darovatelja, uzljubiti ga i tako doći do Neba. Zato iskoristimo vrijeme koje nam je darovano.
   description: Najvrijednije što nam je darovano osim života je vrijeme. Smisao postojanja je upoznati darovatelja, uzljubiti ga i tako doći do Neba. Zato iskoristimo vrijeme koje nam je darovano. Podcast "Oasis in tempore - Oaza u vremenu", nastojat će vam pomoći da otkrijete trenutke vječnosti u vremenu i tako još više upoznate Boga.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId: 1314725
+  start: 2026-12-05T09:45:00Z
+  stop: 2026-12-05T10:37:00Z
+  title: Oasis in tempore
+  subtitle: Najvrijednije što nam je darovano osim života je vrijeme. Smisao postojanja je upoznati darovatelja, uzljubiti ga i tako doći do Neba. Zato iskoristimo vrijeme koje nam je darovano.
   ageRating: 4
   genre:
   - '160'
@@ -528,7 +536,7 @@
   - '160'
 - eventId: 1297889
   start: 2026-12-05T12:11:00Z
-  stop: 2026-12-05T13:07:00Z
+  stop: 2026-12-05T13:08:00Z
   title: U Gospodina polažem sve svoje nade!
   subtitle: U godinama zatočeništva blaženoga Alojzija Stepinca u Krašiću, uz njega je vjerno stajao čovjek koji je dijelio njegovu svakodnevicu, brige i patnju - župnik Josip Vraneković.
   ageRating: 4
@@ -539,6 +547,14 @@
   stop: 2026-12-05T13:52:00Z
   title: Izdvojeno
   subtitle: Emisija "Izdvojeno" pet dana u tjednu donosi aktualne teme iz života Crkve, priča neispričane priče o ljudima, zajednicama i brojnim drugim primjerima koji potiču na dobro i u čovjeku bude nadu.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId: 1314726
+  start: 2026-12-05T13:08:00Z
+  stop: 2026-12-05T13:52:00Z
+  title: Izdvojeno
+  subtitle: Ovoga petka vodimo vas u zapadnu Slavoniju, u malenu župu u mjestu Đulovac.
   ageRating: 4
   genre:
   - '160'
@@ -579,9 +595,17 @@
   - '160'
 - eventId: 1297890
   start: 2026-12-05T14:56:00Z
-  stop: 2026-12-05T16:00:00Z
+  stop: 2026-12-05T15:59:00Z
   title: Život i zdravlje
   subtitle: U novoj emisiji govorimo o aktualnim spoznajama o imunosti.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId: 1314727
+  start: 2026-12-05T15:59:00Z
+  stop: 2026-12-05T18:00:00Z
+  title: 'Krunica i sveta Misa: Međugorje'
+  subtitle: Molitva krunice i sveta Misa iz crkve sv. Jakova u Međugorju.
   ageRating: 4
   genre:
   - '160'
@@ -596,13 +620,15 @@
   - '160'
 - eventId: 1130580
   start: 2026-12-05T18:00:00Z
-  stop: 2026-12-05T19:03:00Z
+  stop: 2026-12-05T19:02:00Z
   title: 'Klanjanje Presvetom Oltarskom Sakramentu: Međugorje...'
   subtitle: Molitva.
   ageRating: 4
   genre:
   - '160'
-- eventId: 1130581
+- eventId:
+  - 1130581
+  - 1314728
   start: 2026-12-05T19:02:00Z
   stop: 2026-12-05T19:10:00Z
   title: Vijesti iz Vatikana
@@ -618,7 +644,9 @@
   ageRating: 4
   genre:
   - '32'
-- eventId: 1130582
+- eventId:
+  - 1130582
+  - 1314729
   start: 2026-12-05T19:10:00Z
   stop: 2026-12-05T19:30:00Z
   title: Izdvojeno
@@ -636,9 +664,23 @@
   - '160'
 - eventId: 1130583
   start: 2026-12-05T19:30:00Z
-  stop: 2026-12-05T20:00:00Z
+  stop: 2026-12-05T19:55:00Z
   title: Živjeti što Bog govori, Živjeti što Bog govori
   subtitle: U emisiji 'Živjeti što Bog govori' otkrivamo na koji način Božje zapovijedi nam pokazuju put prema slobodi, miru i punini života.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId: 1314730
+  start: 2026-12-05T19:55:00Z
+  stop: 2026-12-05T19:59:00Z
+  title: Matija Antolić i prijatelji - Padaj s neba (1..
+  subtitle: Matija Antolić i prijatelji - Padaj s neba (1. adventska).
+  ageRating: 4
+- eventId: 1314731
+  start: 2026-12-05T19:59:00Z
+  stop: 2026-12-05T20:54:00Z
+  title: Novo srce
+  subtitle: Glazba je dar koji dotiče srca, povezuje ljude i ostavlja trag u životima mnogih.
   ageRating: 4
   genre:
   - '160'
@@ -650,6 +692,12 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1314732
+  start: 2026-12-05T20:54:00Z
+  stop: 2026-12-05T21:00:00Z
+  title: MZ Kraljica apostola - Bogu reci da, kao Marija
+  subtitle: Uživajte u pjesmi 'Bogu reci da, kao Marija' koju izvodi MZ Kraljica apostola.
+  ageRating: 4
 - eventId: 1130593
   start: 2026-12-05T21:00:00Z
   stop: 2026-12-05T21:20:00Z
@@ -660,9 +708,17 @@
   - '160'
 - eventId: 1130594
   start: 2026-12-05T21:20:00Z
-  stop: 2026-12-05T22:05:00Z
+  stop: 2026-12-05T22:04:00Z
   title: Domovinu volim, Domovinu volim
   subtitle: Domoljubna glazba.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId: 1314733
+  start: 2026-12-05T22:04:00Z
+  stop: 2026-12-05T22:30:00Z
+  title: Razlog nade
+  subtitle: Emisija "Razlog nade" donosi bit i sažetak Evanđelja nedjeljom i svetkovinama.
   ageRating: 4
   genre:
   - '160'
@@ -688,12 +744,18 @@
   - 1257048
   - 1262097
   start: 2026-12-05T22:31:00Z
-  stop: 2026-12-05T23:02:00Z
+  stop: 2026-12-05T22:55:00Z
   title: Krunica
   subtitle: Molimo zajedno molitvu krunice Blažene Djevice Marije.
   ageRating: 4
   genre:
   - '160'
+- eventId: 1314734
+  start: 2026-12-05T22:55:00Z
+  stop: 2026-12-05T23:02:00Z
+  title: Emanuel - Jedna od nas
+  subtitle: Emanuel - Jedna od nas.
+  ageRating: 4
 - eventId: 1130597
   start: 2026-12-05T23:01:00Z
   stop: 2026-12-05T23:09:00Z
