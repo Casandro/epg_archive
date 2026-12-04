@@ -52,6 +52,12 @@
   genre:
   - '129'
   widescreen: true
+- eventId: 1312483
+  start: 2026-12-05T02:50:00Z
+  stop: 2026-12-05T03:45:00Z
+  title: Tiere vor der Kamera - Highway durch Australien - Auf nach Nordost
+  description: 'Ernst Arendt und Hans Schweiger nehmen uns heute mit durch Australien. Auf dem Stuart Highway nach Norden bis Darwin, ein kleiner Schlenker durch den Kakadu-Nationalpark und dann nach Osten ins Atherton Tableland, 4.000 km voller Tiererlebnisse. Am Wegrand: Wellensittiche, Zebrafinken, Babbler, Apostlebirds, nächtliche Flughunde, Krokodile, Papageienschwärme, Kraniche und Glücksschwalben. Die Kängurus mischen sich unter die Golfspieler und dann das Unmögliche, ein Känguru hoch oben im Baum.'
+  widescreen: true
 - eventId: 1096802
   start: 2026-12-05T03:45:00Z
   stop: 2026-12-05T04:50:00Z
@@ -63,13 +69,16 @@
   widescreen: true
 - eventId: 1268907
   start: 2026-12-05T04:50:00Z
-  stop: 2026-12-05T15:15:00Z
-  title: Teleshopping
+  stop: 2026-12-05T05:00:00Z
+  title: Die Streuobstwiese - Herbst und Winter
   subtitle: Teleshopping
   genre:
   - '166'
   widescreen: true
-- eventId: 1096803
+  description: Im Herbst und Winter verwandelt sich die Streuobstwiese in ein ruhiges und malerisches Paradies. Die Blätter färben sich in leuchtenden Farben und fallen langsam zu Boden, während die Früchte reif sind und zur Ernte bereitstehen. In der winterlichen Stille bieten die kahlen Bäume und die mit Schnee bedeckte Landschaft einen zauberhaften Anblick. Die Streuobstwiese ist auch in den kalten Jahreszeiten ein Ort der Schönheit und des Rückzugs.
+- eventId:
+  - 1096803
+  - 1312491
   start: 2026-12-05T05:00:00Z
   stop: 2026-12-05T15:15:00Z
   title: Teleshopping
@@ -86,14 +95,26 @@
   genre:
   - '129'
   widescreen: true
+- eventId: 1312592
+  start: 2026-12-05T15:20:00Z
+  stop: 2026-12-05T16:20:00Z
+  title: Tiere vor der Kamera - Highway durch die Prärie - Weites Grasland
+  description: Arendt und Schweiger führen durch die nordamerikanische Prärie, bremsen für Bisonherden und beobachten Kraniche über dem Highway. Millionen Vögel ziehen im Frühling durch das Grasland, während entlang der Straße Präriehunde, Antilopen und Bison zu sehen sind. Die Fahrt bietet unterhaltsame Einblicke in die Tierwelt, kommentiert mit einem Augenzwinkern.
+  widescreen: true
 - eventId: 1108371
   start: 2026-12-05T16:20:00Z
-  stop: 2026-12-05T17:30:00Z
+  stop: 2026-12-05T16:30:00Z
   title: Tiere vor der Kamera - Highway durch die Prärie - Offenes Buschland
   subtitle: Tiere vor der Kamera - Highway durch die Prärie - Offenes Buschland
   description: 'Arendt und Schweiger zeigen uns hautnahe Tiererlebnisse: nächtliche Besuche von Opossums und Stinktieren, tagsüber Bisons am Straßenrand. Mit Humor führen sie uns die Welt der Truthähne vor und erleben selbst Überraschungen. Feuer in der Prärie beeindruckt, aber ein alter Bison bleibt gelassen. Kleine Stars wie Schwalben an Ölpumpen und Präriehähne begeistern. Übermütige Bisonkälber geben eine Extra-Vorstellung entlang des Highways durch die Prärie.'
   genre:
   - '129'
+  widescreen: true
+- eventId: 1312593
+  start: 2026-12-05T16:30:00Z
+  stop: 2026-12-05T17:30:00Z
+  title: Tiere vor der Kamera - Highway durch die Prärie - Offenes Buschland
+  description: 'Arendt und Schweiger zeigen uns hautnahe Tiererlebnisse: nächtliche Besuche von Opossums und Stinktieren, tagsüber Bisons am Straßenrand. Mit Humor führen sie uns die Welt der Truthähne vor und erleben selbst Überraschungen. Feuer in der Prärie beeindruckt, aber ein alter Bison bleibt gelassen. Kleine Stars wie Schwalben an Ölpumpen und Präriehähne begeistern. Übermütige Bisonkälber geben eine Extra-Vorstellung entlang des Highways durch die Prärie.'
   widescreen: true
 - eventId: 1128975
   start: 2026-12-05T17:30:00Z
@@ -145,6 +166,11 @@
   genre:
   - '166'
   widescreen: true
+- eventId: 1312605
+  start: 2026-12-05T20:35:00Z
+  stop: 2026-12-05T21:05:00Z
+  title: Münzengalerie Reppa
+  widescreen: true
 - eventId: 1128995
   start: 2026-12-05T21:05:00Z
   stop: 2026-12-05T22:15:00Z
@@ -152,6 +178,11 @@
   subtitle: Teleshopping
   genre:
   - '166'
+  widescreen: true
+- eventId: 1312613
+  start: 2026-12-05T21:10:00Z
+  stop: 2026-12-05T22:15:00Z
+  title: Teleshopping
   widescreen: true
 - eventId: 1128996
   start: 2026-12-05T22:15:00Z
@@ -162,9 +193,15 @@
   genre:
   - '129'
   widescreen: true
+- eventId: 1312614
+  start: 2026-12-05T22:20:00Z
+  stop: 2026-12-05T23:20:00Z
+  title: Tiere vor der Kamera - Highway durch Australien - Bis zur Nordspitze
+  description: Ernst Arendt und Hans Schweiger nehmen uns wieder mit, locker und unterhaltsam geht es durch Australien. Die Strecke zur Nordpitze, die Cape York Road ist Legende, jeder echte Australier muss sie einmal fahren und das Auto dabei ruinieren. Von Brisbane bis zum Cape stoppen wir für Koala, Helmkasuar, Waran, Riesenlaubfrosch, Riesenratte, Rotflügelsittich. Und das Schnabeltier zeigt Verhalten das Arendt/Schweiger noch nie zuvor im Freiland gesehen haben.
+  widescreen: true
 - eventId: 1128997
   start: 2026-12-05T23:20:00Z
-  stop: 2026-12-06T00:25:00Z
+  stop: 2026-12-06T00:15:00Z
   title: Tiere vor der Kamera - Highway durch die Rocky Mountains - Herbst
   subtitle: Tiere vor der Kamera - Highway durch die Rocky Mountains - Herbst
   description: Arendt und Schweiger führen durch Nordamerika, wo Stau von Hirschen verursacht wird und Bergschafe Trucks stoppen. Sie zeigen kuriose Tierverhalten wie Hirsche auf Zebrastreifen und die tumultartige Hirschbrunft in Touristenorten. Neben herrlichen Landschaften werden Bären beim Winterspeckessen und Murmeltiere beim Matratzensammeln gezeigt. Die Reise bietet amüsante Einblicke in das Tierverhalten auf Straßen.
