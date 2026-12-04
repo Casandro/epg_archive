@@ -82,6 +82,7 @@
   ageRating: 4
   genre:
   - '32'
+  description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
 - eventId:
   - 1228078
   - 1291187
@@ -172,16 +173,12 @@
   - 1311053
   - 1311500
   - 1314665
+  - 1315362
   start: 2026-12-05T01:23:00Z
   stop: 2026-12-05T01:27:00Z
   title: '#REPORTAŽE: Stolci'
-  subtitle: ' '
-  description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
-- eventId: 1315362
-  start: 2026-12-05T01:23:00Z
-  stop: 2026-12-05T01:27:00Z
-  title: '#REPORTAŽE'
   subtitle: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+  description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
   ageRating: 4
   genre:
   - '160'
@@ -462,16 +459,12 @@
   - 1311059
   - 1311506
   - 1314671
+  - 1315368
   start: 2026-12-05T02:29:00Z
   stop: 2026-12-05T02:49:00Z
   title: 'Studio 4: Sportske minute'
-  subtitle: ' '
-  description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
-- eventId: 1315368
-  start: 2026-12-05T02:29:00Z
-  stop: 2026-12-05T02:49:00Z
-  title: Sportske minute
   subtitle: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
+  description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
   ageRating: 4
   genre:
   - '160'
@@ -526,16 +519,12 @@
   - 1311060
   - 1311507
   - 1314672
+  - 1315369
   start: 2026-12-05T02:49:00Z
   stop: 2026-12-05T02:53:00Z
   title: '#REPORTAŽE: Parfemi Hrvoje'
-  subtitle: ' '
-  description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
-- eventId: 1315369
-  start: 2026-12-05T02:49:00Z
-  stop: 2026-12-05T02:53:00Z
-  title: '#REPORTAŽE'
   subtitle: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+  description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
   ageRating: 4
   genre:
   - '160'
@@ -1214,7 +1203,7 @@
   - 1291998
   - 1298615
   start: 2026-12-05T05:55:00Z
-  stop: 2026-12-05T06:00:00Z
+  stop: 2026-12-05T05:58:00Z
   title: Bez komentara
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
@@ -1333,7 +1322,9 @@
   genre:
   - '160'
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
-- eventId: 1314684
+- eventId:
+  - 1314684
+  - 1315622
   start: 2026-12-05T06:56:00Z
   stop: 2026-12-05T07:00:00Z
   title: Bez komentara
@@ -1485,14 +1476,16 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
 - eventId: 1256527
   start: 2026-12-05T09:35:00Z
-  stop: 2026-12-05T09:45:00Z
+  stop: 2026-12-05T09:42:00Z
   title: 'Studio 4: Sport'
   subtitle: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
   ageRating: 4
   genre:
   - '160'
   description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
-- eventId: 1314685
+- eventId:
+  - 1314685
+  - 1315623
   start: 2026-12-05T09:42:00Z
   stop: 2026-12-05T09:47:00Z
   title: Poslovne vijesti
@@ -1509,7 +1502,9 @@
   genre:
   - '32'
   description: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
-- eventId: 1314686
+- eventId:
+  - 1314686
+  - 1315624
   start: 2026-12-05T09:47:00Z
   stop: 2026-12-05T09:54:00Z
   title: 'Studio 4: Znanost'
@@ -1526,7 +1521,9 @@
   genre:
   - '160'
   description: Kratki pregled aktualnosti iz svijeta znanosti.
-- eventId: 1314687
+- eventId:
+  - 1314687
+  - 1315625
   start: 2026-12-05T09:54:00Z
   stop: 2026-12-05T10:00:00Z
   title: Bez komentara
@@ -1867,14 +1864,16 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
 - eventId: 1256567
   start: 2026-12-05T15:26:00Z
-  stop: 2026-12-05T15:30:00Z
+  stop: 2026-12-05T15:29:00Z
   title: Bez komentara
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   ageRating: 4
   genre:
   - '160'
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
-- eventId: 1314688
+- eventId:
+  - 1314688
+  - 1315626
   start: 2026-12-05T15:29:00Z
   stop: 2026-12-05T15:55:00Z
   title: 'Agenda: Svijet, vanjskopolitički magazin'
@@ -1908,7 +1907,9 @@
   genre:
   - '160'
   description: Tjedna emisija o gospodarstvu koja govori o onome što drugi prešućuju. Je li sve onakvo kakvim se na prvi pogled čini?
-- eventId: 1314689
+- eventId:
+  - 1314689
+  - 1315627
   start: 2026-12-05T15:57:00Z
   stop: 2026-12-05T16:20:00Z
   title: Druga strana
@@ -1925,7 +1926,9 @@
   genre:
   - '160'
   description: Emisija posvećena Hrvatima u domovini i svijetu.
-- eventId: 1314690
+- eventId:
+  - 1314690
+  - 1315628
   start: 2026-12-05T16:22:00Z
   stop: 2026-12-05T17:00:00Z
   title: Globalna Hrvatska
@@ -1942,7 +1945,9 @@
   genre:
   - '160'
   description: Televizija Student je otvorena za sve mlade profesionalce, kreativce, umjetnike i novinare nove generacije, a pokrenuli su je profesori i studenti FPZG-a.
-- eventId: 1314691
+- eventId:
+  - 1314691
+  - 1315629
   start: 2026-12-05T17:05:00Z
   stop: 2026-12-05T17:32:00Z
   title: TV student
@@ -1959,7 +1964,9 @@
   genre:
   - '32'
   description: Ekipe HTV-a iz svih hrvatskih županija donose najzanimljivije aktualne događaje i priče iz cijele zemlje, a tu je i detaljna regionalna vremenska prognoza.
-- eventId: 1314692
+- eventId:
+  - 1314692
+  - 1315630
   start: 2026-12-05T17:35:00Z
   stop: 2026-12-05T17:50:00Z
   title: Regionalni dnevnik
@@ -1985,7 +1992,7 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
 - eventId: 1256575
   start: 2026-12-05T17:54:00Z
-  stop: 2026-12-05T17:55:00Z
+  stop: 2026-12-05T17:56:00Z
   title: Vrijeme Europa sutra
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 40 mjesta u Europi - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
@@ -2003,7 +2010,9 @@
   genre:
   - '32'
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
-- eventId: 1314693
+- eventId:
+  - 1314693
+  - 1315631
   start: 2026-12-05T17:56:00Z
   stop: 2026-12-05T18:00:00Z
   title: Vrijeme svijet sutra
@@ -2092,14 +2101,16 @@
   description: Pregled sadržaja iz zemlje i svijeta prikazanih u emisiji Studio 4. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života.
 - eventId: 1256586
   start: 2026-12-05T20:46:00Z
-  stop: 2026-12-05T21:13:00Z
+  stop: 2026-12-05T21:12:00Z
   title: Veterani mira
   subtitle: Tjedna emisija, u razgovoru u studiju i reportažama rasvjetljava i nastoji riješiti probleme s kojima se susreću branitelji te senzibilizirati javnost.
   ageRating: 4
   genre:
   - '160'
   description: Tjedna emisija, u razgovoru u studiju i reportažama rasvjetljava i nastoji riješiti probleme s kojima se susreću branitelji te senzibilizirati javnost.
-- eventId: 1314694
+- eventId:
+  - 1314694
+  - 1315632
   start: 2026-12-05T21:12:00Z
   stop: 2026-12-05T21:40:00Z
   title: Slovačka priča
@@ -2116,7 +2127,9 @@
   genre:
   - '160'
   description: 'Hrvati su današnje prostore Slovačke Republike naseljavali u tri velika vala, uglavnom bježeći pred Turcima. Doselili su se sredinom 16. te sredinom i potkraj 17. stoljeća. Uglavnom iz Like i Banovine. Tada je i nastala zajednica gradišćanskih Hrvata. Nakon raspada Austrougarske Monarhije zapadna Ugarska podijeljena je između Austrije, Mađarske i Čehoslovačke, a danas su se u Slovačkoj očuvala samo četiri gradišćanska naselja: Čunovo, Hrvatski Jandrof, Devinsko Novo Selo i Hrvatski Grob. Ta su naselja danas i službeno dijelovi Bratislave.  Čunovo i Hrvatski Jandrof smješteni su uz desnu obalu Dunava, južno od Bratislave, i u njima je najbolje očuvan hrvatski govor. U Devinskom Novom Selu i Hrvatskom Grobu slovakizacija je bila znatno jača, ali i danas se ondje mogu čuti hrvatske riječi. Hrvati se u Slovačkoj okupljaju kako bi očuvali jezik, tradiciju i nacionalnu svijest.  I sve to oni nesebično prenose na nove naraštaje.  Dokumentarni film o gradišćanskim Hrvatima u Slovačkoj govori o njihovom zajedništvu, očuvanju tradicije, kulture, ali i o ljudima koji su okruženi njima u Slovačkoj zavoljeli hrvatsku glazbu i redovito odlaze u Hrvatsku - na ljetovanje, ali i kao vatrogasci.'
-- eventId: 1314695
+- eventId:
+  - 1314695
+  - 1315633
   start: 2026-12-05T21:40:00Z
   stop: 2026-12-05T21:42:00Z
   title: 'HRT100 Vremeplov: Gospodarski problemi Jugoslavije i štrajkovi 1989.'
@@ -2139,7 +2152,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1314696
+- eventId:
+  - 1314696
+  - 1315634
   start: 2026-12-05T21:42:00Z
   stop: 2026-12-05T22:02:00Z
   title: 'Studio 4: U fokusu'
@@ -2156,7 +2171,9 @@
   genre:
   - '160'
   description: U fokusu razgovaramo o temama koje zaokupljaju život. Od društvenih zbivanja do kulturnih događaja, naši sugovornici progovorit će i odgovoriti na sva ponekad osjetljiva pitanja o kojima se inače možda tek šapuće na kavi s prijateljima.
-- eventId: 1314697
+- eventId:
+  - 1314697
+  - 1315635
   start: 2026-12-05T22:02:00Z
   stop: 2026-12-05T22:06:00Z
   title: '#REPORTAŽE: PMF'
@@ -2179,7 +2196,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1314698
+- eventId:
+  - 1314698
+  - 1315636
   start: 2026-12-05T22:06:00Z
   stop: 2026-12-05T22:10:00Z
   title: Bez komentara
@@ -2261,7 +2280,7 @@
   description: Vijesti iz kulture svakodnevno prate događaje iz različitih područja kulture i umjetnosti.
 - eventId: 1256599
   start: 2026-12-05T23:17:00Z
-  stop: 2026-12-05T23:19:00Z
+  stop: 2026-12-05T23:47:00Z
   title: Auto Market Magazin
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   ageRating: 4
@@ -2279,7 +2298,9 @@
   genre:
   - '160'
   description: U emisiji za ljubitelje automobila svaki tjedan predstavljaju se novi modeli automobila, tehnološke inovacije, testiraju nova vozila, donose savjeti o održavanju.
-- eventId: 1314699
+- eventId:
+  - 1314699
+  - 1315637
   start: 2026-12-05T23:47:00Z
   stop: 2026-12-06T00:05:00Z
   title: Regionalni dnevnik
