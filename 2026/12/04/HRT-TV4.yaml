@@ -2652,7 +2652,7 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
 - eventId: 1225124
   start: 2026-12-04T17:54:00Z
-  stop: 2026-12-04T17:55:00Z
+  stop: 2026-12-04T17:56:00Z
   title: Vrijeme Europa sutra
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 40 mjesta u Europi - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
@@ -2708,7 +2708,9 @@
   title: Vrijeme svijet sutra
   subtitle: ' '
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
-- eventId: 1315386
+- eventId:
+  - 1315386
+  - 1321093
   start: 2026-12-04T17:56:00Z
   stop: 2026-12-04T18:00:00Z
   title: Vrijeme Svijet sutra
@@ -2734,14 +2736,16 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
 - eventId: 1225128
   start: 2026-12-04T18:53:00Z
-  stop: 2026-12-04T18:55:00Z
+  stop: 2026-12-04T18:54:00Z
   title: Vrijeme Europa sutra
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
   genre:
   - '32'
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
-- eventId: 1225129
+- eventId:
+  - 1225129
+  - 1321094
   start: 2026-12-04T18:54:00Z
   stop: 2026-12-04T18:56:00Z
   title: Vrijeme Europa sutra
@@ -2800,7 +2804,9 @@
   title: Vrijeme svijet sutra
   subtitle: ' '
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
-- eventId: 1315358
+- eventId:
+  - 1315358
+  - 1321095
   start: 2026-12-04T18:56:00Z
   stop: 2026-12-04T19:00:00Z
   title: Vrijeme Svijet sutra
@@ -2839,7 +2845,7 @@
   description: Aktualne informacije o cestovnom i trajektnom prometu, uz javljanja iz Hrvatskog autokluba.
 - eventId: 1225132
   start: 2026-12-04T19:00:00Z
-  stop: 2026-12-04T19:04:00Z
+  stop: 2026-12-04T19:01:00Z
   title: '#REPORTAŽE: Parfemi Hrvoje'
   subtitle: Aktualne informacije o cestovnom i trajektnom prometu, uz javljanja iz Hrvatskog autokluba.
   ageRating: 4
@@ -2866,6 +2872,14 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1321096
+  start: 2026-12-04T19:01:00Z
+  stop: 2026-12-04T19:05:00Z
+  title: '#REPORTAŽE'
+  subtitle: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 1319412
   - 1320498
@@ -2874,7 +2888,9 @@
   title: Potrošački kod
   subtitle: ' '
   description: u ovotjednom Potrošačkom kodu govorimo o patvorenoj hrani. U međunarodnoj akciji Europola i Interpola, provedenoj u 57 zemalja, uključujući i Hrvatsku, razotkrivene su milijunske prijevare s hranom. Kako se takve prijevare otkrivaju na hrvatskom tržištu?  O tome razgovaramo s Ružicom Vazdar, načelnicom Sektora sanitarne inspekcije Državnog inspektorata.
-- eventId: 1225133
+- eventId:
+  - 1225133
+  - 1321097
   start: 2026-12-04T19:05:00Z
   stop: 2026-12-04T19:30:00Z
   title: Potrošački kod
@@ -2892,7 +2908,9 @@
   genre:
   - '160'
   description: Emisija o ekologiji, održivom razvoju, održivom gospodarenju otpadom, obnovljivim izvorima energije i energetskoj učinkovitosti. Na popularno-edukativan način promiče važnost zaštite okoliša.
-- eventId: 1225135
+- eventId:
+  - 1225135
+  - 1321098
   start: 2026-12-04T19:56:00Z
   stop: 2026-12-04T20:00:00Z
   title: Bez komentara
@@ -2941,7 +2959,9 @@
   title: Priče iz Hrvatske
   subtitle: ' '
   description: Može li se od sitnih komadića plastike napraviti pravo malo remek-djelo? Kako izgleda kad mandarina postane glavna zvijezda škole? I što čovjeka natjera da sam na jet-skiju krene u dvomjesečnu pustolovinu po Jadranu? To su samo neka od pitanja na koja ćemo danas potražiti odgovore.  A počinjemo nešto mirnijim tempom. Vodimo vas u šetnju istočnom obalom Istre. Budite s nama.
-- eventId: 1225141
+- eventId:
+  - 1225141
+  - 1321099
   start: 2026-12-04T21:15:00Z
   stop: 2026-12-04T21:44:00Z
   title: Priče iz Hrvatske
@@ -2962,7 +2982,7 @@
   - 1291974
   - 1298610
   start: 2026-12-04T21:44:00Z
-  stop: 2026-12-04T22:03:00Z
+  stop: 2026-12-04T22:04:00Z
   title: 'Studio 4: Sportske minute'
   subtitle: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
   description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
@@ -3040,6 +3060,14 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1321100
+  start: 2026-12-04T22:04:00Z
+  stop: 2026-12-04T22:08:00Z
+  title: '#REPORTAŽE'
+  subtitle: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1225143
   start: 2026-12-04T22:05:00Z
   stop: 2026-12-04T22:09:00Z
@@ -3095,6 +3123,7 @@
   - 1290985
   - 1291976
   - 1298612
+  - 1321101
   start: 2026-12-04T22:08:00Z
   stop: 2026-12-04T22:10:00Z
   title: Bez komentara
@@ -3134,7 +3163,7 @@
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 1225145
   start: 2026-12-04T22:10:00Z
-  stop: 2026-12-04T22:19:00Z
+  stop: 2026-12-04T22:20:00Z
   title: Vijesti na engleskom jeziku
   subtitle: Vijesti na engleskom jeziku namijenjene turistima u Hrvatskoj.
   ageRating: 4
@@ -3149,7 +3178,9 @@
   title: Vijesti na španjolskom jeziku
   subtitle: ' '
   description: Vijesti na španjolskom jeziku namijenjene turistima u Hrvatskoj.
-- eventId: 1225146
+- eventId:
+  - 1225146
+  - 1321102
   start: 2026-12-04T22:20:00Z
   stop: 2026-12-04T22:30:00Z
   title: Vijesti na španjolskom jeziku
@@ -3176,6 +3207,14 @@
   genre:
   - '160'
   description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+- eventId: 1321103
+  start: 2026-12-04T22:50:00Z
+  stop: 2026-12-04T22:56:00Z
+  title: '#REPORTAŽE'
+  subtitle: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 1319418
   - 1320504
@@ -3184,7 +3223,9 @@
   title: '#REPORTAŽE: Parfemi Hrvoje'
   subtitle: ' '
   description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
-- eventId: 1225149
+- eventId:
+  - 1225149
+  - 1321104
   start: 2026-12-04T22:56:00Z
   stop: 2026-12-04T23:00:00Z
   title: Bez komentara
@@ -3195,7 +3236,7 @@
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 1225150
   start: 2026-12-04T23:00:00Z
-  stop: 2026-12-04T23:08:00Z
+  stop: 2026-12-04T23:10:00Z
   title: Vijesti flash
   subtitle: Pregled najnovijih vijesti iz zemlje i svijeta u kratkoj i britkoj formi.
   ageRating: 4
@@ -3210,7 +3251,9 @@
   title: Vijesti iz kulture
   subtitle: ' '
   description: Vijesti iz kulture svakodnevno prate događaje iz različitih područja kulture i umjetnosti.
-- eventId: 1225151
+- eventId:
+  - 1225151
+  - 1321105
   start: 2026-12-04T23:10:00Z
   stop: 2026-12-04T23:17:00Z
   title: Vijesti iz kulture
@@ -3227,7 +3270,9 @@
   title: Potrošački kod
   subtitle: ' '
   description: u ovotjednom Potrošačkom kodu govorimo o patvorenoj hrani. U međunarodnoj akciji Europola i Interpola, provedenoj u 57 zemalja, uključujući i Hrvatsku, razotkrivene su milijunske prijevare s hranom. Kako se takve prijevare otkrivaju na hrvatskom tržištu?  O tome razgovaramo s Ružicom Vazdar, načelnicom Sektora sanitarne inspekcije Državnog inspektorata.
-- eventId: 1225152
+- eventId:
+  - 1225152
+  - 1321106
   start: 2026-12-04T23:17:00Z
   stop: 2026-12-04T23:42:00Z
   title: Potrošački kod
