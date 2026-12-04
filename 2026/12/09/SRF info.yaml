@@ -277,6 +277,9 @@
   widescreen: true
   hd: true
   subtitle: Debatte über neue Atomkraftwerke
+  description: |-
+    Soll die Schweiz den Bau neuer Atomkraftwerke grundsätzlich wieder erlauben?
+    Schweiz 2026
 - eventId: 1248281
   start: 2026-12-09T09:05:00Z
   stop: 2026-12-09T09:40:00Z
@@ -292,6 +295,9 @@
   widescreen: true
   hd: true
   subtitle: Debatte über neue Atomkraftwerke
+  description: |-
+    Soll die Schweiz den Bau neuer Atomkraftwerke grundsätzlich wieder erlauben?
+    Schweiz 2026
 - eventId: 1248283
   start: 2026-12-09T10:05:00Z
   stop: 2026-12-09T11:10:00Z
@@ -322,13 +328,38 @@
   widescreen: true
   hd: true
   subtitle: Debatte über neue Atomkraftwerke
+  description: |-
+    Soll die Schweiz den Bau neuer Atomkraftwerke grundsätzlich wieder erlauben?
+    Schweiz 2026
 - eventId: 1248291
   start: 2026-12-09T12:25:00Z
-  stop: 2026-12-09T13:00:00Z
-  title: Kassensturz
+  stop: 2026-12-09T12:35:00Z
+  title: Tagesschau kompakt
   subtitle: Die Sendung über Konsum, Geld und Arbeit
   widescreen: true
   subtitled: true
+  hd: true
+  genre:
+  - '32'
+- eventId: 1300696
+  start: 2026-12-09T12:35:00Z
+  stop: 2026-12-09T12:40:00Z
+  title: Meteo
+  subtitle: Mittagsausgabe
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1300697
+  start: 2026-12-09T12:40:00Z
+  stop: 2026-12-09T13:00:00Z
+  title: Controvers
+  subtitle: Debatte über neue Atomkraftwerke
+  description: |-
+    Soll die Schweiz den Bau neuer Atomkraftwerke grundsätzlich wieder erlauben?
+    Schweiz 2026
+  widescreen: true
   hd: true
 - eventId: 1248292
   start: 2026-12-09T13:00:00Z
@@ -342,8 +373,8 @@
   hd: true
 - eventId: 1248293
   start: 2026-12-09T13:05:00Z
-  stop: 2026-12-09T13:10:00Z
-  title: Meteo
+  stop: 2026-12-09T13:15:00Z
+  title: Tagesschau kompakt
   subtitle: Mittagsausgabe
   genre:
   - '32'
@@ -357,6 +388,24 @@
   widescreen: true
   hd: true
   subtitle: Debatte über neue Atomkraftwerke
+- eventId: 1300698
+  start: 2026-12-09T13:15:00Z
+  stop: 2026-12-09T13:20:00Z
+  title: Meteo
+  subtitle: Mittagsausgabe
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1300699
+  start: 2026-12-09T13:20:00Z
+  stop: 2026-12-09T13:55:00Z
+  title: Kassensturz
+  subtitle: Die Sendung über Konsum, Geld und Arbeit
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1248295
   start: 2026-12-09T13:35:00Z
   stop: 2026-12-09T13:40:00Z
@@ -380,6 +429,39 @@
 - eventId: 1248297
   start: 2026-12-09T13:45:00Z
   stop: 2026-12-09T14:20:00Z
+  title: Puls
+  subtitle: Härtetest Swiss Epic - Notärzte und Mountainbiker am Limit
+  description: |-
+    Schlamm, Stürze und körperliche Grenzerfahrungen: Beim Swiss Epic - einem der härtesten Mountainbike-Rennen in Europa - arbeiten die «Puls Check»-Ärzte Willi Balandies und Afreed Ashraf im Rettungsteam mit. Dabei erleben sie, was Menschen leisten können, wenn sie an ihre Grenzen kommen.
+    Schweiz 2026
+  genre:
+  - '144'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1300700
+  start: 2026-12-09T13:55:00Z
+  stop: 2026-12-09T14:05:00Z
+  title: Tagesschau kompakt
+  subtitle: Mittagsausgabe
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1300701
+  start: 2026-12-09T14:05:00Z
+  stop: 2026-12-09T14:10:00Z
+  title: Meteo
+  subtitle: Mittagsausgabe
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1300702
+  start: 2026-12-09T14:10:00Z
+  stop: 2026-12-09T14:45:00Z
   title: Puls
   subtitle: Härtetest Swiss Epic - Notärzte und Mountainbiker am Limit
   description: |-
@@ -419,11 +501,31 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1248302
-  start: 2026-12-09T15:00:00Z
-  stop: 2026-12-09T15:05:00Z
+- eventId: 1300703
+  start: 2026-12-09T14:45:00Z
+  stop: 2026-12-09T14:55:00Z
   title: Tagesschau kompakt
   subtitle: Mittagsausgabe
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1300704
+  start: 2026-12-09T14:55:00Z
+  stop: 2026-12-09T15:00:00Z
+  title: Meteo
+  subtitle: Mittagsausgabe
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1248302
+  start: 2026-12-09T15:00:00Z
+  stop: 2026-12-09T15:35:00Z
+  title: Tagesschau kompakt
+  subtitle: Die Sendung über Konsum, Geld und Arbeit
   genre:
   - '32'
   widescreen: true
@@ -447,6 +549,16 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1300705
+  start: 2026-12-09T15:35:00Z
+  stop: 2026-12-09T15:45:00Z
+  title: Tagesschau kompakt
+  subtitle: Mittagsausgabe
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1266138
   start: 2026-12-09T15:45:00Z
   stop: 2026-12-09T15:50:00Z
@@ -459,14 +571,17 @@
   hd: true
 - eventId: 1266139
   start: 2026-12-09T15:50:00Z
-  stop: 2026-12-09T15:55:00Z
+  stop: 2026-12-09T17:00:00Z
   title: Meteo
-  subtitle: Mittagsausgabe
+  subtitle: Killt KI unsere Jobs?
   genre:
   - '32'
   widescreen: true
   subtitled: true
   hd: true
+  description: |-
+    Mehr als jeder vierte Job in der Schweiz gerät wegen künstlicher Intelligenz unter Druck, zeigt eine aktuelle Studie. Während Unternehmen auf mehr Produktivität hoffen, sorgen sich besonders junge Erwerbstätige um ihre berufliche Zukunft. Wer gewinnt und wer verliert im KI-Zeitalter?
+    Schweiz 2026
 - eventId: 1266140
   start: 2026-12-09T15:55:00Z
   stop: 2026-12-09T17:00:00Z

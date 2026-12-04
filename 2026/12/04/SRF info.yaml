@@ -188,6 +188,20 @@
   - '64'
   widescreen: true
   hd: true
+- eventId: 1300638
+  start: 2026-12-04T02:50:00Z
+  stop: 2026-12-04T03:19:00Z
+  title: 10 vor 10
+  description: |-
+    Mafia mitten in Basel
+    Nein zum Budget
+    Musikalischer Zwilling
+    Schweiz 2026
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1049716
   start: 2026-12-04T02:55:00Z
   stop: 2026-12-04T03:00:00Z
@@ -206,9 +220,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1049718
-  start: 2026-12-04T03:25:00Z
-  stop: 2026-12-04T03:30:00Z
+- eventId: 1300667
+  start: 2026-12-04T03:19:00Z
+  stop: 2026-12-04T03:20:00Z
   title: Meteo
   subtitle: Spätausgabe
   genre:
@@ -216,6 +230,31 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1300668
+  start: 2026-12-04T03:20:00Z
+  stop: 2026-12-04T03:25:00Z
+  title: Sportflash
+  subtitle: Die Sportnews des Tages
+  description: |-
+    Aktionen, Reaktionen, Emotionen - der «Sportflash» bringt das Sportgeschehen aus aller Welt in wenigen Minuten auf den Punkt. Immer mit den wichtigsten News und den besten Bildern des Tages.
+    Schweiz 2026
+  genre:
+  - '64'
+  widescreen: true
+  hd: true
+- eventId: 1049718
+  start: 2026-12-04T03:25:00Z
+  stop: 2026-12-04T03:35:00Z
+  title: Schweizer Cup - Highlights Männer
+  subtitle: Die besten Spiele, Szenen und Tore
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+  description: |-
+    Runde für Runde schreibt der Schweizer Fussballcup seine eigenen Geschichten. Eine Sensation liegt in der Luft, wenn ein unterklassiger Verein einem Super-Ligisten ein Bein zu stellen versucht. Das Magazin bietet den Rundumservice mit den besten Spielen, Szenen und Toren der aktuellen Cup-Runde.
+    Schweiz 2026
 - eventId: 1049719
   start: 2026-12-04T03:30:00Z
   stop: 2026-12-04T03:35:00Z
@@ -251,8 +290,23 @@
   hd: true
 - eventId: 1049722
   start: 2026-12-04T03:50:00Z
-  stop: 2026-12-04T04:15:00Z
+  stop: 2026-12-04T04:14:00Z
   title: 10 vor 10
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+  description: |-
+    Mafia mitten in Basel
+    Nein zum Budget
+    Musikalischer Zwilling
+    Schweiz 2026
+- eventId: 1300670
+  start: 2026-12-04T04:14:00Z
+  stop: 2026-12-04T04:15:00Z
+  title: Meteo
+  subtitle: Spätausgabe
   genre:
   - '32'
   widescreen: true
@@ -261,20 +315,23 @@
 - eventId: 1049723
   start: 2026-12-04T04:15:00Z
   stop: 2026-12-04T04:20:00Z
-  title: Meteo
-  subtitle: Spätausgabe
+  title: Sportflash
+  subtitle: Die Sportnews des Tages
   genre:
   - '32'
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1049724
-  start: 2026-12-04T04:20:00Z
-  stop: 2026-12-04T04:25:00Z
-  title: Sportflash
-  subtitle: Die Sportnews des Tages
   description: |-
     Aktionen, Reaktionen, Emotionen - der «Sportflash» bringt das Sportgeschehen aus aller Welt in wenigen Minuten auf den Punkt. Immer mit den wichtigsten News und den besten Bildern des Tages.
+    Schweiz 2026
+- eventId: 1049724
+  start: 2026-12-04T04:20:00Z
+  stop: 2026-12-04T04:35:00Z
+  title: Schweizer Cup - Highlights Männer
+  subtitle: Die besten Spiele, Szenen und Tore
+  description: |-
+    Runde für Runde schreibt der Schweizer Fussballcup seine eigenen Geschichten. Eine Sensation liegt in der Luft, wenn ein unterklassiger Verein einem Super-Ligisten ein Bein zu stellen versucht. Das Magazin bietet den Rundumservice mit den besten Spielen, Szenen und Toren der aktuellen Cup-Runde.
     Schweiz 2026
   genre:
   - '64'
@@ -345,7 +402,7 @@
   hd: true
 - eventId: 1282863
   start: 2026-12-04T05:15:00Z
-  stop: 2026-12-04T05:20:00Z
+  stop: 2026-12-04T05:25:00Z
   title: Sportflash
   subtitle: Die Sportnews des Tages
   description: |-
@@ -379,6 +436,15 @@
   - '64'
   widescreen: true
   hd: true
+- eventId: 1300671
+  start: 2026-12-04T05:25:00Z
+  stop: 2026-12-04T05:50:00Z
+  title: Schweiz aktuell
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1282867
   start: 2026-12-04T05:30:00Z
   stop: 2026-12-04T05:50:00Z
@@ -399,11 +465,11 @@
   hd: true
 - eventId: 1282868
   start: 2026-12-04T05:50:00Z
-  stop: 2026-12-04T05:55:00Z
-  title: Sportflash
-  subtitle: Die Sportnews des Tages
+  stop: 2026-12-04T06:05:00Z
+  title: Schweizer Cup - Highlights Männer
+  subtitle: Die besten Spiele, Szenen und Tore
   description: |-
-    Aktionen, Reaktionen, Emotionen - der «Sportflash» bringt das Sportgeschehen aus aller Welt in wenigen Minuten auf den Punkt. Immer mit den wichtigsten News und den besten Bildern des Tages.
+    Runde für Runde schreibt der Schweizer Fussballcup seine eigenen Geschichten. Eine Sensation liegt in der Luft, wenn ein unterklassiger Verein einem Super-Ligisten ein Bein zu stellen versucht. Das Magazin bietet den Rundumservice mit den besten Spielen, Szenen und Toren der aktuellen Cup-Runde.
     Schweiz 2026
   genre:
   - '64'
@@ -465,7 +531,7 @@
   hd: true
 - eventId: 1049738
   start: 2026-12-04T06:30:00Z
-  stop: 2026-12-04T06:45:00Z
+  stop: 2026-12-04T06:40:00Z
   title: Schweizer Cup - Highlights Männer
   subtitle: Die besten Spiele, Szenen und Tore
   description: |-
@@ -487,12 +553,30 @@
   - '64'
   widescreen: true
   hd: true
+- eventId: 1300687
+  start: 2026-12-04T06:40:00Z
+  stop: 2026-12-04T07:00:00Z
+  title: Schweiz aktuell
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1049740
   start: 2026-12-04T06:45:00Z
   stop: 2026-12-04T07:05:00Z
   title: Schweiz aktuell
   genre:
   - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1300688
+  start: 2026-12-04T07:00:00Z
+  stop: 2026-12-04T07:30:00Z
+  title: SRFglobal
+  subtitle: Von Hormus bis Panama - wer gewinnt den Kampf um die Seewege?
+  description: "Über 80 Prozent des Welthandels laufen übers Meer. Die Blockade von Hormus zeigt, wie verletzlich die Meerengen sind. Wer gewinnt den Kampf um die Seewege? \nSchweiz 2026"
   widescreen: true
   subtitled: true
   hd: true
@@ -507,6 +591,17 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1300689
+  start: 2026-12-04T07:30:00Z
+  stop: 2026-12-04T08:05:00Z
+  title: Einstein
+  subtitle: Fitness-Tracker - Wie genau messen sie?
+  description: "Tobias Müller lässt sich Tag und Nacht von 5 verschiedenen Fitness- und Gesundheitstrackern vermessen. Wie genau sind sie?  \n\nSchweiz 2026"
+  genre:
+  - '144'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1050172
   start: 2026-12-04T07:35:00Z
   stop: 2026-12-04T08:10:00Z
@@ -515,6 +610,19 @@
   description: "Tobias Müller lässt sich Tag und Nacht von 5 verschiedenen Fitness- und Gesundheitstrackern vermessen. Wie genau sind sie?  \n\nSchweiz 2026"
   genre:
   - '144'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1300690
+  start: 2026-12-04T08:05:00Z
+  stop: 2026-12-04T08:35:00Z
+  title: Kulturplatz - Swiss Success Stories
+  subtitle: Ballerina jenseits der Grenzen | Folge 1
+  description: |-
+    Mit eiserner Disziplin, Verzicht und bedingungslosem Fokus hat sich die Schweizerin Laura Fernandez Gromova zur Ballerina von internationalem Rang hochgetanzt. Dabei gilt das Naturgesetz: Jeder Erfolg hat seinen Preis.
+    Schweiz 2026
+  genre:
+  - '112'
   widescreen: true
   subtitled: true
   hd: true
@@ -539,6 +647,17 @@
   description: "Tobias Müller lässt sich Tag und Nacht von 5 verschiedenen Fitness- und Gesundheitstrackern vermessen. Wie genau sind sie?  \n\nSchweiz 2026"
   genre:
   - '144'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1300692
+  start: 2026-12-04T09:10:00Z
+  stop: 2026-12-04T10:25:00Z
+  title: Club
+  subtitle: 'Aeschi und Graber: Wie wild wird die Bundesratswahl?'
+  description: |-
+    Kein Romand, keine Frau: Die SVP provoziert mit ihrem Bundesratsticket über Partei- und Sprachgrenzen hinweg.
+    Schweiz 2026
   widescreen: true
   subtitled: true
   hd: true
