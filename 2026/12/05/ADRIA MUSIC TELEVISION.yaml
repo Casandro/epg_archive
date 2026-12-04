@@ -1,6 +1,6 @@
 - eventId: 1130487
   start: 2026-12-05T01:00:00Z
-  stop: 2026-12-05T03:00:00Z
+  stop: 2026-12-05T05:00:00Z
   title: Adria Music TV program
   subtitle: Uživajte uz dobru priču i još bolju muziku naših cijenjenih i dragih gostiju koji rado svoje vrijeme provode i sa nama i sa vama.
   ageRating: 4
@@ -16,7 +16,9 @@
   title: Kafansko veče
   subtitle: Zabavna emisija "Kafansko veče" u studiju uređenom poput prave balkanske kafane ugošćuje popularne izvođače iz BiH i regiona.
   ageRating: 4
-- eventId: 1130501
+- eventId:
+  - 1130501
+  - 1316713
   start: 2026-12-05T05:00:00Z
   stop: 2026-12-05T07:00:00Z
   title: Adria Music TV program
@@ -34,13 +36,15 @@
   - '96'
 - eventId: 1130513
   start: 2026-12-05T07:00:00Z
-  stop: 2026-12-05T10:15:00Z
+  stop: 2026-12-05T09:00:00Z
   title: Adria Music TV program
   subtitle: 'Miks najvećih hitova domaće pop muzike. Uživajte i opustite se uz naš muzički program! '
   ageRating: 4
   genre:
   - '96'
-- eventId: 1130532
+- eventId:
+  - 1130532
+  - 1316714
   start: 2026-12-05T09:00:00Z
   stop: 2026-12-05T11:00:00Z
   title: Adria Music TV program
@@ -65,7 +69,7 @@
   - '160'
 - eventId: 1130548
   start: 2026-12-05T13:00:00Z
-  stop: 2026-12-05T14:30:00Z
+  stop: 2026-12-05T15:00:00Z
   title: Adria Music TV program
   subtitle: Uživajte u izvedbama nekih od najljepših sevdalinki u interpretaciji vrsnih muzičara iz BiH i regiona.
   ageRating: 4
@@ -88,7 +92,7 @@
   ageRating: 4
 - eventId: 1130564
   start: 2026-12-05T17:00:00Z
-  stop: 2026-12-05T18:00:00Z
+  stop: 2026-12-05T19:00:00Z
   title: Adria Music TV program
   subtitle: Uživajte u zabavno-muzičkoj emisiji "Pozdrav iz dijaspore". Donosimo dašak atmosfere iz mjesta širom Evrope, čiju publiku uveseljavamo nastupima popularnih izvođača iz regiona.
   ageRating: 4
@@ -109,13 +113,14 @@
   - 1130575
   - 1261470
   start: 2026-12-05T19:00:00Z
-  stop: 2026-12-05T21:30:00Z
+  stop: 2026-12-05T21:00:00Z
   title: Adria Music TV program
   subtitle: Zabavna emisija "Kafansko veče" u studiju uređenom poput prave balkanske kafane ugošćuje popularne izvođače iz BiH i regiona.
   ageRating: 4
 - eventId:
   - 1130586
   - 1261031
+  - 1316715
   start: 2026-12-05T21:00:00Z
   stop: 2026-12-05T23:00:00Z
   title: Adria Music TV program
@@ -138,3 +143,7 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1316408
+  start: 2026-12-05T23:00:00Z
+  stop: 2026-12-06T01:00:00Z
+  title: Adria Music TV program
