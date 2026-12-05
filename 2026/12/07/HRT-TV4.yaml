@@ -66,6 +66,14 @@
   title: '#REPORTAŽE: Alkemija ples'
   subtitle: ' '
   description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+- eventId: 1330709
+  start: 2026-12-07T01:56:00Z
+  stop: 2026-12-07T01:59:00Z
+  title: '#REPORTAŽE'
+  subtitle: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1328326
   start: 2026-12-07T01:58:00Z
   stop: 2026-12-07T02:00:00Z
@@ -74,12 +82,17 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1327753
+- eventId:
+  - 1327753
+  - 1330710
   start: 2026-12-07T01:59:00Z
   stop: 2026-12-07T02:00:00Z
   title: Bez komentara
-  subtitle: ' '
+  subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1327754
   start: 2026-12-07T02:00:00Z
   stop: 2026-12-07T02:10:00Z
@@ -505,19 +518,24 @@
   - '32'
 - eventId: 1327801
   start: 2026-12-07T09:35:00Z
-  stop: 2026-12-07T09:45:00Z
+  stop: 2026-12-07T09:42:00Z
   title: 'Studio 4: Sport'
   subtitle: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
   description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
   ageRating: 4
   genre:
   - '160'
-- eventId: 1327802
+- eventId:
+  - 1327802
+  - 1330711
   start: 2026-12-07T09:42:00Z
   stop: 2026-12-07T09:47:00Z
   title: Poslovne vijesti
-  subtitle: ' '
+  subtitle: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
   description: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
+  ageRating: 4
+  genre:
+  - '32'
 - eventId: 1328327
   start: 2026-12-07T09:45:00Z
   stop: 2026-12-07T09:50:00Z
@@ -526,12 +544,17 @@
   ageRating: 4
   genre:
   - '32'
-- eventId: 1327803
+- eventId:
+  - 1327803
+  - 1330712
   start: 2026-12-07T09:47:00Z
   stop: 2026-12-07T09:55:00Z
   title: 'Studio 4: Znanost'
-  subtitle: ' '
+  subtitle: Kratki pregled aktualnosti iz svijeta znanosti.
   description: Kratki pregled aktualnosti iz svijeta znanosti.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1328328
   start: 2026-12-07T09:50:00Z
   stop: 2026-12-07T10:00:00Z
@@ -540,12 +563,17 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1327804
+- eventId:
+  - 1327804
+  - 1330713
   start: 2026-12-07T09:55:00Z
   stop: 2026-12-07T10:00:00Z
   title: Bez komentara
-  subtitle: ' '
+  subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1327805
   start: 2026-12-07T10:00:00Z
   stop: 2026-12-07T10:30:00Z
