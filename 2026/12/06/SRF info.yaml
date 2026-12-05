@@ -118,7 +118,7 @@
   hd: true
 - eventId: 1346284
   start: 2026-12-06T04:40:00Z
-  stop: 2026-12-06T06:00:00Z
+  stop: 2026-12-06T05:55:00Z
   title: Arena
   subtitle: Chaos vor Bundesratswahl - oder alles halb so wild?
   description: |-
@@ -138,6 +138,18 @@
   description: |-
     Nächste Woche wählt das Parlament die Nachfolge von Bundesrat Guy Parmelin. Die Kritik am SVP-Ticket ist gross - die Wahl sorgt für Hochspannung im Bundeshaus.
     Schweiz 2026
+- eventId: 1350746
+  start: 2026-12-06T05:55:00Z
+  stop: 2026-12-06T06:15:00Z
+  title: Sportheute
+  subtitle: Der Sport des Tages
+  description: |-
+    Grosse Erfolge, starke Emotionen und packende Bilder - «Sportheute» offeriert die wichtigsten News aus dem nationalen und internationalen Sport. An Spieltagen der National League steht das Schweizer Eishockey im Fokus.
+    Schweiz 2026
+  genre:
+  - '64'
+  widescreen: true
+  hd: true
 - eventId: 1131447
   start: 2026-12-06T06:00:00Z
   stop: 2026-12-06T06:20:00Z
@@ -150,6 +162,15 @@
   - '64'
   widescreen: true
   hd: true
+- eventId: 1350750
+  start: 2026-12-06T06:15:00Z
+  stop: 2026-12-06T06:45:00Z
+  title: SRFglobal
+  subtitle: Von Hormus bis Panama - wer gewinnt den Kampf um die Seewege?
+  description: "Über 80 Prozent des Welthandels laufen übers Meer. Die Blockade von Hormus zeigt, wie verletzlich die Meerengen sind. Wer gewinnt den Kampf um die Seewege? \nSchweiz 2026"
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1131448
   start: 2026-12-06T06:20:00Z
   stop: 2026-12-06T06:50:00Z
@@ -158,6 +179,19 @@
   description: |-
     Über 80 Prozent des Welthandels laufen über das Meer - und über verschiedene Meeresengen. Seit dem US-israelischen Angriffskrieg auf den Iran wird deutlich, wie verletzlich diese strategischen Durchgänge sind. Doch Hormus ist nur ein Beispiel. Wer gewinnt den Kampf um diese wichtigen Seewege?
     Schweiz 2026
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1350751
+  start: 2026-12-06T06:45:00Z
+  stop: 2026-12-06T07:14:00Z
+  title: Kulturplatz - Swiss Success Stories
+  subtitle: Ballerina jenseits der Grenzen | Folge 1
+  description: |-
+    Mit eiserner Disziplin, Verzicht und bedingungslosem Fokus hat sich die Schweizerin Laura Fernandez Gromova zur Ballerina von internationalem Rang hochgetanzt. Dabei gilt das Naturgesetz: Jeder Erfolg hat seinen Preis.
+    Schweiz 2026
+  genre:
+  - '112'
   widescreen: true
   subtitled: true
   hd: true
@@ -174,10 +208,21 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1350752
+  start: 2026-12-06T07:14:00Z
+  stop: 2026-12-06T07:20:00Z
+  title: mitenand in Gebärdensprache
+  subtitle: Sport für Menschen in sozialer oder psychischer Notlage
+  description: |-
+    Der Verein Sport'ouverte hilft Menschen in sozialen oder psychischen Notlagen sowie Menschen mit Suchterkrankungen dabei, aktiv zu werden und zu sich selbst zu finden. Von Fitness bis zum Skifahren - die Aktivitäten setzen auf soziale Verbundenheit. Ein Bericht von Céline Thurre-Millius.
+    Schweiz 2026
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1139712
   start: 2026-12-06T07:20:00Z
-  stop: 2026-12-06T07:25:00Z
-  title: mitenand in Gebärdensprache
+  stop: 2026-12-06T08:10:00Z
+  title: Rundschau in Gebärdensprache
   subtitle: Sport für Menschen in sozialer oder psychischer Notlage
   description: |-
     Der Verein Sport'ouverte hilft Menschen in sozialen oder psychischen Notlagen sowie Menschen mit Suchterkrankungen dabei, aktiv zu werden und zu sich selbst zu finden. Von Fitness bis zum Skifahren - die Aktivitäten setzen auf soziale Verbundenheit. Ein Bericht von Céline Thurre-Millius.
@@ -194,6 +239,15 @@
   hd: true
   subtitle: Bundesratswahl - Die SVP und ihr umstrittenes Ticket
   description: "Chaos-Tage für die SVP: Was bedeutet die Kritik aus den eigenen Reihen? Und: Wenn Feuerwehrleute Brände legen. Zudem: Reportage aus der Frontregion.  \nSchweiz 2026"
+- eventId: 1350753
+  start: 2026-12-06T08:10:00Z
+  stop: 2026-12-06T08:40:00Z
+  title: Kassensturz in Gebärdensprache
+  subtitle: Neue Reparierbarkeits-Etikette für Haushaltsgeräte
+  description: "Haushaltsgeräte erhalten ab Januar 2027 die neue Reparierbarkeits-Etikette: «Kassensturz» zeigt, was das neue Label taugt. \nSchweiz 2026"
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1139714
   start: 2026-12-06T08:15:00Z
   stop: 2026-12-06T08:45:00Z
@@ -203,6 +257,17 @@
   subtitled: true
   hd: true
   description: "Haushaltsgeräte erhalten ab Januar 2027 die neue Reparierbarkeits-Etikette: «Kassensturz» zeigt, was das neue Label taugt. \nSchweiz 2026"
+- eventId: 1350754
+  start: 2026-12-06T08:40:00Z
+  stop: 2026-12-06T09:15:00Z
+  title: Puls in Gebärdensprache
+  subtitle: Hospital at Home - Lieber zu Hause krank als im Spital?
+  description: |-
+    Menschen, die man eigentlich im Spital vermuten würde, werden immer häufiger in den eigenen vier Wänden behandelt. Das Konzept dahinter: «Hospital at Home» - Spital zu Hause. «Puls» begleitet Patientinnen und Patienten, Angehörige und Fachpersonen und fragt: Welche Zukunft hat das Konzept?
+    Schweiz 2026
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1139715
   start: 2026-12-06T08:45:00Z
   stop: 2026-12-06T09:20:00Z
@@ -211,6 +276,17 @@
   description: |-
     Menschen, die man eigentlich im Spital vermuten würde, werden immer häufiger in den eigenen vier Wänden behandelt. Das Konzept dahinter: «Hospital at Home» - Spital zu Hause. «Puls» begleitet Patientinnen und Patienten, Angehörige und Fachpersonen und fragt: Welche Zukunft hat das Konzept?
     Schweiz 2026
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1350683
+  start: 2026-12-06T09:15:00Z
+  stop: 2026-12-06T10:00:00Z
+  title: Einstein in Gebärdensprache
+  subtitle: Fitness-Tracker - Wie genau messen sie?
+  description: "Tobias Müller lässt sich Tag und Nacht von 5 verschiedenen Fitness- und Gesundheitstrackern vermessen. Wie genau sind sie?  \n\nSchweiz 2026"
+  genre:
+  - '112'
   widescreen: true
   subtitled: true
   hd: true
