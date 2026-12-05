@@ -207,7 +207,7 @@
   ageRating: 12
 - eventId: 1308944
   start: 2026-12-07T04:50:00Z
-  stop: 2026-12-07T05:00:00Z
+  stop: 2026-12-07T04:59:00Z
   title: CC:N - Comedy Central News Mit Ingmar Stadelmann
   subtitle: '1 .Staffel, Folge 16. Show, D 2017. Überwachung: Unzählige Kameras überwachen Deutschlands öffentlichen Raum. Und auch Ingmar fühlt sich im Studio von Kameras beobachtet.'
   description: 'Unzählige Kameras überwachen Deutschlands öffentlichen Raum. Und auch Ingmar fühlt sich im Studio von Kameras beobachtet. Unser Thema heute: Leak mich am Arsch! Ist unsere Freiheit noch zu retten?'
@@ -216,14 +216,16 @@
   ageRating: 6
 - eventId: 1158646
   start: 2026-12-07T05:00:00Z
-  stop: 2026-12-07T05:25:00Z
+  stop: 2026-12-07T05:15:00Z
   title: CC:N - Comedy Central News Mit Ingmar Stadelmann
   subtitle: '4 .Staffel, Folge 1. Zeichentrickserie, USA 2012. Flucht aus Goochland. Mit Mike Henry, Reagan Gomez-Preston, Sanaa Lathan: "The Cleveland Show" ist ein Spin-off von der Serie "Family Guy".'
   description: Die Idee der Zeichentrickserie stammt von Seth McFarlane, Richard Apple und Mike Henry. Letzterer spricht auch die Hauptperson der Serie, Cleveland Brown. In der Serie zieht der gerade geschiedene Cleveland zusammen mit seinem Sohn Cleveland Junior in seine alte Heimatstadt Stoolbend, die in Virginia liegt. ZufĦllig trifft er dort auf seine ehemalige Geliebte Donna Tubbs, die ebenfalls geschieden ist und mit ihren beiden Kindern Rallo und Roberta zusammenlebt. Da sich ihre Gefþhle fþreinander nicht verĦndert haben, ziehen sie kurzerhand zusammen und heiraten.
   genre:
   - '48'
   ageRating: 6
-- eventId: 1319728
+- eventId:
+  - 1319728
+  - 1346763
   start: 2026-12-07T05:15:00Z
   stop: 2026-12-07T05:40:00Z
   title: The Cleveland Show
@@ -242,7 +244,9 @@
   genre:
   - '48'
   ageRating: 6
-- eventId: 1319729
+- eventId:
+  - 1319729
+  - 1346764
   start: 2026-12-07T05:40:00Z
   stop: 2026-12-07T06:00:00Z
   title: South Park
@@ -261,7 +265,9 @@
   genre:
   - '48'
   ageRating: 12
-- eventId: 1319739
+- eventId:
+  - 1319739
+  - 1346765
   start: 2026-12-07T06:00:00Z
   stop: 2026-12-07T06:25:00Z
   title: South Park
@@ -280,7 +286,9 @@
   genre:
   - '48'
   ageRating: 12
-- eventId: 1319740
+- eventId:
+  - 1319740
+  - 1346766
   start: 2026-12-07T06:25:00Z
   stop: 2026-12-07T06:50:00Z
   title: South Park
@@ -299,7 +307,9 @@
   genre:
   - '48'
   ageRating: 16
-- eventId: 1319741
+- eventId:
+  - 1319741
+  - 1346767
   start: 2026-12-07T06:50:00Z
   stop: 2026-12-07T07:15:00Z
   title: Bob's Burgers
@@ -318,7 +328,9 @@
   genre:
   - '48'
   ageRating: 6
-- eventId: 1319742
+- eventId:
+  - 1319742
+  - 1346768
   start: 2026-12-07T07:15:00Z
   stop: 2026-12-07T07:35:00Z
   title: Bob's Burgers
@@ -337,7 +349,9 @@
   genre:
   - '48'
   ageRating: 6
-- eventId: 1319743
+- eventId:
+  - 1319743
+  - 1346769
   start: 2026-12-07T07:35:00Z
   stop: 2026-12-07T08:00:00Z
   title: Bob's Burgers
@@ -356,7 +370,9 @@
   genre:
   - '48'
   ageRating: 6
-- eventId: 1319744
+- eventId:
+  - 1319744
+  - 1346770
   start: 2026-12-07T08:00:00Z
   stop: 2026-12-07T08:25:00Z
   title: American Dad!
@@ -375,7 +391,9 @@
   genre:
   - '48'
   ageRating: 12
-- eventId: 1319745
+- eventId:
+  - 1319745
+  - 1346771
   start: 2026-12-07T08:25:00Z
   stop: 2026-12-07T08:45:00Z
   title: American Dad!
@@ -394,7 +412,9 @@
   genre:
   - '48'
   ageRating: 12
-- eventId: 1319746
+- eventId:
+  - 1319746
+  - 1346772
   start: 2026-12-07T08:45:00Z
   stop: 2026-12-07T09:05:00Z
   title: Abbott Elementary
@@ -411,7 +431,9 @@
   ageRating: 6
   genre:
   - '83'
-- eventId: 1319943
+- eventId:
+  - 1319943
+  - 1346773
   start: 2026-12-07T09:05:00Z
   stop: 2026-12-07T09:30:00Z
   title: Alle Hassen Chris
@@ -437,7 +459,9 @@
   ageRating: 12
   genre:
   - '83'
-- eventId: 1319944
+- eventId:
+  - 1319944
+  - 1346774
   start: 2026-12-07T09:30:00Z
   stop: 2026-12-07T09:55:00Z
   title: Alle Hassen Chris
@@ -463,7 +487,9 @@
   ageRating: 12
   genre:
   - '83'
-- eventId: 1319945
+- eventId:
+  - 1319945
+  - 1346775
   start: 2026-12-07T09:55:00Z
   stop: 2026-12-07T10:15:00Z
   title: Last Man Standing
@@ -482,7 +508,9 @@
   genre:
   - '51'
   ageRating: 6
-- eventId: 1319946
+- eventId:
+  - 1319946
+  - 1346776
   start: 2026-12-07T10:15:00Z
   stop: 2026-12-07T10:40:00Z
   title: Last Man Standing
@@ -501,7 +529,9 @@
   genre:
   - '51'
   ageRating: 6
-- eventId: 1319947
+- eventId:
+  - 1319947
+  - 1346777
   start: 2026-12-07T10:40:00Z
   stop: 2026-12-07T11:05:00Z
   title: Malcolm mittendrin
@@ -520,7 +550,9 @@
   genre:
   - '51'
   ageRating: 12
-- eventId: 1319948
+- eventId:
+  - 1319948
+  - 1346778
   start: 2026-12-07T11:05:00Z
   stop: 2026-12-07T11:35:00Z
   title: Malcolm mittendrin
@@ -539,7 +571,9 @@
   genre:
   - '51'
   ageRating: 12
-- eventId: 1319949
+- eventId:
+  - 1319949
+  - 1346779
   start: 2026-12-07T11:35:00Z
   stop: 2026-12-07T11:50:00Z
   title: Ghosts (US)
@@ -565,7 +599,9 @@
   ageRating: 12
   genre:
   - '20'
-- eventId: 1319950
+- eventId:
+  - 1319950
+  - 1346780
   start: 2026-12-07T11:50:00Z
   stop: 2026-12-07T12:15:00Z
   title: American Dad!
@@ -584,7 +620,9 @@
   genre:
   - '48'
   ageRating: 12
-- eventId: 1319616
+- eventId:
+  - 1319616
+  - 1346781
   start: 2026-12-07T12:15:00Z
   stop: 2026-12-07T12:40:00Z
   title: American Dad
@@ -603,7 +641,9 @@
   genre:
   - '48'
   ageRating: 16
-- eventId: 1319617
+- eventId:
+  - 1319617
+  - 1346782
   start: 2026-12-07T12:40:00Z
   stop: 2026-12-07T13:00:00Z
   title: American Dad!
@@ -622,7 +662,9 @@
   genre:
   - '48'
   ageRating: 12
-- eventId: 1319618
+- eventId:
+  - 1319618
+  - 1346783
   start: 2026-12-07T13:00:00Z
   stop: 2026-12-07T13:25:00Z
   title: Futurama
@@ -641,7 +683,9 @@
   genre:
   - '48'
   ageRating: 6
-- eventId: 1319619
+- eventId:
+  - 1319619
+  - 1346784
   start: 2026-12-07T13:25:00Z
   stop: 2026-12-07T13:45:00Z
   title: Futurama
@@ -660,7 +704,9 @@
   genre:
   - '48'
   ageRating: 12
-- eventId: 1319620
+- eventId:
+  - 1319620
+  - 1346785
   start: 2026-12-07T13:45:00Z
   stop: 2026-12-07T14:05:00Z
   title: Bob's Burgers
@@ -679,7 +725,9 @@
   genre:
   - '48'
   ageRating: 6
-- eventId: 1319621
+- eventId:
+  - 1319621
+  - 1346786
   start: 2026-12-07T14:05:00Z
   stop: 2026-12-07T14:35:00Z
   title: Bob's Burgers
@@ -698,7 +746,9 @@
   genre:
   - '48'
   ageRating: 6
-- eventId: 1319622
+- eventId:
+  - 1319622
+  - 1346787
   start: 2026-12-07T14:35:00Z
   stop: 2026-12-07T14:55:00Z
   title: Bob's Burgers
@@ -717,7 +767,9 @@
   genre:
   - '48'
   ageRating: 6
-- eventId: 1319623
+- eventId:
+  - 1319623
+  - 1346788
   start: 2026-12-07T14:55:00Z
   stop: 2026-12-07T15:20:00Z
   title: South Park
@@ -736,7 +788,9 @@
   genre:
   - '48'
   ageRating: 6
-- eventId: 1319629
+- eventId:
+  - 1319629
+  - 1346789
   start: 2026-12-07T15:20:00Z
   stop: 2026-12-07T15:45:00Z
   title: South Park
@@ -755,7 +809,9 @@
   genre:
   - '48'
   ageRating: 12
-- eventId: 1319630
+- eventId:
+  - 1319630
+  - 1346790
   start: 2026-12-07T15:45:00Z
   stop: 2026-12-07T16:10:00Z
   title: American Dad!
@@ -774,7 +830,9 @@
   genre:
   - '48'
   ageRating: 12
-- eventId: 1319631
+- eventId:
+  - 1319631
+  - 1346791
   start: 2026-12-07T16:10:00Z
   stop: 2026-12-07T16:30:00Z
   title: American Dad!
@@ -793,7 +851,9 @@
   genre:
   - '48'
   ageRating: 12
-- eventId: 1319632
+- eventId:
+  - 1319632
+  - 1346792
   start: 2026-12-07T16:30:00Z
   stop: 2026-12-07T17:00:00Z
   title: Modern Family
@@ -885,6 +945,14 @@
   description: Bender begibt sich auf die Suche nach dem Sinn des Lebens, nachdem er herausgefunden hat, dass er als Roboter nicht über einen freien Willen verfügt.
   genre:
   - '48'
+- eventId: 1346793
+  start: 2026-12-07T19:30:00Z
+  stop: 2026-12-07T19:50:00Z
+  title: Futurama
+  subtitle: Futurama
+  description: Bender begibt sich auf die Suche nach dem Sinn des Lebens, nachdem er herausgefunden hat, dass er als Roboter nicht über einen freien Willen verfügt.
+  genre:
+  - '48'
 - eventId:
   - 1158715
   - 1344835
@@ -904,6 +972,14 @@
   description: Als sich herausstellt, dass Steves Weihnachtsgeschenke an die Familie besser sind als Stans, setzt Stan alles daran, seinen Titel als "König der Geschenke" wiederzuerlangen.
   genre:
   - '48'
+- eventId: 1346794
+  start: 2026-12-07T19:55:00Z
+  stop: 2026-12-07T20:15:00Z
+  title: American Dad!
+  subtitle: American Dad!
+  description: Als sich herausstellt, dass Steves Weihnachtsgeschenke an die Familie besser sind als Stans, setzt Stan alles daran, seinen Titel als "König der Geschenke" wiederzuerlangen.
+  genre:
+  - '48'
 - eventId:
   - 1158716
   - 1344836
@@ -915,7 +991,9 @@
   genre:
   - '48'
   ageRating: 12
-- eventId: 1319639
+- eventId:
+  - 1319639
+  - 1346795
   start: 2026-12-07T20:20:00Z
   stop: 2026-12-07T20:50:00Z
   title: American Dad!
@@ -942,6 +1020,14 @@
   description: Butters trägt Flyer aus und gerät dabei zwischen die Fronten zweier Restaurantbesitzer. Dabei wird er festgenommen und seine Eltern geben ihm Hausarrest. Die Eltern finden sein Spielverhalten äußerst merkwürdig und schicken ihn zum Psychiater.
   genre:
   - '48'
+- eventId: 1346796
+  start: 2026-12-07T20:50:00Z
+  stop: 2026-12-07T21:05:00Z
+  title: South Park
+  subtitle: South Park
+  description: Butters trägt Flyer aus und gerät dabei zwischen die Fronten zweier Restaurantbesitzer. Dabei wird er festgenommen und seine Eltern geben ihm Hausarrest. Die Eltern finden sein Spielverhalten äußerst merkwürdig und schicken ihn zum Psychiater.
+  genre:
+  - '48'
 - eventId:
   - 1158718
   - 1344838
@@ -953,7 +1039,9 @@
   ageRating: 16
   genre:
   - '16'
-- eventId: 1319641
+- eventId:
+  - 1319641
+  - 1346797
   start: 2026-12-07T21:10:00Z
   stop: 2026-12-07T21:40:00Z
   title: Rick and Morty
@@ -976,6 +1064,12 @@
   title: Rick and Morty
   subtitle: Rick and Morty
   description: Rick verrät den Smiths sein Geheimrezept.
+- eventId: 1346798
+  start: 2026-12-07T21:40:00Z
+  stop: 2026-12-07T22:00:00Z
+  title: Rick and Morty
+  subtitle: Rick and Morty
+  description: Rick verrät den Smiths sein Geheimrezept.
 - eventId:
   - 1158720
   - 1344840
@@ -987,7 +1081,9 @@
   ageRating: 16
   genre:
   - '16'
-- eventId: 1319643
+- eventId:
+  - 1319643
+  - 1346799
   start: 2026-12-07T22:05:00Z
   stop: 2026-12-07T22:30:00Z
   title: Krapopolis
