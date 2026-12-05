@@ -3020,7 +3020,9 @@
   genre:
   - '160'
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
-- eventId: 1350952
+- eventId:
+  - 1350952
+  - 1351761
   start: 2026-12-05T22:58:00Z
   stop: 2026-12-05T23:00:00Z
   title: 'Bez komentara: Brazil - poplave'
@@ -3028,13 +3030,19 @@
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 1256597
   start: 2026-12-05T23:00:00Z
-  stop: 2026-12-05T23:10:00Z
+  stop: 2026-12-05T23:09:00Z
   title: Vijesti flash
   subtitle: Pregled najnovijih vijesti iz zemlje i svijeta u kratkoj i britkoj formi.
   ageRating: 4
   genre:
   - '32'
   description: Pregled najnovijih vijesti iz zemlje i svijeta u kratkoj i britkoj formi.
+- eventId: 1351762
+  start: 2026-12-05T23:09:00Z
+  stop: 2026-12-05T23:18:00Z
+  title: Vijesti iz kulture
+  subtitle: ' '
+  description: Vijesti iz kulture svakodnevno prate događaje iz različitih područja kulture i umjetnosti.
 - eventId: 1256598
   start: 2026-12-05T23:10:00Z
   stop: 2026-12-05T23:17:00Z
@@ -3052,6 +3060,12 @@
   ageRating: 4
   genre:
   - '160'
+  description: U emisiji za ljubitelje automobila svaki tjedan predstavljaju se novi modeli automobila, tehnološke inovacije, testiraju nova vozila, donose savjeti o održavanju.
+- eventId: 1351763
+  start: 2026-12-05T23:18:00Z
+  stop: 2026-12-05T23:47:00Z
+  title: Auto Market Magazin
+  subtitle: ' '
   description: U emisiji za ljubitelje automobila svaki tjedan predstavljaju se novi modeli automobila, tehnološke inovacije, testiraju nova vozila, donose savjeti o održavanju.
 - eventId:
   - 1256600
