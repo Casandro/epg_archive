@@ -154,6 +154,17 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1333832
+  start: 2026-12-05T03:10:00Z
+  stop: 2026-12-05T03:34:54Z
+  title: Studio ČT24
+  subtitle: Aktuální rozhovory na aktuální témata v ČR i ve světě.
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '32'
+  widescreen: true
 - eventId: 1333523
   start: 2026-12-05T03:10:05Z
   stop: 2026-12-05T03:34:59Z
@@ -181,7 +192,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1323256
+- eventId:
+  - 1323256
+  - 1333833
   start: 2026-12-05T03:34:54Z
   stop: 2026-12-05T04:00:00Z
   title: Události v regionech
