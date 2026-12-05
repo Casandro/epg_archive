@@ -29,9 +29,18 @@
   audiodesc: true
 - eventId: 921502
   start: 2026-12-20T04:05:00Z
-  stop: 2026-12-20T05:00:00Z
+  stop: 2026-12-20T04:55:00Z
   title: Leben aus dem All
   subtitle: Schwarze Löcher
+  widescreen: true
+  subtitled: true
+  hd: true
+  audiodesc: true
+- eventId: 1336168
+  start: 2026-12-20T04:55:00Z
+  stop: 2026-12-20T05:50:00Z
+  title: Leben aus dem All
+  subtitle: Was brachten Meteoriten auf die Erde?
   widescreen: true
   subtitled: true
   hd: true
@@ -45,7 +54,9 @@
   subtitled: true
   hd: true
   audiodesc: true
-- eventId: 921504
+- eventId:
+  - 1336169
+  - 921504
   start: 2026-12-20T05:50:00Z
   stop: 2026-12-20T06:45:00Z
   title: Leben aus dem All
