@@ -2813,6 +2813,7 @@
   - 1323603
   - 1325384
   - 1330695
+  - 1351458
   start: 2026-12-05T21:42:00Z
   stop: 2026-12-05T22:02:00Z
   title: 'Studio 4: U fokusu'
@@ -2863,6 +2864,14 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1351459
+  start: 2026-12-05T22:02:00Z
+  stop: 2026-12-05T22:06:00Z
+  title: '#REPORTAŽE'
+  subtitle: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1256590
   start: 2026-12-05T22:03:00Z
   stop: 2026-12-05T22:07:00Z
@@ -2904,6 +2913,7 @@
   - 1323605
   - 1325386
   - 1330697
+  - 1351460
   start: 2026-12-05T22:06:00Z
   stop: 2026-12-05T22:10:00Z
   title: Bez komentara
@@ -2947,7 +2957,7 @@
   description: Vijesti na engleskom jeziku namijenjene turistima u Hrvatskoj.
 - eventId: 1256593
   start: 2026-12-05T22:20:00Z
-  stop: 2026-12-05T22:29:00Z
+  stop: 2026-12-05T22:30:00Z
   title: Vijesti na španjolskom jeziku
   subtitle: Vijesti na španjolskom jeziku namijenjene turistima u Hrvatskoj.
   ageRating: 4
@@ -2960,7 +2970,9 @@
   title: 'Studio 4: Jutarnji intervju'
   subtitle: ' '
   description: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života. Prvi, najbrži i najrelevantniji - Studio 4.
-- eventId: 1256594
+- eventId:
+  - 1256594
+  - 1351461
   start: 2026-12-05T22:30:00Z
   stop: 2026-12-05T22:50:00Z
   title: 'Studio 4: Jutarnji intervju'
@@ -2978,13 +2990,23 @@
   genre:
   - '160'
   description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+- eventId: 1351462
+  start: 2026-12-05T22:50:00Z
+  stop: 2026-12-05T22:56:00Z
+  title: '#REPORTAŽE'
+  subtitle: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1350951
   start: 2026-12-05T22:51:00Z
   stop: 2026-12-05T22:58:00Z
   title: '#REPORTAŽE: Stripovi'
   subtitle: ' '
   description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
-- eventId: 1256596
+- eventId:
+  - 1256596
+  - 1351463
   start: 2026-12-05T22:56:00Z
   stop: 2026-12-05T23:00:00Z
   title: Bez komentara
@@ -3055,7 +3077,7 @@
   - 1325387
   - 1330698
   start: 2026-12-05T23:47:00Z
-  stop: 2026-12-06T00:04:00Z
+  stop: 2026-12-06T00:05:00Z
   title: Regionalni dnevnik
   subtitle: Ekipe HTV-a iz svih hrvatskih županija donose najzanimljivije aktualne događaje i priče iz cijele zemlje, a tu je i detaljna regionalna vremenska prognoza.
   description: Ekipe HTV-a iz svih hrvatskih županija donose najzanimljivije aktualne događaje i priče iz cijele zemlje, a tu je i detaljna regionalna vremenska prognoza.
