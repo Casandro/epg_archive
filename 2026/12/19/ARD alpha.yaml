@@ -109,6 +109,8 @@
   stop: 2026-12-19T11:00:00Z
   title: Streetphilosophy
   subtitle: Strebe nach Macht!
+  genre:
+  - '112'
 - eventId: 1115991
   start: 2026-12-19T11:00:00Z
   stop: 2026-12-19T11:30:00Z
@@ -122,17 +124,22 @@
 - eventId: 1116726
   start: 2026-12-19T12:00:00Z
   stop: 2026-12-19T12:15:00Z
-  title: Tele-Gym (8)
+  title: Tele-Gym (8/8)
   subtitle: Prävention Osteoporose
+  subtitled: true
 - eventId: 1116727
   start: 2026-12-19T12:15:00Z
   stop: 2026-12-19T12:30:00Z
-  title: Tele-Gym (5)
-  subtitle: Gesunder Rücken
+  title: Tele-Gym (5/8)
+  subtitle: Yoga-Pilates-50plus
+  genre:
+  - '144'
+  subtitled: true
 - eventId: 1116728
   start: 2026-12-19T12:30:00Z
   stop: 2026-12-19T12:45:00Z
   title: Klimazeit
+  subtitle: 'Moderation: Janina Schreiber'
 - eventId: 1116729
   start: 2026-12-19T12:45:00Z
   stop: 2026-12-19T13:30:00Z
@@ -176,7 +183,7 @@
 - eventId: 1115639
   start: 2026-12-19T18:00:00Z
   stop: 2026-12-19T18:30:00Z
-  title: Eisenbahn-Romantik
+  title: Eisenbahn-Romantik (1059)
   subtitle: Nach Budapest entlang des Plattensees
   subtitled: true
 - eventId: 1115640
