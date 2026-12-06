@@ -236,9 +236,17 @@
   genre:
   - '160'
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
+- eventId: 1357402
+  start: 2026-12-06T02:28:00Z
+  stop: 2026-12-06T02:30:00Z
+  title: Bez komentara
+  subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1292935
   start: 2026-12-06T02:30:00Z
-  stop: 2026-12-06T02:51:00Z
+  stop: 2026-12-06T02:50:00Z
   title: 'Studio 4: U fokusu'
   subtitle: U fokusu razgovaramo o temama koje zaokupljaju život.
   ageRating: 4
@@ -254,7 +262,9 @@
   genre:
   - '160'
   description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
-- eventId: 1351089
+- eventId:
+  - 1351089
+  - 1357403
   start: 2026-12-06T02:50:00Z
   stop: 2026-12-06T02:54:00Z
   title: '#REPORTAŽE'
@@ -273,6 +283,7 @@
 - eventId:
   - 1292937
   - 1351090
+  - 1357404
   start: 2026-12-06T02:54:00Z
   stop: 2026-12-06T02:58:00Z
   title: Bez komentara
@@ -300,6 +311,7 @@
 - eventId:
   - 1292938
   - 1351091
+  - 1357405
   start: 2026-12-06T02:58:00Z
   stop: 2026-12-06T03:43:00Z
   title: Pregled dana
@@ -310,7 +322,7 @@
   description: Pregled sadržaja iz zemlje i svijeta prikazanih u emisiji Studio 4. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života.
 - eventId: 1292768
   start: 2026-12-06T03:43:00Z
-  stop: 2026-12-06T03:52:00Z
+  stop: 2026-12-06T03:53:00Z
   title: Vijesti flash
   subtitle: Pregled najnovijih vijesti iz zemlje i svijeta u kratkoj i britkoj formi.
   ageRating: 4
@@ -323,7 +335,9 @@
   title: Vijesti iz kulture
   subtitle: ' '
   description: Vijesti iz kulture svakodnevno prate događaje iz različitih područja kulture i umjetnosti.
-- eventId: 1292769
+- eventId:
+  - 1292769
+  - 1357406
   start: 2026-12-06T03:53:00Z
   stop: 2026-12-06T04:00:00Z
   title: Vijesti iz kulture
@@ -341,6 +355,14 @@
   genre:
   - '32'
   description: Najvažnije vijesti iz zemlje i svijeta, brojne reportaže, gostovanja istaknutih stručnjaka i komentatora u Dnevniku 2, u najgledanijoj informativnoj emisiji HTV-a. Uz sportske aktualnosti pogledajte i detaljnu vremensku prognozu za sljedeće dane.
+- eventId: 1357407
+  start: 2026-12-06T04:00:00Z
+  stop: 2026-12-06T04:52:00Z
+  title: Dnevnik 2
+  subtitle: Najvažnije vijesti iz zemlje i svijeta, brojne reportaže, gostovanja istaknutih stručnjaka i komentatora u Dnevniku 2, u najgledanijoj informativnoj emisiji HTV-a.
+  ageRating: 4
+  genre:
+  - '32'
 - eventId: 1351777
   start: 2026-12-06T04:01:00Z
   stop: 2026-12-06T04:52:00Z
@@ -368,6 +390,14 @@
   genre:
   - '32'
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
+- eventId: 1357408
+  start: 2026-12-06T04:53:00Z
+  stop: 2026-12-06T04:54:00Z
+  title: Vrijeme RH danas
+  subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
+  ageRating: 4
+  genre:
+  - '32'
 - eventId: 1292772
   start: 2026-12-06T04:54:00Z
   stop: 2026-12-06T04:56:00Z
@@ -388,18 +418,17 @@
   genre:
   - '32'
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
-- eventId: 1350963
+- eventId:
+  - 1350963
+  - 1351779
   start: 2026-12-06T04:56:00Z
   stop: 2026-12-06T05:00:00Z
   title: 'Bez komentara: Rintein, Njemačka - Njemački par postavio rekord sa 650 božićnih drvaca u svom domu'
-  subtitle: ' '
+  subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
-- eventId: 1351779
-  start: 2026-12-06T04:56:00Z
-  stop: 2026-12-06T04:59:00Z
-  title: 'Bez komentara: Rintein, Njemačka - Njemački par postavio rekord sa 650 božićnih drvaca u svom domu'
-  subtitle: ' '
-  description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 1292774
   - 1351093
@@ -417,7 +446,9 @@
   title: Vijesti na španjolskom jeziku
   subtitle: ' '
   description: Vijesti na španjolskom jeziku namijenjene turistima u Hrvatskoj.
-- eventId: 1292775
+- eventId:
+  - 1292775
+  - 1357409
   start: 2026-12-06T05:00:00Z
   stop: 2026-12-06T05:08:00Z
   title: Vijesti na španjolskom jeziku
@@ -441,6 +472,14 @@
   genre:
   - '160'
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
+- eventId: 1357410
+  start: 2026-12-06T05:08:00Z
+  stop: 2026-12-06T05:10:00Z
+  title: Bez komentara
+  subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1351782
   start: 2026-12-06T05:09:00Z
   stop: 2026-12-06T05:16:00Z
@@ -456,12 +495,28 @@
   genre:
   - '32'
   description: Vijesti na engleskom jeziku namijenjene turistima u Hrvatskoj.
+- eventId: 1357411
+  start: 2026-12-06T05:10:00Z
+  stop: 2026-12-06T05:17:00Z
+  title: Vijesti na engleskom jeziku
+  subtitle: Vijesti na engleskom jeziku namijenjene turistima u Hrvatskoj.
+  ageRating: 4
+  genre:
+  - '32'
 - eventId: 1351783
   start: 2026-12-06T05:16:00Z
   stop: 2026-12-06T05:19:00Z
   title: 'Bez komentara: Stockholm, Švedska - Svjetlosni festival inspiriran Nobelovim nagradama'
   subtitle: ' '
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
+- eventId: 1357412
+  start: 2026-12-06T05:17:00Z
+  stop: 2026-12-06T05:20:00Z
+  title: Bez komentara
+  subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1292778
   start: 2026-12-06T05:18:00Z
   stop: 2026-12-06T05:20:00Z
@@ -477,7 +532,9 @@
   title: 'Studio 4: Znanost'
   subtitle: ' '
   description: Kratki pregled aktualnosti iz svijeta znanosti.
-- eventId: 1292779
+- eventId:
+  - 1292779
+  - 1357413
   start: 2026-12-06T05:20:00Z
   stop: 2026-12-06T05:27:00Z
   title: 'Studio 4: Znanost'
@@ -569,7 +626,7 @@
   - 1325390
   - 1330702
   start: 2026-12-06T05:55:00Z
-  stop: 2026-12-06T05:58:00Z
+  stop: 2026-12-06T06:00:00Z
   title: 'Bez komentara: Firenca - izložba iz kolekcije obitelji Medici'
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
@@ -618,8 +675,11 @@
   start: 2026-12-06T06:14:00Z
   stop: 2026-12-06T06:21:00Z
   title: Vijesti iz kulture
-  subtitle: ' '
+  subtitle: Vijesti iz kulture svakodnevno prate događaje iz različitih područja kulture i umjetnosti.
   description: Vijesti iz kulture svakodnevno prate događaje iz različitih područja kulture i umjetnosti.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 1292785
   - 1351094
@@ -637,8 +697,11 @@
   start: 2026-12-06T06:21:00Z
   stop: 2026-12-06T06:22:00Z
   title: Vrijeme RH danas
-  subtitle: ' '
+  subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
+  ageRating: 4
+  genre:
+  - '32'
 - eventId: 1292786
   start: 2026-12-06T06:22:00Z
   stop: 2026-12-06T06:24:00Z
@@ -920,8 +983,11 @@
   start: 2026-12-06T09:46:00Z
   stop: 2026-12-06T09:54:00Z
   title: 'Studio 4: Znanost'
-  subtitle: ' '
+  subtitle: Kratki pregled aktualnosti iz svijeta znanosti.
   description: Kratki pregled aktualnosti iz svijeta znanosti.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 1314706
   - 1315643
@@ -965,8 +1031,11 @@
   start: 2026-12-06T09:54:00Z
   stop: 2026-12-06T10:00:00Z
   title: 'Bez komentara: Zagreb, Hrvatska - Poledica na gradskim cestama'
-  subtitle: ' '
+  subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 1314707
   - 1315644
@@ -1335,17 +1404,23 @@
   - 1351790
   start: 2026-12-06T15:52:00Z
   stop: 2026-12-06T16:34:00Z
-  title: Prizma, multinacionalni magazin
-  subtitle: ' '
+  title: Prizma - multinacionalni magazin
+  subtitle: Što su đakovački gimnazijalci naučili o Lei Deutsch, gdje je pronađen prvi prijevod Kurana na jedan od južnoslavenskih jezika, kako zvuči "Priča o vojniku" Igora Stravinskog na istrovenetu i kako je.
   description: Što su đakovački gimnazijalci naučili o Lei Deutsch, gdje je pronađen prvi prijevod Kurana na jedan od južnoslavenskih jezika, kako zvuči "Priča o vojniku" Igora Stravinskog na istrovenetu i kako je bilo na bjelovarskoj Večeri nacionalnih manjina, otkrijte u ovoj Prizmi.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 1350970
   - 1351791
   start: 2026-12-06T16:34:00Z
   stop: 2026-12-06T16:59:00Z
   title: Italiana (5/6)
-  subtitle: ' '
+  subtitle: Magazin posvećen talijanskoj kulturi, znamenitostima, umjetnosti, gastronomiji, stilu života.
   description: Magazin posvećen talijanskoj kulturi, znamenitostima, umjetnosti, gastronomiji, stilu života. Prikazuje ljude, mjesta i gradove, prirodne ljepote, poslovne uspjehe koji najbolje pokazuju ono po čemu je Italija prepoznatljiva.
+  ageRating: 4
+  genre:
+  - '128'
 - eventId: 1292826
   start: 2026-12-06T16:35:00Z
   stop: 2026-12-06T17:00:00Z
@@ -1369,8 +1444,11 @@
   start: 2026-12-06T16:59:00Z
   stop: 2026-12-06T17:50:00Z
   title: 'Romano Bolković - 1 na 1: Anto Nobilo, talk show'
-  subtitle: ' '
+  subtitle: S odvjetnikom Antom Nobilom razgovaramo o povijesti hrvatske države promatranoj iz perspektive njezina pravosuđa, o odnosu prava i politike, zakonitosti i državnog interesa te o granicama.
   description: 'S odvjetnikom Antom Nobilom razgovaramo o povijesti hrvatske države promatranoj iz perspektive njezina pravosuđa, o odnosu prava i politike, zakonitosti i državnog interesa te o granicama profesionalne i osobne odgovornosti čovjeka koji je tijekom gotovo pola stoljeća sudjelovao u nekima od najvažnijih sudskih procesa naše novije povijesti. Polazeći od njegove knjige Biti odvjetnik, razgovarat ćemo o posljednjim desetljećima jugoslavenskog socijalizma, suđenju Andriji Artukoviću, raspadu Jugoslavije, nastanku samostalne Hrvatske i okolnostima u kojima su se oblikovale njezine pravosudne institucije. Posebno ćemo razmotriti odnos političke vlasti i pravosuđa u ratnim godinama, djelovanje sigurnosnih struktura, procesuiranje ratnih zločina te pitanje može li se nacionalni interes ikada legitimno suprotstaviti zahtjevu za pravdom. Razgovarat ćemo i o sudskim procesima koji su obilježili hrvatsku demokratsku tranziciju: od obrane novinara Ferala i slučajeva policijskog nasilja, do ubojstva obitelji Zec, procesa protiv generala Tihomira Blaškića i suđenja povezanih s organiziranim kriminalom. Zanimat će nas kako su se u tim predmetima isprepletali pravo, politički interesi, obavještajne strukture i mediji te koliko je hrvatsko pravosuđe uspijevalo očuvati neovisnost pred pritiscima državne moći. Otvorit ćemo i pitanje privatizacije, nastanka nove gospodarske elite, kontinuiteta političkih i sigurnosnih mreža iz prethodnog sustava te razloga zbog kojih hrvatska država nikada nije do kraja razriješila pravne i društvene posljedice svoje tranzicije. Naposljetku, s razgovarat ćemo i o samoj naravi odvjetničkog poziva, pravu svakoga čovjeka na obranu, odnosu profesionalne dužnosti i osobne savjesti te granici između legitimne javne obrane i pretvaranja sudskih postupaka u medijske i političke procese. Na primjerima dugotrajnih kaznenih postupaka, politički osjetljivih istraga i slučajeva u kojima je pravda stigla prekasno ili nije stigla uopće, pokušat ćemo odgovoriti na pitanje što zapravo znači vladavina prava. Nakon gotovo pola stoljeća profesionalnog iskustva našega gosta, od socijalističkog tužiteljstva do pravosuđa države članice Europske unije, zanima nas koliko se Hrvatska doista promijenila, jesu li njezine institucije postale neovisnije i odgovornije te može li se danas govoriti o dovršenoj pravnoj državi ili je njezina izgradnja još uvijek jedan od temeljnih, nedovršenih zadataka hrvatske demokracije.'
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1292827
   start: 2026-12-06T17:00:00Z
   stop: 2026-12-06T17:50:00Z
@@ -1403,8 +1481,11 @@
   start: 2026-12-06T17:52:00Z
   stop: 2026-12-06T17:53:00Z
   title: Vrijeme RH sutra
-  subtitle: ' '
+  subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
+  ageRating: 4
+  genre:
+  - '32'
 - eventId: 1292829
   start: 2026-12-06T17:53:00Z
   stop: 2026-12-06T17:55:00Z
