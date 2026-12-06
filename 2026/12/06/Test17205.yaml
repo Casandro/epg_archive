@@ -512,7 +512,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1152230
+- eventId:
+  - 1152230
+  - 1373121
   start: 2026-12-06T19:25:00Z
   stop: 2026-12-06T19:50:00Z
   title: Les Simpson
@@ -561,10 +563,22 @@
   hd: true
 - eventId: 1152241
   start: 2026-12-06T22:30:00Z
-  stop: 2026-12-06T22:40:00Z
+  stop: 2026-12-06T22:35:00Z
   title: Tous les buts !
   genre:
   - '64'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1373169
+  start: 2026-12-06T22:35:00Z
+  stop: 2026-12-07T00:20:00Z
+  title: Documentaires
+  description: |-
+    Girl Gang Léonie, 14 ans, est une influenceuse à succès qui vit dans la banlieue de Berlin. Des millions de followers sont à ses pieds, et les entreprises la couvrent de produits. Mais sa vie dictée par les marques et la pression pour produire du contenu a une part d'ombre que l'adrénaline, la célébrité et les baskets gratuites ne peuvent compenser.
+     (Suisse Alémanique-2022)
+  genre:
+  - '128'
   widescreen: true
   subtitled: true
   hd: true
