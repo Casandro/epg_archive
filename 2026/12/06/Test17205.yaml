@@ -249,7 +249,7 @@
   hd: true
 - eventId: 1350748
   start: 2026-12-06T04:55:00Z
-  stop: 2026-12-06T05:25:00Z
+  stop: 2026-12-06T06:00:00Z
   title: 19h30 - Signé
   description: (Rediffusion)  "Langue des signes"
   genre:
@@ -287,7 +287,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1131454
+- eventId:
+  - 1131454
+  - 1355987
   start: 2026-12-06T06:00:00Z
   stop: 2026-12-06T07:45:00Z
   title: RTS Info
@@ -328,7 +330,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1139710
+- eventId:
+  - 1139710
+  - 1355988
   start: 2026-12-06T07:45:00Z
   stop: 2026-12-06T08:45:00Z
   title: Passe-moi les jumelles
