@@ -1206,7 +1206,9 @@
   ageRating: 4
   genre:
   - '32'
-- eventId: 1310761
+- eventId:
+  - 1310761
+  - 1402628
   start: 2026-12-07T19:00:00Z
   stop: 2026-12-07T20:30:00Z
   title: Film artistik
@@ -1270,6 +1272,7 @@
   - 1397226
   - 1398483
   - 1400928
+  - 1402629
   start: 2026-12-07T20:30:00Z
   stop: 2026-12-07T21:55:00Z
   title: Click Plus
@@ -1321,7 +1324,7 @@
   - '160'
 - eventId: 1310764
   start: 2026-12-07T22:00:00Z
-  stop: 2026-12-07T23:00:00Z
+  stop: 2026-12-07T22:20:00Z
   title: In prelungiri
   subtitle: ' Preluare TVR Timisoara   (Reluare)'
   ageRating: 4
@@ -1355,6 +1358,14 @@
   - 1400929
   start: 2026-12-07T22:20:00Z
   stop: 2026-12-07T23:05:00Z
+  title: Reportazhe
+  subtitle: ' '
+  ageRating: 4
+  genre:
+  - '160'
+- eventId: 1402630
+  start: 2026-12-07T22:20:00Z
+  stop: 2026-12-07T23:00:00Z
   title: Reportazhe
   subtitle: ' '
   ageRating: 4
@@ -1416,6 +1427,7 @@
   - 1397228
   - 1398485
   - 1400930
+  - 1402631
   start: 2026-12-07T23:05:00Z
   stop: 2026-12-08T00:25:00Z
   title: Click Plus
