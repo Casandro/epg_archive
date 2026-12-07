@@ -238,6 +238,12 @@
   title: Dnevnik 2
   subtitle: ' '
   description: Najvažnije vijesti iz zemlje i svijeta, brojne reportaže, gostovanja istaknutih stručnjaka i komentatora u Dnevniku 2, u najgledanijoj informativnoj emisiji HTV-a. Uz sportske aktualnosti pogledajte i detaljnu vremensku prognozu za sljedeće dane.
+- eventId: 1385262
+  start: 2026-12-07T04:01:00Z
+  stop: 2026-12-07T04:51:00Z
+  title: Dnevnik 2
+  subtitle: ' '
+  description: Najvažnije vijesti iz zemlje i svijeta, brojne reportaže, gostovanja istaknutih stručnjaka i komentatora u Dnevniku 2, u najgledanijoj informativnoj emisiji HTV-a. Uz sportske aktualnosti pogledajte i detaljnu vremensku prognozu za sljedeće dane.
 - eventId: 1383346
   start: 2026-12-07T04:51:00Z
   stop: 2026-12-07T04:52:00Z
@@ -254,7 +260,9 @@
   ageRating: 4
   genre:
   - '32'
-- eventId: 1327766
+- eventId:
+  - 1327766
+  - 1385263
   start: 2026-12-07T04:53:00Z
   stop: 2026-12-07T04:54:00Z
   title: Vrijeme RH danas
@@ -283,7 +291,7 @@
   - '32'
 - eventId: 1382389
   start: 2026-12-07T04:56:00Z
-  stop: 2026-12-07T05:00:00Z
+  stop: 2026-12-07T04:58:00Z
   title: Vrijeme svijet danas
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
@@ -299,7 +307,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1382390
+- eventId:
+  - 1382390
+  - 1385265
   start: 2026-12-07T04:58:00Z
   stop: 2026-12-07T05:00:00Z
   title: 'Bez komentara: Firenca, izložba Medici'
@@ -325,14 +335,16 @@
   - '160'
 - eventId: 1327772
   start: 2026-12-07T05:10:00Z
-  stop: 2026-12-07T05:18:00Z
+  stop: 2026-12-07T05:17:00Z
   title: Vijesti na engleskom jeziku
   subtitle: Vijesti na engleskom jeziku namijenjene turistima u Hrvatskoj.
   description: Vijesti na engleskom jeziku namijenjene turistima u Hrvatskoj.
   ageRating: 4
   genre:
   - '32'
-- eventId: 1382391
+- eventId:
+  - 1382391
+  - 1385266
   start: 2026-12-07T05:17:00Z
   stop: 2026-12-07T05:26:00Z
   title: 'Studio 4: Znanost'
@@ -351,14 +363,16 @@
   - '160'
 - eventId: 1327774
   start: 2026-12-07T05:26:00Z
-  stop: 2026-12-07T05:57:00Z
+  stop: 2026-12-07T05:56:00Z
   title: TV student
   subtitle: Televizija Student je otvorena za sve mlade profesionalce, kreativce, umjetnike i novinare nove generacije, a pokrenuli su je profesori i studenti FPZG-a.
   description: Televizija Student je otvorena za sve mlade profesionalce, kreativce, umjetnike i novinare nove generacije, a pokrenuli su je profesori i studenti FPZG-a.
   ageRating: 4
   genre:
   - '160'
-- eventId: 1327775
+- eventId:
+  - 1327775
+  - 1385267
   start: 2026-12-07T05:56:00Z
   stop: 2026-12-07T05:58:00Z
   title: 'Bez komentara: Venezuela - Napadnuta karavana oporbene čelnice Marie Corine Machado'
