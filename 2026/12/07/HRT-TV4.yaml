@@ -186,7 +186,9 @@
   title: Pregled dana
   subtitle: ' '
   description: Pregled sadržaja iz zemlje i svijeta prikazanih u emisiji Studio 4. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života.
-- eventId: 1327762
+- eventId:
+  - 1327762
+  - 1383344
   start: 2026-12-07T02:58:00Z
   stop: 2026-12-07T03:43:00Z
   title: Pregled dana
@@ -206,7 +208,7 @@
   - '32'
 - eventId: 1327764
   start: 2026-12-07T03:53:00Z
-  stop: 2026-12-07T04:01:00Z
+  stop: 2026-12-07T04:00:00Z
   title: Vijesti iz kulture
   subtitle: Vijesti iz kulture svakodnevno prate događaje iz različitih područja kulture i umjetnosti.
   description: Vijesti iz kulture svakodnevno prate događaje iz različitih područja kulture i umjetnosti.
@@ -222,12 +224,36 @@
   ageRating: 4
   genre:
   - '32'
+- eventId: 1383345
+  start: 2026-12-07T04:00:00Z
+  stop: 2026-12-07T04:51:00Z
+  title: Dnevnik 2
+  subtitle: Najvažnije vijesti iz zemlje i svijeta, brojne reportaže, gostovanja istaknutih stručnjaka i komentatora u Dnevniku 2, u najgledanijoj informativnoj emisiji HTV-a.
+  ageRating: 4
+  genre:
+  - '32'
 - eventId: 1382388
   start: 2026-12-07T04:01:00Z
   stop: 2026-12-07T04:53:00Z
   title: Dnevnik 2
   subtitle: ' '
   description: Najvažnije vijesti iz zemlje i svijeta, brojne reportaže, gostovanja istaknutih stručnjaka i komentatora u Dnevniku 2, u najgledanijoj informativnoj emisiji HTV-a. Uz sportske aktualnosti pogledajte i detaljnu vremensku prognozu za sljedeće dane.
+- eventId: 1383346
+  start: 2026-12-07T04:51:00Z
+  stop: 2026-12-07T04:52:00Z
+  title: Vrijeme RH danas
+  subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
+  ageRating: 4
+  genre:
+  - '32'
+- eventId: 1383347
+  start: 2026-12-07T04:52:00Z
+  stop: 2026-12-07T04:54:00Z
+  title: Vrijeme Europa danas
+  subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 40 mjesta u Europi - do 18 sati za taj dan, poslije za idući.
+  ageRating: 4
+  genre:
+  - '32'
 - eventId: 1327766
   start: 2026-12-07T04:53:00Z
   stop: 2026-12-07T04:54:00Z
@@ -257,10 +283,13 @@
   - '32'
 - eventId: 1382389
   start: 2026-12-07T04:56:00Z
-  stop: 2026-12-07T04:58:00Z
+  stop: 2026-12-07T05:00:00Z
   title: Vrijeme svijet danas
-  subtitle: ' '
+  subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1327769
   start: 2026-12-07T04:57:00Z
   stop: 2026-12-07T05:00:00Z
@@ -296,7 +325,7 @@
   - '160'
 - eventId: 1327772
   start: 2026-12-07T05:10:00Z
-  stop: 2026-12-07T05:17:00Z
+  stop: 2026-12-07T05:18:00Z
   title: Vijesti na engleskom jeziku
   subtitle: Vijesti na engleskom jeziku namijenjene turistima u Hrvatskoj.
   description: Vijesti na engleskom jeziku namijenjene turistima u Hrvatskoj.
@@ -309,7 +338,9 @@
   title: 'Studio 4: Znanost'
   subtitle: ' '
   description: Kratki pregled aktualnosti iz svijeta znanosti.
-- eventId: 1327773
+- eventId:
+  - 1327773
+  - 1383348
   start: 2026-12-07T05:18:00Z
   stop: 2026-12-07T05:26:00Z
   title: 'Studio 4: Znanost'
@@ -333,6 +364,14 @@
   title: 'Bez komentara: Venezuela - Napadnuta karavana oporbene čelnice Marie Corine Machado'
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId: 1383349
+  start: 2026-12-07T05:57:00Z
+  stop: 2026-12-07T06:00:00Z
+  title: Bez komentara
+  subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   ageRating: 4
   genre:
   - '160'
@@ -403,7 +442,7 @@
   start: 2026-12-07T06:30:00Z
   stop: 2026-12-07T06:59:00Z
   title: U mreži Prvog
-  subtitle: U emisiji pod povećalo stavljamo aktualnu temu iz političkog, gospodarskog ili društvenog života. Sučeljavamo različita stajališta, ugošćujemo najpozvanije i najstručnije sugovornike.
+  subtitle: Što se to događa na istočnom krilu NATO saveza? Prijeti li doista opasnost od ruskog napada na baltičke zemlje? Može li sljedeće godine napokon doći do mirovnog sporazuma i prekida rata u Ukrajini?
   description: 'Što se to događa na istočnom krilu NATO saveza? Prijeti li doista opasnost od ruskog napada na baltičke zemlje? Može li sljedeće godine napokon doći do mirovnog sporazuma i prekida rata u Ukrajini? To, među ostalim, U mreži Prvog analiziraju profesorica međunarodnih odnosa Đana Luša i vojni analitičar Robert Barić s Fakulteta političkih znanosti.  Urednik i voditelj: Kristijan Pelc'
   ageRating: 4
   genre:
