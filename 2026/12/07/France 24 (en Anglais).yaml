@@ -554,7 +554,9 @@
   description: 'Retour dans les pays qui ont marquØ l''actualitØ, les villes traumatisØes par la guerre, une catastrophe naturelle ou un dØsastre industriel.  '
   genre:
   - '47'
-- eventId: 1399299
+- eventId:
+  - 1399299
+  - 1399649
   start: 2026-12-07T16:16:00Z
   stop: 2026-12-07T16:30:00Z
   title: ARTS24
@@ -575,8 +577,13 @@
   subtitled: true
 - eventId: 1399587
   start: 2026-12-07T16:30:00Z
-  stop: 2026-12-07T16:40:00Z
+  stop: 2026-12-07T16:45:00Z
   title: 'AUTOUR DU MONDE : LE JOURNAL'
   description: 'Les infos qui font la une tout autour du monde : reportages, analyses, et correspondants aux quatre coins du globe pour un point complet de l''actualitØ.  '
   genre:
   - '47'
+  subtitle: |-
+    Journal - 2026.
+    Journal.
+  widescreen: true
+  subtitled: true
