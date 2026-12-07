@@ -1,6 +1,6 @@
 - eventId: 1299585
   start: 2026-12-09T01:00:00Z
-  stop: 2026-12-09T02:00:00Z
+  stop: 2026-12-09T05:00:00Z
   title: Adria Music TV program
   subtitle: U našoj emisiji "Ogledalo zdravlja" razgovaramo o raznim temama vezanim za zdravlje i medicinu.
   ageRating: 4
@@ -78,7 +78,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1282311
+- eventId:
+  - 1282311
+  - 1403352
   start: 2026-12-09T13:00:00Z
   stop: 2026-12-09T15:00:00Z
   title: Adria Music TV program
@@ -90,7 +92,9 @@
   ageRating: 4
   genre:
   - '96'
-- eventId: 1282321
+- eventId:
+  - 1282321
+  - 1403356
   start: 2026-12-09T15:00:00Z
   stop: 2026-12-09T17:00:00Z
   title: Adria Music TV program
