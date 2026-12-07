@@ -270,7 +270,7 @@
   description: Vijesti na engleskom jeziku namijenjene turistima u Hrvatskoj.
 - eventId: 1357444
   start: 2026-12-08T05:18:00Z
-  stop: 2026-12-08T05:24:00Z
+  stop: 2026-12-08T05:26:00Z
   title: 'Studio 4: Znanost'
   subtitle: Kratki pregled aktualnosti iz svijeta znanosti.
   ageRating: 4
@@ -288,6 +288,7 @@
 - eventId:
   - 1357445
   - 1390514
+  - 1396600
   start: 2026-12-08T05:26:00Z
   stop: 2026-12-08T05:56:00Z
   title: Otvoreno
@@ -307,6 +308,7 @@
 - eventId:
   - 1357446
   - 1390515
+  - 1396601
   start: 2026-12-08T05:56:00Z
   stop: 2026-12-08T06:00:00Z
   title: Bez komentara
@@ -506,7 +508,7 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
 - eventId: 1357468
   start: 2026-12-08T12:35:00Z
-  stop: 2026-12-08T12:43:00Z
+  stop: 2026-12-08T12:45:00Z
   title: 'Studio 4: Kultura'
   subtitle: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja.
   ageRating: 4
@@ -519,7 +521,9 @@
   title: Poslovne vijesti
   subtitle: ' '
   description: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
-- eventId: 1357469
+- eventId:
+  - 1357469
+  - 1396602
   start: 2026-12-08T12:45:00Z
   stop: 2026-12-08T12:50:00Z
   title: Poslovne vijesti
@@ -534,7 +538,9 @@
   title: 'Studio 4: Znanost'
   subtitle: ' '
   description: Kratki pregled aktualnosti iz svijeta znanosti.
-- eventId: 1357470
+- eventId:
+  - 1357470
+  - 1396603
   start: 2026-12-08T12:50:00Z
   stop: 2026-12-08T13:00:00Z
   title: 'Studio 4: Znanost'
@@ -993,6 +999,14 @@
   genre:
   - '160'
   description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
+- eventId: 1396666
+  start: 2026-12-08T21:45:00Z
+  stop: 2026-12-08T22:03:00Z
+  title: Sportske minute
+  subtitle: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1395986
   start: 2026-12-08T22:03:00Z
   stop: 2026-12-08T22:07:00Z
@@ -1008,13 +1022,23 @@
   genre:
   - '160'
   description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+- eventId: 1396667
+  start: 2026-12-08T22:05:00Z
+  stop: 2026-12-08T22:08:00Z
+  title: '#REPORTAŽE'
+  subtitle: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1395987
   start: 2026-12-08T22:07:00Z
   stop: 2026-12-08T22:10:00Z
   title: Bez komentara
   subtitle: ' '
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
-- eventId: 1357520
+- eventId:
+  - 1357520
+  - 1396668
   start: 2026-12-08T22:08:00Z
   stop: 2026-12-08T22:10:00Z
   title: Bez komentara
