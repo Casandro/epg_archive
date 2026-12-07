@@ -563,7 +563,9 @@
 
     Die Sendung informiert auch über Temperatur- und Wetterbedingungen vor Ort.
     HD-Produktion
-- eventId: 1387890
+- eventId:
+  - 1387890
+  - 1387910
   start: 2026-12-07T07:08:00Z
   stop: 2026-12-07T07:30:00Z
   title: Alpenpanorama
@@ -575,6 +577,8 @@
   genre:
   - '144'
   widescreen: true
+  hd: true
+  audiodesc: true
 - eventId:
   - 720971
   - 728128
