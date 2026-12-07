@@ -219,14 +219,16 @@
   audiodesc: true
 - eventId: 1261759
   start: 2026-12-30T17:12:00Z
-  stop: 2026-12-30T17:15:00Z
+  stop: 2026-12-30T17:14:00Z
   title: rbb wetter
   subtitle: Die Wetteraussichten für Berlin und Brandenburg
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
-- eventId: 1362731
+- eventId:
+  - 1362731
+  - 1385629
   start: 2026-12-30T17:14:00Z
   stop: 2026-12-30T17:45:00Z
   title: Die Kids von Kreuzberg
@@ -265,7 +267,7 @@
   audiodesc: true
 - eventId: 1261797
   start: 2026-12-30T18:30:00Z
-  stop: 2026-12-30T19:00:00Z
+  stop: 2026-12-30T18:59:00Z
   title: rbb24 Brandenburg aktuell
   widescreen: true
   subtitled: true
@@ -274,6 +276,7 @@
 - eventId:
   - 1270729
   - 1362735
+  - 1385636
   start: 2026-12-30T18:59:00Z
   stop: 2026-12-30T19:15:00Z
   title: Tagesschau
