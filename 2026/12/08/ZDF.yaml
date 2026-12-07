@@ -110,7 +110,7 @@
   - 750927
   - 759283
   start: 2026-12-08T04:30:00Z
-  stop: 2026-12-08T08:00:00Z
+  stop: 2026-12-08T10:00:00Z
   title: ZDF-Morgenmagazin
   genre:
   - '32'
@@ -181,7 +181,9 @@
     Buch/Autor: Michael Ehnert
 
     HD-Produktion
-- eventId: 1392071
+- eventId:
+  - 1392071
+  - 1397316
   start: 2026-12-08T10:00:00Z
   stop: 2026-12-08T13:00:00Z
   title: ARD-Mittagsmagazin
@@ -190,6 +192,8 @@
   - '32'
   widescreen: true
   subtitled: true
+  hd: true
+  audiodesc: true
 - eventId:
   - 750958
   - 759298
