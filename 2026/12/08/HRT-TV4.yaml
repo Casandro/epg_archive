@@ -270,14 +270,16 @@
   description: Vijesti na engleskom jeziku namijenjene turistima u Hrvatskoj.
 - eventId: 1357444
   start: 2026-12-08T05:18:00Z
-  stop: 2026-12-08T05:26:00Z
+  stop: 2026-12-08T05:24:00Z
   title: 'Studio 4: Znanost'
   subtitle: Kratki pregled aktualnosti iz svijeta znanosti.
   ageRating: 4
   genre:
   - '160'
   description: Kratki pregled aktualnosti iz svijeta znanosti.
-- eventId: 1387861
+- eventId:
+  - 1387861
+  - 1395979
   start: 2026-12-08T05:24:00Z
   stop: 2026-12-08T05:54:00Z
   title: Otvoreno
@@ -294,7 +296,9 @@
   genre:
   - '160'
   description: Središnji politički talk show HTV-a u kojem se svake večeri od ponedjeljka do četvrtka uz relevantne goste suprotstavljenih stajališta analizira politička tema dana.
-- eventId: 1387862
+- eventId:
+  - 1387862
+  - 1395980
   start: 2026-12-08T05:54:00Z
   stop: 2026-12-08T05:58:00Z
   title: Bez komentara
@@ -502,13 +506,19 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
 - eventId: 1357468
   start: 2026-12-08T12:35:00Z
-  stop: 2026-12-08T12:45:00Z
+  stop: 2026-12-08T12:43:00Z
   title: 'Studio 4: Kultura'
   subtitle: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja.
   ageRating: 4
   genre:
   - '160'
   description: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života. Prvi, najbrži i najrelevantniji - Studio 4.
+- eventId: 1395981
+  start: 2026-12-08T12:43:00Z
+  stop: 2026-12-08T12:48:00Z
+  title: Poslovne vijesti
+  subtitle: ' '
+  description: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
 - eventId: 1357469
   start: 2026-12-08T12:45:00Z
   stop: 2026-12-08T12:50:00Z
@@ -518,6 +528,12 @@
   genre:
   - '32'
   description: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
+- eventId: 1395982
+  start: 2026-12-08T12:48:00Z
+  stop: 2026-12-08T12:56:00Z
+  title: 'Studio 4: Znanost'
+  subtitle: ' '
+  description: Kratki pregled aktualnosti iz svijeta znanosti.
 - eventId: 1357470
   start: 2026-12-08T12:50:00Z
   stop: 2026-12-08T13:00:00Z
@@ -527,6 +543,12 @@
   genre:
   - '160'
   description: Kratki pregled aktualnosti iz svijeta znanosti.
+- eventId: 1395983
+  start: 2026-12-08T12:56:00Z
+  stop: 2026-12-08T13:00:00Z
+  title: Bez komentara
+  subtitle: ' '
+  description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 1357471
   start: 2026-12-08T13:00:00Z
   stop: 2026-12-08T13:30:00Z
@@ -619,13 +641,19 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
 - eventId: 1357481
   start: 2026-12-08T14:35:00Z
-  stop: 2026-12-08T15:00:00Z
+  stop: 2026-12-08T14:55:00Z
   title: 'Studio 4: Sportske minute'
   subtitle: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
   ageRating: 4
   genre:
   - '160'
   description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
+- eventId: 1395984
+  start: 2026-12-08T14:55:00Z
+  stop: 2026-12-08T15:00:00Z
+  title: Bez komentara
+  subtitle: ' '
+  description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 1357482
   start: 2026-12-08T15:00:00Z
   stop: 2026-12-08T15:15:00Z
@@ -899,7 +927,7 @@
 - eventId: 1357512
   start: 2026-12-08T19:05:00Z
   stop: 2026-12-08T19:55:00Z
-  title: 'Romano Bolković - 1 na 1: , talk show'
+  title: 'Romano Bolković - 1 na 1: Savo Kentera, talk show'
   subtitle: Dr. Savo Kentera osnivač je i predsjednik Atlantskog saveza Crne Gore te bivši ravnatelj crnogorske Agencije za nacionalnu sigurnost.
   ageRating: 4
   genre:
@@ -943,13 +971,19 @@
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 1357517
   start: 2026-12-08T21:15:00Z
-  stop: 2026-12-08T21:45:00Z
+  stop: 2026-12-08T21:43:00Z
   title: 'Pula: More'
   subtitle: More Pula u prosincu stiže kad i zaštitnik pomoraca, ribara i putnika Sveti Nikola, pa ga otvaramo pričom o pomorcu i njegovom kruhu sa sedam kora.
   ageRating: 4
   genre:
   - '160'
   description: More Pula u prosincu stiže kad i zaštitnik pomoraca, ribara i putnika Sveti Nikola, pa ga otvaramo pričom o pomorcu i njegovom kruhu sa sedam kora. Putujemo do zaljeva La Spezia i otkrivamo povijesne veze između Pule i tog istoimenog mjestašca na obali Ligurskoga mora. Oči smo u oči s jednom od najneobičnijih riba Jadrana, ona proizvodi struju, a na suhome može preživjeti čak do 6 sati! Zaronili smo i u podmorje Raba, bili smo na podvodnom fotomaratonu. U Plavome receptu prigodno jelo za nadolazeće blagdansko vrijeme, bakalar s pasuticama i broskvom.
+- eventId: 1395985
+  start: 2026-12-08T21:43:00Z
+  stop: 2026-12-08T22:03:00Z
+  title: 'Studio 4: Sportske minute'
+  subtitle: ' '
+  description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
 - eventId: 1357518
   start: 2026-12-08T21:45:00Z
   stop: 2026-12-08T22:05:00Z
@@ -959,6 +993,12 @@
   genre:
   - '160'
   description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
+- eventId: 1395986
+  start: 2026-12-08T22:03:00Z
+  stop: 2026-12-08T22:07:00Z
+  title: '#REPORTAŽE: Slajd'
+  subtitle: ' '
+  description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
 - eventId: 1357519
   start: 2026-12-08T22:05:00Z
   stop: 2026-12-08T22:08:00Z
@@ -968,6 +1008,12 @@
   genre:
   - '160'
   description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+- eventId: 1395987
+  start: 2026-12-08T22:07:00Z
+  stop: 2026-12-08T22:10:00Z
+  title: Bez komentara
+  subtitle: ' '
+  description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 1357520
   start: 2026-12-08T22:08:00Z
   stop: 2026-12-08T22:10:00Z
