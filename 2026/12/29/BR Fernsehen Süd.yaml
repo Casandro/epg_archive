@@ -54,14 +54,16 @@
   audiodesc: true
 - eventId: 1231001
   start: 2026-12-29T04:10:00Z
-  stop: 2026-12-29T05:30:00Z
+  stop: 2026-12-29T05:00:00Z
   title: Space Night
   subtitle: The Blue Planet
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
-- eventId: 1231002
+- eventId:
+  - 1231002
+  - 1422293
   start: 2026-12-29T05:00:00Z
   stop: 2026-12-29T05:30:00Z
   title: Glasmacher im Zwieseler Winkel

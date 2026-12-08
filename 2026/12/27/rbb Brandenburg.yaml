@@ -177,14 +177,16 @@
   audiodesc: true
 - eventId: 1155062
   start: 2026-12-27T17:05:00Z
-  stop: 2026-12-27T17:10:00Z
+  stop: 2026-12-27T17:07:00Z
   title: rbb wetter
   subtitle: Die Wetteraussichten für Berlin und Brandenburg
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
-- eventId: 1155063
+- eventId:
+  - 1155063
+  - 1422209
   start: 2026-12-27T17:07:00Z
   stop: 2026-12-27T17:55:00Z
   title: Warschau - junges Leben an der Weichsel
@@ -230,7 +232,7 @@
   audiodesc: true
 - eventId: 1155116
   start: 2026-12-27T18:30:00Z
-  stop: 2026-12-27T19:00:00Z
+  stop: 2026-12-27T18:59:00Z
   title: rbb24 Brandenburg aktuell
   widescreen: true
   subtitled: true
@@ -244,6 +246,7 @@
   - 1317802
   - 1362739
   - 1385642
+  - 1422212
   start: 2026-12-27T18:59:00Z
   stop: 2026-12-27T19:15:00Z
   title: Tagesschau
