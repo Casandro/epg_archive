@@ -407,7 +407,7 @@
   - 751011
   - 759312
   start: 2026-12-08T16:10:00Z
-  stop: 2026-12-08T17:00:00Z
+  stop: 2026-12-08T17:10:00Z
   title: hallo deutschland
   genre:
   - '32'
@@ -451,7 +451,9 @@
     Schnitt: Christian Krämer
     Musik: Stephen Keusch
     HD-Produktion
-- eventId: 1420257
+- eventId:
+  - 1420257
+  - 1420452
   start: 2026-12-08T17:10:00Z
   stop: 2026-12-08T18:00:00Z
   title: SOKO Köln
@@ -478,6 +480,8 @@
   - '17'
   widescreen: true
   subtitled: true
+  hd: true
+  audiodesc: true
 - eventId:
   - 751056
   - 759172
