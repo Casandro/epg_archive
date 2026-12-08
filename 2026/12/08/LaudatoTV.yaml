@@ -131,7 +131,7 @@
   - '160'
 - eventId: 1316595
   start: 2026-12-08T06:54:00Z
-  stop: 2026-12-08T07:00:00Z
+  stop: 2026-12-08T06:59:00Z
   title: Katolički kalendar
   subtitle: '"Katolički kalendar" emisija je informativno-edukativnog karaktera, kojoj je cilj gledateljima kroz riječ i sliku približiti svetice, svetce, blaženice i blaženike Katoličke Crkve, te određene...'
   description: Katolički kalendar' emisija je informativno-edukativnog karaktera, kojoj je cilj gledateljima kroz riječ i sliku približiti svetice, svetce, blaženice i blaženike Katoličke Crkve, te određene blagdane i liturgijsko vrijeme.
@@ -150,6 +150,14 @@
   title: Mali katekizam, Mali katekizam
   subtitle: Religijski
   description: Sve o Blaženoj Djevici Mariji saznajte u novom Malom katekizmu.
+- eventId: 1409908
+  start: 2026-12-08T06:59:00Z
+  stop: 2026-12-08T07:03:00Z
+  title: Mali katekizam
+  subtitle: Sve o Blaženoj Djevici Mariji saznajte u novom Malom katekizmu.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1248882
   start: 2026-12-08T07:00:00Z
   stop: 2026-12-08T07:04:00Z
@@ -167,12 +175,17 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1401252
+- eventId:
+  - 1401252
+  - 1409909
   start: 2026-12-08T07:03:00Z
   stop: 2026-12-08T07:30:00Z
   title: Superknjiga
-  subtitle: Animirani
+  subtitle: Pregladnjela Ela veseli se pizzi kada djeca vide djevojčicu i njezina malog brata kako uzimaju paketiće kečapa s pulta pizzerije kako bi napravili "kečap juhu".
   description: Pregladnjela Ela veseli se pizzi kada djeca vide djevojčicu i njezina malog brata kako uzimaju paketiće kečapa s pulta pizzerije kako bi napravili ,,kečap juhu. Luka je zabrinut da možda djevojčica i njezin mali brat nemaju što za jesti. Ela ne misli. da je njihova odgovornost da se u to miješaju. Superknjiga odvodi djecu u gradić koji je na putu za Jeruzalem. Gizmo se odvaja od Luke i Ele i prilazi seoskom bunaru, gdje su se Isus i njegovi učenici zaustavili i odmarali na putu za Jeruzalem. Gizmo čuje Isusa kako započinje priču o dobrom Samarijancu... Kasnije Gizmo pronalazi Luku i Elu na seoskoj tržnici gdje Ela, ostavši bez svoje pizze, spoznaje što znači biti gladan među obiljem. Uzbuđen zbog svog susreta s Isusom, Gizmo ih vodi nazad do bunara, no uviđa da Isus i njegovi učenici više nisu tamo. Gizmo prepričava Luki i Eli priču koju je čuo, i mi vidimo razvoj usporedbe kako ju Isus govori -unatoč uzbuđenom Gizmovom komično-neuspješnom pokušaju da sebe stavi u ulogu pripovjedača. Djeca pokušavaju razumjeti što točno usporedba znači, kada se Isus vraća na bunar i pomaže im razumjeti značenje. Djeca se vraćaju u suvremeni svijet, i poučeni primjerom dobrog Samarijanca, pozivaju djevojčicu i njezinog mlađeg brata da podijele pizzu s njima.
+  ageRating: 4
+  genre:
+  - '128'
 - eventId:
   - 1248883
   - 1402479
@@ -190,12 +203,17 @@
   title: Zgode Emily i Alexandera
   subtitle: Animirani
   description: Mišići kreću u avanturu s muzejskim štakorom u Francuskoj.
-- eventId: 1401253
+- eventId:
+  - 1401253
+  - 1409910
   start: 2026-12-08T07:30:00Z
   stop: 2026-12-08T07:57:00Z
   title: Zgode Emily i Alexandera
-  subtitle: Animirani
+  subtitle: Mišići kreću u avanturu s muzejskim štakorom u Francuskoj.
   description: Mišići kreću u avanturu s muzejskim štakorom u Francuskoj.
+  ageRating: 4
+  genre:
+  - '128'
 - eventId: 1316596
   start: 2026-12-08T07:31:00Z
   stop: 2026-12-08T08:00:00Z
@@ -217,8 +235,9 @@
   start: 2026-12-08T07:57:00Z
   stop: 2026-12-08T08:00:00Z
   title: Dječji zbor župe Uskrsnuće Isusovo (Subotica) - Volim advent
-  subtitle: Glazbeni
+  subtitle: Dječji zbor župe Uskrsnuće Isusovo (Subotica) - Volim advent.
   description: Dječji zbor župe Uskrsnuće Isusovo (Subotica) - Volim advent
+  ageRating: 4
 - eventId: 1248885
   start: 2026-12-08T08:00:00Z
   stop: 2026-12-08T08:10:00Z
@@ -237,11 +256,16 @@
   ageRating: 4
   genre:
   - '32'
-- eventId: 1401255
+- eventId:
+  - 1401255
+  - 1409911
   start: 2026-12-08T08:11:00Z
   stop: 2026-12-08T08:21:00Z
   title: Vijesti iz Vatikana
-  subtitle: Informativni
+  subtitle: Donosimo najnovije vijesti iz Vatikana, koji predstavlja sjedište Rimokatoličke Crkve. Saznajte sve najvažnije novosti i informirajte se o najbitnijim događajima vezanim uz Crkvu.
+  ageRating: 4
+  genre:
+  - '32'
 - eventId:
   - 1248887
   - 1402482
@@ -253,12 +277,17 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1401256
+- eventId:
+  - 1401256
+  - 1409912
   start: 2026-12-08T08:21:00Z
   stop: 2026-12-08T09:22:00Z
   title: Blagoslovljen tek
-  subtitle: Religijski
+  subtitle: U gostima smo kod gospođe Lucije Penić, majke četvero djece i bake petero unučadi, čiji je život obilježen velikom ljubavlju, obiteljskim izazovima i snažnim iskustvima Božje prisutnosti.
   description: U gostima smo kod gospođe Lucije Penić, majke četvero djece i bake petero unučadi, čiji je život obilježen velikom ljubavlju, obiteljskim izazovima i snažnim iskustvima Božje prisutnosti. Svjedoči o svom obraćenju koje se dogodilo kada joj je majka nastradala u prometnoj nesreći. Otvoreno govori o snazi molitve i vjeri koja joj je bila oslonac u trenucima gubitka voljenog supruga. Gospođa Lucija, sada je posvećena svojim unucima i župi u kojoj je vrlo aktivna. U kulinarskom dijelu priprema riblji rižoto s povrćem te štrudlu od jabuke.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1236315
   start: 2026-12-08T09:20:00Z
   stop: 2026-12-08T10:20:00Z
@@ -277,12 +306,17 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1401259
+- eventId:
+  - 1401259
+  - 1409916
   start: 2026-12-08T09:23:00Z
   stop: 2026-12-08T10:22:00Z
   title: Otvori spomenar
-  subtitle: Religijski
+  subtitle: Gost je poznati hrvatski meteorolog Zoran Vakula čija meteorološka karijera traje punih 30 godina.
   description: Gost je poznati hrvatski meteorolog Zoran Vakula čija meteorološka karijera traje punih 30 godina. U emisiji će se prisjetiti svog djetinjstva u Virovitici i Pitomači te dana mladosti u kojima se, nakon duljeg promišljanja, odlučio za zvanje meteorologa. S mnogo ljubavi i žara govori o svom poslu, metodama postavljanja vremenskih prognoza i zanimljivostima iz pučke meteorologije. Simpatičnog meteorologa, koji od malih nogu voli pisati stihove i rime, osobito veseli rad njegove nakladničke kuće. Vakula je autor i edukativnih, šarenih i zabavnih slikovnica za djecu, ali i zanimljivih i poučnih knjiga za sve generacije.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1236316
   start: 2026-12-08T10:20:00Z
   stop: 2026-12-08T11:00:00Z
@@ -314,6 +348,14 @@
   title: Vjetar Božji, Wild Goose
   subtitle: Dokumentarni
   description: Euharistijska liturgija je prožeta prisutnošću Duha Svetoga. Od trenutka kada si odlučio ići na Misu, Duh Sveti je aktivan i živ. Nažalost, mnogo ljudi ne doživljava Duha Svetoga, i prisustvovanje Misi njima postaje odrađivanje, a ne život, susret s Isusom. U ovoj epizodi gledat ćemo neke od mnogih načina na koje je Duh Sveti prisutan u Svetoj Misi, a omogućuju nam da susretnemo živoga Boga u Liturgiji.
+- eventId: 1409917
+  start: 2026-12-08T10:24:00Z
+  stop: 2026-12-08T11:00:00Z
+  title: Vjetar Božji
+  subtitle: Euharistijska liturgija je prožeta prisutnošću Duha Svetoga. Od trenutka kada si odlučio ići na Misu, Duh Sveti je aktivan i živ.
+  ageRating: 4
+  genre:
+  - '128'
 - eventId: 1236317
   start: 2026-12-08T11:00:00Z
   stop: 2026-12-08T11:15:00Z
@@ -377,12 +419,17 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1401262
+- eventId:
+  - 1401262
+  - 1409994
   start: 2026-12-08T13:14:00Z
   stop: 2026-12-08T14:00:00Z
   title: Izdvojeno
-  subtitle: Religijski
+  subtitle: 3. prosinca obilježili smo Međunarodni dan osoba s invaliditetom. Tema emisije nisu ograničenja, nego mogućnosti osoba s invaliditetom koje su dar Crkvi i društvu.
   description: '3. prosinca obilježili smo Međunarodni dan osoba s invaliditetom. Tema emisije nisu ograničenja, nego mogućnosti osoba s invaliditetom koje su dar Crkvi i društvu. Upoznajemo jednu gluhoslijepu osobu, a o velikim, a manje poznatim, mogućnostima osoba s invaliditetom govorit će nam svećenik koji je svoj život posvetio ovom specifičnom pastoralu. Naši gosti su: vlč. Leonardo Šardi, povjerenik za pastoral osoba s invaliditetom i članova njihovih obitelji Varaždinske biskupije i Petra Rundek, stručni suradnik u Hrvatskom savezu gluhoslijepih osoba Dodir.'
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1248892
   start: 2026-12-08T13:52:00Z
   stop: 2026-12-08T14:00:00Z
@@ -410,7 +457,8 @@
   start: 2026-12-08T14:56:00Z
   stop: 2026-12-08T15:00:00Z
   title: VIS Matheus - Neka mi bude, VIS Matheus - Neka mi bude
-  subtitle: Glazbeni
+  subtitle: Vokalno-instrumentalni sastav "Matheus" donosi vam pjesmu 'Neka mi bude'.
+  ageRating: 4
 - eventId: 1248898
   start: 2026-12-08T15:00:00Z
   stop: 2026-12-08T15:31:00Z
@@ -426,8 +474,9 @@
   start: 2026-12-08T15:31:00Z
   stop: 2026-12-08T15:35:00Z
   title: Zbor mladih varaždinske katedrale - O Duhu Svetomu
-  subtitle: Glazbeni
+  subtitle: Zbor mladih varaždinske katedrale - O Duhu Svetomu.
   description: Zbor mladih varaždinske katedrale - O Duhu Svetomu
+  ageRating: 4
 - eventId: 1248899
   start: 2026-12-08T15:35:00Z
   stop: 2026-12-08T16:00:00Z
@@ -525,6 +574,14 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1409995
+  start: 2026-12-08T21:59:00Z
+  stop: 2026-12-08T22:30:00Z
+  title: Iz srca Majke Angelice
+  subtitle: 'U ovoj epizodi majka Angelica ponovno na svoj poseban i direktan način govori o vrlo važnoj temi: sjedinjenje s Bogom.'
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1248913
   start: 2026-12-08T22:00:00Z
   stop: 2026-12-08T22:30:00Z
@@ -544,13 +601,27 @@
   - '160'
 - eventId: 1316643
   start: 2026-12-08T22:31:00Z
-  stop: 2026-12-08T23:02:00Z
-  title: Krunica, Krunica Blažene Djevice Marije
-  subtitle: Molimo zajedno molitvu krunice Blažene Djevice Marije.
+  stop: 2026-12-08T22:32:00Z
+  title: Osobna posveta Bezgrješnom Srcu Marijinu
+  subtitle: Moliti znači razgovarati s Bogom. Zajedno uz program Laudato TV dodatno osnažite vezu sa svojim Ocem.
   description: Molimo zajedno molitvu Krunice Blažene Djevice Marije.
   ageRating: 4
   genre:
   - '160'
+- eventId: 1409996
+  start: 2026-12-08T22:32:00Z
+  stop: 2026-12-08T22:56:00Z
+  title: Krunica
+  subtitle: Molimo zajedno molitvu krunice Blažene Djevice Marije.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId: 1409997
+  start: 2026-12-08T22:56:00Z
+  stop: 2026-12-08T23:02:00Z
+  title: Matija Antolić i prijatelji - O Marijo ti sjajna.
+  subtitle: Matija Antolić i prijatelji - O Marijo ti sjajna zornice (2. adventska).
+  ageRating: 4
 - eventId: 1248915
   start: 2026-12-08T23:01:00Z
   stop: 2026-12-08T23:09:00Z
