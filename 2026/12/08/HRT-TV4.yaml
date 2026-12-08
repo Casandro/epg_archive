@@ -1140,7 +1140,9 @@
   title: Studio 4
   subtitle: ' '
   description: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života. Prvi, najbrži i najrelevantniji - Studio 4.
-- eventId: 1357475
+- eventId:
+  - 1357475
+  - 1425268
   start: 2026-12-08T13:35:00Z
   stop: 2026-12-08T13:55:00Z
   title: Studio 4
@@ -1149,14 +1151,6 @@
   genre:
   - '160'
   description: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života. Prvi, najbrži i najrelevantniji - Studio 4.
-- eventId: 1425268
-  start: 2026-12-08T13:35:00Z
-  stop: 2026-12-08T13:54:00Z
-  title: Studio 4
-  subtitle: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja.
-  ageRating: 4
-  genre:
-  - '160'
 - eventId:
   - 1424684
   - 1425248
@@ -1352,7 +1346,7 @@
   description: Kratki pregled aktualnosti iz svijeta znanosti.
 - eventId: 1357491
   start: 2026-12-08T16:13:00Z
-  stop: 2026-12-08T16:14:00Z
+  stop: 2026-12-08T16:15:00Z
   title: Vrijeme RH danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
@@ -1378,11 +1372,15 @@
   - 1422179
   - 1424686
   - 1425250
+  - 1425657
   start: 2026-12-08T16:15:00Z
   stop: 2026-12-08T16:16:00Z
   title: Vrijeme Europa danas
-  subtitle: ' '
+  subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 40 mjesta u Europi - do 18 sati za taj dan, poslije za idući.
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 40 mjesta u Europi - do 18 sati za taj dan, poslije za idući.
+  ageRating: 4
+  genre:
+  - '32'
 - eventId: 1357493
   start: 2026-12-08T16:16:00Z
   stop: 2026-12-08T16:20:00Z
@@ -1403,7 +1401,7 @@
   description: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života. Prvi, najbrži i najrelevantniji - Studio 4.
 - eventId: 1357495
   start: 2026-12-08T16:40:00Z
-  stop: 2026-12-08T16:45:00Z
+  stop: 2026-12-08T16:44:00Z
   title: Poslovne vijesti
   subtitle: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
   ageRating: 4
@@ -1416,11 +1414,15 @@
   - 1422180
   - 1424687
   - 1425251
+  - 1425658
   start: 2026-12-08T16:44:00Z
   stop: 2026-12-08T16:51:00Z
   title: 'Studio 4: Sport'
-  subtitle: ' '
+  subtitle: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
   description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 1357496
   - 1421348
@@ -1440,11 +1442,15 @@
   - 1422181
   - 1424688
   - 1425252
+  - 1425659
   start: 2026-12-08T16:51:00Z
   stop: 2026-12-08T16:55:00Z
   title: Bez komentara
-  subtitle: ' '
+  subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 1357497
   - 1421349
@@ -1469,11 +1475,19 @@
   title: 'HRT100 Vremeplov: Krađe automobila 1999.'
   subtitle: ' '
   description: 'HRT 100 VREMEPLOV: dvominutne priče iz svakodnevnog života u 20. stoljeću'
+- eventId: 1425660
+  start: 2026-12-08T16:55:00Z
+  stop: 2026-12-08T16:57:00Z
+  title: HRT100 Vremeplov
+  subtitle: 'HRT 100 VREMEPLOV: dvominutne priče iz svakodnevnog života u 20. stoljeću'
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1357498
   start: 2026-12-08T16:57:00Z
-  stop: 2026-12-08T17:00:00Z
+  stop: 2026-12-08T17:17:00Z
   title: 'HRT100 Vremeplov: Krađe automobila 1999.'
-  subtitle: 'HRT 100 VREMEPLOV: dvominutne priče iz svakodnevnog života u 20. stoljeću'
+  subtitle: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
   ageRating: 4
   genre:
   - '160'
@@ -1511,11 +1525,15 @@
   - 1422183
   - 1424690
   - 1425254
+  - 1425661
   start: 2026-12-08T17:17:00Z
   stop: 2026-12-08T17:29:00Z
   title: 'Studio 4: Znanost'
-  subtitle: ' '
+  subtitle: Kratki pregled aktualnosti iz svijeta znanosti.
   description: Kratki pregled aktualnosti iz svijeta znanosti.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 1357500
   - 1421351
@@ -1535,11 +1553,15 @@
   - 1422184
   - 1424691
   - 1425255
+  - 1425662
   start: 2026-12-08T17:29:00Z
   stop: 2026-12-08T17:52:00Z
   title: Regionalni dnevnik
-  subtitle: ' '
+  subtitle: Ekipe HTV-a iz svih hrvatskih županija donose najzanimljivije aktualne događaje i priče iz cijele zemlje, a tu je i detaljna regionalna vremenska prognoza.
   description: Ekipe HTV-a iz svih hrvatskih županija donose najzanimljivije aktualne događaje i priče iz cijele zemlje, a tu je i detaljna regionalna vremenska prognoza.
+  ageRating: 4
+  genre:
+  - '32'
 - eventId:
   - 1357501
   - 1421352
@@ -1566,11 +1588,15 @@
   - 1422185
   - 1424692
   - 1425256
+  - 1425718
   start: 2026-12-08T17:52:00Z
   stop: 2026-12-08T17:54:00Z
   title: Vrijeme RH sutra
-  subtitle: ' '
+  subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
+  ageRating: 4
+  genre:
+  - '32'
 - eventId:
   - 1357502
   - 1421353
@@ -1922,13 +1948,21 @@
   description: Vijesti na španjolskom jeziku namijenjene turistima u Hrvatskoj.
 - eventId: 1357523
   start: 2026-12-08T22:30:00Z
-  stop: 2026-12-08T22:50:00Z
+  stop: 2026-12-08T22:49:00Z
   title: 'Studio 4: Jutarnji intervju'
   subtitle: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja.
   ageRating: 4
   genre:
   - '160'
   description: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života. Prvi, najbrži i najrelevantniji - Studio 4.
+- eventId: 1425719
+  start: 2026-12-08T22:49:00Z
+  stop: 2026-12-08T22:55:00Z
+  title: '#REPORTAŽE'
+  subtitle: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1357524
   start: 2026-12-08T22:50:00Z
   stop: 2026-12-08T22:55:00Z
@@ -1967,7 +2001,7 @@
   description: Vijesti iz kulture svakodnevno prate događaje iz različitih područja kulture i umjetnosti.
 - eventId: 1357528
   start: 2026-12-08T23:17:00Z
-  stop: 2026-12-08T23:42:00Z
+  stop: 2026-12-08T23:41:00Z
   title: Glas domovine
   subtitle: Kako žive i kako su organizirani Hrvati u mađarskom dijelu Baranje? Životna i poslovna priča obitelji Francešević iz austrijskog Leobena.
   ageRating: 4
@@ -1978,11 +2012,15 @@
   - 1421270
   - 1421910
   - 1422189
+  - 1425720
   start: 2026-12-08T23:41:00Z
   stop: 2026-12-09T00:04:00Z
   title: Regionalni dnevnik
-  subtitle: ' '
+  subtitle: Ekipe HTV-a iz svih hrvatskih županija donose najzanimljivije aktualne događaje i priče iz cijele zemlje, a tu je i detaljna regionalna vremenska prognoza.
   description: Ekipe HTV-a iz svih hrvatskih županija donose najzanimljivije aktualne događaje i priče iz cijele zemlje, a tu je i detaljna regionalna vremenska prognoza.
+  ageRating: 4
+  genre:
+  - '32'
 - eventId:
   - 1357529
   - 1421357
