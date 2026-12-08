@@ -279,7 +279,7 @@
   description: Središnji politički talk show HTV-a u kojem se svake večeri od ponedjeljka do četvrtka uz relevantne goste suprotstavljenih stajališta analizira politička tema dana.
 - eventId: 1406185
   start: 2026-12-10T05:56:00Z
-  stop: 2026-12-10T06:00:00Z
+  stop: 2026-12-10T05:58:00Z
   title: Bez komentara
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   ageRating: 4
@@ -626,8 +626,8 @@
   description: Kratki pregled vijesti iz Hrvatske i svijeta.
 - eventId: 1406217
   start: 2026-12-10T14:30:00Z
-  stop: 2026-12-10T14:31:00Z
-  title: Vrijeme RH danas
+  stop: 2026-12-10T15:26:00Z
+  title: Otvorenje bedema Stari grad Đurđevac, prijenos
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
   genre:
@@ -751,13 +751,19 @@
   - '32'
 - eventId: 1406226
   start: 2026-12-10T15:30:00Z
-  stop: 2026-12-10T15:55:00Z
-  title: Druga strana
+  stop: 2026-12-10T15:32:00Z
+  title: Bez komentara
   subtitle: Tjedna emisija o gospodarstvu koja govori o onome što drugi prešućuju. Je li sve onakvo kakvim se na prvi pogled čini?
   ageRating: 4
   genre:
   - '160'
   description: Tjedna emisija o gospodarstvu koja govori o onome što drugi prešućuju. Je li sve onakvo kakvim se na prvi pogled čini?
+- eventId: 1424695
+  start: 2026-12-10T15:32:00Z
+  stop: 2026-12-10T15:55:00Z
+  title: Druga strana
+  subtitle: ' '
+  description: S Wall Streeta dolaze izravno u Drugu stranu HTV-a! Mali osječki startup, čiji smo potencijal prepoznali u ovoj emisiji prije šest godina, postao je predvodnik u globalnom razvoju zračne robotike i osigurao ugovore s kanadskim i američkim ministarstvom obrane.  Kada smo ih 2020. prvi put ugostili bili su samo pioniri tehnologije "udaljene stvarnosti" i proizvodili najbolje naočale za pilote dronova na svijetu te pružali usluge razvoja hardwarea startup firmama. Krenuli su od trojice, a sad imaju 300 zaposlenika. Možda vam se to, čak i za hrvatske prilike, ne čini puno radnika? No odakle onda tolika globalna ekspanzija? Kupili su jednu švicarsku kompaniju, osnovali još jednu u Estoniji, odradili nekoliko projekata za američko ministarstvo obrane, bili perjanica hrvatskog vojnog mimohoda u Zagrebu, osnažilili proizvodna partnerstva u Kanadi i Sjedinjenim Državama. A onda ih je njujorška burza izdvojila kao predvodnika u razvoju zračne robotike. Što je od svega toga istina, a što samo korporativni PR, doznajte u emisiji Druga strana. Gost je glavni izvršni direktor i suosnivač tvrtke Srđan Kovačević.
 - eventId: 1406227
   start: 2026-12-10T15:55:00Z
   stop: 2026-12-10T16:03:00Z
@@ -766,6 +772,12 @@
   ageRating: 4
   genre:
   - '160'
+  description: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života. Prvi, najbrži i najrelevantniji - Studio 4.
+- eventId: 1424696
+  start: 2026-12-10T15:57:00Z
+  stop: 2026-12-10T16:05:00Z
+  title: 'Studio 4: Kultura'
+  subtitle: ' '
   description: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života. Prvi, najbrži i najrelevantniji - Studio 4.
 - eventId:
   - 1409089
@@ -781,6 +793,7 @@
 - eventId:
   - 1406228
   - 1409393
+  - 1424697
   start: 2026-12-10T16:05:00Z
   stop: 2026-12-10T16:13:00Z
   title: 'Studio 4: Znanost'
@@ -788,6 +801,7 @@
   ageRating: 4
   genre:
   - '160'
+  description: Kratki pregled aktualnosti iz svijeta znanosti.
 - eventId:
   - 1409090
   - 1409979
@@ -812,16 +826,17 @@
   - '32'
 - eventId: 1406229
   start: 2026-12-10T16:13:00Z
-  stop: 2026-12-10T16:15:00Z
+  stop: 2026-12-10T16:14:00Z
   title: Vrijeme svijet danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
   genre:
   - '32'
-  description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
+  description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
 - eventId:
   - 1406230
   - 1409394
+  - 1424698
   start: 2026-12-10T16:14:00Z
   stop: 2026-12-10T16:16:00Z
   title: Vrijeme Europa danas
@@ -829,6 +844,7 @@
   ageRating: 4
   genre:
   - '32'
+  description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 40 mjesta u Europi - do 18 sati za taj dan, poslije za idući.
 - eventId:
   - 1409092
   - 1409981
@@ -850,6 +866,12 @@
   ageRating: 4
   genre:
   - '32'
+- eventId: 1424699
+  start: 2026-12-10T16:16:00Z
+  stop: 2026-12-10T16:20:00Z
+  title: Vrijeme svijet danas
+  subtitle: ' '
+  description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
 - eventId: 1406232
   start: 2026-12-10T16:20:00Z
   stop: 2026-12-10T16:40:00Z
@@ -1152,7 +1174,7 @@
   stop: 2026-12-10T21:44:00Z
   title: Svijet znanosti
   subtitle: Emisija donosi aktualnosti, nova znanstvena otkrića, zanimljivosti iz životinjskog i biljnog svijeta te društvene fenomene. Zavirit ćemo u sve kutke Zemlje, a nećemo zaboraviti ni ostatak svemira.
-  description: Emisija donosi aktualnosti, nova znanstvena otkrića, zanimljivosti iz životinjskog i biljnog svijeta te društvene fenomene. Zavirit ćemo u sve kutke Zemlje, a nećemo zaboraviti ni ostatak svemira. Donosimo ozbiljnu, ali i onu ležerniju, zabavnu stranu znanosti.
+  description: Bura II, najambicioznija i dosad najuspješnija raketa studentskog tima EUROAVIA Zagreb s Fakulteta strojarstva i brodogradnje svoj je let započela na poligonu u okolici Garešnice. Rubikova kocka među najpopularnijim je slagalicama svih vremena. Nakon što je u više od 50 godina poharala svijet, vraća se kući. Umjetna inteligencija prepoznaje vrste jastoga. Što se događa kada se robot suprotstavi koncertnom pijanistu u dvoboju glazbenih vještina?
   ageRating: 4
   genre:
   - '160'
