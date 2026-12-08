@@ -324,7 +324,7 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
 - eventId: 1406190
   start: 2026-12-10T06:23:00Z
-  stop: 2026-12-10T06:24:00Z
+  stop: 2026-12-10T06:25:00Z
   title: Vrijeme Europa danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 40 mjesta u Europi - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
@@ -337,7 +337,9 @@
   title: Vrijeme svijet danas
   subtitle: ' '
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
-- eventId: 1406191
+- eventId:
+  - 1406191
+  - 1409297
   start: 2026-12-10T06:25:00Z
   stop: 2026-12-10T06:27:00Z
   title: Vrijeme Svijet danas
@@ -351,7 +353,9 @@
   title: 'HRT100 Vremeplov: Zimski turizam u Hvaru 1972.'
   subtitle: ' '
   description: 'HRT 100 VREMEPLOV: dvominutne priče iz svakodnevnog života u 20. stoljeću'
-- eventId: 1406192
+- eventId:
+  - 1406192
+  - 1409298
   start: 2026-12-10T06:27:00Z
   stop: 2026-12-10T06:30:00Z
   title: HRT100 Vremeplov
