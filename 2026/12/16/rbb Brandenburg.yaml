@@ -153,6 +153,7 @@
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 12
 - eventId: 781889
   start: 2026-12-16T09:30:00Z
   stop: 2026-12-16T10:15:00Z
@@ -162,6 +163,7 @@
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 12
 - eventId: 781890
   start: 2026-12-16T10:15:00Z
   stop: 2026-12-16T11:05:00Z
@@ -246,11 +248,13 @@
   start: 2026-12-16T16:53:00Z
   stop: 2026-12-16T17:00:00Z
   title: Unser Sandmännchen
-  subtitle: Jan und Henry
+  subtitle: 'Jan & Henry: Der Roboter'
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '16'
 - eventId: 781764
   start: 2026-12-16T17:00:00Z
   stop: 2026-12-16T18:27:00Z
@@ -342,6 +346,8 @@
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '112'
 - eventId: 781826
   start: 2026-12-16T22:45:00Z
   stop: 2026-12-17T00:15:00Z
@@ -352,3 +358,5 @@
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '112'
