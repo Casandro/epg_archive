@@ -279,7 +279,7 @@
   description: Središnji politički talk show HTV-a u kojem se svake večeri od ponedjeljka do četvrtka uz relevantne goste suprotstavljenih stajališta analizira politička tema dana.
 - eventId: 1406185
   start: 2026-12-10T05:56:00Z
-  stop: 2026-12-10T05:58:00Z
+  stop: 2026-12-10T06:00:00Z
   title: Bez komentara
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   ageRating: 4
@@ -626,14 +626,16 @@
   description: Kratki pregled vijesti iz Hrvatske i svijeta.
 - eventId: 1406217
   start: 2026-12-10T14:30:00Z
-  stop: 2026-12-10T15:26:00Z
+  stop: 2026-12-10T14:31:00Z
   title: Otvorenje bedema Stari grad Đurđevac, prijenos
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
   genre:
   - '32'
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
-- eventId: 1406218
+- eventId:
+  - 1406218
+  - 1424986
   start: 2026-12-10T14:31:00Z
   stop: 2026-12-10T14:33:00Z
   title: Vrijeme Europa danas
@@ -642,7 +644,9 @@
   genre:
   - '32'
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 40 mjesta u Europi - do 18 sati za taj dan, poslije za idući.
-- eventId: 1406219
+- eventId:
+  - 1406219
+  - 1424987
   start: 2026-12-10T14:33:00Z
   stop: 2026-12-10T14:35:00Z
   title: Vrijeme Svijet danas
@@ -651,7 +655,9 @@
   genre:
   - '32'
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
-- eventId: 1406220
+- eventId:
+  - 1406220
+  - 1424988
   start: 2026-12-10T14:35:00Z
   stop: 2026-12-10T14:55:00Z
   title: 'Studio 4: Zelena linija'
@@ -660,7 +666,9 @@
   genre:
   - '160'
   description: Tjednih 20 zelenih minuta razgovora o svim aspektima zaštite okoliša, prirode i održivog razvoja.
-- eventId: 1409085
+- eventId:
+  - 1409085
+  - 1424989
   start: 2026-12-10T14:55:00Z
   stop: 2026-12-10T15:00:00Z
   title: Bez komentara
@@ -669,7 +677,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1406221
+- eventId:
+  - 1406221
+  - 1424990
   start: 2026-12-10T15:00:00Z
   stop: 2026-12-10T15:15:00Z
   title: Vijesti
@@ -678,7 +688,9 @@
   genre:
   - '32'
   description: Kratki pregled vijesti iz Hrvatske i svijeta.
-- eventId: 1406222
+- eventId:
+  - 1406222
+  - 1424991
   start: 2026-12-10T15:15:00Z
   stop: 2026-12-10T15:22:00Z
   title: 'Studio 4: Sport'
@@ -690,6 +702,7 @@
 - eventId:
   - 1409086
   - 1409975
+  - 1424992
   start: 2026-12-10T15:22:00Z
   stop: 2026-12-10T15:23:00Z
   title: Vrijeme RH danas
@@ -701,6 +714,7 @@
 - eventId:
   - 1409087
   - 1409976
+  - 1424993
   start: 2026-12-10T15:23:00Z
   stop: 2026-12-10T15:24:00Z
   title: Vrijeme Europa danas
@@ -717,6 +731,14 @@
   title: Vrijeme svijet danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
+  ageRating: 4
+  genre:
+  - '32'
+- eventId: 1424994
+  start: 2026-12-10T15:24:00Z
+  stop: 2026-12-10T15:26:00Z
+  title: Vrijeme Svijet danas
+  subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
   genre:
   - '32'
@@ -751,7 +773,7 @@
   - '32'
 - eventId: 1406226
   start: 2026-12-10T15:30:00Z
-  stop: 2026-12-10T15:32:00Z
+  stop: 2026-12-10T15:55:00Z
   title: Bez komentara
   subtitle: Tjedna emisija o gospodarstvu koja govori o onome što drugi prešućuju. Je li sve onakvo kakvim se na prvi pogled čini?
   ageRating: 4
@@ -764,7 +786,9 @@
   title: Druga strana
   subtitle: ' '
   description: S Wall Streeta dolaze izravno u Drugu stranu HTV-a! Mali osječki startup, čiji smo potencijal prepoznali u ovoj emisiji prije šest godina, postao je predvodnik u globalnom razvoju zračne robotike i osigurao ugovore s kanadskim i američkim ministarstvom obrane.  Kada smo ih 2020. prvi put ugostili bili su samo pioniri tehnologije "udaljene stvarnosti" i proizvodili najbolje naočale za pilote dronova na svijetu te pružali usluge razvoja hardwarea startup firmama. Krenuli su od trojice, a sad imaju 300 zaposlenika. Možda vam se to, čak i za hrvatske prilike, ne čini puno radnika? No odakle onda tolika globalna ekspanzija? Kupili su jednu švicarsku kompaniju, osnovali još jednu u Estoniji, odradili nekoliko projekata za američko ministarstvo obrane, bili perjanica hrvatskog vojnog mimohoda u Zagrebu, osnažilili proizvodna partnerstva u Kanadi i Sjedinjenim Državama. A onda ih je njujorška burza izdvojila kao predvodnika u razvoju zračne robotike. Što je od svega toga istina, a što samo korporativni PR, doznajte u emisiji Druga strana. Gost je glavni izvršni direktor i suosnivač tvrtke Srđan Kovačević.
-- eventId: 1406227
+- eventId:
+  - 1406227
+  - 1424995
   start: 2026-12-10T15:55:00Z
   stop: 2026-12-10T16:03:00Z
   title: 'Studio 4: Kultura'
@@ -782,6 +806,7 @@
 - eventId:
   - 1409089
   - 1409978
+  - 1424996
   start: 2026-12-10T16:03:00Z
   stop: 2026-12-10T16:11:00Z
   title: 'Studio 4: Znanost'
@@ -805,6 +830,7 @@
 - eventId:
   - 1409090
   - 1409979
+  - 1424997
   start: 2026-12-10T16:11:00Z
   stop: 2026-12-10T16:12:00Z
   title: Vrijeme RH danas
@@ -816,6 +842,7 @@
 - eventId:
   - 1409091
   - 1409980
+  - 1424998
   start: 2026-12-10T16:12:00Z
   stop: 2026-12-10T16:13:00Z
   title: Vrijeme Europa danas
@@ -826,7 +853,7 @@
   - '32'
 - eventId: 1406229
   start: 2026-12-10T16:13:00Z
-  stop: 2026-12-10T16:14:00Z
+  stop: 2026-12-10T16:15:00Z
   title: Vrijeme svijet danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
@@ -848,6 +875,7 @@
 - eventId:
   - 1409092
   - 1409981
+  - 1424999
   start: 2026-12-10T16:15:00Z
   stop: 2026-12-10T16:20:00Z
   title: Bez komentara
