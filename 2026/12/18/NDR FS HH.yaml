@@ -342,14 +342,16 @@
   audiodesc: true
 - eventId: 852059
   start: 2026-12-18T21:00:00Z
-  stop: 2026-12-18T23:05:00Z
+  stop: 2026-12-18T23:00:00Z
   title: NDR Talk Show
   subtitle: 'Moderation: Bettina Tietjen und Steven Gätjen'
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
-- eventId: 869916
+- eventId:
+  - 1427885
+  - 869916
   start: 2026-12-18T23:00:00Z
   stop: 2026-12-18T23:30:00Z
   title: NDR Talk Momente mit Mike Krüger
@@ -365,7 +367,9 @@
   subtitled: true
   hd: true
   audiodesc: true
-- eventId: 869917
+- eventId:
+  - 1427886
+  - 869917
   start: 2026-12-18T23:30:00Z
   stop: 2026-12-19T01:30:00Z
   title: NDR Talk Show
