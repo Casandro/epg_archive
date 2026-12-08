@@ -335,7 +335,7 @@
   description: Vijesti na engleskom jeziku namijenjene turistima u Hrvatskoj.
 - eventId: 1379253
   start: 2026-12-09T05:18:00Z
-  stop: 2026-12-09T05:28:00Z
+  stop: 2026-12-09T05:26:00Z
   title: 'Studio 4: Znanost'
   subtitle: Kratki pregled aktualnosti iz svijeta znanosti.
   ageRating: 4
@@ -346,6 +346,7 @@
   - 1379254
   - 1421363
   - 1422744
+  - 1425278
   start: 2026-12-09T05:26:00Z
   stop: 2026-12-09T05:56:00Z
   title: Otvoreno
@@ -369,6 +370,7 @@
   - 1379255
   - 1421364
   - 1422380
+  - 1425279
   start: 2026-12-09T05:56:00Z
   stop: 2026-12-09T06:00:00Z
   title: Bez komentara
@@ -579,7 +581,7 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
 - eventId: 1379287
   start: 2026-12-09T12:35:00Z
-  stop: 2026-12-09T12:43:00Z
+  stop: 2026-12-09T12:45:00Z
   title: 'Studio 4: Kultura'
   subtitle: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja.
   ageRating: 4
@@ -592,7 +594,9 @@
   title: Poslovne vijesti
   subtitle: ' '
   description: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
-- eventId: 1379288
+- eventId:
+  - 1379288
+  - 1425280
   start: 2026-12-09T12:45:00Z
   stop: 2026-12-09T12:50:00Z
   title: Poslovne vijesti
@@ -607,7 +611,9 @@
   title: 'Studio 4: Znanost'
   subtitle: ' '
   description: Kratki pregled aktualnosti iz svijeta znanosti.
-- eventId: 1379289
+- eventId:
+  - 1379289
+  - 1425281
   start: 2026-12-09T12:50:00Z
   stop: 2026-12-09T13:00:00Z
   title: 'Studio 4: Znanost'
