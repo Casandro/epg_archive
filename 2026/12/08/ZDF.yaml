@@ -608,7 +608,7 @@
   - 751080
   - 759240
   start: 2026-12-08T21:15:00Z
-  stop: 2026-12-08T21:45:00Z
+  stop: 2026-12-08T22:30:00Z
   title: Markus Lanz
   subtitle: 'Die Reise danach: von der Steppe in den Alltag - Film von Susanne Bohlmann'
   genre:
@@ -658,7 +658,9 @@
     Talkshow, Deutschland 2026
     Markus Lanz spricht in seiner Talkshow mit seinen Gästen über aktuelle und gesellschaftlich relevante Themen - unterhaltend und journalistisch hintergründig.
     HD-Produktion
-- eventId: 1420952
+- eventId:
+  - 1420952
+  - 1420964
   start: 2026-12-08T22:30:00Z
   stop: 2026-12-08T23:00:00Z
   title: Terra X Harald Lesch
@@ -673,7 +675,11 @@
   - '128'
   widescreen: true
   subtitled: true
-- eventId: 1420953
+  hd: true
+  audiodesc: true
+- eventId:
+  - 1420953
+  - 1420965
   start: 2026-12-08T23:00:00Z
   stop: 2026-12-08T23:15:00Z
   title: heute journal update
@@ -685,7 +691,11 @@
   genre:
   - '32'
   widescreen: true
-- eventId: 1420954
+  hd: true
+  audiodesc: true
+- eventId:
+  - 1420954
+  - 1420966
   start: 2026-12-08T23:15:00Z
   stop: 2026-12-09T00:00:00Z
   title: Last Night Out - Die letzte Nacht
@@ -700,6 +710,8 @@
   - '128'
   widescreen: true
   subtitled: true
+  hd: true
+  audiodesc: true
 - eventId:
   - 756020
   - 759243
