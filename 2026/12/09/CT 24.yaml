@@ -810,10 +810,11 @@
   - 1227125
   - 1229416
   - 1450937
+  - 1453265
   start: 2026-12-09T14:40:00Z
   stop: 2026-12-09T15:00:00Z
   title: Ekonomika ČT24
-  subtitle: Nejdůležitější zprávy ze světa peněz každý všední den.
+  subtitle: 'Témata: Sněmovna o změnách na trhu práce; Vývoj výdajů českých firem.'
   description: |-
     HDTV
     Skryté titulky
@@ -851,9 +852,20 @@
   hd: true
 - eventId: 1451979
   start: 2026-12-09T15:00:00Z
-  stop: 2026-12-09T15:29:50Z
+  stop: 2026-12-09T15:29:30Z
   title: Zprávy v 16
   subtitle: Nejdůležitější události dne v ČR i ve světě.
+  description: |-
+    HDTV
+    Znakový jazyk
+    Skryté titulky
+  genre:
+  - '32'
+  widescreen: true
+- eventId: 1453266
+  start: 2026-12-09T15:29:30Z
+  stop: 2026-12-09T15:32:30Z
+  title: Zprávy
   description: |-
     HDTV
     Znakový jazyk
@@ -887,6 +899,17 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1453267
+  start: 2026-12-09T15:32:30Z
+  stop: 2026-12-09T16:00:00Z
+  title: Studio ČT24
+  subtitle: 'Témata: Aktuální situace na Ukrajině; Kulturní přehled (tipy, nabídky, upoutávky).'
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '35'
+  widescreen: true
 - eventId: 1451981
   start: 2026-12-09T15:32:50Z
   stop: 2026-12-09T16:00:00Z
@@ -933,6 +956,7 @@
 - eventId:
   - 1227382
   - 1229115
+  - 1453268
   start: 2026-12-09T16:03:00Z
   stop: 2026-12-09T16:30:00Z
   title: Studio ČT24
@@ -1050,6 +1074,17 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1453269
+  start: 2026-12-09T17:28:00Z
+  stop: 2026-12-09T17:55:00Z
+  title: Interview ČT24
+  subtitle: 'Host: Lubomír Kopeček, politolog. Moderuje: Jiří Václavek.'
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '35'
+  widescreen: true
 - eventId:
   - 1227389
   - 1229122
