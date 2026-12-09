@@ -1197,6 +1197,7 @@
   - 1451349
   - 1451896
   - 1452261
+  - 1452457
   start: 2026-12-09T14:00:00Z
   stop: 2026-12-09T14:30:00Z
   title: Vijesti
@@ -1233,7 +1234,7 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
 - eventId: 1379298
   start: 2026-12-09T14:31:00Z
-  stop: 2026-12-09T14:33:00Z
+  stop: 2026-12-09T14:32:00Z
   title: Vrijeme Europa danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
@@ -1249,6 +1250,7 @@
   - 1434388
   - 1435869
   - 1452011
+  - 1452369
   start: 2026-12-09T14:32:00Z
   stop: 2026-12-09T14:34:00Z
   title: Vrijeme Europa danas
@@ -1298,7 +1300,9 @@
   ageRating: 4
   genre:
   - '32'
-- eventId: 1452012
+- eventId:
+  - 1452012
+  - 1452370
   start: 2026-12-09T14:34:00Z
   stop: 2026-12-09T14:36:00Z
   title: Vrijeme Svijet danas
@@ -1333,12 +1337,17 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1428112
+- eventId:
+  - 1428112
+  - 1452371
   start: 2026-12-09T14:36:00Z
   stop: 2026-12-09T14:55:00Z
   title: 'Studio 4: U fokusu'
-  subtitle: ' '
+  subtitle: U fokusu razgovaramo o temama koje zaokupljaju život.
   description: U fokusu razgovaramo o temama koje zaokupljaju život. Od društvenih zbivanja do kulturnih događaja, naši sugovornici progovorit će i odgovoriti na sva ponekad osjetljiva pitanja o kojima se inače možda tek šapuće na kavi s prijateljima.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 1429246
   - 1429973
@@ -1374,6 +1383,7 @@
   - 1434391
   - 1435872
   - 1452014
+  - 1452372
   start: 2026-12-09T14:56:00Z
   stop: 2026-12-09T15:01:00Z
   title: Bez komentara
@@ -1417,7 +1427,9 @@
   ageRating: 4
   genre:
   - '32'
-- eventId: 1452015
+- eventId:
+  - 1452015
+  - 1452373
   start: 2026-12-09T15:01:00Z
   stop: 2026-12-09T15:15:00Z
   title: Vijesti
@@ -1453,6 +1465,7 @@
   - 1434393
   - 1435874
   - 1452016
+  - 1452374
   start: 2026-12-09T15:16:00Z
   stop: 2026-12-09T15:23:00Z
   title: 'Studio 4: Sport'
@@ -1500,7 +1513,7 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
 - eventId: 1379312
   start: 2026-12-09T15:26:00Z
-  stop: 2026-12-09T15:30:00Z
+  stop: 2026-12-09T15:28:00Z
   title: Vrijeme svijet danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
@@ -1516,6 +1529,7 @@
   - 1434394
   - 1435875
   - 1452017
+  - 1452375
   start: 2026-12-09T15:28:00Z
   stop: 2026-12-09T15:31:00Z
   title: Bez komentara
@@ -1559,7 +1573,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1452018
+- eventId:
+  - 1452018
+  - 1452376
   start: 2026-12-09T15:31:00Z
   stop: 2026-12-09T15:55:00Z
   title: A sada Vlada
@@ -1601,6 +1617,7 @@
   - 1434396
   - 1435877
   - 1452019
+  - 1452377
   start: 2026-12-09T15:56:00Z
   stop: 2026-12-09T16:04:00Z
   title: 'Studio 4: Kultura'
@@ -1643,6 +1660,7 @@
   - 1434397
   - 1435878
   - 1452020
+  - 1452378
   start: 2026-12-09T16:04:00Z
   stop: 2026-12-09T16:14:00Z
   title: 'Studio 4: Znanost'
@@ -1733,6 +1751,7 @@
   - 1435879
   - 1450965
   - 1452021
+  - 1452379
   start: 2026-12-09T16:14:00Z
   stop: 2026-12-09T16:15:00Z
   title: Vrijeme RH danas
@@ -1774,7 +1793,7 @@
   - '32'
 - eventId: 1450966
   start: 2026-12-09T16:17:00Z
-  stop: 2026-12-09T16:20:00Z
+  stop: 2026-12-09T16:19:00Z
   title: Vrijeme Svijet danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
@@ -1797,6 +1816,7 @@
   - 1435881
   - 1450967
   - 1452022
+  - 1452380
   start: 2026-12-09T16:19:00Z
   stop: 2026-12-09T16:23:00Z
   title: Bez komentara
@@ -1855,6 +1875,7 @@
 - eventId:
   - 1450968
   - 1452023
+  - 1452381
   start: 2026-12-09T16:23:00Z
   stop: 2026-12-09T16:43:00Z
   title: 'Studio 4: Jutarnji intervju'
@@ -1889,6 +1910,7 @@
 - eventId:
   - 1450969
   - 1452024
+  - 1452382
   start: 2026-12-09T16:43:00Z
   stop: 2026-12-09T16:46:00Z
   title: Bez komentara
@@ -1916,6 +1938,7 @@
   - 1435883
   - 1450970
   - 1452025
+  - 1452383
   start: 2026-12-09T16:46:00Z
   stop: 2026-12-09T16:51:00Z
   title: Poslovne vijesti
@@ -1960,6 +1983,7 @@
   - 1435884
   - 1450971
   - 1452026
+  - 1452384
   start: 2026-12-09T16:51:00Z
   stop: 2026-12-09T17:00:00Z
   title: 'Studio 4: Sport'
@@ -2003,7 +2027,7 @@
   - 1379325
   - 1450972
   start: 2026-12-09T17:00:00Z
-  stop: 2026-12-09T17:20:00Z
+  stop: 2026-12-09T17:03:00Z
   title: 'Studio 4: U fokusu'
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   ageRating: 4
@@ -2033,7 +2057,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1452027
+- eventId:
+  - 1452027
+  - 1452385
   start: 2026-12-09T17:03:00Z
   stop: 2026-12-09T17:20:00Z
   title: 'Studio 4: U fokusu'
@@ -2093,6 +2119,7 @@
 - eventId:
   - 1450974
   - 1452028
+  - 1452386
   start: 2026-12-09T17:23:00Z
   stop: 2026-12-09T17:27:00Z
   title: '#REPORTAŽE'
@@ -2150,6 +2177,7 @@
 - eventId:
   - 1450975
   - 1452029
+  - 1452387
   start: 2026-12-09T17:27:00Z
   stop: 2026-12-09T17:32:00Z
   title: HAK - Prometna edukacija
@@ -2217,7 +2245,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1452030
+- eventId:
+  - 1452030
+  - 1452388
   start: 2026-12-09T17:32:00Z
   stop: 2026-12-09T17:33:00Z
   title: Bez komentara
@@ -2235,6 +2265,7 @@
   - 1435889
   - 1450976
   - 1452032
+  - 1452389
   start: 2026-12-09T17:33:00Z
   stop: 2026-12-09T17:53:00Z
   title: Regionalni dnevnik
@@ -2302,6 +2333,7 @@
   - 1435890
   - 1450977
   - 1452033
+  - 1452390
   start: 2026-12-09T17:56:00Z
   stop: 2026-12-09T17:57:00Z
   title: Vrijeme RH sutra
@@ -2319,6 +2351,7 @@
   - 1434410
   - 1435891
   - 1452034
+  - 1452391
   start: 2026-12-09T17:57:00Z
   stop: 2026-12-09T17:59:00Z
   title: Vrijeme Europa sutra
@@ -2352,6 +2385,7 @@
 - eventId:
   - 1450978
   - 1452035
+  - 1452392
   start: 2026-12-09T17:59:00Z
   stop: 2026-12-09T18:03:00Z
   title: Vrijeme Svijet sutra
@@ -2394,6 +2428,7 @@
   - 1435893
   - 1450979
   - 1452036
+  - 1452393
   start: 2026-12-09T18:03:00Z
   stop: 2026-12-09T18:53:00Z
   title: Dnevnik 2
@@ -2461,6 +2496,7 @@
   - 1435894
   - 1450980
   - 1452037
+  - 1452394
   start: 2026-12-09T18:56:00Z
   stop: 2026-12-09T18:57:00Z
   title: Vrijeme RH sutra
@@ -2478,6 +2514,7 @@
   - 1434414
   - 1435895
   - 1452038
+  - 1452395
   start: 2026-12-09T18:57:00Z
   stop: 2026-12-09T18:59:00Z
   title: Vrijeme Europa sutra
@@ -2511,6 +2548,7 @@
 - eventId:
   - 1450981
   - 1452039
+  - 1452396
   start: 2026-12-09T18:59:00Z
   stop: 2026-12-09T19:03:00Z
   title: Vrijeme Svijet sutra
@@ -2586,7 +2624,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1452040
+- eventId:
+  - 1452040
+  - 1452397
   start: 2026-12-09T19:03:00Z
   stop: 2026-12-09T19:04:00Z
   title: HAK - promet info
@@ -2613,6 +2653,7 @@
 - eventId:
   - 1450982
   - 1452041
+  - 1452398
   start: 2026-12-09T19:04:00Z
   stop: 2026-12-09T19:08:00Z
   title: '#REPORTAŽE'
@@ -2668,7 +2709,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1452042
+- eventId:
+  - 1452042
+  - 1452399
   start: 2026-12-09T19:08:00Z
   stop: 2026-12-09T19:29:00Z
   title: Druga strana
@@ -2724,7 +2767,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1452043
+- eventId:
+  - 1452043
+  - 1452400
   start: 2026-12-09T19:33:00Z
   stop: 2026-12-09T19:54:00Z
   title: A sada Vlada
@@ -2773,6 +2818,7 @@
   - 1435901
   - 1450985
   - 1452044
+  - 1452401
   start: 2026-12-09T19:58:00Z
   stop: 2026-12-09T20:03:00Z
   title: Bez komentara
@@ -2823,7 +2869,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1452045
+- eventId:
+  - 1452045
+  - 1452402
   start: 2026-12-09T20:03:00Z
   stop: 2026-12-09T20:45:00Z
   title: Pregled dana
@@ -2873,7 +2921,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1452046
+- eventId:
+  - 1452046
+  - 1452403
   start: 2026-12-09T20:48:00Z
   stop: 2026-12-09T21:14:00Z
   title: turizam.hrt
@@ -2937,7 +2987,9 @@
   ageRating: 4
   genre:
   - '128'
-- eventId: 1452115
+- eventId:
+  - 1452115
+  - 1452404
   start: 2026-12-09T21:17:00Z
   stop: 2026-12-09T21:29:00Z
   title: Manjinski mozaik
@@ -2979,7 +3031,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1452116
+- eventId:
+  - 1452116
+  - 1452405
   start: 2026-12-09T21:32:00Z
   stop: 2026-12-09T21:44:00Z
   title: 'DW: Shift'
@@ -3028,7 +3082,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1452117
+- eventId:
+  - 1452117
+  - 1452406
   start: 2026-12-09T21:47:00Z
   stop: 2026-12-09T22:04:00Z
   title: 'Studio 4: U fokusu'
@@ -3087,6 +3143,7 @@
 - eventId:
   - 1450990
   - 1452118
+  - 1452407
   start: 2026-12-09T22:07:00Z
   stop: 2026-12-09T22:11:00Z
   title: '#REPORTAŽE'
@@ -3147,6 +3204,7 @@
   - 1435908
   - 1450991
   - 1452119
+  - 1452408
   start: 2026-12-09T22:11:00Z
   stop: 2026-12-09T22:13:00Z
   title: Bez komentara
@@ -3170,6 +3228,7 @@
   - 1435909
   - 1450992
   - 1452120
+  - 1452409
   start: 2026-12-09T22:13:00Z
   stop: 2026-12-09T22:23:00Z
   title: Vijesti na engleskom jeziku
@@ -3212,6 +3271,7 @@
   - 1435910
   - 1450993
   - 1452121
+  - 1452410
   start: 2026-12-09T22:23:00Z
   stop: 2026-12-09T22:33:00Z
   title: Vijesti na španjolskom jeziku
@@ -3261,7 +3321,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1452122
+- eventId:
+  - 1452122
+  - 1452411
   start: 2026-12-09T22:33:00Z
   stop: 2026-12-09T22:50:00Z
   title: 'Studio 4: Jutarnji intervju'
@@ -3320,6 +3382,7 @@
 - eventId:
   - 1450995
   - 1452123
+  - 1452412
   start: 2026-12-09T22:53:00Z
   stop: 2026-12-09T22:58:00Z
   title: '#REPORTAŽE'
@@ -3354,6 +3417,7 @@
   - 1434432
   - 1435913
   - 1452124
+  - 1452413
   start: 2026-12-09T22:58:00Z
   stop: 2026-12-09T23:03:00Z
   title: Bez komentara
@@ -3396,6 +3460,7 @@
   - 1435914
   - 1450996
   - 1452125
+  - 1452414
   start: 2026-12-09T23:03:00Z
   stop: 2026-12-09T23:13:00Z
   title: Vijesti flash
@@ -3438,6 +3503,7 @@
   - 1435915
   - 1450997
   - 1452126
+  - 1452415
   start: 2026-12-09T23:13:00Z
   stop: 2026-12-09T23:20:00Z
   title: Vijesti iz kulture
@@ -3487,7 +3553,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1452127
+- eventId:
+  - 1452127
+  - 1452416
   start: 2026-12-09T23:20:00Z
   stop: 2026-12-09T23:42:00Z
   title: Druga strana
@@ -3536,7 +3604,9 @@
   ageRating: 4
   genre:
   - '32'
-- eventId: 1452128
+- eventId:
+  - 1452128
+  - 1452417
   start: 2026-12-09T23:45:00Z
   stop: 2026-12-10T00:05:00Z
   title: Regionalni dnevnik

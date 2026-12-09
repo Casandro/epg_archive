@@ -32,6 +32,7 @@
   - 1435918
   - 1451000
   - 1452129
+  - 1452418
   start: 2026-12-10T00:08:00Z
   stop: 2026-12-10T00:58:00Z
   title: Dnevnik 2
@@ -98,6 +99,7 @@
   - 1435919
   - 1451001
   - 1452130
+  - 1452419
   start: 2026-12-10T01:01:00Z
   stop: 2026-12-10T01:02:00Z
   title: Vrijeme RH danas
@@ -108,7 +110,7 @@
   - '32'
 - eventId: 1406158
   start: 2026-12-10T01:02:00Z
-  stop: 2026-12-10T01:22:00Z
+  stop: 2026-12-10T01:04:00Z
   title: 'Studio 4: Jutarnji intervju'
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 40 mjesta u Europi - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
@@ -139,6 +141,7 @@
 - eventId:
   - 1451002
   - 1452131
+  - 1452420
   start: 2026-12-10T01:04:00Z
   stop: 2026-12-10T01:06:00Z
   title: Vrijeme Svijet danas
@@ -168,7 +171,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1452132
+- eventId:
+  - 1452132
+  - 1452421
   start: 2026-12-10T01:06:00Z
   stop: 2026-12-10T01:22:00Z
   title: 'Studio 4: Jutarnji intervju'
@@ -227,6 +232,7 @@
 - eventId:
   - 1451004
   - 1452133
+  - 1452422
   start: 2026-12-10T01:26:00Z
   stop: 2026-12-10T01:30:00Z
   title: '#REPORTAŽE'
@@ -263,7 +269,7 @@
   - 1406161
   - 1451005
   start: 2026-12-10T01:30:00Z
-  stop: 2026-12-10T01:53:00Z
+  stop: 2026-12-10T01:33:00Z
   title: Regionalni dnevnik
   subtitle: Ekipe HTV-a iz svih hrvatskih županija donose najzanimljivije aktualne događaje i priče iz cijele zemlje, a tu je i detaljna regionalna vremenska prognoza.
   ageRating: 4
@@ -285,6 +291,7 @@
   - 1435923
   - 1451006
   - 1452134
+  - 1452423
   start: 2026-12-10T01:33:00Z
   stop: 2026-12-10T01:53:00Z
   title: Regionalni dnevnik
@@ -336,6 +343,7 @@
   - 1435924
   - 1451007
   - 1452135
+  - 1452424
   start: 2026-12-10T01:56:00Z
   stop: 2026-12-10T01:58:00Z
   title: Bez komentara
@@ -359,6 +367,7 @@
   - 1435925
   - 1451008
   - 1452136
+  - 1452425
   start: 2026-12-10T01:58:00Z
   stop: 2026-12-10T02:03:00Z
   title: Poslovne vijesti
@@ -401,6 +410,7 @@
   - 1435926
   - 1451009
   - 1452137
+  - 1452426
   start: 2026-12-10T02:03:00Z
   stop: 2026-12-10T02:13:00Z
   title: Vijesti flash
@@ -443,6 +453,7 @@
   - 1435927
   - 1451010
   - 1452138
+  - 1452427
   start: 2026-12-10T02:13:00Z
   stop: 2026-12-10T02:21:00Z
   title: Vijesti na engleskom jeziku
@@ -504,6 +515,7 @@
   - 1435928
   - 1451011
   - 1452139
+  - 1452428
   start: 2026-12-10T02:21:00Z
   stop: 2026-12-10T02:23:00Z
   title: Bez komentara
@@ -527,6 +539,7 @@
   - 1435929
   - 1451012
   - 1452140
+  - 1452429
   start: 2026-12-10T02:23:00Z
   stop: 2026-12-10T02:31:00Z
   title: Vijesti na španjolskom jeziku
@@ -588,6 +601,7 @@
   - 1435930
   - 1451013
   - 1452141
+  - 1452430
   start: 2026-12-10T02:31:00Z
   stop: 2026-12-10T02:33:00Z
   title: Bez komentara
@@ -610,6 +624,7 @@
   - 1434450
   - 1435931
   - 1452142
+  - 1452431
   start: 2026-12-10T02:33:00Z
   stop: 2026-12-10T02:50:00Z
   title: 'Studio 4: U fokusu'
@@ -654,7 +669,7 @@
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 1451015
   start: 2026-12-10T02:53:00Z
-  stop: 2026-12-10T02:58:00Z
+  stop: 2026-12-10T02:56:00Z
   title: Bez komentara
   subtitle: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
   ageRating: 4
@@ -669,6 +684,7 @@
   - 1434451
   - 1435932
   - 1452143
+  - 1452432
   start: 2026-12-10T02:56:00Z
   stop: 2026-12-10T03:01:00Z
   title: Bez komentara
@@ -710,6 +726,7 @@
   - 1434452
   - 1435933
   - 1451016
+  - 1452353
   start: 2026-12-10T03:01:00Z
   stop: 2026-12-10T03:46:00Z
   title: Pregled dana
@@ -763,6 +780,7 @@
   - 1451017
   - 1451434
   - 1452145
+  - 1452354
   start: 2026-12-10T03:46:00Z
   stop: 2026-12-10T03:56:00Z
   title: Vijesti flash
@@ -806,6 +824,7 @@
   - 1451018
   - 1451435
   - 1452146
+  - 1452355
   start: 2026-12-10T03:56:00Z
   stop: 2026-12-10T04:03:00Z
   title: Vijesti iz kulture
@@ -849,6 +868,7 @@
   - 1451019
   - 1451436
   - 1452147
+  - 1452356
   start: 2026-12-10T04:03:00Z
   stop: 2026-12-10T04:53:00Z
   title: Dnevnik 2
@@ -918,6 +938,7 @@
 - eventId:
   - 1451437
   - 1452148
+  - 1452357
   start: 2026-12-10T04:56:00Z
   stop: 2026-12-10T04:57:00Z
   title: Vrijeme RH danas
@@ -929,7 +950,7 @@
   - 1406179
   - 1451020
   start: 2026-12-10T04:57:00Z
-  stop: 2026-12-10T05:00:00Z
+  stop: 2026-12-10T04:59:00Z
   title: Vrijeme Europa danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 40 mjesta u Europi - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
@@ -961,6 +982,7 @@
   - 1451021
   - 1451438
   - 1452149
+  - 1452358
   start: 2026-12-10T04:59:00Z
   stop: 2026-12-10T05:01:00Z
   title: Vrijeme Svijet danas
@@ -1003,6 +1025,7 @@
   - 1451022
   - 1451439
   - 1452150
+  - 1452359
   start: 2026-12-10T05:01:00Z
   stop: 2026-12-10T05:03:00Z
   title: Bez komentara
@@ -1027,6 +1050,7 @@
   - 1451023
   - 1451440
   - 1452151
+  - 1452360
   start: 2026-12-10T05:03:00Z
   stop: 2026-12-10T05:11:00Z
   title: Vijesti na španjolskom jeziku
@@ -1089,6 +1113,7 @@
   - 1451024
   - 1451441
   - 1452152
+  - 1452361
   start: 2026-12-10T05:11:00Z
   stop: 2026-12-10T05:13:00Z
   title: Bez komentara
@@ -1113,6 +1138,7 @@
   - 1451025
   - 1451442
   - 1452153
+  - 1452362
   start: 2026-12-10T05:13:00Z
   stop: 2026-12-10T05:21:00Z
   title: Vijesti na engleskom jeziku
@@ -1162,6 +1188,7 @@
   - 1451026
   - 1451443
   - 1452154
+  - 1452363
   start: 2026-12-10T05:21:00Z
   stop: 2026-12-10T05:30:00Z
   title: 'Studio 4: Znanost'
@@ -1218,6 +1245,7 @@
 - eventId:
   - 1451444
   - 1452155
+  - 1452364
   start: 2026-12-10T05:30:00Z
   stop: 2026-12-10T05:57:00Z
   title: Otvoreno
@@ -1242,7 +1270,7 @@
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 1406186
   start: 2026-12-10T06:00:00Z
-  stop: 2026-12-10T06:10:00Z
+  stop: 2026-12-10T06:01:00Z
   title: Vijesti flash
   subtitle: Pregled najnovijih vijesti iz zemlje i svijeta u kratkoj i britkoj formi.
   ageRating: 4
@@ -1265,6 +1293,7 @@
   - 1451027
   - 1451445
   - 1452156
+  - 1452365
   start: 2026-12-10T06:01:00Z
   stop: 2026-12-10T06:10:00Z
   title: Vijesti flash
