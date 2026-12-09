@@ -676,6 +676,14 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1451433
+  start: 2026-12-10T03:01:00Z
+  stop: 2026-12-10T03:43:00Z
+  title: Pregled dana
+  subtitle: Pregled sadržaja iz zemlje i svijeta prikazanih u emisiji Studio 4. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 1406173
   - 1428385
@@ -707,6 +715,7 @@
   - 1434453
   - 1435934
   - 1451017
+  - 1451434
   start: 2026-12-10T03:46:00Z
   stop: 2026-12-10T03:56:00Z
   title: Vijesti flash
@@ -746,6 +755,7 @@
   - 1434454
   - 1435935
   - 1451018
+  - 1451435
   start: 2026-12-10T03:56:00Z
   stop: 2026-12-10T04:03:00Z
   title: Vijesti iz kulture
@@ -785,6 +795,7 @@
   - 1434455
   - 1435936
   - 1451019
+  - 1451436
   start: 2026-12-10T04:03:00Z
   stop: 2026-12-10T04:53:00Z
   title: Dnevnik 2
@@ -848,11 +859,19 @@
   ageRating: 4
   genre:
   - '32'
+- eventId: 1451437
+  start: 2026-12-10T04:56:00Z
+  stop: 2026-12-10T04:57:00Z
+  title: Vrijeme RH danas
+  subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
+  ageRating: 4
+  genre:
+  - '32'
 - eventId:
   - 1406179
   - 1451020
   start: 2026-12-10T04:57:00Z
-  stop: 2026-12-10T05:00:00Z
+  stop: 2026-12-10T04:59:00Z
   title: Vrijeme Europa danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 40 mjesta u Europi - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
@@ -880,7 +899,9 @@
   ageRating: 4
   genre:
   - '32'
-- eventId: 1451021
+- eventId:
+  - 1451021
+  - 1451438
   start: 2026-12-10T04:59:00Z
   stop: 2026-12-10T05:01:00Z
   title: Vrijeme Svijet danas
@@ -919,6 +940,7 @@
   - 1434458
   - 1435939
   - 1451022
+  - 1451439
   start: 2026-12-10T05:01:00Z
   stop: 2026-12-10T05:03:00Z
   title: Bez komentara
@@ -941,6 +963,7 @@
   - 1434459
   - 1435940
   - 1451023
+  - 1451440
   start: 2026-12-10T05:03:00Z
   stop: 2026-12-10T05:11:00Z
   title: Vijesti na španjolskom jeziku
@@ -997,6 +1020,7 @@
   - 1434460
   - 1435941
   - 1451024
+  - 1451441
   start: 2026-12-10T05:11:00Z
   stop: 2026-12-10T05:13:00Z
   title: Bez komentara
@@ -1019,6 +1043,7 @@
   - 1434461
   - 1435942
   - 1451025
+  - 1451442
   start: 2026-12-10T05:13:00Z
   stop: 2026-12-10T05:21:00Z
   title: Vijesti na engleskom jeziku
@@ -1063,6 +1088,7 @@
   - 1434462
   - 1435943
   - 1451026
+  - 1451443
   start: 2026-12-10T05:21:00Z
   stop: 2026-12-10T05:30:00Z
   title: 'Studio 4: Znanost'
@@ -1108,6 +1134,14 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1451444
+  start: 2026-12-10T05:30:00Z
+  stop: 2026-12-10T05:57:00Z
+  title: Otvoreno
+  subtitle: Središnji politički talk show HTV-a u kojem se svake večeri od ponedjeljka do četvrtka uz relevantne goste suprotstavljenih stajališta analizira politička tema dana.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1406185
   start: 2026-12-10T05:56:00Z
   stop: 2026-12-10T06:00:00Z
@@ -1125,7 +1159,7 @@
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 1406186
   start: 2026-12-10T06:00:00Z
-  stop: 2026-12-10T06:10:00Z
+  stop: 2026-12-10T06:01:00Z
   title: Vijesti flash
   subtitle: Pregled najnovijih vijesti iz zemlje i svijeta u kratkoj i britkoj formi.
   ageRating: 4
@@ -1146,6 +1180,7 @@
   - 1449776
   - 1450107
   - 1451027
+  - 1451445
   start: 2026-12-10T06:01:00Z
   stop: 2026-12-10T06:10:00Z
   title: Vijesti flash
