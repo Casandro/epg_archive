@@ -162,8 +162,9 @@
 - eventId: 1034831
   start: 2026-12-17T08:40:00Z
   stop: 2026-12-17T09:30:00Z
-  title: Quizduell-Olymp
+  title: Quizduell-Olymp (536)
   subtitled: true
+  subtitle: 'Gäste: Alina und Mandy Capristo'
 - eventId: 813593
   start: 2026-12-17T08:40:00Z
   stop: 2026-12-17T09:30:00Z
@@ -201,30 +202,37 @@
   start: 2026-12-17T11:10:00Z
   stop: 2026-12-17T12:40:00Z
   title: Ein Wahnsinnstag
-  subtitle: Spielfilm Deutschland 2021
+  subtitle: Fernsehfilm Deutschland 2021
   genre:
   - '16'
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 6
 - eventId:
   - 1034888
   - 813639
   start: 2026-12-17T12:40:00Z
   stop: 2026-12-17T13:25:00Z
-  title: Rentnercops
+  title: Rentnercops (19)
   subtitle: Freiheit
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 6
+  genre:
+  - '16'
 - eventId: 1034889
   start: 2026-12-17T13:25:00Z
   stop: 2026-12-17T14:15:00Z
-  title: Watzmann ermittelt
+  title: Watzmann ermittelt (14)
   subtitle: Dritter Frühling
   subtitled: true
+  ageRating: 6
+  genre:
+  - '16'
 - eventId: 813640
   start: 2026-12-17T13:25:00Z
   stop: 2026-12-17T14:10:00Z
@@ -376,17 +384,14 @@
   subtitled: true
   hd: true
   audiodesc: true
-- eventId: 1035019
-  start: 2026-12-17T19:15:00Z
-  stop: 2026-12-17T20:00:00Z
-  title: Toxische Männlichkeit. Woher kommt die Wut auf Frauen?
-  subtitled: true
-- eventId: 813710
+- eventId:
+  - 1035019
+  - 813710
   start: 2026-12-17T19:15:00Z
   stop: 2026-12-17T20:00:00Z
   title: Toxische Männlichkeit - Woher kommt die Wut auf Frauen?
-  widescreen: true
   subtitled: true
+  widescreen: true
   hd: true
   audiodesc: true
 - eventId:
@@ -460,10 +465,11 @@
   start: 2026-12-17T23:10:00Z
   stop: 2026-12-18T00:40:00Z
   title: Ein Wahnsinnstag
-  subtitle: Spielfilm Deutschland 2021
+  subtitle: Fernsehfilm Deutschland 2021
   genre:
   - '16'
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 6
