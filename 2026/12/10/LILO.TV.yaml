@@ -108,7 +108,7 @@
   widescreen: true
 - eventId: 1419120
   start: 2026-12-10T05:25:00Z
-  stop: 2026-12-10T06:00:00Z
+  stop: 2026-12-10T06:15:00Z
   title: Echt lecker!
   subtitle: Echt lecker! - Gegrillte Antipasti von Minigemüse
   description: Heute kocht Ralf Kühler zusammen mit Ewald Senning unter anderem gegrillte Antipasti von Minigemüse mit Italienischen Kräutern und vieles mehr.
@@ -118,6 +118,14 @@
 - eventId: 1419121
   start: 2026-12-10T06:00:00Z
   stop: 2026-12-10T06:30:00Z
+  title: Teleshopping
+  subtitle: Teleshopping
+  genre:
+  - '166'
+  widescreen: true
+- eventId: 1449247
+  start: 2026-12-10T06:15:00Z
+  stop: 2026-12-10T06:50:00Z
   title: Teleshopping
   subtitle: Teleshopping
   genre:
@@ -138,7 +146,9 @@
   subtitle: Der Wetterbericht - 10.12.2026
   description: Ob Sonne, Regen, Sturm oder Schnee - bei uns sind Sie immer aktuell informiert. Sehen Sie mehrmals tagsüber im Programm den Wetterbericht mit der Vorhersage für ganz Deutschland. Kompakt, schnell und verlässlich!
   widescreen: true
-- eventId: 1278932
+- eventId:
+  - 1278932
+  - 1449248
   start: 2026-12-10T06:50:00Z
   stop: 2026-12-10T07:00:00Z
   title: Der Wetterbericht
@@ -147,15 +157,33 @@
   widescreen: true
 - eventId: 1278933
   start: 2026-12-10T07:00:00Z
-  stop: 2026-12-10T08:05:00Z
+  stop: 2026-12-10T08:00:00Z
   title: Echt lecker!
   subtitle: Echt lecker! - Jakobsmuschel im Wirsingblatt mit Safransoße
   description: Heute kocht Ralf Kühler zusammen mit Peter Schmitt unter anderem eine Jakobsmuschel im Wirsingblatt mit Safransoße und vieles mehr.
   genre:
   - '165'
   widescreen: true
+- eventId: 1449249
+  start: 2026-12-10T08:00:00Z
+  stop: 2026-12-10T08:30:00Z
+  title: Echt lecker!
+  subtitle: Echt lecker! -  Green Fish und Arme Ritter mit Mirabellen
+  description: Heute kocht Ralf Kühler zusammen mit Damien Klein unter anderem "The Greenfish" und vieles mehr.
+  genre:
+  - '165'
+  widescreen: true
 - eventId: 1278934
   start: 2026-12-10T08:05:00Z
+  stop: 2026-12-10T09:15:00Z
+  title: Echt lecker!
+  subtitle: Echt lecker! - Spieß von Riesengarnelen in Olivenölmarinade
+  description: Heute kocht Ralf Kühler zusammen mit Dirk Tenbrock unter anderem ein Spieß von Riesengarnelen in Olivenölmarinade und vieles mehr.
+  genre:
+  - '165'
+  widescreen: true
+- eventId: 1449250
+  start: 2026-12-10T08:30:00Z
   stop: 2026-12-10T09:15:00Z
   title: Echt lecker!
   subtitle: Echt lecker! - Spieß von Riesengarnelen in Olivenölmarinade
@@ -173,15 +201,33 @@
   widescreen: true
 - eventId: 1278951
   start: 2026-12-10T09:45:00Z
-  stop: 2026-12-10T11:00:00Z
+  stop: 2026-12-10T10:45:00Z
   title: Echt lecker!
   subtitle: Echt lecker! - Kalbsfilet in Biersoße mit Rahmwirsing und Kräuterkartoffeln
   description: Heute kocht Ralf Kühler zusammen mit Michael Kruszinski unter anderem eine Fansanenbrust an Friseesalat mit Walnussdressing und vieles mehr.
   genre:
   - '165'
   widescreen: true
+- eventId: 1449251
+  start: 2026-12-10T10:45:00Z
+  stop: 2026-12-10T11:00:00Z
+  title: Echt lecker!
+  subtitle: Echt lecker! - Asiatischer Gemüsesalat mit Garnelen und Basmatireis
+  description: Heute kocht Ralf Kühler zusammen mit Walter Stemberg unter anderem ein asiatischer Gemüsesalat mit Garnelen und Basmatireis und vieles mehr.
+  genre:
+  - '165'
+  widescreen: true
 - eventId: 1278952
   start: 2026-12-10T11:00:00Z
+  stop: 2026-12-10T11:30:00Z
+  title: Echt lecker!
+  subtitle: Echt lecker! - Gefüllte Avocado an jahreszeitlichen Salaten
+  description: Heute kocht Ralf Kühler zusammen mit Dirk Seemann unter anderem eine gefüllte Avocado an jahreszeitlichen Salaten und vieles mehr.
+  genre:
+  - '165'
+  widescreen: true
+- eventId: 1449252
+  start: 2026-12-10T11:30:00Z
   stop: 2026-12-10T12:20:00Z
   title: Echt lecker!
   subtitle: Echt lecker! - Gefüllte Avocado an jahreszeitlichen Salaten
@@ -199,6 +245,15 @@
   widescreen: true
 - eventId: 1278972
   start: 2026-12-10T12:55:00Z
+  stop: 2026-12-10T13:15:00Z
+  title: Echt lecker!
+  subtitle: Echt lecker! - Spitzkohl-Erdnusssuppe mit Kaninchen
+  description: Heute kocht Ralf Kühler zusammen mit Harriet Deris unter anderem kleine Artischocken mit Mark und vieles mehr.
+  genre:
+  - '165'
+  widescreen: true
+- eventId: 1449189
+  start: 2026-12-10T13:15:00Z
   stop: 2026-12-10T14:00:00Z
   title: Echt lecker!
   subtitle: Echt lecker! - Spitzkohl-Erdnusssuppe mit Kaninchen
@@ -208,6 +263,15 @@
   widescreen: true
 - eventId: 1297113
   start: 2026-12-10T14:00:00Z
+  stop: 2026-12-10T14:20:00Z
+  title: Echt lecker!
+  subtitle: Echt lecker! - Reissalat nach mediterraner Art mit Meeresfrüchten
+  description: Heute kocht Ralf Kühler zusammen mit Heinrich Wächter unter anderem ein lauwarmer Ratatouille Salat mit gebratenen Lammfilets am Rosmarinzweig und vieles mehr.
+  genre:
+  - '165'
+  widescreen: true
+- eventId: 1449190
+  start: 2026-12-10T14:20:00Z
   stop: 2026-12-10T15:00:00Z
   title: Echt lecker!
   subtitle: Echt lecker! - Ratatouillesalat mit Lammfilets
@@ -225,6 +289,15 @@
   widescreen: true
 - eventId: 1297649
   start: 2026-12-10T15:40:00Z
+  stop: 2026-12-10T16:10:00Z
+  title: Echt lecker!
+  subtitle: Echt lecker! - Nocken von geräuchertem Forellenfilet an Radieschenschmand
+  description: Heute kocht Ralf Kühler zusammen mit Thomas Götz unter anderem Nocken von geräuchertem Forellenfilet an Radieschenschmand, Salat von jungem Stielmus und Ölrauke und vieles mehr.
+  genre:
+  - '165'
+  widescreen: true
+- eventId: 1449191
+  start: 2026-12-10T16:10:00Z
   stop: 2026-12-10T17:00:00Z
   title: Echt lecker!
   subtitle: Echt lecker! - Nocken von geräuchertem Forellenfilet an Radieschenschmand
@@ -242,6 +315,15 @@
   widescreen: true
 - eventId: 1297651
   start: 2026-12-10T17:40:00Z
+  stop: 2026-12-10T18:10:00Z
+  title: Echt lecker!
+  subtitle: Echt lecker! - Marinierter Thunfisch auf Wildkräutersalat
+  description: Heute kocht Ralf Kühler zusammen mit Karsten Krausch unter anderem einen marinierten Thunfisch auf Wildkräutersalat und vieles mehr.
+  genre:
+  - '165'
+  widescreen: true
+- eventId: 1449192
+  start: 2026-12-10T18:10:00Z
   stop: 2026-12-10T18:40:00Z
   title: Echt lecker!
   subtitle: Echt lecker! - Möhrensuppe mit getrockneten Tomaten
@@ -268,12 +350,21 @@
   widescreen: true
 - eventId: 1297654
   start: 2026-12-10T20:25:00Z
-  stop: 2026-12-10T21:30:00Z
+  stop: 2026-12-10T21:25:00Z
   title: So schmeckt die Welt - Kitzbühel
   subtitle: So schmeckt die Welt - Kitzbühel
   description: Eine fesselnde Entdeckungsreise durch die trendige Stadt Kitzbühel, bei der kulinarische und kulturelle Genüsse im Mittelpunkt stehen. Die Legende dieser Stadt ist lebendig und ihre Bekanntheit weltweit anerkannt. Als einer der renommiertesten Skiorte zieht Kitzbühel auch zahlreiche Berühmtheiten an - sogar Arnold Schwarzenegger hat hier sein zweites Zuhause gefunden. In nur 45 Minuten erleben Sie den Zauber und die Faszination von Kitzbühel auf unterhaltsame Weise hautnah mit."
   genre:
   - '129'
+  widescreen: true
+- eventId: 1449193
+  start: 2026-12-10T21:25:00Z
+  stop: 2026-12-10T22:30:00Z
+  title: Echt lecker!
+  subtitle: Echt lecker! - Gegrillter Loup de Mer auf Provence-Gemüse
+  description: Heute kocht Ralf Kühler zusammen mit Jürgen Reinke unter anderem gegrillter Loup de Mer auf provencalischem Gemüse und vieles mehr.
+  genre:
+  - '165'
   widescreen: true
 - eventId: 1297166
   start: 2026-12-10T21:30:00Z
@@ -284,9 +375,27 @@
   genre:
   - '165'
   widescreen: true
+- eventId: 1449194
+  start: 2026-12-10T22:30:00Z
+  stop: 2026-12-10T23:00:00Z
+  title: Echt lecker!
+  subtitle: Echt lecker! - Saibling in Champagner-beurre mit Kräutersalat
+  description: Heute kocht Ralf Kühler zusammen mit Susanne Vössing unter anderem Saibling in Champagner-beurre mit Kräutersalat und vieles mehr.
+  genre:
+  - '165'
+  widescreen: true
 - eventId: 1297167
   start: 2026-12-10T22:50:00Z
   stop: 2026-12-11T00:10:00Z
+  title: So schmeckt die Welt - Klagenfurt
+  subtitle: So schmeckt die Welt - Klagenfurt
+  description: Ein einzigartiger und stilvoller Ausflug in die kulturelle Szene von Klagenfurt erwartet dich. Als österreichische Landeshauptstadt strahlt Klagenfurt am berühmten Wörthersee zweifellos Urlaubsatmosphäre aus. Hier zu leben bedeutet praktisch, immer im Urlaub zu sein. Die Dokumentation über diese Sonnenstadt in Kärnten zeigt eindrucksvoll, warum das so ist. Dabei präsentiert sich die Landeshauptstadt auf vielfältige Weise bunt und abwechslungsreich - vom Bodypainter bis zum Schlagzeug-Workshop.
+  genre:
+  - '129'
+  widescreen: true
+- eventId: 1449195
+  start: 2026-12-10T23:00:00Z
+  stop: 2026-12-11T00:00:00Z
   title: So schmeckt die Welt - Klagenfurt
   subtitle: So schmeckt die Welt - Klagenfurt
   description: Ein einzigartiger und stilvoller Ausflug in die kulturelle Szene von Klagenfurt erwartet dich. Als österreichische Landeshauptstadt strahlt Klagenfurt am berühmten Wörthersee zweifellos Urlaubsatmosphäre aus. Hier zu leben bedeutet praktisch, immer im Urlaub zu sein. Die Dokumentation über diese Sonnenstadt in Kärnten zeigt eindrucksvoll, warum das so ist. Dabei präsentiert sich die Landeshauptstadt auf vielfältige Weise bunt und abwechslungsreich - vom Bodypainter bis zum Schlagzeug-Workshop.
