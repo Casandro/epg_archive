@@ -280,7 +280,7 @@
   widescreen: true
 - eventId: 1260878
   start: 2026-12-09T13:00:00Z
-  stop: 2026-12-09T13:02:00Z
+  stop: 2026-12-09T14:00:00Z
   title: DW News
   subtitle: News
   widescreen: true
@@ -399,7 +399,9 @@
   stop: 2026-12-09T19:15:00Z
   title: DW News Focus
   widescreen: true
-- eventId: 1260823
+- eventId:
+  - 1260823
+  - 1450954
   start: 2026-12-09T19:15:00Z
   stop: 2026-12-09T19:30:00Z
   title: History
@@ -474,7 +476,9 @@
   stop: 2026-12-09T23:15:00Z
   title: DW News Focus
   widescreen: true
-- eventId: 1260834
+- eventId:
+  - 1260834
+  - 1450955
   start: 2026-12-09T23:15:00Z
   stop: 2026-12-09T23:30:00Z
   title: History
