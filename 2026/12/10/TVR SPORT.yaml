@@ -27,6 +27,7 @@
   - 1433686
   - 1435600
   - 1439688
+  - 1443348
   start: 2026-12-10T00:25:00Z
   stop: 2026-12-10T02:25:00Z
   title: Pastel
@@ -104,6 +105,7 @@
   - 1432094
   - 1433687
   - 1439689
+  - 1443349
   start: 2026-12-10T02:25:00Z
   stop: 2026-12-10T03:00:00Z
   title: Çikat n'Trip
@@ -169,6 +171,7 @@
   - 1433688
   - 1435602
   - 1439690
+  - 1443258
   start: 2026-12-10T03:00:00Z
   stop: 2026-12-10T04:30:00Z
   title: Reportazhe
@@ -268,6 +271,7 @@
   - 1433689
   - 1435603
   - 1439691
+  - 1443259
   start: 2026-12-10T04:30:00Z
   stop: 2026-12-10T05:30:00Z
   title: Muzike Top 10
@@ -325,6 +329,7 @@
   - 1433690
   - 1435604
   - 1439692
+  - 1443260
   start: 2026-12-10T05:30:00Z
   stop: 2026-12-10T06:00:00Z
   title: Muzikë për fëmijë
@@ -367,7 +372,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1435605
+- eventId:
+  - 1435605
+  - 1443261
   start: 2026-12-10T06:00:00Z
   stop: 2026-12-10T08:00:00Z
   title: Pastel
@@ -467,6 +474,7 @@
   - 1433692
   - 1435606
   - 1439694
+  - 1443262
   start: 2026-12-10T08:05:00Z
   stop: 2026-12-10T10:00:00Z
   title: Programi i mëngjesit
@@ -572,7 +580,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1435607
+- eventId:
+  - 1435607
+  - 1443350
   start: 2026-12-10T10:00:00Z
   stop: 2026-12-10T11:10:00Z
   title: Daily Click
@@ -651,6 +661,7 @@
   - 1433694
   - 1435608
   - 1439696
+  - 1443351
   start: 2026-12-10T11:15:00Z
   stop: 2026-12-10T11:35:00Z
   title: Çka ka me honger
@@ -693,7 +704,9 @@
   ageRating: 4
   genre:
   - '128'
-- eventId: 1435609
+- eventId:
+  - 1435609
+  - 1443352
   start: 2026-12-10T11:35:00Z
   stop: 2026-12-10T13:30:00Z
   title: Farewell Letter
@@ -815,6 +828,7 @@
   - 1433696
   - 1435610
   - 1439683
+  - 1443353
   start: 2026-12-10T13:35:00Z
   stop: 2026-12-10T13:59:00Z
   title: Reportazhe
@@ -829,7 +843,7 @@
   subtitle: ' ... '
 - eventId: 1311707
   start: 2026-12-10T14:00:00Z
-  stop: 2026-12-10T14:10:00Z
+  stop: 2026-12-10T14:20:00Z
   title: JURNAL SPORT
   subtitle: ' Transmisiune directa  '
   ageRating: 4
@@ -886,6 +900,7 @@
   - 1433697
   - 1435611
   - 1439684
+  - 1443354
   start: 2026-12-10T14:20:00Z
   stop: 2026-12-10T14:30:00Z
   title: Promo
@@ -922,6 +937,7 @@
   - 1433698
   - 1435612
   - 1439685
+  - 1443355
   start: 2026-12-10T14:30:00Z
   stop: 2026-12-10T15:00:00Z
   title: Reportazhe
@@ -939,7 +955,7 @@
   - '160'
 - eventId: 1311710
   start: 2026-12-10T16:00:00Z
-  stop: 2026-12-10T16:10:00Z
+  stop: 2026-12-10T16:55:00Z
   title: JURNAL SPORT
   subtitle: ' Transmisiune directa  '
   ageRating: 4
@@ -998,6 +1014,7 @@
   - 1433699
   - 1435613
   - 1439698
+  - 1443228
   start: 2026-12-10T16:55:00Z
   stop: 2026-12-10T17:00:00Z
   title: Promo
@@ -1035,6 +1052,7 @@
   - 1433700
   - 1435614
   - 1439699
+  - 1443229
   start: 2026-12-10T17:00:00Z
   stop: 2026-12-10T17:30:00Z
   title: Reportazhe
@@ -1075,7 +1093,7 @@
   - '32'
 - eventId: 1311714
   start: 2026-12-10T18:00:00Z
-  stop: 2026-12-10T19:00:00Z
+  stop: 2026-12-10T18:30:00Z
   title: HANDBAL ZOOM
   subtitle: '  * PremieraProducatorI: Daniela Enachescu, Valentina Stelescu'
   ageRating: 4
@@ -1111,6 +1129,7 @@
   - 1433701
   - 1435615
   - 1439700
+  - 1443230
   start: 2026-12-10T18:30:00Z
   stop: 2026-12-10T19:00:00Z
   title: Live News MK
@@ -1120,7 +1139,7 @@
   - '32'
 - eventId: 1311715
   start: 2026-12-10T19:00:00Z
-  stop: 2026-12-10T19:10:00Z
+  stop: 2026-12-10T19:45:00Z
   title: Farewell Letter
   subtitle: Alanur's life, once centered on Ziya, unravels after receiving a letter. Thirty years later, fate reconnects the Y1ld1z and Karl1 families through their children, Asl1 and Mehmet. Despite family...
   ageRating: 4
@@ -1179,6 +1198,7 @@
   - 1433702
   - 1435616
   - 1439701
+  - 1443231
   start: 2026-12-10T19:45:00Z
   stop: 2026-12-10T20:30:00Z
   title: Firefly
@@ -1188,7 +1208,7 @@
   - '128'
 - eventId: 1311717
   start: 2026-12-10T20:30:00Z
-  stop: 2026-12-10T21:00:00Z
+  stop: 2026-12-10T21:55:00Z
   title: SPORTS REPLAY
   subtitle: ' '
   ageRating: 4
@@ -1231,7 +1251,7 @@
   - '160'
 - eventId: 1311719
   start: 2026-12-10T22:00:00Z
-  stop: 2026-12-10T23:00:00Z
+  stop: 2026-12-10T22:20:00Z
   title: Lumea vitezei
   subtitle: '    (Reluare)'
   ageRating: 4
@@ -1273,7 +1293,9 @@
   ageRating: 4
   genre:
   - '128'
-- eventId: 1435617
+- eventId:
+  - 1435617
+  - 1443232
   start: 2026-12-10T22:20:00Z
   stop: 2026-12-10T23:00:00Z
   title: Farewell Letter
@@ -1334,6 +1356,7 @@
   - 1433704
   - 1435618
   - 1439703
+  - 1443233
   start: 2026-12-10T23:05:00Z
   stop: 2026-12-11T00:25:00Z
   title: Click Plus
