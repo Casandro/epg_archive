@@ -406,6 +406,7 @@
   - 1258930
   - 1260003
   - 1477537
+  - 1478290
   start: 2026-12-10T11:00:00Z
   stop: 2026-12-10T11:20:00Z
   title: Zprávy ve 12
@@ -421,6 +422,7 @@
 - eventId:
   - 1258931
   - 1260004
+  - 1478289
   start: 2026-12-10T11:20:00Z
   stop: 2026-12-10T11:30:00Z
   title: Předpověď počasí, sportovní zprávy
@@ -447,6 +449,16 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1478299
+  start: 2026-12-10T11:30:00Z
+  stop: 2026-12-10T11:33:05Z
+  title: Zprávy
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '32'
+  widescreen: true
 - eventId:
   - 1258933
   - 1260006
@@ -462,7 +474,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1475709
+- eventId:
+  - 1475709
+  - 1478300
   start: 2026-12-10T11:33:05Z
   stop: 2026-12-10T12:00:00Z
   title: Studio ČT24
