@@ -248,13 +248,15 @@
   audiodesc: true
 - eventId: 1436237
   start: 2027-01-05T18:30:00Z
-  stop: 2027-01-05T19:00:00Z
+  stop: 2027-01-05T18:59:00Z
   title: rbb24 Abendschau
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
-- eventId: 1444497
+- eventId:
+  - 1444497
+  - 1470225
   start: 2027-01-05T18:59:00Z
   stop: 2027-01-05T19:15:00Z
   title: Tagesschau
