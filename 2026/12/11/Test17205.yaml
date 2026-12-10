@@ -214,12 +214,22 @@
   hd: true
 - eventId: 1322862
   start: 2026-12-11T09:00:00Z
-  stop: 2026-12-11T09:55:00Z
+  stop: 2026-12-11T09:50:00Z
   title: RTS Info
   subtitle: L'actualité en continu
   description: En direct.
   genre:
   - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1467739
+  start: 2026-12-11T09:50:00Z
+  stop: 2026-12-11T10:25:00Z
+  title: Geopolitis
+  description: Chine, le monde selon Xi Xi Jinping, Vladimir Poutine et Donald Trump à la même table au sommet de Shenzhen, l'occasion pour la Chine de se présenter comme arbitre de la diplomatie mondiale et pour Xi Jinping de cultiver l'image d'un acteur incontournable. Que se cache-t-il derrière cette mise en scène ? (Suisse Romande-2026)
+  genre:
+  - '128'
   widescreen: true
   subtitled: true
   hd: true
@@ -315,7 +325,9 @@
   start: 2026-12-11T16:25:00Z
   stop: 2026-12-11T16:55:00Z
   title: Objectif Monde L'hebdo
-  description: Des Suisses dans l'espace (Suisse Romande-2026)
+  description: |-
+    Des Suisses dans l'espace Objectif Lune ! En 2028, dans le cadre du programme Artemis, la NASA projette d'emmener de nouveau des Américains sur la Lune. Aucun astronaute suisse ne devrait faire le voyage de 400 000 km à bord d'une fusée. Mais plusieurs entreprises helvétiques participent à cette nouvelle conquête spatiale. Des roues pour véhicules lunaires, des robots d'exploration ou des matériaux de construction ont fait l'objet de tests cet été au centre Luna de Cologne. Un centre unique qui simule les conditions lunaires, avec ses cratères, ses roches et son éclairage.  Comment la Suisse, qui ne dispose pas de ses propres bases de lancement, a-t-elle pu s'imposer comme un acteur important de la conquête spatiale ?
+     (Suisse Romande-2026)
   genre:
   - '32'
   widescreen: true
@@ -365,6 +377,17 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1467740
+  start: 2026-12-11T20:50:00Z
+  stop: 2026-12-11T21:55:00Z
+  title: Hippisme
+  subtitle: CHI Genève
+  description: Cross indoor En différé de Genève
+  genre:
+  - '64'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1325029
   start: 2026-12-11T21:55:00Z
   stop: 2026-12-11T21:56:00Z
@@ -382,6 +405,27 @@
   hd: true
 - eventId: 1325031
   start: 2026-12-11T22:00:00Z
+  stop: 2026-12-11T22:01:00Z
+  title: Babylon Berlin
+  subtitle: Episode 9
+  description: 'Folge 9 - Saison 4 (9/12) Oskar prend de forces les films originaux qui auraient permis à Malu et Litten de sauver les deux journalistes. Malu tente d''avertir Volcker sur les intentions troubles d''Oskar mais celle-ci reste obnibulée par sa mission : abattre Wendt.Charlotte suit la piste du docteur Schwarz et découvre où la Main Blanche rend sa justice cruelle (Allemagne-2020)'
+  ageRating: 16
+  genre:
+  - '16'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1467741
+  start: 2026-12-11T22:01:00Z
+  stop: 2026-12-11T22:05:00Z
+  title: Zap RTS Sport
+  genre:
+  - '64'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1467742
+  start: 2026-12-11T22:05:00Z
   stop: 2026-12-11T22:55:00Z
   title: Babylon Berlin
   subtitle: Episode 9
@@ -404,8 +448,30 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1467743
+  start: 2026-12-11T23:00:00Z
+  stop: 2026-12-11T23:45:00Z
+  title: Babylon Berlin
+  subtitle: Episode 10
+  description: Folge 10 - Saison 4 (10/12) Après l'épisode de Sonnenborn, les liens se resserrent entre Toni et Charlotte. Dans une mauvaise passe, Böhm, réduit à dormir à la préfecture, est approché par un mystérieux beinfaiteur.  (Allemagne-2020)
+  ageRating: 16
+  genre:
+  - '16'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1330196
   start: 2026-12-11T23:45:00Z
+  stop: 2026-12-12T00:15:00Z
+  title: 19h30 - Signé
+  description: '"Langue des signes"'
+  genre:
+  - '33'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1467744
+  start: 2026-12-11T23:50:00Z
   stop: 2026-12-12T00:15:00Z
   title: 19h30 - Signé
   description: '"Langue des signes"'

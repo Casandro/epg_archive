@@ -38,11 +38,31 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1467614
+  start: 2026-12-10T03:05:00Z
+  stop: 2026-12-10T03:35:00Z
+  title: 19h30 - Signé
+  description: (Rediffusion)  "Langue des signes"
+  genre:
+  - '33'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1399482
   start: 2026-12-10T03:20:00Z
   stop: 2026-12-10T04:05:00Z
   title: Infrarouge
   description: "(Rediffusion) 2026 (33/34) Infrarouge: Conseil fédéral: and the winner is? Après deux mois d'une campagne clochemerlesque et l'explosion en vol d'un de ses deux candidats, l'UDC a accouché lundi d'un ticket d'urgence pour l'élection au Conseil fédéral. Aux côtés de son champion Thomas Aeschi, le parti compte désormais sur Marco Chiesa pour calmer les Latins. \n  (Suisse Romande-2026)"
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1467656
+  start: 2026-12-10T03:35:00Z
+  stop: 2026-12-10T04:25:00Z
+  title: Infrarouge
+  description: "(Rediffusion) 2026 (33/34) Infrarouge: Marco Chiesa: un moindre mâle pour les Romands? Après deux mois d'une campagne clochemerlesque et l'explosion en vol d'un de ses deux candidats, l'UDC a accouché lundi d'un ticket d'urgence pour l'élection au Conseil fédéral. Aux côtés de son champion Thomas Aeschi, le parti compte désormais sur Marco Chiesa pour calmer les Latins. \n  (Suisse Romande-2026)"
   genre:
   - '32'
   widescreen: true
@@ -60,7 +80,17 @@
   hd: true
 - eventId: 1399484
   start: 2026-12-10T04:25:00Z
-  stop: 2026-12-10T04:50:00Z
+  stop: 2026-12-10T04:40:00Z
+  title: Couleurs locales
+  description: (Rediffusion)  "Langue des signes"
+  genre:
+  - '33'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1467736
+  start: 2026-12-10T04:40:00Z
+  stop: 2026-12-10T05:10:00Z
   title: 19h30 - Signé
   description: (Rediffusion)  "Langue des signes"
   genre:
@@ -81,6 +111,17 @@
 - eventId: 1276332
   start: 2026-12-10T04:55:00Z
   stop: 2026-12-10T06:00:00Z
+  title: RTS Info
+  subtitle: L'actualité en continu
+  description: En direct.
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1467737
+  start: 2026-12-10T05:10:00Z
+  stop: 2026-12-10T05:55:00Z
   title: RTS Info
   subtitle: L'actualité en continu
   description: En direct.
@@ -110,7 +151,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1276343
+- eventId:
+  - 1276343
+  - 1467738
   start: 2026-12-10T06:00:00Z
   stop: 2026-12-10T07:00:00Z
   title: La Matinale
