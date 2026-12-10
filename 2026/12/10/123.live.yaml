@@ -160,7 +160,7 @@
   - '166'
 - eventId: 1390087
   start: 2026-12-10T05:00:00Z
-  stop: 2026-12-10T06:00:00Z
+  stop: 2026-12-10T06:05:00Z
   title: Schlager Total
   subtitle: 1-2-3.tv Programmvorschau 10.12.2026, 6-7 Uhr
   description: Neugierig auf die Schlager-Total-Tournee 2027? Michael Niekammer hat die Top-Acts der Show eingeladen und bietet einen Blick hinter die Kulissen des großen Star-Aufgebots und der spektakulären Bühnen-Technik. Freuen Sie sich auf Bata Illic, Judith und Mel, Gaby Baginsky, Ilka Wolf, Karsten Walter und Robin Leon und schnuppern Sie schon mal Konzert-Luft für DAS Event 2027! Noch unentschlossen? Nach dieser Sendung nicht mehr - also, einschalten, mitsingen und am besten gleich Karten sichern! Ge 2026
@@ -180,7 +180,9 @@
   description: In dieser Stunde erwarten Sie diverse Highlights.
   genre:
   - '166'
-- eventId: 1390153
+- eventId:
+  - 1390153
+  - 1465543
   start: 2026-12-10T06:05:00Z
   stop: 2026-12-10T06:25:00Z
   title: Teleshopping
@@ -196,7 +198,9 @@
   stop: 2026-12-10T11:00:00Z
   title: Teleshopping
   subtitle: Teleshopping
-- eventId: 1390154
+- eventId:
+  - 1390154
+  - 1465544
   start: 2026-12-10T06:25:00Z
   stop: 2026-12-10T11:00:00Z
   title: Teleshopping
@@ -342,9 +346,9 @@
   - 1459182
   start: 2026-12-10T16:25:00Z
   stop: 2026-12-10T17:35:00Z
-  title: Das große Bianca-Wunschkonzert
-  subtitle: Das große Bianca-Wunschkonzert
-  description: Sie ist der schillernde Stern am Schlagerhimmel. Tausende Schlagerliebhaber lieben ihre Musik. Deshalb ist es uns eine besondere Ehre in diesem Wunschkonzert, präsentiert von Ingo Blenn, die wunderschönen Songs von Bianca zu präsentieren. Bianca hat sich aus der Öffentlichkeit zurückgezogen, aber ihre Lieder und ihre wunderschönen TV-Auftritte bleiben auf ewig unvergessen - hier dürfen Sie wieder in vollem Glanz erstrahlen. Schalten Sie unbedingt ein. Ge 2021
+  title: Ralph Siegel - Mehr als ein bisschen Frieden
+  subtitle: Ralph Siegel - Mehr als ein bisschen Frieden
+  description: Ein Mann voller Geschichten, denn alles was Rang und Namen im deutschen Schlager hatte ging durch sein Studio. Ralph Siegel zuzuhören ist wie ein Zeitreise quer durch die Musikjahrzehnte der deutschen Unterhaltung. In dieser Sendung erfahren wir von ihm, welche Höhen und Tiefen er beim Grand Prix erlebte, wie er noch mit großem Orchester seine legendären Hits aufnahm, warum er sich für sein Musical ausgerechnet das Thema Zeppelin ausgesucht hat und er gibt am Flügel seine Premiere als Sänger. Ge 2021
 - eventId:
   - 1444350
   - 1445884
@@ -364,15 +368,10 @@
   - 1444470
   - 1446847
   - 1448638
-  start: 2026-12-10T17:35:00Z
-  stop: 2026-12-10T18:05:00Z
-  title: Teleshopping
-  subtitle: Teleshopping
-- eventId:
   - 1453694
   - 1459183
   start: 2026-12-10T17:35:00Z
-  stop: 2026-12-10T18:00:00Z
+  stop: 2026-12-10T18:05:00Z
   title: Teleshopping
   subtitle: Teleshopping
 - eventId:
@@ -434,7 +433,7 @@
   - 1453697
   - 1459190
   start: 2026-12-10T19:15:00Z
-  stop: 2026-12-10T21:15:00Z
+  stop: 2026-12-10T21:05:00Z
   title: Unvergessene Legenden - Die Flippers
   subtitle: Unvergessene Legenden - Die Flippers
   description: '"Die Flippers" sind, bis dato unerreicht, die erfolgreichste Schlagerband Deutschlands. Reisen Sie mit durch eine Karriere der Superlative, die als Traum begann und mit einer gigantischen, über 4 Jahre währenden, Abschiedstour beendet wurde. Jeder kann aus dem Hut sofort einige der  großartigen Flippers-Hits ansingen. Diese Schlager und der Werdegang von der "Dancing Show Band" bis zu den "Flippers" sind die roten Fäden dieser Sendung. Ge 2020'
@@ -466,6 +465,11 @@
   description: In dieser Stunde erwarten Sie diverse Highlights.
   genre:
   - '166'
+- eventId: 1465547
+  start: 2026-12-10T21:05:00Z
+  stop: 2026-12-10T21:45:00Z
+  title: Teleshopping
+  subtitle: Teleshopping
 - eventId:
   - 1390447
   - 1444474
@@ -477,6 +481,12 @@
   stop: 2026-12-10T23:15:00Z
   title: Teleshopping
   subtitle: Teleshopping
+- eventId: 1465548
+  start: 2026-12-10T21:45:00Z
+  stop: 2026-12-10T22:20:00Z
+  title: Schlager Gold - Amigos
+  subtitle: Schlager Gold - Amigos
+  description: Ingo Blenn entführt uns in die zauberhafte Welt der Amigos. In seiner Sendereihe "Schlager Gold" hören wir die schönsten Lieder dieser beliebten Band und erfahren viel Wissenswertes aus dem Leben von Bernd und Karl Heinz Ulrich. Viele große Hits, Hitparaden-Stürmer und echte Ohrwürmer, erwarten Sie. Ge 2020
 - eventId:
   - 1444356
   - 1445889
@@ -491,9 +501,14 @@
   description: In dieser Stunde erwarten Sie diverse Highlights.
   genre:
   - '166'
+- eventId: 1465549
+  start: 2026-12-10T22:20:00Z
+  stop: 2026-12-10T23:15:00Z
+  title: Teleshopping
+  subtitle: Teleshopping
 - eventId: 1390448
   start: 2026-12-10T23:15:00Z
-  stop: 2026-12-11T01:00:00Z
+  stop: 2026-12-11T01:05:00Z
   title: Liebesgrüße aus der Lederhose
   subtitle: Liebesgrüße aus der Lederhose
   description: Sepp und Willy erben einen abgelegenen Bauernhof. In der Scheune entdecken sie einen alten Doppeldecker und kommen auf die Idee, eine Flugschule zu eröffnen. Aber damit stoßen sie sofort auf Widerstand beim Bürgermeister des Ortes, denn bereits ihr erster Rundflug endet mit einer Bruchlandung. Zum Glück trifft schon bald der lang erwartete Fluglehrer ein, der ihnen verspricht, das lädierte Flugzeug wieder in Stand zu setzen. Das führt jedoch schon bald zu mächtigen Turbulenzen. Ge 1972
