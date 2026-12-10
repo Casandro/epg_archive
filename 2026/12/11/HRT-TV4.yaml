@@ -270,7 +270,7 @@
   - '32'
 - eventId: 1433132
   start: 2026-12-11T05:18:00Z
-  stop: 2026-12-11T05:26:00Z
+  stop: 2026-12-11T05:28:00Z
   title: 'Studio 4: Znanost'
   subtitle: Kratki pregled aktualnosti iz svijeta znanosti.
   description: Kratki pregled aktualnosti iz svijeta znanosti.
@@ -291,7 +291,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1459108
+- eventId:
+  - 1459108
+  - 1459501
   start: 2026-12-11T05:28:00Z
   stop: 2026-12-11T05:56:00Z
   title: Otvoreno
@@ -311,7 +313,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1459109
+- eventId:
+  - 1459109
+  - 1459502
   start: 2026-12-11T05:58:00Z
   stop: 2026-12-11T06:00:00Z
   title: Bez komentara
