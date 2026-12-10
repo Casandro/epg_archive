@@ -27,10 +27,11 @@
   subtitle: 'Sky du Mont: "55 Jahre vor der Kamera sind genug"'
 - eventId: 1476252
   start: 2026-12-12T03:39:51Z
-  stop: 2026-12-12T03:44:21Z
-  title: Seitenblicke
+  stop: 2026-12-12T04:09:51Z
+  title: Hinter den Schlagzeilen
   genre:
   - '35'
+  subtitle: 'Sky du Mont: "55 Jahre vor der Kamera sind genug"'
 - eventId: 1476253
   start: 2026-12-12T03:45:34Z
   stop: 2026-12-12T04:15:34Z
@@ -41,6 +42,12 @@
 - eventId: 1335939
   start: 2026-12-12T04:00:00Z
   stop: 2026-12-12T04:55:00Z
+  title: Studio 2
+  genre:
+  - '160'
+- eventId: 1479597
+  start: 2026-12-12T04:11:07Z
+  stop: 2026-12-12T05:09:37Z
   title: Studio 2
   genre:
   - '160'
@@ -56,7 +63,9 @@
   title: Mayrs Magazin - Wissen für alle
   genre:
   - '144'
-- eventId: 1335941
+- eventId:
+  - 1335941
+  - 1479599
   start: 2026-12-12T05:15:00Z
   stop: 2026-12-12T06:15:00Z
   title: Text Aktuell
@@ -135,6 +144,7 @@
   - 1470126
   - 1471125
   - 1476257
+  - 1479601
   start: 2026-12-12T08:00:00Z
   stop: 2026-12-12T08:05:00Z
   title: ZIB
