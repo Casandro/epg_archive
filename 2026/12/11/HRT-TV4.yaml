@@ -294,6 +294,7 @@
   - 1474488
   - 1474598
   - 1475774
+  - 1476321
   start: 2026-12-11T05:26:00Z
   stop: 2026-12-11T05:56:00Z
   title: Otvoreno
@@ -336,6 +337,7 @@
   - 1474489
   - 1474599
   - 1475775
+  - 1476322
   start: 2026-12-11T05:56:00Z
   stop: 2026-12-11T06:00:00Z
   title: Bez komentara
@@ -559,7 +561,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1433157
+- eventId:
+  - 1433157
+  - 1476323
   start: 2026-12-11T12:45:00Z
   stop: 2026-12-11T12:50:00Z
   title: Poslovne vijesti
@@ -568,7 +572,9 @@
   ageRating: 4
   genre:
   - '32'
-- eventId: 1433158
+- eventId:
+  - 1433158
+  - 1476324
   start: 2026-12-11T12:50:00Z
   stop: 2026-12-11T13:00:00Z
   title: 'Studio 4: Znanost'
@@ -669,13 +675,19 @@
   - '32'
 - eventId: 1433169
   start: 2026-12-11T14:35:00Z
-  stop: 2026-12-11T15:00:00Z
+  stop: 2026-12-11T14:55:00Z
   title: 'Studio 4: Sportske minute'
   subtitle: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
   description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
   ageRating: 4
   genre:
   - '160'
+- eventId: 1476289
+  start: 2026-12-11T14:55:00Z
+  stop: 2026-12-11T15:00:00Z
+  title: Bez komentara
+  subtitle: ' '
+  description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 1433170
   start: 2026-12-11T15:00:00Z
   stop: 2026-12-11T15:15:00Z
@@ -739,7 +751,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1433177
+- eventId:
+  - 1433177
+  - 1476325
   start: 2026-12-11T15:55:00Z
   stop: 2026-12-11T16:03:00Z
   title: 'Studio 4: Kultura'
@@ -748,7 +762,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1433178
+- eventId:
+  - 1433178
+  - 1476326
   start: 2026-12-11T16:03:00Z
   stop: 2026-12-11T16:11:00Z
   title: 'Studio 4: Znanost'
@@ -757,7 +773,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1433179
+- eventId:
+  - 1433179
+  - 1476327
   start: 2026-12-11T16:11:00Z
   stop: 2026-12-11T16:12:00Z
   title: Vrijeme RH danas
@@ -991,7 +1009,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1433205
+- eventId:
+  - 1433205
+  - 1476328
   start: 2026-12-11T21:15:00Z
   stop: 2026-12-11T21:44:00Z
   title: Priče iz Hrvatske
@@ -1009,6 +1029,14 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1476329
+  start: 2026-12-11T21:44:00Z
+  stop: 2026-12-11T22:04:00Z
+  title: Sportske minute
+  subtitle: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1433207
   start: 2026-12-11T22:04:00Z
   stop: 2026-12-11T22:08:00Z
@@ -1018,7 +1046,17 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1433208
+- eventId: 1476330
+  start: 2026-12-11T22:04:00Z
+  stop: 2026-12-11T22:08:00Z
+  title: '#REPORTAŽE'
+  subtitle: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId:
+  - 1433208
+  - 1476331
   start: 2026-12-11T22:08:00Z
   stop: 2026-12-11T22:10:00Z
   title: Bez komentara
