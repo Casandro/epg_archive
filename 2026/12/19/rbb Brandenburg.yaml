@@ -79,6 +79,8 @@
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '144'
 - eventId: 878990
   start: 2026-12-19T06:30:00Z
   stop: 2026-12-19T07:00:00Z
@@ -108,7 +110,7 @@
   start: 2026-12-19T08:00:00Z
   stop: 2026-12-19T09:00:00Z
   title: Der Prinz im Bärenfell
-  subtitle: Spielfilm Deutschland 2015
+  subtitle: Fernsehfilm Deutschland 2015
   genre:
   - '16'
   widescreen: true
@@ -119,7 +121,7 @@
   start: 2026-12-19T09:00:00Z
   stop: 2026-12-19T09:45:00Z
   title: Die zertanzten Schuhe
-  subtitle: Spielfilm DDR 1977
+  subtitle: Fernsehfilm DDR 1977
   genre:
   - '16'
   widescreen: true
@@ -130,13 +132,14 @@
   start: 2026-12-19T09:45:00Z
   stop: 2026-12-19T11:00:00Z
   title: 'Saxana: Das Mädchen auf dem Besenstiel'
-  subtitle: Spielfilm CSSR 1971
+  subtitle: Spielfilm Tschechische Republik 1971
   genre:
   - '16'
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 6
 - eventId: 879040
   start: 2026-12-19T11:00:00Z
   stop: 2026-12-19T12:00:00Z
@@ -181,7 +184,7 @@
   start: 2026-12-19T14:30:00Z
   stop: 2026-12-19T15:55:00Z
   title: Der dritte Prinz
-  subtitle: Spielfilm CSSR 1983
+  subtitle: Spielfilm Tschechische Republik 1983
   ageRating: 6
   genre:
   - '16'
@@ -193,7 +196,7 @@
   start: 2026-12-19T15:55:00Z
   stop: 2026-12-19T16:53:00Z
   title: Sechse kommen durch die ganze Welt
-  subtitle: Spielfilm Deutschland 2014
+  subtitle: Fernsehfilm Deutschland 2014
   genre:
   - '16'
   widescreen: true
@@ -294,7 +297,7 @@
 - eventId: 879170
   start: 2026-12-19T19:15:00Z
   stop: 2026-12-19T20:00:00Z
-  title: Breitscheidplatz 19/12 (1)
+  title: Breitscheidplatz 19/12 (1/6)
   subtitle: Ventum
   widescreen: true
   subtitled: true
@@ -303,12 +306,13 @@
 - eventId: 879171
   start: 2026-12-19T20:00:00Z
   stop: 2026-12-19T20:45:00Z
-  title: Breitscheidplatz 19/12 (2)
+  title: Breitscheidplatz 19/12 (2/6)
   subtitle: Anis
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 12
 - eventId: 879172
   start: 2026-12-19T20:45:00Z
   stop: 2026-12-19T21:00:00Z
@@ -320,36 +324,40 @@
 - eventId: 879219
   start: 2026-12-19T21:00:00Z
   stop: 2026-12-19T21:45:00Z
-  title: Breitscheidplatz 19/12 (3)
+  title: Breitscheidplatz 19/12 (3/6)
   subtitle: Synergien
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 12
 - eventId: 879220
   start: 2026-12-19T21:45:00Z
   stop: 2026-12-19T22:30:00Z
-  title: Breitscheidplatz 19/12 (4)
+  title: Breitscheidplatz 19/12 (4/6)
   subtitle: Verräter
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 12
 - eventId: 879221
   start: 2026-12-19T22:30:00Z
   stop: 2026-12-19T23:15:00Z
-  title: Breitscheidplatz 19/12 (5)
+  title: Breitscheidplatz 19/12 (5/6)
   subtitle: Kronzeuge
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 12
 - eventId: 879222
   start: 2026-12-19T23:15:00Z
   stop: 2026-12-20T00:00:00Z
-  title: Breitscheidplatz 19/12 (6)
+  title: Breitscheidplatz 19/12 (6/6)
   subtitle: Breitscheidplatz
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 12
