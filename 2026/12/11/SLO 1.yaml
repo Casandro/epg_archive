@@ -156,12 +156,20 @@
   - '32'
 - eventId: 1433780
   start: 2026-12-11T12:20:00Z
-  stop: 2026-12-11T12:35:00Z
+  stop: 2026-12-11T12:30:00Z
   title: Šport
   subtitle: 'Prvi pregled športnega dogajanja v dnevu je namenjen svežim športnim novicam: v oddajo strnemo najpomembnejše rezultate in dogodke prejšnjega večera, noči in jutra.'
   ageRating: 4
   genre:
   - '32'
+- eventId: 1481131
+  start: 2026-12-11T12:30:00Z
+  stop: 2026-12-11T13:20:00Z
+  title: Neverjetne železniške pustolovščine z Nickom.
+  subtitle: Voditelj Nick Knowles se v dokumentarni seriji v petih delih z vlakom odpravi na potovanje po več evropskih in eni severnoafriški državi.
+  ageRating: 4
+  genre:
+  - '128'
 - eventId: 1433781
   start: 2026-12-11T12:35:00Z
   stop: 2026-12-11T13:20:00Z
@@ -172,9 +180,17 @@
   - '128'
 - eventId: 1433782
   start: 2026-12-11T13:20:00Z
-  stop: 2026-12-11T13:55:00Z
+  stop: 2026-12-11T13:50:00Z
   title: Pisave
   subtitle: Ivan Cankar je vseprisoten pisatelj - vsem znan, vendar izrazito slabo prebran.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId: 1481132
+  start: 2026-12-11T13:50:00Z
+  stop: 2026-12-11T14:10:00Z
+  title: Televizijsko prodajno okno
+  subtitle: TV izložba.
   ageRating: 4
   genre:
   - '160'
@@ -228,13 +244,15 @@
   - '128'
 - eventId: 1433788
   start: 2026-12-11T15:10:00Z
-  stop: 2026-12-11T15:30:00Z
+  stop: 2026-12-11T15:25:00Z
   title: Infodrom
   subtitle: Infodrom je informativna oddaja za mlade.
   ageRating: 4
   genre:
   - '160'
-- eventId: 1433789
+- eventId:
+  - 1433789
+  - 1481133
   start: 2026-12-11T15:25:00Z
   stop: 2026-12-11T15:50:00Z
   title: Šef doma z Mašo in Petro

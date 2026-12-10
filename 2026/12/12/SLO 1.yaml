@@ -166,12 +166,20 @@
   - '160'
 - eventId: 1460413
   start: 2026-12-12T08:50:00Z
-  stop: 2026-12-12T09:45:00Z
+  stop: 2026-12-12T09:40:00Z
   title: Klub Slavica
   subtitle: Klub Slavica je mladinska glasbena oddaja, ki z nastopi mladih pred polnim studiem vrstnikov v ospredje postavlja ustvarjalnost najstnikov in njihov samosvoj izraz.
   ageRating: 4
   genre:
   - '80'
+- eventId: 1481136
+  start: 2026-12-12T09:40:00Z
+  stop: 2026-12-12T09:55:00Z
+  title: NaBit
+  subtitle: '18. oddaja: Drill & Reta, Leonart, Eli Škaler, Martina et al., glasbene novosti, napovedi koncertov, dogodkov in štiri glasbena referendumska vprašanja. Oddaja o slovenski glasbeni sceni.'
+  ageRating: 4
+  genre:
+  - '96'
 - eventId: 1460420
   start: 2026-12-12T09:45:00Z
   stop: 2026-12-12T10:00:00Z
@@ -180,6 +188,14 @@
   ageRating: 4
   genre:
   - '96'
+- eventId: 1481137
+  start: 2026-12-12T09:55:00Z
+  stop: 2026-12-12T10:25:00Z
+  title: Ugriznimo znanost
+  subtitle: Zgodba litij-ionskih baterij se je začela že v drugi polovici prejšnjega stoletja, prve komercialne litij-ionske baterije pa so prišle na trg 1991. Kaj so njihove prednosti in kaj slabosti?
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1460421
   start: 2026-12-12T10:00:00Z
   stop: 2026-12-12T10:25:00Z
@@ -190,13 +206,15 @@
   - '160'
 - eventId: 1460422
   start: 2026-12-12T10:25:00Z
-  stop: 2026-12-12T10:45:00Z
+  stop: 2026-12-12T10:40:00Z
   title: Televizijsko prodajno okno
   subtitle: TV izložba.
   ageRating: 4
   genre:
   - '160'
-- eventId: 1460423
+- eventId:
+  - 1460423
+  - 1481138
   start: 2026-12-12T10:40:00Z
   stop: 2026-12-12T11:05:00Z
   title: Ah, ta leta!
@@ -212,7 +230,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1460424
+- eventId:
+  - 1460424
+  - 1481139
   start: 2026-12-12T11:05:00Z
   stop: 2026-12-12T11:20:00Z
   title: Televizijsko prodajno okno
@@ -228,7 +248,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1460425
+- eventId:
+  - 1460425
+  - 1481140
   start: 2026-12-12T11:20:00Z
   stop: 2026-12-12T11:35:00Z
   title: Slastna kuhinja
@@ -244,7 +266,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1460426
+- eventId:
+  - 1460426
+  - 1481141
   start: 2026-12-12T11:35:00Z
   stop: 2026-12-12T11:55:00Z
   title: Duhovni utrip
@@ -426,6 +450,14 @@
   - '32'
 - eventId: 1460448
   start: 2026-12-12T21:00:00Z
+  stop: 2026-12-12T21:05:00Z
+  title: Poročila
+  subtitle: Spremljajte aktualno vremensko napoved z opozorili in zanimivimi informacijami vsak dan v sklopu informativnih oddaj.
+  ageRating: 4
+  genre:
+  - '32'
+- eventId: 1481088
+  start: 2026-12-12T21:05:00Z
   stop: 2026-12-12T21:15:00Z
   title: Poročila
   subtitle: V Poročilih se lahko hitro in učinkovito seznanite z vsemi najpomembnejšimi novicami iz domovine in sveta.
