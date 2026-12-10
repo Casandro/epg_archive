@@ -1371,7 +1371,7 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
 - eventId: 1406177
   start: 2026-12-10T04:54:00Z
-  stop: 2026-12-10T04:56:00Z
+  stop: 2026-12-10T04:55:00Z
   title: Vrijeme Europa danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 40 mjesta u Europi - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
@@ -1386,6 +1386,7 @@
   - 1431340
   - 1432135
   - 1434098
+  - 1464994
   start: 2026-12-10T04:55:00Z
   stop: 2026-12-10T04:57:00Z
   title: Vrijeme Svijet danas
@@ -1452,7 +1453,7 @@
   - 1459578
   - 1464209
   start: 2026-12-10T04:57:00Z
-  stop: 2026-12-10T04:59:00Z
+  stop: 2026-12-10T05:00:00Z
   title: Vrijeme Europa danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 40 mjesta u Europi - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
@@ -1521,6 +1522,7 @@
   - 1454442
   - 1456275
   - 1457878
+  - 1464995
   start: 2026-12-10T05:00:00Z
   stop: 2026-12-10T05:08:00Z
   title: Vijesti na španjolskom jeziku
@@ -1630,6 +1632,7 @@
   - 1454443
   - 1456276
   - 1457879
+  - 1464996
   start: 2026-12-10T05:08:00Z
   stop: 2026-12-10T05:10:00Z
   title: Bez komentara
@@ -1654,6 +1657,7 @@
   - 1454444
   - 1456277
   - 1457880
+  - 1464997
   start: 2026-12-10T05:10:00Z
   stop: 2026-12-10T05:18:00Z
   title: Vijesti na engleskom jeziku
@@ -1772,11 +1776,15 @@
   - 1454445
   - 1456278
   - 1457881
+  - 1464998
   start: 2026-12-10T05:18:00Z
   stop: 2026-12-10T05:27:00Z
   title: 'Studio 4: Znanost'
-  subtitle: ' '
+  subtitle: Kratki pregled aktualnosti iz svijeta znanosti.
   description: Kratki pregled aktualnosti iz svijeta znanosti.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1450881
   start: 2026-12-10T05:20:00Z
   stop: 2026-12-10T05:30:00Z
@@ -1854,11 +1862,15 @@
   - 1454446
   - 1456279
   - 1457882
+  - 1464999
   start: 2026-12-10T05:27:00Z
   stop: 2026-12-10T05:57:00Z
   title: Otvoreno
-  subtitle: ' '
+  subtitle: Jučer ultimatum, a danas pomirljivi tonovi iz Domovinskog pokreta. Hoće li DP izaći iz vladajuće koalicije ako se izgradi spomen-park obitelji Zec na Sljemenu?
   description: 'Jučer ultimatum, a danas pomirljivi tonovi iz Domovinskog pokreta. Hoće li DP izaći iz vladajuće koalicije ako se izgradi spomen-park obitelji Zec na Sljemenu? Ima li HDZ dovoljnu potporu u Saboru za sastavljanje nove većine? Hoće li godina i pol do izbora u postojećoj koaliciji proći mirno ili uz potrese u borbi za stranački rejting? Jesu li mogući prijevremeni izbori? Gosti su: - Krešimir Macan, stručnjak za odnose s javnošću,  - Damir Jugo, politički analitičar, Sveučilište Algebra Bernays, - Jakov Žižić, politički analitičar, Hrvatsko katoličko sveučilište,  - Pero Maldini, politički analitičar, Sveučilište u Dubrovniku Urednik i voditelj: Mislav Togonal'
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 1429319
   - 1430046
@@ -1930,6 +1942,14 @@
   title: Bez komentara
   subtitle: ' '
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
+- eventId: 1465000
+  start: 2026-12-10T05:57:00Z
+  stop: 2026-12-10T06:01:00Z
+  title: Bez komentara
+  subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1406186
   start: 2026-12-10T06:00:00Z
   stop: 2026-12-10T06:01:00Z
@@ -2185,7 +2205,7 @@
   - 1406202
   - 1455307
   start: 2026-12-10T08:30:00Z
-  stop: 2026-12-10T12:00:00Z
+  stop: 2026-12-10T09:30:00Z
   title: Prijenos sjednice Hrvatskog sabora
   subtitle: Prijenos sjednice Hrvatskog sabora.
   ageRating: 4
@@ -2201,11 +2221,15 @@
   - 1459099
   - 1462797
   - 1463968
+  - 1465001
   start: 2026-12-10T09:30:00Z
   stop: 2026-12-10T12:00:00Z
   title: Prijenos sjednice Hrvatskog sabora
-  subtitle: ' '
+  subtitle: Prijenos sjednice Hrvatskog sabora.
   description: Prijenos sjednice Hrvatskog sabora.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1406203
   start: 2026-12-10T12:00:00Z
   stop: 2026-12-10T12:30:00Z
@@ -3176,7 +3200,7 @@
   start: 2026-12-10T19:30:00Z
   stop: 2026-12-10T19:55:00Z
   title: 'Labirint: Žena, majka, Marica'
-  subtitle: Iz tjedna u tjedan Labirint se bavi društvenim problemima i fenomenima, donosi prikaz stvarnog života ljudi u Hrvatskoj.
+  subtitle: Već nekoliko tjedana Marica Mikulić, majka dječaka Ante, koji ima rijedak genetski sindrom Cornelia de Lange, stoji pred Ministarstvom rada, mirovinskoga sustava, obitelji i socijalne politike,.
   ageRating: 4
   genre:
   - '160'
