@@ -429,7 +429,7 @@
   - 970764
   - 980299
   start: 2026-12-15T19:15:00Z
-  stop: 2026-12-15T20:45:00Z
+  stop: 2026-12-15T20:10:00Z
   title: 'besseresser: Die Tricks der Lebensmittelindustrie weltweit'
   subtitle: Sebastian Lege deckt auf
   genre:
@@ -446,7 +446,9 @@
     Kamera: Markus Müller, Max Gudczinski
 
     HD-Produktion
-- eventId: 1482804
+- eventId:
+  - 1482804
+  - 1486692
   start: 2026-12-15T20:10:00Z
   stop: 2026-12-15T20:20:00Z
   title: heute journal
@@ -455,7 +457,16 @@
   - '32'
   widescreen: true
   subtitled: true
-- eventId: 1482805
+  description: |-
+    Informativ, hintergründig, analytisch: die Nachrichten des Tages aus Deutschland und der Welt. Mit Berichten, Reportagen und Interviews aus Politik, Gesellschaft und Kultur.
+
+    Moderation: Marietta Slomka
+    HD-Produktion
+  hd: true
+  audiodesc: true
+- eventId:
+  - 1482805
+  - 1486693
   start: 2026-12-15T20:20:00Z
   stop: 2026-12-15T21:15:00Z
   title: Handball-EM der Frauen
@@ -464,6 +475,16 @@
   - '64'
   widescreen: true
   subtitled: true
+  description: |-
+    Die deutsche Handball-Nationalmannschaft der Frauen trifft am 3. Spieltag der Hauptrunde in Katowice auf Kroatien.
+
+    Übertragung aus Katowice/Polen
+    Kommentator: Martin Schneider
+    Moderation: Florian Zschiedrich
+    Expertin: Luisa Schulze
+    HD-Produktion
+  hd: true
+  audiodesc: true
 - eventId:
   - 970765
   - 980300
