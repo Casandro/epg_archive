@@ -270,7 +270,7 @@
   - '32'
 - eventId: 1433132
   start: 2026-12-11T05:18:00Z
-  stop: 2026-12-11T05:26:00Z
+  stop: 2026-12-11T05:28:00Z
   title: 'Studio 4: Znanost'
   subtitle: Kratki pregled aktualnosti iz svijeta znanosti.
   description: Kratki pregled aktualnosti iz svijeta znanosti.
@@ -316,6 +316,7 @@
   - 1471393
   - 1473619
   - 1475739
+  - 1478569
   start: 2026-12-11T05:28:00Z
   stop: 2026-12-11T05:56:00Z
   title: Otvoreno
@@ -360,6 +361,7 @@
   - 1471394
   - 1473620
   - 1475740
+  - 1478570
   start: 2026-12-11T05:58:00Z
   stop: 2026-12-11T06:00:00Z
   title: Bez komentara
@@ -556,13 +558,19 @@
   - '32'
 - eventId: 1433156
   start: 2026-12-11T12:35:00Z
-  stop: 2026-12-11T12:45:00Z
+  stop: 2026-12-11T12:43:00Z
   title: 'Studio 4: Kultura'
   subtitle: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja.
   description: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života. Prvi, najbrži i najrelevantniji - Studio 4.
   ageRating: 4
   genre:
   - '160'
+- eventId: 1478571
+  start: 2026-12-11T12:43:00Z
+  stop: 2026-12-11T12:48:00Z
+  title: Poslovne vijesti
+  subtitle: ' '
+  description: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
 - eventId:
   - 1433157
   - 1476323
@@ -575,6 +583,12 @@
   ageRating: 4
   genre:
   - '32'
+- eventId: 1478572
+  start: 2026-12-11T12:48:00Z
+  stop: 2026-12-11T12:56:00Z
+  title: 'Studio 4: Znanost'
+  subtitle: ' '
+  description: Kratki pregled aktualnosti iz svijeta znanosti.
 - eventId:
   - 1433158
   - 1476324
@@ -587,6 +601,12 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1478573
+  start: 2026-12-11T12:56:00Z
+  stop: 2026-12-11T13:00:00Z
+  title: Bez komentara
+  subtitle: ' '
+  description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 1433159
   start: 2026-12-11T13:00:00Z
   stop: 2026-12-11T13:30:00Z
@@ -748,13 +768,19 @@
   - '160'
 - eventId: 1433176
   start: 2026-12-11T15:30:00Z
-  stop: 2026-12-11T15:55:00Z
-  title: Prometej
+  stop: 2026-12-11T15:54:00Z
+  title: 'Prometej: Boris Beck'
   subtitle: Tjedna emisija o znanosti, novim spoznajama i inovacijama koje praktično mijenjaju naš svijet poboljšavajući nam svakodnevicu, predstavlja stručna i znanstvena postignuća naših znanstvenika u svim.
   description: Tjedna emisija o znanosti, novim spoznajama i inovacijama koje praktično mijenjaju naš svijet poboljšavajući nam svakodnevicu, predstavlja stručna i znanstvena postignuća naših znanstvenika u svim znanstvenim područjima.
   ageRating: 4
   genre:
   - '160'
+- eventId: 1478574
+  start: 2026-12-11T15:54:00Z
+  stop: 2026-12-11T16:02:00Z
+  title: 'Studio 4: Kultura'
+  subtitle: ' '
+  description: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života. Prvi, najbrži i najrelevantniji - Studio 4.
 - eventId:
   - 1433177
   - 1476325
@@ -767,6 +793,12 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1478575
+  start: 2026-12-11T16:02:00Z
+  stop: 2026-12-11T16:10:00Z
+  title: 'Studio 4: Znanost'
+  subtitle: ' '
+  description: Kratki pregled aktualnosti iz svijeta znanosti.
 - eventId:
   - 1433178
   - 1476326
@@ -779,6 +811,12 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1478576
+  start: 2026-12-11T16:10:00Z
+  stop: 2026-12-11T16:12:00Z
+  title: Vrijeme RH danas
+  subtitle: ' '
+  description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
 - eventId:
   - 1433179
   - 1476327
@@ -985,7 +1023,7 @@
   stop: 2026-12-11T19:56:00Z
   title: Eko zona
   subtitle: Emisija o ekologiji, održivom razvoju, održivom gospodarenju otpadom, obnovljivim izvorima energije i energetskoj učinkovitosti. Na popularno-edukativan način promiče važnost zaštite okoliša.
-  description: Emisija o ekologiji, održivom razvoju, održivom gospodarenju otpadom, obnovljivim izvorima energije i energetskoj učinkovitosti. Na popularno-edukativan način promiče važnost zaštite okoliša.
+  description: Već smo u Eko zoni govorili o otpadu iz kemijske industrije koji se desetljećima bacao u tri jezera današnjeg značajnog krajobraza Savica-Šanci u Zagrebu. Samo su 500 metara zračne linije od vodocrpilišta Petruševec. No do danas njihova sanacija još nije počela. I u poduzetničkoj zoni Apatije planira se gradnja deset objekata za intenzivan uzgoj pilića, gotovo 560.000 po turnusu. Već je održan veliki prosvjed građana i ekoloških udruga u Ludbregu u rujnu. Mještani upozoravaju na moguće negativne posljedice na zrak, vodu, tlo, promet, zdravlje ljudi i kvalitetu života. Udruga Maritimo Recycling iz Dubrovnika bavi se akcijama čišćenja plaža i mora te izradom recikliranih proizvoda od te plastike, među ostalim, sunčanih naočala. Velika jata plamenaca zimuju u venecijanskoj laguni koja se se proteže na 550 četvornih kilometara. Prošle godine zabilježeno ih je čak 23800.
   ageRating: 4
   genre:
   - '160'
@@ -1009,13 +1047,19 @@
   - '160'
 - eventId: 1433204
   start: 2026-12-11T20:45:00Z
-  stop: 2026-12-11T21:15:00Z
+  stop: 2026-12-11T21:14:00Z
   title: Svijet zabave
   subtitle: Vodimo vas kroz svijet glazbe, filma, mode, glamura, poznatih javnih osoba, događaja, crvenih tepiha...
   description: Vodimo vas kroz svijet glazbe, filma, mode, glamura, poznatih javnih osoba, događaja, crvenih tepiha...
   ageRating: 4
   genre:
   - '160'
+- eventId: 1478577
+  start: 2026-12-11T21:14:00Z
+  stop: 2026-12-11T21:43:00Z
+  title: Priče iz Hrvatske
+  subtitle: ' '
+  description: 'I u novim Pričama iz Hrvatske pronašli smo zanimljivu ekipu. Od dama koje redovito vježbaju do onih koji iskušavaju granice svoje izdržljivosti.Naše junakinje pokazat će nam kako izgleda kad vježbanje postane dio svakodnevice, a ne samo novogodišnja odluka. Možda nam otkriju kako napokon pobijediti ono: "Ma, počet ću od ponedjeljka."Upoznajemo ljude koji znaju gdje i kako zaviriti u riječni pijesak ne bi li pronašli pokoje zlatno zrnce. Zavirite s nama u Priče iz Hrvatske.'
 - eventId:
   - 1433205
   - 1476328
@@ -1028,6 +1072,12 @@
   ageRating: 4
   genre:
   - '128'
+- eventId: 1478578
+  start: 2026-12-11T21:43:00Z
+  stop: 2026-12-11T22:03:00Z
+  title: 'Studio 4: Sportske minute'
+  subtitle: ' '
+  description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
 - eventId: 1433206
   start: 2026-12-11T21:44:00Z
   stop: 2026-12-11T22:04:00Z
@@ -1047,6 +1097,12 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1478579
+  start: 2026-12-11T22:03:00Z
+  stop: 2026-12-11T22:07:00Z
+  title: '#REPORTAŽE: Stripoteka'
+  subtitle: ' '
+  description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
 - eventId: 1433207
   start: 2026-12-11T22:04:00Z
   stop: 2026-12-11T22:08:00Z
@@ -1066,6 +1122,12 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1478580
+  start: 2026-12-11T22:07:00Z
+  stop: 2026-12-11T22:10:00Z
+  title: Bez komentara
+  subtitle: ' '
+  description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId:
   - 1433208
   - 1476331
