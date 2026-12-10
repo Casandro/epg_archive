@@ -41,7 +41,7 @@
 - eventId: 1257930
   start: 2026-12-23T05:00:00Z
   stop: 2026-12-23T05:30:00Z
-  title: C'est ça, la vie
+  title: C'est ça, la vie (15/26)
   subtitle: Jean-Paul, conducteur de TGV
 - eventId: 1257931
   start: 2026-12-23T05:30:00Z
@@ -51,14 +51,14 @@
 - eventId: 1257959
   start: 2026-12-23T06:00:00Z
   stop: 2026-12-23T06:15:00Z
-  title: GRIPS Englisch
+  title: GRIPS Englisch (40/40)
   subtitle: 'Adverbien: It tastes good'
   subtitled: true
 - eventId: 1257960
   start: 2026-12-23T06:15:00Z
   stop: 2026-12-23T06:30:00Z
-  title: GRIPS Englisch
-  subtitle: 'Adjektive steigern: big, bigger, the biggest'
+  title: GRIPS Englisch (1/40)
+  subtitle: 'Adjektive steigern: big, bigger, the biggest - At the Zoo'
   subtitled: true
 - eventId: 1257961
   start: 2026-12-23T06:30:00Z
@@ -98,8 +98,9 @@
 - eventId: 1257967
   start: 2026-12-23T07:30:00Z
   stop: 2026-12-23T07:45:00Z
-  title: Tele-Gym (1)
+  title: Tele-Gym (1/8)
   subtitle: Gesund & schön - funktionelles Figurtraining
+  subtitled: true
 - eventId: 1257968
   start: 2026-12-23T07:45:00Z
   stop: 2026-12-23T09:00:00Z
@@ -128,8 +129,10 @@
 - eventId: 1258146
   start: 2026-12-23T10:45:00Z
   stop: 2026-12-23T11:05:00Z
-  title: Jung & hungrig - Koch-Wissen für Anfänger
+  title: Jung & hungrig - Koch-Wissen für Anfänger (3/5)
   subtitle: Kartoffelpuffer, Pommes & Co! Einfache Kartoffel-Rezepte
+  genre:
+  - '144'
 - eventId: 1258147
   start: 2026-12-23T11:05:00Z
   stop: 2026-12-23T12:00:00Z
@@ -138,13 +141,17 @@
 - eventId: 1260613
   start: 2026-12-23T12:00:00Z
   stop: 2026-12-23T12:15:00Z
-  title: Tele-Gym (7)
-  subtitle: Prävention Osteoporose
+  title: Tele-Gym (7/8)
+  subtitle: Gesund & schön - funktionelles Figurtraining
+  genre:
+  - '144'
+  subtitled: true
 - eventId: 1260614
   start: 2026-12-23T12:15:00Z
   stop: 2026-12-23T12:30:00Z
-  title: Tele-Gym (7)
+  title: Tele-Gym (7/8)
   subtitle: Prävention Osteoporose
+  subtitled: true
 - eventId: 1260615
   start: 2026-12-23T12:30:00Z
   stop: 2026-12-23T12:45:00Z
@@ -197,6 +204,7 @@
   start: 2026-12-23T16:35:00Z
   stop: 2026-12-23T16:45:00Z
   title: 'alpha-retro: Skispitzelsalat (1966)'
+  subtitle: Deutschland 1966
 - eventId: 1258013
   start: 2026-12-23T16:45:00Z
   stop: 2026-12-23T17:15:00Z
@@ -215,16 +223,22 @@
   start: 2026-12-23T18:25:00Z
   stop: 2026-12-23T18:30:00Z
   title: 'alpha-retro: Zwiebelzeltln (1963)'
+  genre:
+  - '112'
 - eventId: 1258050
   start: 2026-12-23T18:30:00Z
   stop: 2026-12-23T18:45:00Z
-  title: Charles Darwin
+  title: Charles Darwin (5/6)
   subtitle: Die Evolutionstheorie auf dem Vormarsch
+  genre:
+  - '112'
 - eventId: 1258051
   start: 2026-12-23T18:45:00Z
   stop: 2026-12-23T19:00:00Z
-  title: Charles Darwin
+  title: Charles Darwin (6/6)
   subtitle: Darwins Erkenntnisse wirken bis heute
+  genre:
+  - '112'
 - eventId: 1258052
   start: 2026-12-23T19:00:00Z
   stop: 2026-12-23T19:15:00Z
@@ -233,17 +247,17 @@
 - eventId: 1258053
   start: 2026-12-23T19:15:00Z
   stop: 2026-12-23T20:05:00Z
-  title: Wilde Tierbabys
+  title: Wilde Tierbabys (1/3)
   subtitle: Aller Anfang ist schwer
 - eventId: 1258054
   start: 2026-12-23T20:05:00Z
   stop: 2026-12-23T20:55:00Z
-  title: Wilde Tierbabys
+  title: Wilde Tierbabys (2/3)
   subtitle: Die ersten Erfolge
 - eventId: 1258055
   start: 2026-12-23T20:55:00Z
   stop: 2026-12-23T21:45:00Z
-  title: Wilde Tierbabys
+  title: Wilde Tierbabys (3/3)
   subtitle: Die Reifeprüfung
 - eventId: 1258080
   start: 2026-12-23T21:45:00Z
