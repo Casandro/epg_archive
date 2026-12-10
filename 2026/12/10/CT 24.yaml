@@ -856,6 +856,17 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1484373
+  start: 2026-12-10T15:30:00Z
+  stop: 2026-12-10T15:33:20Z
+  title: Zprávy
+  description: |-
+    HDTV
+    Znakový jazyk
+    Skryté titulky
+  genre:
+  - '32'
+  widescreen: true
 - eventId:
   - 1258949
   - 1260037
@@ -872,7 +883,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1484095
+- eventId:
+  - 1484095
+  - 1484380
   start: 2026-12-10T15:33:20Z
   stop: 2026-12-10T16:00:00Z
   title: Studio ČT24
