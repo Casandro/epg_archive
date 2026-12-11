@@ -90,9 +90,18 @@
   widescreen: true
 - eventId: 1361177
   start: 2026-12-13T05:00:00Z
-  stop: 2026-12-13T05:25:00Z
+  stop: 2026-12-13T05:10:00Z
   title: Echt lecker!
   subtitle: Echt lecker! - Indonesische Suppe mit Basmatireis und Hühnchen
+  description: Heute kocht Ralf Kühler zusammen mit Volker Hintz unter anderem ein Salat von grünen Berglinsen mit gebeizter Taunusforelle in Kirschwasser und vieles mehr.
+  genre:
+  - '165'
+  widescreen: true
+- eventId: 1501470
+  start: 2026-12-13T05:10:00Z
+  stop: 2026-12-13T06:15:00Z
+  title: Echt lecker!
+  subtitle: Echt lecker! - Rippchen vom Lamm mit Spitzkohlröllchen
   description: Heute kocht Ralf Kühler zusammen mit Volker Hintz unter anderem ein Salat von grünen Berglinsen mit gebeizter Taunusforelle in Kirschwasser und vieles mehr.
   genre:
   - '165'
@@ -116,14 +125,16 @@
   widescreen: true
 - eventId: 1366121
   start: 2026-12-13T06:20:00Z
-  stop: 2026-12-13T07:00:00Z
+  stop: 2026-12-13T06:50:00Z
   title: Der Wetterbericht
   subtitle: Der Wetterbericht - 13.12.2026
   genre:
   - '166'
   widescreen: true
   description: Ob Sonne, Regen, Sturm oder Schnee - bei uns sind Sie immer aktuell informiert. Sehen Sie mehrmals tagsüber im Programm den Wetterbericht mit der Vorhersage für ganz Deutschland. Kompakt, schnell und verlässlich!
-- eventId: 1366122
+- eventId:
+  - 1366122
+  - 1501471
   start: 2026-12-13T06:50:00Z
   stop: 2026-12-13T07:00:00Z
   title: Der Wetterbericht
@@ -132,15 +143,33 @@
   widescreen: true
 - eventId: 1366123
   start: 2026-12-13T07:00:00Z
-  stop: 2026-12-13T08:05:00Z
+  stop: 2026-12-13T08:00:00Z
   title: Echt lecker!
   subtitle: Echt lecker! - Lauchcremesuppe und Babyananas mit Vanilleeis
   description: Heute kocht Ralf Kühler zusammen mit Rene Simon unter anderem eine Lauchcremesuppe und vieles mehr.
   genre:
   - '165'
   widescreen: true
+- eventId: 1501472
+  start: 2026-12-13T08:00:00Z
+  stop: 2026-12-13T08:20:00Z
+  title: Echt lecker!
+  subtitle: Echt lecker! - Trialog vom Spargel
+  description: Heute kocht Ralf Kühler zusammen mit Stefan Wiertz unter anderem Trialog vom Spargel und vieles mehr.
+  genre:
+  - '165'
+  widescreen: true
 - eventId: 1366124
   start: 2026-12-13T08:05:00Z
+  stop: 2026-12-13T09:15:00Z
+  title: Echt lecker!
+  subtitle: Echt lecker! - Möhrencremesuppe mit Ingwer und Rote Bete
+  description: Heute kocht Ralf Kühler zusammen mit Carsten Pfeiffer unter anderem eine Möhrencremesuppe mit Ingwer und Rote Bete und vieles mehr.
+  genre:
+  - '165'
+  widescreen: true
+- eventId: 1501473
+  start: 2026-12-13T08:20:00Z
   stop: 2026-12-13T09:15:00Z
   title: Echt lecker!
   subtitle: Echt lecker! - Möhrencremesuppe mit Ingwer und Rote Bete
@@ -158,10 +187,19 @@
   widescreen: true
 - eventId: 1366141
   start: 2026-12-13T09:45:00Z
-  stop: 2026-12-13T11:00:00Z
+  stop: 2026-12-13T10:45:00Z
   title: Echt lecker!
   subtitle: Echt lecker! - Pickert mit Lachs-Happen
   description: Heute kocht Ralf Kühler zusammen mit Veronika Schmidt-Lentzen unter anderem Pickert mit Lachs-Happen und vieles mehr.
+  genre:
+  - '165'
+  widescreen: true
+- eventId: 1501474
+  start: 2026-12-13T10:45:00Z
+  stop: 2026-12-13T11:00:00Z
+  title: Echt lecker!
+  subtitle: Echt lecker! - Grüner Spargel mit Entenbrust an weißem Balsamicodressing
+  description: Heute kocht Ralf Kühler zusammen mit Andreas Völkel unter anderem einen Salat von grünem Spargel mit Orangenfilets, geräucherter Entenbrust und gerösteten Pinienkernen auf Rauke an weißem Balsamicodressing und vieles mehr.
   genre:
   - '165'
   widescreen: true
@@ -184,6 +222,15 @@
   widescreen: true
 - eventId: 1368771
   start: 2026-12-13T12:55:00Z
+  stop: 2026-12-13T13:15:00Z
+  title: Echt lecker!
+  subtitle: Echt lecker! - Riesengarnelen im Knusperteig
+  description: Heute kocht Ralf Kühler zusammen mit Jan Gleue unter anderem Riesengarnelen im Knusperteig und vieles mehr.
+  genre:
+  - '165'
+  widescreen: true
+- eventId: 1501475
+  start: 2026-12-13T13:15:00Z
   stop: 2026-12-13T14:00:00Z
   title: Echt lecker!
   subtitle: Echt lecker! - Riesengarnelen im Knusperteig
@@ -193,6 +240,15 @@
   widescreen: true
 - eventId: 1373979
   start: 2026-12-13T14:00:00Z
+  stop: 2026-12-13T14:15:00Z
+  title: Echt lecker!
+  subtitle: Echt lecker! - Gefilterter Maracuja-Spargelsalat mit pochiertem Thunfisch
+  description: Heute kocht Ralf Kühler zusammen mit Peter Henzek unter anderem eine Hühnersuppe, Hühner-Frikasse im Blätterteigpastetchen, karamellisierte Früchte und vieles mehr.
+  genre:
+  - '165'
+  widescreen: true
+- eventId: 1501476
+  start: 2026-12-13T14:15:00Z
   stop: 2026-12-13T15:00:00Z
   title: Echt lecker!
   subtitle: Echt lecker! - Hühner-Frikasse im Blätterteigpastetchen
@@ -202,11 +258,20 @@
   widescreen: true
 - eventId: 1373991
   start: 2026-12-13T15:00:00Z
-  stop: 2026-12-13T15:40:00Z
+  stop: 2026-12-13T15:35:00Z
   title: Teleshopping
   subtitle: Teleshopping
   genre:
   - '166'
+  widescreen: true
+- eventId: 1501477
+  start: 2026-12-13T15:35:00Z
+  stop: 2026-12-13T16:00:00Z
+  title: Echt lecker!
+  subtitle: Echt lecker! - Garnelensalat mit Mango und Basmatireis
+  description: Heute kocht Ralf Kühler zusammen mit Sascha Stemberg unter anderem einen Garnelensalat mit Mango und Basmatireis und vieles mehr.
+  genre:
+  - '165'
   widescreen: true
 - eventId: 1373992
   start: 2026-12-13T15:40:00Z
@@ -217,16 +282,43 @@
   genre:
   - '165'
   widescreen: true
+- eventId: 1501478
+  start: 2026-12-13T16:00:00Z
+  stop: 2026-12-13T17:00:00Z
+  title: Echt lecker!
+  subtitle: Echt lecker! - Rehrücken in Mandelkruste, Kokossuppe mit Miesmuscheln
+  description: Heute kocht Ralf Kühler zusammen mit Frodo Schäfer unter anderem Rehrücken in Mandelkruste, Kokossuppe mit Miesmuscheln und Röstbrot und vieles mehr.
+  genre:
+  - '165'
+  widescreen: true
 - eventId: 1373993
   start: 2026-12-13T17:00:00Z
-  stop: 2026-12-13T17:40:00Z
+  stop: 2026-12-13T17:35:00Z
   title: Teleshopping
   subtitle: Teleshopping
   genre:
   - '166'
   widescreen: true
+- eventId: 1501479
+  start: 2026-12-13T17:35:00Z
+  stop: 2026-12-13T17:55:00Z
+  title: Echt lecker!
+  subtitle: Echt lecker! - Schneller Basmati-Kokos-Reis
+  description: Heute kocht Ralf Kühler zusammen mit Andreas Völkel unter anderem einen schnellen Basmati-Kokos-Reis und vieles mehr.
+  genre:
+  - '165'
+  widescreen: true
 - eventId: 1373994
   start: 2026-12-13T17:40:00Z
+  stop: 2026-12-13T18:40:00Z
+  title: Echt lecker!
+  subtitle: Echt lecker! - Gebratener Wildschweinrücken in Walnusskruste
+  description: Heute kocht Ralf Kühler zusammen mit Christian Obst unter anderem ein gebratener Wildschweinrücken in Walnusskruste mit Rosmarinschaum, an Wirsingstrudel und geschmorten Weintrauben und vieles mehr.
+  genre:
+  - '165'
+  widescreen: true
+- eventId: 1501480
+  start: 2026-12-13T17:55:00Z
   stop: 2026-12-13T18:40:00Z
   title: Echt lecker!
   subtitle: Echt lecker! - Gebratener Wildschweinrücken in Walnusskruste
