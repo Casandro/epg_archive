@@ -2261,6 +2261,14 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1525072
+  start: 2026-12-11T22:53:00Z
+  stop: 2026-12-11T22:59:00Z
+  title: '#REPORTAŽE'
+  subtitle: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1524962
   start: 2026-12-11T22:54:00Z
   stop: 2026-12-11T23:00:00Z
@@ -2301,6 +2309,7 @@
   - 1509814
   - 1510071
   - 1510560
+  - 1525073
   start: 2026-12-11T22:59:00Z
   stop: 2026-12-11T23:00:00Z
   title: Bez komentara
@@ -2320,14 +2329,16 @@
   - '32'
 - eventId: 1433215
   start: 2026-12-11T23:10:00Z
-  stop: 2026-12-11T23:19:00Z
+  stop: 2026-12-11T23:17:00Z
   title: Vijesti iz kulture
   subtitle: Vijesti iz kulture svakodnevno prate događaje iz različitih područja kulture i umjetnosti.
   description: Vijesti iz kulture svakodnevno prate događaje iz različitih područja kulture i umjetnosti.
   ageRating: 4
   genre:
   - '160'
-- eventId: 1433216
+- eventId:
+  - 1433216
+  - 1525074
   start: 2026-12-11T23:17:00Z
   stop: 2026-12-11T23:42:00Z
   title: Potrošački kod
@@ -2345,6 +2356,7 @@
 - eventId:
   - 1433217
   - 1524096
+  - 1525075
   start: 2026-12-11T23:42:00Z
   stop: 2026-12-12T00:05:00Z
   title: Regionalni dnevnik
