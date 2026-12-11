@@ -564,7 +564,7 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
 - eventId: 1459883
   start: 2026-12-12T09:35:00Z
-  stop: 2026-12-12T09:42:00Z
+  stop: 2026-12-12T09:45:00Z
   title: 'Studio 4: Sport'
   subtitle: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
   ageRating: 4
@@ -601,6 +601,7 @@
   - 1522710
   - 1523029
   - 1523095
+  - 1523230
   start: 2026-12-12T09:45:00Z
   stop: 2026-12-12T09:50:00Z
   title: Poslovne vijesti
@@ -639,6 +640,7 @@
   - 1522711
   - 1523030
   - 1523096
+  - 1523231
   start: 2026-12-12T09:50:00Z
   stop: 2026-12-12T10:00:00Z
   title: 'Studio 4: Znanost'
@@ -754,7 +756,7 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
 - eventId: 1459896
   start: 2026-12-12T11:20:00Z
-  stop: 2026-12-12T11:28:00Z
+  stop: 2026-12-12T11:30:00Z
   title: 'Studio 4: Kultura'
   subtitle: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja.
   ageRating: 4
@@ -967,7 +969,7 @@
   description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
 - eventId: 1460044
   start: 2026-12-12T15:22:00Z
-  stop: 2026-12-12T15:23:00Z
+  stop: 2026-12-12T15:24:00Z
   title: Vrijeme RH danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
@@ -1030,7 +1032,7 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
 - eventId: 1460046
   start: 2026-12-12T15:26:00Z
-  stop: 2026-12-12T15:29:00Z
+  stop: 2026-12-12T15:30:00Z
   title: Bez komentara
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   ageRating: 4
@@ -1082,6 +1084,7 @@
   - 1522712
   - 1523031
   - 1523097
+  - 1523232
   start: 2026-12-12T15:30:00Z
   stop: 2026-12-12T15:55:00Z
   title: 'Agenda: Svijet'
@@ -1104,6 +1107,7 @@
   - 1522713
   - 1523032
   - 1523098
+  - 1523233
   start: 2026-12-12T15:55:00Z
   stop: 2026-12-12T16:20:00Z
   title: Druga strana
@@ -1149,6 +1153,7 @@
   - 1522714
   - 1523033
   - 1523099
+  - 1523234
   start: 2026-12-12T16:20:00Z
   stop: 2026-12-12T17:00:00Z
   title: Globalna Hrvatska
@@ -1194,6 +1199,7 @@
   - 1522715
   - 1523034
   - 1523100
+  - 1523235
   start: 2026-12-12T17:00:00Z
   stop: 2026-12-12T17:32:00Z
   title: TV student
@@ -1239,6 +1245,7 @@
   - 1522716
   - 1523035
   - 1523101
+  - 1523236
   start: 2026-12-12T17:32:00Z
   stop: 2026-12-12T17:50:00Z
   title: Regionalni dnevnik
@@ -1284,6 +1291,7 @@
   - 1522717
   - 1523036
   - 1523102
+  - 1523237
   start: 2026-12-12T17:50:00Z
   stop: 2026-12-12T17:53:00Z
   title: Bez komentara
@@ -1454,6 +1462,7 @@
   - 1522718
   - 1523037
   - 1523103
+  - 1523238
   start: 2026-12-12T21:12:00Z
   stop: 2026-12-12T21:15:00Z
   title: Bez komentara
@@ -1504,6 +1513,14 @@
   ageRating: 4
   genre:
   - '128'
+- eventId: 1523239
+  start: 2026-12-12T21:15:00Z
+  stop: 2026-12-12T21:42:00Z
+  title: Mostovi
+  subtitle: Nazivali su je detektivkom za umjetnine, no Flora Turner - Vučetić povjesničarka je umjetnosti, diplomatkinja i novinarka, vrlo obrazovana i zanimljiva žena. Svoj radni vijek posvetila je pronalasku...
+  ageRating: 4
+  genre:
+  - '128'
 - eventId:
   - 1508372
   - 1509829
@@ -1541,6 +1558,7 @@
   - 1522720
   - 1523039
   - 1523105
+  - 1523240
   start: 2026-12-12T21:43:00Z
   stop: 2026-12-12T21:45:00Z
   title: HRT100 Vremeplov
@@ -1585,6 +1603,14 @@
   genre:
   - '160'
   description: U fokusu razgovaramo o temama koje zaokupljaju život. Od društvenih zbivanja do kulturnih događaja, naši sugovornici progovorit će i odgovoriti na sva ponekad osjetljiva pitanja o kojima se inače možda tek šapuće na kavi s prijateljima.
+- eventId: 1523241
+  start: 2026-12-12T21:45:00Z
+  stop: 2026-12-12T22:04:00Z
+  title: 'Studio 4: U fokusu'
+  subtitle: U fokusu razgovaramo o temama koje zaokupljaju život.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 1508374
   - 1509831
@@ -1622,6 +1648,7 @@
   - 1522722
   - 1523041
   - 1523107
+  - 1523242
   start: 2026-12-12T22:05:00Z
   stop: 2026-12-12T22:08:00Z
   title: '#REPORTAŽE'
@@ -1658,6 +1685,7 @@
   - 1522723
   - 1523042
   - 1523108
+  - 1523243
   start: 2026-12-12T22:08:00Z
   stop: 2026-12-12T22:10:00Z
   title: Bez komentara
