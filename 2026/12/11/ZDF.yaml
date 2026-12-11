@@ -411,7 +411,7 @@
   - 843298
   - 853324
   start: 2026-12-11T16:10:00Z
-  stop: 2026-12-11T17:00:00Z
+  stop: 2026-12-11T17:10:00Z
   title: hallo deutschland
   genre:
   - '32'
@@ -455,7 +455,9 @@
     Schnitt: Roland Dutzler
     Musik: Bob Gutdeutsch
     HD-Produktion
-- eventId: 1502635
+- eventId:
+  - 1502635
+  - 1504684
   start: 2026-12-11T17:10:00Z
   stop: 2026-12-11T18:00:00Z
   title: SOKO Wien
@@ -482,6 +484,8 @@
   - '17'
   widescreen: true
   subtitled: true
+  hd: true
+  audiodesc: true
 - eventId:
   - 843303
   - 853335
