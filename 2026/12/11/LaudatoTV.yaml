@@ -582,9 +582,9 @@
   - 1482560
   - 1482882
   start: 2026-12-11T16:29:00Z
-  stop: 2026-12-11T17:40:00Z
+  stop: 2026-12-11T17:00:00Z
   title: 'Krunica i sveta Misa: Sinj'
-  subtitle: Molimo zajedno molitvu krunice Blažene Djevice Marije.
+  subtitle: Deveta Božja zapovijed poziva nas da čuvamo čistoću srca i poštujemo svetost bračne ljubavi.
   ageRating: 4
   genre:
   - '160'
@@ -593,6 +593,22 @@
   stop: 2026-12-11T17:40:00Z
   title: 'Krunica i sveta Misa: Sinj'
   subtitle: Molimo zajedno molitvu krunice Blažene Djevice Marije.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId: 1510113
+  start: 2026-12-11T17:00:00Z
+  stop: 2026-12-11T17:30:00Z
+  title: Svijet očima Vatikana
+  subtitle: Nedavno smo proslavili svetkovinu Bezgrešnog začeća Blažene Djevice Marije.
+  ageRating: 4
+  genre:
+  - '32'
+- eventId: 1510114
+  start: 2026-12-11T17:30:00Z
+  stop: 2026-12-11T18:10:00Z
+  title: 'Sveta Misa: Svetište Majke Božje Remetske, Zagreb'
+  subtitle: Sveta Misa iz Svetišta Majke Božje Remetske u Zagrebu.
   ageRating: 4
   genre:
   - '160'
@@ -646,7 +662,7 @@
   description: U padinama Moslavačke gore smjestila se Župa svete Katarine u Samarici. Stoljeća teške povijesti pridonijela su činjenici da se u samom mjestu danas nalazi tek 121 stanovnik. Ipak, vjera u Boga, prisutnost crkve i zagovor svete Katarine, održali su ovu župnu zajednicu živom i danas. Mi smo se ondje našli upravo na spomendan svete Katarine, kada Samaricu pohodi velik broj vjernika. Kako je izgledao život u Samarici u prošlosti? Što se u međuvremenu promijenilo te kako izgleda župni pastoral današnjice? Saznajte u novom portretu hrvatskih župa.
 - eventId: 1335206
   start: 2026-12-11T20:00:00Z
-  stop: 2026-12-11T20:56:00Z
+  stop: 2026-12-11T20:55:00Z
   title: Generacija plus
   subtitle: Tko još vjeruje u čuda? Kad ste se posljednji put začudili? Ne govorimo o spektaklu, nego o onom dubokom, dječjem vau - pred životom, pred ljepotom, pred nečim većim od nas.
   description: |-
@@ -655,12 +671,26 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1510115
+  start: 2026-12-11T20:55:00Z
+  stop: 2026-12-11T20:59:00Z
+  title: SKAC zbor Zagreb - U dodiru jutra
+  subtitle: SKAC zbor Zagreb - U dodiru jutra.
+  ageRating: 4
 - eventId: 1493367
   start: 2026-12-11T20:56:00Z
   stop: 2026-12-11T21:00:00Z
   title: SKAC zbor Zagreb - U dodiru jutra, SKAC zbor Zagreb - U dodiru jutra
   subtitle: SKAC zbor Zagreb - U dodiru jutra.
   ageRating: 4
+- eventId: 1510116
+  start: 2026-12-11T20:59:00Z
+  stop: 2026-12-11T21:20:00Z
+  title: Egzamen - ispit svjesnosti
+  subtitle: Donosimo emisiju "Egzamen- ispit svjesnosti" posvećenu vjeri i religioznosti.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1335218
   start: 2026-12-11T21:00:00Z
   stop: 2026-12-11T21:21:00Z
@@ -669,7 +699,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1335219
+- eventId:
+  - 1335219
+  - 1510117
   start: 2026-12-11T21:20:00Z
   stop: 2026-12-11T21:55:00Z
   title: Lovac na čudesa
@@ -685,7 +717,9 @@
   ageRating: 4
   genre:
   - '128'
-- eventId: 1335220
+- eventId:
+  - 1335220
+  - 1510118
   start: 2026-12-11T21:55:00Z
   stop: 2026-12-11T22:30:00Z
   title: Nadbiskup Fulton J. Sheen
@@ -722,13 +756,19 @@
   - 1468611
   - 1482884
   start: 2026-12-11T22:31:00Z
-  stop: 2026-12-11T22:55:00Z
+  stop: 2026-12-11T22:54:00Z
   title: Krunica, Krunica Blažene Djevice Marije
   subtitle: Molimo zajedno molitvu krunice Blažene Djevice Marije.
   ageRating: 4
   genre:
   - '160'
   description: Molimo zajedno molitvu Krunice Blažene Djevice Marije.
+- eventId: 1510119
+  start: 2026-12-11T22:54:00Z
+  stop: 2026-12-11T23:01:00Z
+  title: Fidelis - Marijo, o Marijo
+  subtitle: Sastav Fidelis donosi vam pjesmu 'Marijo, o Marijo'.
+  ageRating: 4
 - eventId: 1493368
   start: 2026-12-11T22:55:00Z
   stop: 2026-12-11T23:02:00Z
@@ -739,6 +779,7 @@
   - 1335222
   - 1456773
   - 1459027
+  - 1510120
   start: 2026-12-11T23:01:00Z
   stop: 2026-12-11T23:09:00Z
   title: Vijesti iz Vatikana
@@ -760,6 +801,7 @@
   - 1335223
   - 1456774
   - 1459028
+  - 1510121
   start: 2026-12-11T23:09:00Z
   stop: 2026-12-11T23:34:00Z
   title: Svijet očima Vatikana
@@ -788,6 +830,14 @@
   title: In Familia Dei
   subtitle: Upoznajemo Antoniju i Vedrana Jurčić iz Rijeke, poseban bračni par koji je u relativno malo godina zajedničkog života prošao zaista mnogo toga.
   description: Upoznajemo Antoniju i Vedrana Jurčić iz Rijeke, poseban bračni par koji je u relativno malo godina zajedničkog života prošao zaista mnogo toga. Od ranog djetinjstva i mladosti, odrastanja u tradicionalnom katoličkom okruženju pa sve do upoznavanja preko zajedničkog prijatelja - njihova je priča ispunjena iskustvima, izazovima i životnim prekretnicama. Kako ih je život oblikovao i što su sve zajedno prošli, otkrivaju nam u novoj emisiji.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId: 1510122
+  start: 2026-12-11T23:34:00Z
+  stop: 2026-12-12T00:19:00Z
+  title: In Familia Dei
+  subtitle: Upoznajemo Antoniju i Vedrana Jurčić iz Rijeke, poseban bračni par koji je u relativno malo godina zajedničkog života prošao zaista mnogo toga.
   ageRating: 4
   genre:
   - '160'
