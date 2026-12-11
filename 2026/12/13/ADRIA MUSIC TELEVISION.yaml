@@ -36,7 +36,7 @@
   ageRating: 4
 - eventId: 1415652
   start: 2026-12-13T09:00:00Z
-  stop: 2026-12-13T10:00:00Z
+  stop: 2026-12-13T11:00:00Z
   title: Adria Music TV program
   subtitle: 'Miks najvećih hitova domaće pop muzike. Uživajte i opustite se uz naš muzički program! '
   ageRating: 4
@@ -58,7 +58,9 @@
   ageRating: 4
   genre:
   - '96'
-- eventId: 1415653
+- eventId:
+  - 1415653
+  - 1501924
   start: 2026-12-13T11:00:00Z
   stop: 2026-12-13T13:00:00Z
   title: Adria Music TV program
@@ -70,7 +72,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1415665
+- eventId:
+  - 1415665
+  - 1501957
   start: 2026-12-13T13:00:00Z
   stop: 2026-12-13T15:00:00Z
   title: Adria Music TV program
@@ -82,7 +86,9 @@
   ageRating: 4
   genre:
   - '96'
-- eventId: 1415679
+- eventId:
+  - 1415679
+  - 1501978
   start: 2026-12-13T15:00:00Z
   stop: 2026-12-13T17:00:00Z
   title: Adria Music TV program
