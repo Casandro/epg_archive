@@ -67,6 +67,7 @@
 - eventId:
   - 1506077
   - 1507297
+  - 1508358
   start: 2026-12-12T01:26:00Z
   stop: 2026-12-12T01:30:00Z
   title: '#REPORTAŽE: Stripoteka'
@@ -553,13 +554,19 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
 - eventId: 1459883
   start: 2026-12-12T09:35:00Z
-  stop: 2026-12-12T09:45:00Z
+  stop: 2026-12-12T09:42:00Z
   title: 'Studio 4: Sport'
   subtitle: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
   ageRating: 4
   genre:
   - '160'
   description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
+- eventId: 1508359
+  start: 2026-12-12T09:42:00Z
+  stop: 2026-12-12T09:47:00Z
+  title: Poslovne vijesti
+  subtitle: ' '
+  description: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
 - eventId:
   - 1459884
   - 1507670
@@ -571,6 +578,12 @@
   genre:
   - '32'
   description: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
+- eventId: 1508360
+  start: 2026-12-12T09:47:00Z
+  stop: 2026-12-12T09:57:00Z
+  title: 'Studio 4: Znanost'
+  subtitle: ' '
+  description: Kratki pregled aktualnosti iz svijeta znanosti.
 - eventId:
   - 1459885
   - 1507671
@@ -582,6 +595,12 @@
   genre:
   - '160'
   description: Kratki pregled aktualnosti iz svijeta znanosti.
+- eventId: 1508361
+  start: 2026-12-12T09:57:00Z
+  stop: 2026-12-12T10:00:00Z
+  title: Bez komentara
+  subtitle: ' '
+  description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 1459886
   start: 2026-12-12T10:00:00Z
   stop: 2026-12-12T10:30:00Z
@@ -674,13 +693,19 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
 - eventId: 1459896
   start: 2026-12-12T11:20:00Z
-  stop: 2026-12-12T11:30:00Z
+  stop: 2026-12-12T11:28:00Z
   title: 'Studio 4: Kultura'
   subtitle: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja.
   ageRating: 4
   genre:
   - '160'
   description: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života. Prvi, najbrži i najrelevantniji - Studio 4.
+- eventId: 1508362
+  start: 2026-12-12T11:28:00Z
+  stop: 2026-12-12T11:30:00Z
+  title: Bez komentara
+  subtitle: ' '
+  description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 1459897
   start: 2026-12-12T11:30:00Z
   stop: 2026-12-12T11:55:00Z
@@ -872,7 +897,7 @@
   description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
 - eventId: 1460044
   start: 2026-12-12T15:22:00Z
-  stop: 2026-12-12T15:24:00Z
+  stop: 2026-12-12T15:23:00Z
   title: Vrijeme RH danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
@@ -909,6 +934,7 @@
   - 1504769
   - 1506227
   - 1507298
+  - 1508363
   start: 2026-12-12T15:23:00Z
   stop: 2026-12-12T15:24:00Z
   title: Vrijeme Europa danas
@@ -925,13 +951,19 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
 - eventId: 1460046
   start: 2026-12-12T15:26:00Z
-  stop: 2026-12-12T15:30:00Z
+  stop: 2026-12-12T15:29:00Z
   title: Bez komentara
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   ageRating: 4
   genre:
   - '160'
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
+- eventId: 1508364
+  start: 2026-12-12T15:29:00Z
+  stop: 2026-12-12T15:55:00Z
+  title: 'Agenda: Svijet, vanjskopolitički magazin'
+  subtitle: ' '
+  description: 'Koje su ključne razlike u pogledima Hrvatske i Crne Gore na kopnenu i morsku granicu dviju država? Zašto Hrvatska traži da se najprije potvrdi kopnena granica i koji se onda kriteriji trebaju uzeti pri određivanju granice na moru? Zašto nema konačnog rješenja iako je gotovo četvrt stoljeća na snazi dogovoreni privremeni režim? Koji su najpoznatiji svjetski sporovi oko granica na moru, i koje su okolnosti u tim slučajevima doveli do napetosti među državama? O tome u Agendi: Svijet razgovaramo sa stručnjakom za pomorsko pravo Igorom Vijom i bivšim saborskim zastupnikom Tončijem Tadićem.'
 - eventId: 1460047
   start: 2026-12-12T15:30:00Z
   stop: 2026-12-12T15:55:00Z
@@ -960,6 +992,12 @@
   genre:
   - '160'
   description: S Wall Streeta dolaze izravno u Drugu stranu HTV-a! Mali osječki startup, čiji smo potencijal prepoznali u ovoj emisiji prije šest godina, postao je predvodnik u globalnom razvoju zračne robotike i osigurao ugovore s kanadskim i američkim ministarstvom obrane.  Kada smo ih 2020. prvi put ugostili bili su samo pioniri tehnologije "udaljene stvarnosti" i proizvodili najbolje naočale za pilote dronova na svijetu te pružali usluge razvoja hardwarea startup firmama. Krenuli su od trojice, a sad imaju 300 zaposlenika. Možda vam se to, čak i za hrvatske prilike, ne čini puno radnika? No odakle onda tolika globalna ekspanzija? Kupili su jednu švicarsku kompaniju, osnovali još jednu u Estoniji, odradili nekoliko projekata za američko ministarstvo obrane, bili perjanica hrvatskog vojnog mimohoda u Zagrebu, osnažilili proizvodna partnerstva u Kanadi i Sjedinjenim Državama. A onda ih je njujorška burza izdvojila kao predvodnika u razvoju zračne robotike. Što je od svega toga istina, a što samo korporativni PR, doznajte u emisiji Druga strana. Gost je glavni izvršni direktor i suosnivač tvrtke Srđan Kovačević.
+- eventId: 1508365
+  start: 2026-12-12T15:56:00Z
+  stop: 2026-12-12T16:20:00Z
+  title: Druga strana
+  subtitle: ' '
+  description: S Wall Streeta dolaze izravno u Drugu stranu HTV-a! Mali osječki startup, čiji smo potencijal prepoznali u ovoj emisiji prije šest godina, postao je predvodnik u globalnom razvoju zračne robotike i osigurao ugovore s kanadskim i američkim ministarstvom obrane.  Kada smo ih 2020. prvi put ugostili bili su samo pioniri tehnologije "udaljene stvarnosti" i proizvodili najbolje naočale za pilote dronova na svijetu te pružali usluge razvoja hardwarea startup firmama. Krenuli su od trojice, a sad imaju 300 zaposlenika. Možda vam se to, čak i za hrvatske prilike, ne čini puno radnika? No odakle onda tolika globalna ekspanzija? Kupili su jednu švicarsku kompaniju, osnovali još jednu u Estoniji, odradili nekoliko projekata za američko ministarstvo obrane, bili perjanica hrvatskog vojnog mimohoda u Zagrebu, osnažilili proizvodna partnerstva u Kanadi i Sjedinjenim Državama. A onda ih je njujorška burza izdvojila kao predvodnika u razvoju zračne robotike. Što je od svega toga istina, a što samo korporativni PR, doznajte u emisiji Druga strana. Gost je glavni izvršni direktor i suosnivač tvrtke Srđan Kovačević.
 - eventId:
   - 1460049
   - 1507674
@@ -970,6 +1008,12 @@
   ageRating: 4
   genre:
   - '160'
+  description: Emisija posvećena Hrvatima u domovini i svijetu.
+- eventId: 1508366
+  start: 2026-12-12T16:21:00Z
+  stop: 2026-12-12T17:00:00Z
+  title: Globalna Hrvatska
+  subtitle: ' '
   description: Emisija posvećena Hrvatima u domovini i svijetu.
 - eventId:
   - 1460050
@@ -982,6 +1026,12 @@
   genre:
   - '160'
   description: Televizija Student je otvorena za sve mlade profesionalce, kreativce, umjetnike i novinare nove generacije, a pokrenuli su je profesori i studenti FPZG-a.
+- eventId: 1508367
+  start: 2026-12-12T17:03:00Z
+  stop: 2026-12-12T17:32:00Z
+  title: TV student
+  subtitle: ' '
+  description: Televizija Student je otvorena za sve mlade profesionalce, kreativce, umjetnike i novinare nove generacije, a pokrenuli su je profesori i studenti FPZG-a.
 - eventId:
   - 1460051
   - 1507676
@@ -993,6 +1043,12 @@
   genre:
   - '32'
   description: Ekipe HTV-a iz svih hrvatskih županija donose najzanimljivije aktualne događaje i priče iz cijele zemlje, a tu je i detaljna regionalna vremenska prognoza.
+- eventId: 1508368
+  start: 2026-12-12T17:33:00Z
+  stop: 2026-12-12T17:50:00Z
+  title: Regionalni dnevnik
+  subtitle: ' '
+  description: Ekipe HTV-a iz svih hrvatskih županija donose najzanimljivije aktualne događaje i priče iz cijele zemlje, a tu je i detaljna regionalna vremenska prognoza.
 - eventId:
   - 1460052
   - 1507677
@@ -1003,6 +1059,12 @@
   ageRating: 4
   genre:
   - '160'
+  description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
+- eventId: 1508369
+  start: 2026-12-12T17:51:00Z
+  stop: 2026-12-12T17:53:00Z
+  title: Bez komentara
+  subtitle: ' '
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 1460053
   start: 2026-12-12T17:53:00Z
@@ -1114,13 +1176,19 @@
   description: Pregled sadržaja iz zemlje i svijeta prikazanih u emisiji Studio 4. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života.
 - eventId: 1460065
   start: 2026-12-12T20:46:00Z
-  stop: 2026-12-12T21:12:00Z
+  stop: 2026-12-12T21:11:00Z
   title: Veterani mira
   subtitle: Tjedna emisija, u razgovoru u studiju i reportažama rasvjetljava i nastoji riješiti probleme s kojima se susreću branitelji te senzibilizirati javnost.
   ageRating: 4
   genre:
   - '160'
   description: Tjedna emisija, u razgovoru u studiju i reportažama rasvjetljava i nastoji riješiti probleme s kojima se susreću branitelji te senzibilizirati javnost.
+- eventId: 1508370
+  start: 2026-12-12T21:11:00Z
+  stop: 2026-12-12T21:14:00Z
+  title: Bez komentara
+  subtitle: ' '
+  description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId:
   - 1460282
   - 1507678
@@ -1132,6 +1200,11 @@
   genre:
   - '160'
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
+- eventId: 1508371
+  start: 2026-12-12T21:14:00Z
+  stop: 2026-12-12T21:42:00Z
+  title: 'Mostovi: Flora, 1. dio'
+  subtitle: ' '
 - eventId: 1460283
   start: 2026-12-12T21:15:00Z
   stop: 2026-12-12T21:43:00Z
@@ -1148,6 +1221,12 @@
   ageRating: 4
   genre:
   - '128'
+- eventId: 1508372
+  start: 2026-12-12T21:42:00Z
+  stop: 2026-12-12T21:44:00Z
+  title: 'HRT100 Vremeplov: Krađe automobila 1999.'
+  subtitle: ' '
+  description: 'HRT 100 VREMEPLOV: dvominutne priče iz svakodnevnog života u 20. stoljeću'
 - eventId: 1460284
   start: 2026-12-12T21:43:00Z
   stop: 2026-12-12T21:45:00Z
@@ -1165,6 +1244,12 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1508373
+  start: 2026-12-12T21:44:00Z
+  stop: 2026-12-12T22:04:00Z
+  title: 'Studio 4: U fokusu'
+  subtitle: ' '
+  description: U fokusu razgovaramo o temama koje zaokupljaju život. Od društvenih zbivanja do kulturnih događaja, naši sugovornici progovorit će i odgovoriti na sva ponekad osjetljiva pitanja o kojima se inače možda tek šapuće na kavi s prijateljima.
 - eventId:
   - 1460285
   - 1507681
@@ -1176,6 +1261,12 @@
   genre:
   - '160'
   description: U fokusu razgovaramo o temama koje zaokupljaju život. Od društvenih zbivanja do kulturnih događaja, naši sugovornici progovorit će i odgovoriti na sva ponekad osjetljiva pitanja o kojima se inače možda tek šapuće na kavi s prijateljima.
+- eventId: 1508374
+  start: 2026-12-12T22:04:00Z
+  stop: 2026-12-12T22:07:00Z
+  title: '#REPORTAŽE: Sigurna mjesta'
+  subtitle: ' '
+  description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
 - eventId: 1460286
   start: 2026-12-12T22:05:00Z
   stop: 2026-12-12T22:08:00Z
@@ -1193,6 +1284,12 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1508375
+  start: 2026-12-12T22:07:00Z
+  stop: 2026-12-12T22:10:00Z
+  title: Bez komentara
+  subtitle: ' '
+  description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId:
   - 1460287
   - 1507683
