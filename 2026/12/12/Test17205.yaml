@@ -161,7 +161,7 @@
   hd: true
 - eventId: 1467758
   start: 2026-12-12T05:30:00Z
-  stop: 2026-12-12T06:00:00Z
+  stop: 2026-12-12T05:50:00Z
   title: Couleurs locales
   description: (Rediffusion)
   genre:
@@ -169,7 +169,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1467759
+- eventId:
+  - 1467759
+  - 1518064
   start: 2026-12-12T05:50:00Z
   stop: 2026-12-12T07:20:00Z
   title: RTS Info
