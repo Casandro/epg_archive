@@ -56,6 +56,7 @@
   - 1506346
   - 1507091
   - 1507345
+  - 1507668
   start: 2026-12-12T01:22:00Z
   stop: 2026-12-12T01:27:00Z
   title: '#REPORTAŽE'
@@ -76,6 +77,7 @@
   - 1506347
   - 1507092
   - 1507346
+  - 1507669
   start: 2026-12-12T01:27:00Z
   stop: 2026-12-12T01:30:00Z
   title: Bez komentara
@@ -558,7 +560,9 @@
   genre:
   - '160'
   description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
-- eventId: 1459884
+- eventId:
+  - 1459884
+  - 1507670
   start: 2026-12-12T09:45:00Z
   stop: 2026-12-12T09:50:00Z
   title: Poslovne vijesti
@@ -567,7 +571,9 @@
   genre:
   - '32'
   description: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
-- eventId: 1459885
+- eventId:
+  - 1459885
+  - 1507671
   start: 2026-12-12T09:50:00Z
   stop: 2026-12-12T10:00:00Z
   title: 'Studio 4: Znanost'
@@ -935,7 +941,17 @@
   genre:
   - '160'
   description: Tjedni vanjskopolitički magazin koji informira, približava i analizira svjetske događaje, procese, izazove i prijetnje.
-- eventId: 1460048
+- eventId: 1507672
+  start: 2026-12-12T15:30:00Z
+  stop: 2026-12-12T15:55:00Z
+  title: 'Agenda: Svijet'
+  subtitle: Tjedni vanjskopolitički magazin koji informira, približava i analizira svjetske događaje, procese, izazove i prijetnje.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId:
+  - 1460048
+  - 1507673
   start: 2026-12-12T15:55:00Z
   stop: 2026-12-12T16:20:00Z
   title: Druga strana
@@ -944,7 +960,9 @@
   genre:
   - '160'
   description: S Wall Streeta dolaze izravno u Drugu stranu HTV-a! Mali osječki startup, čiji smo potencijal prepoznali u ovoj emisiji prije šest godina, postao je predvodnik u globalnom razvoju zračne robotike i osigurao ugovore s kanadskim i američkim ministarstvom obrane.  Kada smo ih 2020. prvi put ugostili bili su samo pioniri tehnologije "udaljene stvarnosti" i proizvodili najbolje naočale za pilote dronova na svijetu te pružali usluge razvoja hardwarea startup firmama. Krenuli su od trojice, a sad imaju 300 zaposlenika. Možda vam se to, čak i za hrvatske prilike, ne čini puno radnika? No odakle onda tolika globalna ekspanzija? Kupili su jednu švicarsku kompaniju, osnovali još jednu u Estoniji, odradili nekoliko projekata za američko ministarstvo obrane, bili perjanica hrvatskog vojnog mimohoda u Zagrebu, osnažilili proizvodna partnerstva u Kanadi i Sjedinjenim Državama. A onda ih je njujorška burza izdvojila kao predvodnika u razvoju zračne robotike. Što je od svega toga istina, a što samo korporativni PR, doznajte u emisiji Druga strana. Gost je glavni izvršni direktor i suosnivač tvrtke Srđan Kovačević.
-- eventId: 1460049
+- eventId:
+  - 1460049
+  - 1507674
   start: 2026-12-12T16:20:00Z
   stop: 2026-12-12T17:00:00Z
   title: Globalna Hrvatska
@@ -953,7 +971,9 @@
   genre:
   - '160'
   description: Emisija posvećena Hrvatima u domovini i svijetu.
-- eventId: 1460050
+- eventId:
+  - 1460050
+  - 1507675
   start: 2026-12-12T17:00:00Z
   stop: 2026-12-12T17:32:00Z
   title: TV student
@@ -962,7 +982,9 @@
   genre:
   - '160'
   description: Televizija Student je otvorena za sve mlade profesionalce, kreativce, umjetnike i novinare nove generacije, a pokrenuli su je profesori i studenti FPZG-a.
-- eventId: 1460051
+- eventId:
+  - 1460051
+  - 1507676
   start: 2026-12-12T17:32:00Z
   stop: 2026-12-12T17:50:00Z
   title: Regionalni dnevnik
@@ -971,7 +993,9 @@
   genre:
   - '32'
   description: Ekipe HTV-a iz svih hrvatskih županija donose najzanimljivije aktualne događaje i priče iz cijele zemlje, a tu je i detaljna regionalna vremenska prognoza.
-- eventId: 1460052
+- eventId:
+  - 1460052
+  - 1507677
   start: 2026-12-12T17:50:00Z
   stop: 2026-12-12T17:53:00Z
   title: Bez komentara
@@ -1090,14 +1114,16 @@
   description: Pregled sadržaja iz zemlje i svijeta prikazanih u emisiji Studio 4. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života.
 - eventId: 1460065
   start: 2026-12-12T20:46:00Z
-  stop: 2026-12-12T21:12:00Z
+  stop: 2026-12-12T21:11:00Z
   title: Veterani mira
   subtitle: Tjedna emisija, u razgovoru u studiju i reportažama rasvjetljava i nastoji riješiti probleme s kojima se susreću branitelji te senzibilizirati javnost.
   ageRating: 4
   genre:
   - '160'
   description: Tjedna emisija, u razgovoru u studiju i reportažama rasvjetljava i nastoji riješiti probleme s kojima se susreću branitelji te senzibilizirati javnost.
-- eventId: 1460282
+- eventId:
+  - 1460282
+  - 1507678
   start: 2026-12-12T21:12:00Z
   stop: 2026-12-12T21:15:00Z
   title: Bez komentara
@@ -1114,6 +1140,14 @@
   ageRating: 4
   genre:
   - '128'
+- eventId: 1507679
+  start: 2026-12-12T21:15:00Z
+  stop: 2026-12-12T21:42:00Z
+  title: Mostovi
+  subtitle: Nazivali su je detektivkom za umjetnine, no Flora Turner - Vučetić povjesničarka je umjetnosti, diplomatkinja i novinarka, vrlo obrazovana i zanimljiva žena. Svoj radni vijek posvetila je pronalasku...
+  ageRating: 4
+  genre:
+  - '128'
 - eventId: 1460284
   start: 2026-12-12T21:43:00Z
   stop: 2026-12-12T21:45:00Z
@@ -1123,6 +1157,14 @@
   genre:
   - '160'
   description: 'HRT 100 VREMEPLOV: dvominutne priče iz svakodnevnog života u 20. stoljeću'
+- eventId: 1507680
+  start: 2026-12-12T21:43:00Z
+  stop: 2026-12-12T21:45:00Z
+  title: HRT100 Vremeplov
+  subtitle: 'HRT 100 VREMEPLOV: dvominutne priče iz svakodnevnog života u 20. stoljeću'
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1460285
   start: 2026-12-12T21:45:00Z
   stop: 2026-12-12T22:05:00Z
@@ -1132,6 +1174,14 @@
   genre:
   - '160'
   description: U fokusu razgovaramo o temama koje zaokupljaju život. Od društvenih zbivanja do kulturnih događaja, naši sugovornici progovorit će i odgovoriti na sva ponekad osjetljiva pitanja o kojima se inače možda tek šapuće na kavi s prijateljima.
+- eventId: 1507681
+  start: 2026-12-12T21:45:00Z
+  stop: 2026-12-12T22:04:00Z
+  title: 'Studio 4: U fokusu'
+  subtitle: U fokusu razgovaramo o temama koje zaokupljaju život.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1460286
   start: 2026-12-12T22:05:00Z
   stop: 2026-12-12T22:08:00Z
@@ -1141,7 +1191,17 @@
   genre:
   - '160'
   description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
-- eventId: 1460287
+- eventId: 1507682
+  start: 2026-12-12T22:05:00Z
+  stop: 2026-12-12T22:08:00Z
+  title: '#REPORTAŽE'
+  subtitle: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId:
+  - 1460287
+  - 1507683
   start: 2026-12-12T22:08:00Z
   stop: 2026-12-12T22:10:00Z
   title: Bez komentara
