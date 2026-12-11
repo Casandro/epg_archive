@@ -271,8 +271,20 @@
   hd: true
 - eventId: 1341938
   start: 2026-12-12T04:30:00Z
-  stop: 2026-12-12T04:55:00Z
+  stop: 2026-12-12T04:50:00Z
   title: 10 vor 10
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1515786
+  start: 2026-12-12T04:50:00Z
+  stop: 2026-12-12T04:55:00Z
+  title: Telesguard
+  description: |-
+    Wer und was bewegt den Kanton Graubünden und die rätoromanische Schweiz? Den Überblick bietet die tägliche Informationssendung «Telesguard» mit Beiträgen, Nachrichtenblöcken und Livereportagen von aktuellen Schauplätzen in den Regionen. Lokal und regional zuhause.
+    Schweiz 2026
   genre:
   - '32'
   widescreen: true
@@ -290,10 +302,11 @@
   widescreen: true
   subtitled: true
   hd: true
+  subtitle: Spätausgabe
 - eventId: 1341940
   start: 2026-12-12T05:00:00Z
   stop: 2026-12-12T05:05:00Z
-  title: Sportflash
+  title: Schweiz aktuell
   subtitle: Die Sportnews des Tages
   description: |-
     Aktionen, Reaktionen, Emotionen - der «Sportflash» bringt das Sportgeschehen aus aller Welt in wenigen Minuten auf den Punkt. Immer mit den wichtigsten News und den besten Bildern des Tages.
@@ -302,18 +315,19 @@
   - '64'
   widescreen: true
   hd: true
+  subtitled: true
 - eventId: 1341941
   start: 2026-12-12T05:05:00Z
-  stop: 2026-12-12T05:25:00Z
+  stop: 2026-12-12T05:20:00Z
   title: Schweiz aktuell
   genre:
   - '32'
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1341942
-  start: 2026-12-12T05:25:00Z
-  stop: 2026-12-12T05:30:00Z
+- eventId: 1515787
+  start: 2026-12-12T05:20:00Z
+  stop: 2026-12-12T05:25:00Z
   title: Sportflash
   subtitle: Die Sportnews des Tages
   description: |-
@@ -323,6 +337,19 @@
   - '64'
   widescreen: true
   hd: true
+- eventId: 1341942
+  start: 2026-12-12T05:25:00Z
+  stop: 2026-12-12T05:45:00Z
+  title: Schweiz aktuell
+  subtitle: Die Sportnews des Tages
+  description: |-
+    Aktionen, Reaktionen, Emotionen - der «Sportflash» bringt das Sportgeschehen aus aller Welt in wenigen Minuten auf den Punkt. Immer mit den wichtigsten News und den besten Bildern des Tages.
+    Schweiz 2026
+  genre:
+  - '64'
+  widescreen: true
+  hd: true
+  subtitled: true
 - eventId: 1341943
   start: 2026-12-12T05:30:00Z
   stop: 2026-12-12T05:50:00Z
@@ -332,9 +359,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1341945
-  start: 2026-12-12T05:50:00Z
-  stop: 2026-12-12T05:55:00Z
+- eventId: 1515803
+  start: 2026-12-12T05:45:00Z
+  stop: 2026-12-12T05:50:00Z
   title: Sportflash
   subtitle: Die Sportnews des Tages
   description: |-
@@ -344,6 +371,19 @@
   - '64'
   widescreen: true
   hd: true
+- eventId: 1341945
+  start: 2026-12-12T05:50:00Z
+  stop: 2026-12-12T06:10:00Z
+  title: Schweiz aktuell
+  subtitle: Die Sportnews des Tages
+  description: |-
+    Aktionen, Reaktionen, Emotionen - der «Sportflash» bringt das Sportgeschehen aus aller Welt in wenigen Minuten auf den Punkt. Immer mit den wichtigsten News und den besten Bildern des Tages.
+    Schweiz 2026
+  genre:
+  - '64'
+  widescreen: true
+  hd: true
+  subtitled: true
 - eventId: 1341946
   start: 2026-12-12T05:55:00Z
   stop: 2026-12-12T06:15:00Z
@@ -353,9 +393,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1341951
-  start: 2026-12-12T06:15:00Z
-  stop: 2026-12-12T06:20:00Z
+- eventId: 1515557
+  start: 2026-12-12T06:10:00Z
+  stop: 2026-12-12T06:15:00Z
   title: Sportflash
   subtitle: Die Sportnews des Tages
   description: |-
@@ -365,9 +405,35 @@
   - '64'
   widescreen: true
   hd: true
+- eventId: 1341951
+  start: 2026-12-12T06:15:00Z
+  stop: 2026-12-12T06:35:00Z
+  title: Schweiz aktuell
+  subtitle: Die Sportnews des Tages
+  description: |-
+    Aktionen, Reaktionen, Emotionen - der «Sportflash» bringt das Sportgeschehen aus aller Welt in wenigen Minuten auf den Punkt. Immer mit den wichtigsten News und den besten Bildern des Tages.
+    Schweiz 2026
+  genre:
+  - '64'
+  widescreen: true
+  hd: true
+  subtitled: true
 - eventId: 1341952
   start: 2026-12-12T06:20:00Z
   stop: 2026-12-12T07:15:00Z
+  title: Sternstunde Religion
+  subtitle: Homs - das Leben danach
+  description: |-
+    Am 8. Dezember 2024 stürzte Ahmed al-Scharaa mithilfe befreundeter Truppen den syrischen Diktator Baschar al-Asad und beendete damit den Bürgerkrieg. Ein Dokumentarfilm zeigt, wie schwierig Versöhnung, Wiederaufbau und Frieden im multikulturellen und multireligiösen Syrien zu erreichen sind.
+    Frankreich 2025
+  genre:
+  - '112'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1515558
+  start: 2026-12-12T06:35:00Z
+  stop: 2026-12-12T07:30:00Z
   title: Sternstunde Religion
   subtitle: Homs - das Leben danach
   description: |-
@@ -391,6 +457,19 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1515559
+  start: 2026-12-12T07:30:00Z
+  stop: 2026-12-12T08:20:00Z
+  title: Sternstunde Philosophie
+  subtitle: Warum lohnt sich ein sokratisches Leben, Agnes Callard?
+  description: |-
+    Für ein lebenswertes Leben müssen wir wie Sokrates radikal nach Wahrheit suchen und uns täglich auch unbequemen Fragen stellen, sagt die Philosophin Agnes Callard.
+    Schweiz 2026
+  genre:
+  - '112'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1341954
   start: 2026-12-12T08:10:00Z
   stop: 2026-12-12T09:20:00Z
@@ -402,9 +481,31 @@
   description: |-
     Die Bundesversammlung hat den Tessiner SVP-Ständerat Marco Chiesa zum neuen Bundesrat gewählt. Zudem steht die Departementsverteilung hinter verschlossenen Türen an.
     Schweiz 2026
+- eventId: 1515560
+  start: 2026-12-12T08:20:00Z
+  stop: 2026-12-12T09:30:00Z
+  title: Arena
+  subtitle: Die Parteispitzen zu einer verrückten Bundesratswahl
+  description: |-
+    Die Bundesversammlung hat den Tessiner SVP-Ständerat Marco Chiesa zum neuen Bundesrat gewählt. Zudem ist jetzt klar: Chiesa wird Wirtschaftsminister.
+    Schweiz 2026
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1342829
   start: 2026-12-12T09:20:00Z
   stop: 2026-12-12T09:55:00Z
+  title: Gredig direkt
+  subtitle: 'Take That: «Ruhm ist zu 100 Prozent ungesund»'
+  description: |-
+    Fast 40 Jahre nach ihrer Gründung sprechen Take That bei «Gredig direkt» über Weltruhm, Erfolgsdruck, Freundschaft und das Älterwerden im Popgeschäft.
+    Schweiz 2026
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1515567
+  start: 2026-12-12T09:30:00Z
+  stop: 2026-12-12T10:05:00Z
   title: Gredig direkt
   subtitle: 'Take That: «Ruhm ist zu 100 Prozent ungesund»'
   description: |-
@@ -424,6 +525,17 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1515568
+  start: 2026-12-12T10:05:00Z
+  stop: 2026-12-12T11:10:00Z
+  title: Club
+  subtitle: Killt KI unsere Jobs?
+  description: |-
+    Mehr als jeder vierte Job in der Schweiz gerät wegen künstlicher Intelligenz unter Druck, zeigt eine aktuelle Studie. Während Unternehmen auf mehr Produktivität hoffen, sorgen sich besonders junge Erwerbstätige um ihre berufliche Zukunft. Wer gewinnt und wer verliert im KI-Zeitalter?
+    Schweiz 2026
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1346241
   start: 2026-12-12T11:05:00Z
   stop: 2026-12-12T12:15:00Z
@@ -435,6 +547,17 @@
   description: |-
     Die Bundesversammlung hat den Tessiner SVP-Ständerat Marco Chiesa zum neuen Bundesrat gewählt. Zudem steht die Departementsverteilung hinter verschlossenen Türen an.
     Schweiz 2026
+- eventId: 1515569
+  start: 2026-12-12T11:10:00Z
+  stop: 2026-12-12T12:25:00Z
+  title: Arena
+  subtitle: Die Parteispitzen zu einer verrückten Bundesratswahl
+  description: |-
+    Die Bundesversammlung hat den Tessiner SVP-Ständerat Marco Chiesa zum neuen Bundesrat gewählt. Zudem ist jetzt klar: Chiesa wird Wirtschaftsminister.
+    Schweiz 2026
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1346259
   start: 2026-12-12T12:15:00Z
   stop: 2026-12-12T13:05:00Z
@@ -445,9 +568,30 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1515588
+  start: 2026-12-12T12:25:00Z
+  stop: 2026-12-12T13:20:00Z
+  title: 'Sternstunde Philosophie: Zimmer 42'
+  subtitle: Menschenfreund bleiben trotz allem, Sina Haghiri?
+  genre:
+  - '112'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1346260
   start: 2026-12-12T13:05:00Z
   stop: 2026-12-12T14:10:00Z
+  title: Club
+  subtitle: Killt KI unsere Jobs?
+  description: |-
+    Mehr als jeder vierte Job in der Schweiz gerät wegen künstlicher Intelligenz unter Druck, zeigt eine aktuelle Studie. Während Unternehmen auf mehr Produktivität hoffen, sorgen sich besonders junge Erwerbstätige um ihre berufliche Zukunft. Wer gewinnt und wer verliert im KI-Zeitalter?
+    Schweiz 2026
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1515589
+  start: 2026-12-12T13:20:00Z
+  stop: 2026-12-12T14:30:00Z
   title: Club
   subtitle: Killt KI unsere Jobs?
   description: |-
@@ -467,9 +611,31 @@
   description: |-
     Die Bundesversammlung hat den Tessiner SVP-Ständerat Marco Chiesa zum neuen Bundesrat gewählt. Zudem steht die Departementsverteilung hinter verschlossenen Türen an.
     Schweiz 2026
+- eventId: 1515590
+  start: 2026-12-12T14:30:00Z
+  stop: 2026-12-12T15:40:00Z
+  title: Arena
+  subtitle: Die Parteispitzen zu einer verrückten Bundesratswahl
+  description: |-
+    Die Bundesversammlung hat den Tessiner SVP-Ständerat Marco Chiesa zum neuen Bundesrat gewählt. Zudem ist jetzt klar: Chiesa wird Wirtschaftsminister.
+    Schweiz 2026
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1349386
   start: 2026-12-12T15:25:00Z
   stop: 2026-12-12T15:50:00Z
+  title: GESUNDHEITHEUTE - Die Gesundheitssendung mit Dr. Jeanne Fürst
+  subtitle: 'Pensionierung: Abschied oder Aufbruch?'
+  description: |-
+    Die Pensionierung verändert das Leben grundlegend. Auch der langjährige Moderator von Radio SRF 1, Ralph Wicki, wurde diesen Sommer pensioniert. Doch wie bereitet man sich auf diesen neuen Lebensabschnitt vor, und was ist dabei besonders wichtig?
+    Schweiz 2026
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1515595
+  start: 2026-12-12T15:40:00Z
+  stop: 2026-12-12T16:05:00Z
   title: GESUNDHEITHEUTE - Die Gesundheitssendung mit Dr. Jeanne Fürst
   subtitle: 'Pensionierung: Abschied oder Aufbruch?'
   description: |-
@@ -488,11 +654,80 @@
     Schweiz 2026
   widescreen: true
   hd: true
+- eventId: 1515596
+  start: 2026-12-12T16:05:00Z
+  stop: 2026-12-12T16:55:00Z
+  title: Sonntagszeitung Standpunkte
+  subtitle: 'Nachfolge von Guy Parmelin: Wer zieht für die SVP in den Bundesrat?'
+  description: |-
+    Am 9. Dezember wählt das Parlament ein neues Mitglied der Landesregierung. Mit Thomas Aeschi und Michael Graber schickt die SVP zwei profilierte Vertreter ins Rennen - und löst damit im Bundeshaus eine Grundsatzdebatte über die Konkordanz aus. Steht die Zauberformel unter Druck?
+    Schweiz 2026
+  widescreen: true
+  hd: true
 - eventId: 1349560
   start: 2026-12-12T16:45:00Z
   stop: 2026-12-12T19:30:00Z
   title: Eishockey - Swiss Ice Hockey Games Männer, Schweiz - Tschechien
   subtitle: aus Zürich
+  genre:
+  - '64'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1515597
+  start: 2026-12-12T16:55:00Z
+  stop: 2026-12-12T17:05:00Z
+  title: Minisguard
+  subtitle: Wie baut man ein Specksteinofen?
+  description: |-
+    Vom rohen Stein zum warmen Lieblingsplatz: Élin baut ihren eigenen Specksteinofen und entdeckt, wie viel Handarbeit darin steckt.
+    Schweiz 2026
+  genre:
+  - '80'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1515598
+  start: 2026-12-12T17:05:00Z
+  stop: 2026-12-12T17:10:00Z
+  title: Tagesschau
+  subtitle: Vorabendausgabe
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1515599
+  start: 2026-12-12T17:10:00Z
+  stop: 2026-12-12T17:15:00Z
+  title: Meteo
+  subtitle: Vorabendausgabe
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1515600
+  start: 2026-12-12T17:15:00Z
+  stop: 2026-12-12T17:20:00Z
+  title: Tagesschau
+  subtitle: Vorabendausgabe
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1515601
+  start: 2026-12-12T17:20:00Z
+  stop: 2026-12-12T17:30:00Z
+  title: Meteo
+  subtitle: Vorabendausgabe
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1515602
+  start: 2026-12-12T17:30:00Z
+  stop: 2026-12-12T20:00:00Z
+  title: Unihockey - WM Männer Halbfinal, Schweiz - Schweden/Norwegen
+  subtitle: aus Tampere/FIN
   genre:
   - '64'
   widescreen: true
@@ -509,9 +744,31 @@
   description: |-
     Die Bundesversammlung hat den Tessiner SVP-Ständerat Marco Chiesa zum neuen Bundesrat gewählt. Zudem steht die Departementsverteilung hinter verschlossenen Türen an.
     Schweiz 2026
+- eventId: 1515605
+  start: 2026-12-12T20:00:00Z
+  stop: 2026-12-12T21:10:00Z
+  title: Arena
+  subtitle: Die Parteispitzen zu einer verrückten Bundesratswahl
+  description: |-
+    Die Bundesversammlung hat den Tessiner SVP-Ständerat Marco Chiesa zum neuen Bundesrat gewählt. Zudem ist jetzt klar: Chiesa wird Wirtschaftsminister.
+    Schweiz 2026
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1350739
   start: 2026-12-12T20:45:00Z
   stop: 2026-12-12T21:40:00Z
+  title: Rundschau Talk
+  subtitle: Im «Rundschau Talk» dreht sich alles um das neu gewählte Mitglied der Landesregierung
+  description: |-
+    Wer folgt auf Guy Parmelin? Nach heftigen Auseinandersetzungen um das SVP-Ticket entscheidet das Parlament am 9. Dezember. Im «Rundschau Talk» dreht sich alles um das neu gewählte Mitglied der Landesregierung.
+    Schweiz 2026
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1515622
+  start: 2026-12-12T21:10:00Z
+  stop: 2026-12-12T22:05:00Z
   title: Rundschau Talk
   subtitle: Im «Rundschau Talk» dreht sich alles um das neu gewählte Mitglied der Landesregierung
   description: |-
@@ -533,9 +790,33 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1515623
+  start: 2026-12-12T22:05:00Z
+  stop: 2026-12-12T22:40:00Z
+  title: Puls
+  subtitle: Härtetest Swiss Epic - Notärzte und Mountainbiker am Limit
+  description: |-
+    Schlamm, Stürze und körperliche Grenzerfahrungen: Beim Swiss Epic - einem der härtesten Mountainbike-Rennen in Europa - arbeiten die «Puls Check»-Ärzte Willi Balandies und Afreed Ashraf im Rettungsteam mit. Dabei erleben sie, was Menschen leisten können, wenn sie an ihre Grenzen kommen.
+    Schweiz 2026
+  genre:
+  - '144'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1355940
   start: 2026-12-12T22:20:00Z
   stop: 2026-12-12T22:45:00Z
+  title: GESUNDHEITHEUTE - Die Gesundheitssendung mit Dr. Jeanne Fürst
+  subtitle: Medizinischer Notfall im Flugzeug
+  description: |-
+    Ein Herzproblem hoch über den Wolken - was passiert, wenn in einem Flugzeug plötzlich medizinische Hilfe nötig ist? Ein betroffener Passagier und die Flugbegleiterin, die ihn betreute, erzählen von ihren Erfahrungen. Zudem: Wie lassen sich Stürze im Alter verhindern?
+    Schweiz 2026
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1515624
+  start: 2026-12-12T22:40:00Z
+  stop: 2026-12-12T23:05:00Z
   title: GESUNDHEITHEUTE - Die Gesundheitssendung mit Dr. Jeanne Fürst
   subtitle: Medizinischer Notfall im Flugzeug
   description: |-
@@ -577,11 +858,24 @@
   hd: true
 - eventId: 1355944
   start: 2026-12-12T23:05:00Z
-  stop: 2026-12-12T23:10:00Z
+  stop: 2026-12-12T23:09:00Z
   title: Meteo
-  subtitle: Spätausgabe
+  subtitle: Abendausgabe
   genre:
   - '32'
+  widescreen: true
+  hd: true
+  subtitled: true
+- eventId: 1515625
+  start: 2026-12-12T23:09:00Z
+  stop: 2026-12-12T23:15:00Z
+  title: Sportflash
+  subtitle: Die Sportnews des Tages
+  description: |-
+    Aktionen, Reaktionen, Emotionen - der «Sportflash» bringt das Sportgeschehen aus aller Welt in wenigen Minuten auf den Punkt. Immer mit den wichtigsten News und den besten Bildern des Tages.
+    Schweiz 2026
+  genre:
+  - '64'
   widescreen: true
   hd: true
 - eventId: 1355945
@@ -598,7 +892,41 @@
   hd: true
 - eventId: 1355946
   start: 2026-12-12T23:15:00Z
-  stop: 2026-12-12T23:50:00Z
+  stop: 2026-12-12T23:24:00Z
+  title: Super League - Highlights
+  subtitle: Alle Spiele, alle Tore
+  description: |-
+    Das Magazin bietet den Komplettservice zur höchsten Schweizer Fussballliga mit den Matchberichten zur aktuellen Runde. Dazu: ausgewählte Highlights aus der Women's Super League, der Challenge League und von Schweizer Akteuren in ausländischen Ligen.
+    Schweiz 2026
+  genre:
+  - '64'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1515626
+  start: 2026-12-12T23:24:00Z
+  stop: 2026-12-12T23:25:00Z
+  title: Meteo
+  subtitle: Spätausgabe
+  genre:
+  - '32'
+  widescreen: true
+  hd: true
+- eventId: 1515627
+  start: 2026-12-12T23:25:00Z
+  stop: 2026-12-12T23:30:00Z
+  title: Sportflash
+  subtitle: Die Sportnews des Tages
+  description: |-
+    Aktionen, Reaktionen, Emotionen - der «Sportflash» bringt das Sportgeschehen aus aller Welt in wenigen Minuten auf den Punkt. Immer mit den wichtigsten News und den besten Bildern des Tages.
+    Schweiz 2026
+  genre:
+  - '64'
+  widescreen: true
+  hd: true
+- eventId: 1515628
+  start: 2026-12-12T23:30:00Z
+  stop: 2026-12-13T00:05:00Z
   title: Super League - Highlights
   subtitle: Alle Spiele, alle Tore
   description: |-
