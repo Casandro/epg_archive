@@ -924,6 +924,7 @@
 - eventId:
   - 1433151
   - 1507078
+  - 1507329
   start: 2026-12-11T08:30:00Z
   stop: 2026-12-11T12:00:00Z
   title: Prijenos sjednice Hrvatskog sabora
@@ -1009,14 +1010,16 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 40 mjesta u Europi - do 18 sati za taj dan, poslije za idući.
 - eventId: 1433153
   start: 2026-12-11T12:30:00Z
-  stop: 2026-12-11T12:32:00Z
+  stop: 2026-12-11T12:31:00Z
   title: Vrijeme svijet danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
   genre:
   - '32'
-- eventId: 1433154
+- eventId:
+  - 1433154
+  - 1507330
   start: 2026-12-11T12:31:00Z
   stop: 2026-12-11T12:33:00Z
   title: Vrijeme Europa danas
@@ -1040,12 +1043,28 @@
   ageRating: 4
   genre:
   - '32'
+- eventId: 1507331
+  start: 2026-12-11T12:33:00Z
+  stop: 2026-12-11T12:35:00Z
+  title: Vrijeme Svijet danas
+  subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
+  ageRating: 4
+  genre:
+  - '32'
 - eventId: 1433156
   start: 2026-12-11T12:35:00Z
   stop: 2026-12-11T12:43:00Z
   title: 'Studio 4: Kultura'
   subtitle: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja.
   description: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života. Prvi, najbrži i najrelevantniji - Studio 4.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId: 1507332
+  start: 2026-12-11T12:35:00Z
+  stop: 2026-12-11T12:43:00Z
+  title: Studio 4
+  subtitle: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja.
   ageRating: 4
   genre:
   - '160'
@@ -1066,6 +1085,7 @@
   - 1478991
   - 1479916
   - 1481154
+  - 1507333
   start: 2026-12-11T12:43:00Z
   stop: 2026-12-11T12:48:00Z
   title: Poslovne vijesti
@@ -1115,6 +1135,7 @@
   - 1504774
   - 1506335
   - 1507079
+  - 1507334
   start: 2026-12-11T12:48:00Z
   stop: 2026-12-11T12:56:00Z
   title: 'Studio 4: Znanost'
@@ -1150,6 +1171,7 @@
   - 1478993
   - 1479918
   - 1481156
+  - 1507335
   start: 2026-12-11T12:56:00Z
   stop: 2026-12-11T13:00:00Z
   title: Bez komentara
@@ -1335,7 +1357,7 @@
   - 1479919
   - 1481157
   start: 2026-12-11T15:54:00Z
-  stop: 2026-12-11T16:01:00Z
+  stop: 2026-12-11T16:02:00Z
   title: 'Studio 4: Kultura'
   subtitle: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja.
   description: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života. Prvi, najbrži i najrelevantniji - Studio 4.
@@ -1369,6 +1391,7 @@
   - 1478995
   - 1479920
   - 1481158
+  - 1507336
   start: 2026-12-11T16:02:00Z
   stop: 2026-12-11T16:10:00Z
   title: 'Studio 4: Znanost'
@@ -1403,7 +1426,7 @@
   - 1506336
   - 1507080
   start: 2026-12-11T16:10:00Z
-  stop: 2026-12-11T16:11:00Z
+  stop: 2026-12-11T16:12:00Z
   title: Vrijeme RH danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
@@ -1436,7 +1459,9 @@
   title: Vrijeme Europa danas
   subtitle: ' '
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 40 mjesta u Europi - do 18 sati za taj dan, poslije za idući.
-- eventId: 1433180
+- eventId:
+  - 1433180
+  - 1507337
   start: 2026-12-11T16:12:00Z
   stop: 2026-12-11T16:13:00Z
   title: Vrijeme Europa danas
@@ -1521,7 +1546,7 @@
   - '160'
 - eventId: 1433185
   start: 2026-12-11T16:43:00Z
-  stop: 2026-12-11T16:47:00Z
+  stop: 2026-12-11T16:48:00Z
   title: Poslovne vijesti
   subtitle: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
   description: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
@@ -1545,6 +1570,7 @@
   - 1504778
   - 1506339
   - 1507083
+  - 1507338
   start: 2026-12-11T16:48:00Z
   stop: 2026-12-11T16:57:00Z
   title: 'Studio 4: Sport'
@@ -1570,6 +1596,7 @@
   - 1504779
   - 1506340
   - 1507084
+  - 1507339
   start: 2026-12-11T16:57:00Z
   stop: 2026-12-11T17:00:00Z
   title: Bez komentara
@@ -1616,7 +1643,7 @@
   - '32'
 - eventId: 1433192
   start: 2026-12-11T17:54:00Z
-  stop: 2026-12-11T17:56:00Z
+  stop: 2026-12-11T17:55:00Z
   title: Vrijeme Europa sutra
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 40 mjesta u Europi - do 18 sati za taj dan, poslije za idući.
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 40 mjesta u Europi - do 18 sati za taj dan, poslije za idući.
@@ -1637,6 +1664,7 @@
   - 1504780
   - 1506341
   - 1507085
+  - 1507340
   start: 2026-12-11T17:55:00Z
   stop: 2026-12-11T18:00:00Z
   title: Vrijeme Svijet sutra
@@ -1836,6 +1864,7 @@
   - 1504781
   - 1506342
   - 1507087
+  - 1507341
   start: 2026-12-11T21:43:00Z
   stop: 2026-12-11T22:03:00Z
   title: Sportske minute
@@ -1902,6 +1931,7 @@
   - 1504782
   - 1506343
   - 1507088
+  - 1507342
   start: 2026-12-11T22:03:00Z
   stop: 2026-12-11T22:08:00Z
   title: '#REPORTAŽE'
@@ -2032,6 +2062,7 @@
 - eventId:
   - 1506344
   - 1507089
+  - 1507343
   start: 2026-12-11T22:50:00Z
   stop: 2026-12-11T22:55:00Z
   title: '#REPORTAŽE'
@@ -2054,6 +2085,7 @@
   - 1504783
   - 1506345
   - 1507090
+  - 1507344
   start: 2026-12-11T22:55:00Z
   stop: 2026-12-11T23:00:00Z
   title: Bez komentara
