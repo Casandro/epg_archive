@@ -564,7 +564,7 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
 - eventId: 1459883
   start: 2026-12-12T09:35:00Z
-  stop: 2026-12-12T09:42:00Z
+  stop: 2026-12-12T09:45:00Z
   title: 'Studio 4: Sport'
   subtitle: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
   ageRating: 4
@@ -592,6 +592,7 @@
   - 1511891
   - 1512081
   - 1515416
+  - 1517710
   start: 2026-12-12T09:45:00Z
   stop: 2026-12-12T09:50:00Z
   title: Poslovne vijesti
@@ -621,6 +622,7 @@
   - 1511892
   - 1512082
   - 1515417
+  - 1517711
   start: 2026-12-12T09:50:00Z
   stop: 2026-12-12T10:00:00Z
   title: 'Studio 4: Znanost'
@@ -733,7 +735,7 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
 - eventId: 1459896
   start: 2026-12-12T11:20:00Z
-  stop: 2026-12-12T11:28:00Z
+  stop: 2026-12-12T11:30:00Z
   title: 'Studio 4: Kultura'
   subtitle: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja.
   ageRating: 4
@@ -943,7 +945,7 @@
   description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
 - eventId: 1460044
   start: 2026-12-12T15:22:00Z
-  stop: 2026-12-12T15:23:00Z
+  stop: 2026-12-12T15:24:00Z
   title: Vrijeme RH danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
@@ -1002,7 +1004,7 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
 - eventId: 1460046
   start: 2026-12-12T15:26:00Z
-  stop: 2026-12-12T15:29:00Z
+  stop: 2026-12-12T15:30:00Z
   title: Bez komentara
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   ageRating: 4
@@ -1044,6 +1046,7 @@
   - 1511893
   - 1512038
   - 1515418
+  - 1517712
   start: 2026-12-12T15:30:00Z
   stop: 2026-12-12T15:55:00Z
   title: 'Agenda: Svijet'
@@ -1060,6 +1063,7 @@
   - 1511894
   - 1512039
   - 1515419
+  - 1517713
   start: 2026-12-12T15:55:00Z
   stop: 2026-12-12T16:20:00Z
   title: Druga strana
@@ -1095,6 +1099,7 @@
   - 1511895
   - 1512040
   - 1515420
+  - 1517714
   start: 2026-12-12T16:20:00Z
   stop: 2026-12-12T17:00:00Z
   title: Globalna Hrvatska
@@ -1130,6 +1135,7 @@
   - 1511896
   - 1512041
   - 1515421
+  - 1517715
   start: 2026-12-12T17:00:00Z
   stop: 2026-12-12T17:32:00Z
   title: TV student
@@ -1165,6 +1171,7 @@
   - 1511897
   - 1512042
   - 1515422
+  - 1517716
   start: 2026-12-12T17:32:00Z
   stop: 2026-12-12T17:50:00Z
   title: Regionalni dnevnik
@@ -1200,6 +1207,7 @@
   - 1511898
   - 1512043
   - 1515423
+  - 1517717
   start: 2026-12-12T17:50:00Z
   stop: 2026-12-12T17:53:00Z
   title: Bez komentara
@@ -1356,6 +1364,7 @@
   - 1510192
   - 1511899
   - 1512083
+  - 1517718
   start: 2026-12-12T21:12:00Z
   stop: 2026-12-12T21:15:00Z
   title: Bez komentara
@@ -1395,7 +1404,9 @@
   ageRating: 4
   genre:
   - '128'
-- eventId: 1511900
+- eventId:
+  - 1511900
+  - 1517719
   start: 2026-12-12T21:15:00Z
   stop: 2026-12-12T21:42:00Z
   title: Mostovi
@@ -1430,6 +1441,7 @@
   - 1510194
   - 1511901
   - 1512085
+  - 1517720
   start: 2026-12-12T21:43:00Z
   stop: 2026-12-12T21:45:00Z
   title: HRT100 Vremeplov
@@ -1463,7 +1475,9 @@
   genre:
   - '160'
   description: U fokusu razgovaramo o temama koje zaokupljaju život. Od društvenih zbivanja do kulturnih događaja, naši sugovornici progovorit će i odgovoriti na sva ponekad osjetljiva pitanja o kojima se inače možda tek šapuće na kavi s prijateljima.
-- eventId: 1511902
+- eventId:
+  - 1511902
+  - 1517721
   start: 2026-12-12T21:45:00Z
   stop: 2026-12-12T22:04:00Z
   title: 'Studio 4: U fokusu'
@@ -1498,6 +1512,7 @@
   - 1510196
   - 1511903
   - 1512087
+  - 1517722
   start: 2026-12-12T22:05:00Z
   stop: 2026-12-12T22:08:00Z
   title: '#REPORTAŽE'
@@ -1524,6 +1539,7 @@
   - 1510197
   - 1511904
   - 1512088
+  - 1517723
   start: 2026-12-12T22:08:00Z
   stop: 2026-12-12T22:10:00Z
   title: Bez komentara
