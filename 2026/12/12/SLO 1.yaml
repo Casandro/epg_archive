@@ -57,6 +57,14 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1534361
+  start: 2026-12-12T05:40:00Z
+  stop: 2026-12-12T05:50:00Z
+  title: Kultura
+  subtitle: Kultura je kratka aktualna informativna oddaja o kulturi in umetnosti, v kateri se praviloma izpostavljajo osrednji dogodki dneva. V njej najdejo prostor tudi mednarodne novice in problemske teme.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1460400
   start: 2026-12-12T05:50:00Z
   stop: 2026-12-12T06:00:00Z
@@ -75,7 +83,7 @@
   - '80'
 - eventId: 1493394
   start: 2026-12-12T06:15:00Z
-  stop: 2026-12-12T06:20:00Z
+  stop: 2026-12-12T06:25:00Z
   title: 'Malčki: Zgodbe, ki jih pripovedujemo'
   subtitle: Želvina legenda o skrivnostni kači z zlato kronico privabi Divo in Piščka v globine kraških jam.
   ageRating: 4
@@ -89,7 +97,9 @@
   ageRating: 4
   genre:
   - '128'
-- eventId: 1460403
+- eventId:
+  - 1460403
+  - 1534362
   start: 2026-12-12T06:25:00Z
   stop: 2026-12-12T06:30:00Z
   title: 'Malčki: Zgodbe, ki jih pripovedujemo'
@@ -195,7 +205,7 @@
   start: 2026-12-12T08:25:00Z
   stop: 2026-12-12T08:40:00Z
   title: Infodrom
-  subtitle: Infodrom je informativna oddaja za mlade.
+  subtitle: V Infodromu smo opazili, da si mnogi decembrsko odštevanje do božiča lepšate tudi z adventnimi koledarji.
   ageRating: 4
   genre:
   - '160'
@@ -537,7 +547,7 @@
   start: 2026-12-12T19:55:00Z
   stop: 2026-12-12T20:55:00Z
   title: Kaj dogaja?
-  subtitle: Potrebujete svežo šalanalizo, vas skrbi družbena humorala ali vas samo zanima, kaj je ta teden ujel naš satiradar?
+  subtitle: Zakaj bi stali zunaj na mrazu, pili predrago vino in spet poslušali božične pesmi, če lahko sedite doma na kavču in uživate v novi oddaji Kaj dogaja? Zakaj se špara, kaj se stara in kdo koga vara?
   ageRating: 4
 - eventId: 1460447
   start: 2026-12-12T20:55:00Z
@@ -571,6 +581,14 @@
   ageRating: 4
   genre:
   - '32'
+- eventId: 1535073
+  start: 2026-12-12T21:20:00Z
+  stop: 2026-12-12T21:25:00Z
+  title: Šport
+  subtitle: Zadnji pregled športnega dogajanja v dnevu je prelet dneva z vsemi najpomembnejšimi novicami, zlasti popoldanskimi in svežimi večernimi, ter napoved novega tekmovalnega dne.
+  ageRating: 4
+  genre:
+  - '32'
 - eventId: 1460450
   start: 2026-12-12T21:25:00Z
   stop: 2026-12-12T22:25:00Z
@@ -598,6 +616,14 @@
 - eventId: 1464972
   start: 2026-12-12T22:30:00Z
   stop: 2026-12-13T00:35:00Z
+  title: 'Sedmi pečat: Dekle z iglo'
+  subtitle: Temačno zgodbo o težkem življenju po prvi svetovni vojni so navdihnili resnični dogodki, ki na Danskem še danes burijo duhove.
+  ageRating: 4
+  genre:
+  - '16'
+- eventId: 1535074
+  start: 2026-12-12T22:30:00Z
+  stop: 2026-12-13T00:25:00Z
   title: 'Sedmi pečat: Dekle z iglo'
   subtitle: Temačno zgodbo o težkem življenju po prvi svetovni vojni so navdihnili resnični dogodki, ki na Danskem še danes burijo duhove.
   ageRating: 4

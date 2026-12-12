@@ -303,11 +303,12 @@
   start: 2026-12-12T07:57:00Z
   stop: 2026-12-12T08:00:00Z
   title: Dječji zbor župe Uskrsnuće Isusovo (Subotica) - Volim advent
-  subtitle: Glazbeni
+  subtitle: Dječji zbor župe Uskrsnuće Isusovo (Subotica) - Volim advent.
   description: Dječji zbor župe Uskrsnuće Isusovo (Subotica) - Volim advent
+  ageRating: 4
 - eventId: 1361221
   start: 2026-12-12T08:00:00Z
-  stop: 2026-12-12T08:10:00Z
+  stop: 2026-12-12T08:11:00Z
   title: Živa riječ
   subtitle: Dnevna emisija, kratkog formata, koju vodi i uređuje duhovnik Laudato TV-a, p. Ivan Raljušić, CPPS, pratit će svakoga dana ohrabrujućim mislima odabrani citat nedjeljnog Evanđelja. Emisija će se...
   ageRating: 4
@@ -325,7 +326,10 @@
   start: 2026-12-12T08:11:00Z
   stop: 2026-12-12T08:20:00Z
   title: Vijesti iz Vatikana
-  subtitle: Informativni
+  subtitle: Donosimo najnovije vijesti iz Vatikana, koji predstavlja sjedište Rimokatoličke Crkve. Saznajte sve najvažnije novosti i informirajte se o najbitnijim događajima vezanim uz Crkvu.
+  ageRating: 4
+  genre:
+  - '32'
 - eventId: 1361223
   start: 2026-12-12T08:20:00Z
   stop: 2026-12-12T08:49:00Z
@@ -347,7 +351,10 @@
   start: 2026-12-12T08:49:00Z
   stop: 2026-12-12T10:27:00Z
   title: More milosrđa
-  subtitle: Religijski
+  subtitle: Umorni ste od života, pritisnulo vas je beznađe i tjeskoba, ne vidite izlaz iz problema, očaj je sve jači i strah vas je da ćete biti pobijeđeni. Ne predajte se i ne posustajte!
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1531861
   start: 2026-12-12T10:27:00Z
   stop: 2026-12-12T10:30:00Z
@@ -368,13 +375,17 @@
   start: 2026-12-12T12:03:00Z
   stop: 2026-12-12T12:08:00Z
   title: Božja pobjeda - Svake slave dostojan
-  subtitle: Glazbeni
+  subtitle: Božja pobjeda - Svake slave dostojan.
   description: Božja pobjeda - Svake slave dostojan
+  ageRating: 4
 - eventId: 1533862
   start: 2026-12-12T12:08:00Z
   stop: 2026-12-12T12:41:00Z
   title: Lovac na čudesa
-  subtitle: Dokumentarni
+  subtitle: Lovac na čudesa dokumentarna je serija Michaela O'Neilla koji putuje poznatim svjetskim svetištima kao što su Lourdes, Loreto, Asiz, Guadalupe, Pariz, New Orleans i donosi zadivljujuće priče o...
+  ageRating: 4
+  genre:
+  - '128'
 - eventId: 1361248
   start: 2026-12-12T12:10:00Z
   stop: 2026-12-12T12:42:00Z
@@ -387,10 +398,13 @@
   start: 2026-12-12T12:41:00Z
   stop: 2026-12-12T13:02:00Z
   title: Najveći dar, Najveći dar
-  subtitle: Religijski
+  subtitle: 'U novoj epizodi "Najvećeg dara" odgovaramo na pitanja: zašto svećenik nakon pretvorbe lomi posvećenu hostiju, zašto dio hostije stavlja u kalež s posvećenim vinom i vodom, te kada vjernici mogu.'
   description: |-
     U novoj epizodi ,,Najvećeg dara odgovaramo na pitanja: zašto svećenik nakon pretvorbe lomi posvećenu hostiju, zašto dio hostije stavlja u kalež s posvećenim vinom i vodom, te kada vjernici mogu primiti pričest pod obje prilike.
     Liturgičar vlč. Tomislav Hačko pojašnjava geste, molitve i riječi koje prate ovaj dio mise - među kojima su i jedne od najpoznatijih riječi u liturgiji: one rimskog satnika.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 1455742
   - 1464595
@@ -424,8 +438,9 @@
   start: 2026-12-12T13:02:00Z
   stop: 2026-12-12T13:05:00Z
   title: fra Zvonimir Pavičić - Evo Boga našega
-  subtitle: Glazbeni
+  subtitle: fra Zvonimir Pavičić - Evo Boga našega.
   description: fra Zvonimir Pavičić - Evo Boga našega
+  ageRating: 4
 - eventId: 1361250
   start: 2026-12-12T13:05:00Z
   stop: 2026-12-12T13:52:00Z
@@ -465,8 +480,9 @@
   start: 2026-12-12T14:50:00Z
   stop: 2026-12-12T14:55:00Z
   title: Božja pobjeda - Svake slave dostojan
-  subtitle: Glazbeni
+  subtitle: Božja pobjeda - Svake slave dostojan.
   description: Božja pobjeda - Svake slave dostojan
+  ageRating: 4
 - eventId: 1361254
   start: 2026-12-12T14:55:00Z
   stop: 2026-12-12T16:00:00Z
@@ -479,22 +495,27 @@
   start: 2026-12-12T14:55:00Z
   stop: 2026-12-12T15:53:00Z
   title: Generacija plus
-  subtitle: Magazin
+  subtitle: '"Ne treba ti nitko, bolje ti je da si sama.." Ovakve savjete često čujemo, ali zapravo nas dovode do usamljenosti. Je li danas u trendu biti sam i je li normalno osjećati se usamljeno?'
   description: '"Ne treba ti nitko, bolje ti je da si sama.." Ovakve savjete često čujemo, ali zapravo nas dovode do usamljenosti. Je li danas u trendu biti sam i je li normalno osjećati se usamljeno? Zašto je usamljenost toliko bolno iskustvo i kakve posljedice ostavlja na nas? Što učiniti ako si usamljen i je li u redu ponekad biti sam?'
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 1531945
   - 1533328
   start: 2026-12-12T15:53:00Z
   stop: 2026-12-12T15:56:00Z
   title: Renata Sabljak i Apostoli mira - Raduj se grade Nazaret
-  subtitle: Glazbeni
+  subtitle: Renata Sabljak i Apostoli mira - Raduj se grade Nazaret.
   description: Renata Sabljak i Apostoli mira - Raduj se grade Nazaret
+  ageRating: 4
 - eventId: 1531946
   start: 2026-12-12T15:56:00Z
   stop: 2026-12-12T15:59:00Z
   title: Matija Antolić i prijatelji - O Marijo ti sjajna zornice (2. adventska)
-  subtitle: Glazbeni
+  subtitle: Matija Antolić i prijatelji - O Marijo ti sjajna zornice (2. adventska).
   description: Matija Antolić i prijatelji - O Marijo ti sjajna zornice (2. adventska)
+  ageRating: 4
 - eventId:
   - 1531947
   - 1533329
@@ -502,6 +523,10 @@
   stop: 2026-12-12T18:00:00Z
   title: 'Krunica i sveta Misa: Međugorje'
   description: Molitva krunice i sveta Misa iz crkve sv. Jakova u Međugorju.
+  subtitle: Molitva krunice i sveta Misa iz crkve sv. Jakova u Međugorju.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1361265
   start: 2026-12-12T16:00:00Z
   stop: 2026-12-12T18:00:00Z
@@ -606,10 +631,13 @@
   - 1531986
   - 1533330
   start: 2026-12-12T20:13:00Z
-  stop: 2026-12-12T21:02:00Z
+  stop: 2026-12-12T21:03:00Z
   title: Novo srce
-  subtitle: Religijski
+  subtitle: U emisiji fra Ivana Matića gostuje pater Ivan Raljušić, CPPS. Odrastao je u tradicionalnoj obitelji, a temeljne istine vjere primio je od svoje bake.
   description: U emisiji fra Ivana Matića gostuje pater Ivan Raljušić, CPPS. Odrastao je u tradicionalnoj obitelji, a temeljne istine vjere primio je od svoje bake. Iako nisu bili crkveno aktivni za vrijeme njegovog djetinjstva, upravo su roditelji ti koji su pozitivno utjecali na njega i usadili mu mnoge kreposti i vrline. Nakon osnovne škole rekao je zbogom Crkvi i u potpunosti prihvatio svjetovni mentalitet. Upisao je kuharsku školu i ubrzo je kuhinja postala centar njegova života. Već kao osamnaestogodišnjak počinje raditi za luksuzni lanac hotela što mu je daje dodatni vjetar u leđa. Iako je bio izrazito uspješan na svim područjima, duboko u sebi osjećao je prazninu i bio je nesretan, a u jednom trenutku potražio je i liječničku pomoć. Unatoč svim lutanjima i traženjima osjetio je i doživio ljepotu Božjeg milosrđa. Naglašava kako se kroz emocije boli čovjek najsnažnije povezuje s Gospodinom. U emisiji otkriva kako je osjetio Božji poziv, kako se odlučio za Družbu misionara Krvi Kristove te kako se braća u družbi pripremaju za Božić.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 1361287
   - 1460389
@@ -643,9 +671,12 @@
   - '160'
 - eventId: 1533864
   start: 2026-12-12T21:03:00Z
-  stop: 2026-12-12T21:20:00Z
+  stop: 2026-12-12T21:24:00Z
   title: Egzamen - ispit svjesnosti
-  subtitle: Religijski
+  subtitle: Donosimo emisiju "Egzamen- ispit svjesnosti" posvećenu vjeri i religioznosti.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 1455747
   - 1464600
@@ -673,7 +704,10 @@
   start: 2026-12-12T21:24:00Z
   stop: 2026-12-12T22:05:00Z
   title: Domovinu volim, Domovinu volim
-  subtitle: Glazbeni
+  subtitle: Domoljubna glazba.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1361289
   start: 2026-12-12T22:05:00Z
   stop: 2026-12-12T22:30:00Z
@@ -696,7 +730,7 @@
   start: 2026-12-12T22:31:00Z
   stop: 2026-12-12T22:32:00Z
   title: Osobna posveta Bezgrješnom Srcu Marijinu
-  subtitle: Molimo zajedno molitvu krunice Blažene Djevice Marije.
+  subtitle: Moliti znači razgovarati s Bogom. Zajedno uz program Laudato TV dodatno osnažite vezu sa svojim Ocem.
   description: Molimo zajedno molitvu Krunice Blažene Djevice Marije.
   ageRating: 4
   genre:
@@ -705,12 +739,17 @@
   start: 2026-12-12T22:32:00Z
   stop: 2026-12-12T22:56:00Z
   title: Krunica, Krunica Blažene Djevice Marije
-  subtitle: Religijski
+  subtitle: Molimo zajedno molitvu krunice Blažene Djevice Marije.
   description: Molimo zajedno molitvu Krunice Blažene Djevice Marije.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1533867
   start: 2026-12-12T22:56:00Z
   stop: 2026-12-12T23:02:00Z
   title: VA Lipe - Kraljice možna, VA Lipe - Kraljice možna
+  subtitle: Vokalni ansambl Lipe donosi vam pjesmu 'Kraljice možna'.
+  ageRating: 4
 - eventId:
   - 1361291
   - 1460391
