@@ -531,18 +531,7 @@
 - eventId:
   - 1332356
   - 1339997
-  start: 2026-12-12T14:00:00Z
-  stop: 2026-12-12T14:05:00Z
-  title: Zprávy
-  description: |-
-    HDTV
-    Skryté titulky
-  genre:
-  - '32'
-  widescreen: true
-  subtitled: true
-  hd: true
-- eventId: 1547161
+  - 1547161
   start: 2026-12-12T14:00:00Z
   stop: 2026-12-12T14:03:00Z
   title: Zprávy
@@ -552,10 +541,13 @@
   genre:
   - '32'
   widescreen: true
+  subtitled: true
+  hd: true
 - eventId:
   - 1332357
   - 1339998
   - 1547162
+  - 1547840
   start: 2026-12-12T14:03:00Z
   stop: 2026-12-12T15:00:00Z
   title: Studio ČT24
@@ -599,6 +591,8 @@
 - eventId:
   - 1332511
   - 1340081
+  - 1547429
+  - 1547841
   start: 2026-12-12T15:03:00Z
   stop: 2026-12-12T16:00:00Z
   title: Studio ČT24
