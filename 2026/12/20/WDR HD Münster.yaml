@@ -65,7 +65,7 @@
   start: 2026-12-20T10:05:00Z
   stop: 2026-12-20T11:45:00Z
   title: Das Wirtshaus im Spessart
-  subtitle: Spielfilm /BRD 1957
+  subtitle: Spielfilm Deutschland 1957
   ageRating: 6
   genre:
   - '16'
@@ -86,13 +86,14 @@
   start: 2026-12-20T12:00:00Z
   stop: 2026-12-20T13:30:00Z
   title: Der Nikolaus im Haus
-  subtitle: Spielfilm Deutschland/Österreich 2008
+  subtitle: Fernsehfilm Deutschland/Österreich 2008
   genre:
   - '16'
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 6
 - eventId: 921620
   start: 2026-12-20T13:30:00Z
   stop: 2026-12-20T15:00:00Z
@@ -171,7 +172,7 @@
   start: 2026-12-20T19:15:00Z
   stop: 2026-12-20T20:45:00Z
   title: Wunderschön! Die Wahrheit über Weihnachten - Zu Gast auf Burg Satzvey
-  subtitle: mit Tamina Kallert
+  subtitle: 'Moderation: Tamina Kallert'
   widescreen: true
   subtitled: true
   hd: true
@@ -196,36 +197,48 @@
 - eventId: 919225
   start: 2026-12-20T21:45:00Z
   stop: 2026-12-20T22:20:00Z
-  title: Das Fest der Liebe (1)
+  title: Das Fest der Liebe (1/4)
   subtitle: Die Ankunft
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 6
+  genre:
+  - '16'
 - eventId: 919226
   start: 2026-12-20T22:20:00Z
   stop: 2026-12-20T23:05:00Z
-  title: Das Fest der Liebe (2)
+  title: Das Fest der Liebe (2/4)
   subtitle: Die Bescherung
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 6
+  genre:
+  - '16'
 - eventId: 919227
   start: 2026-12-20T23:05:00Z
   stop: 2026-12-20T23:50:00Z
-  title: Das Fest der Liebe (3)
+  title: Das Fest der Liebe (3/4)
   subtitle: Alpha Modus
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 6
+  genre:
+  - '16'
 - eventId: 919228
   start: 2026-12-20T23:50:00Z
   stop: 2026-12-21T00:20:00Z
-  title: Das Fest der Liebe (4)
+  title: Das Fest der Liebe (4/4)
   subtitle: Weihnachten in Familie
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 6
+  genre:
+  - '16'
