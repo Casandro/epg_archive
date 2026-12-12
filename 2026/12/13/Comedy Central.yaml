@@ -130,7 +130,7 @@
   ageRating: 15
 - eventId: 1357126
   start: 2026-12-13T04:45:00Z
-  stop: 2026-12-13T04:59:00Z
+  stop: 2026-12-13T05:00:00Z
   title: CC:N - Comedy Central News Mit Ingmar Stadelmann
   subtitle: Schlager S02 E10. Der Schlager ist wieder da. Helene Fischer. Andrea Berg und DJ Stallimän versetzen wieder ganze Stadien in Verzückung. Und Jüngelchen wie Mark Forster stürmen regelmäßig die Charts.
   description: 'Der Schlager ist wieder da und zwar so mächtig wie nie zuvor.  Helene Fischer. Andrea Berg und DJ Stallimän versetzen wieder ganze Stadien in Verzückung. Und Jüngelchen wie Mark Forster stürmen regelmäßig die Charts. '
@@ -148,7 +148,7 @@
   ageRating: 6
 - eventId: 1357128
   start: 2026-12-13T05:10:00Z
-  stop: 2026-12-13T05:35:00Z
+  stop: 2026-12-13T05:40:00Z
   title: South Park
   subtitle: Du hast 0 Freunde S14 E04. South Park steht für radikalen Zeichentrick-Witz und bitterböse Dialoge abseits aller Normen.
   description: Obwohl Stan und Kyle seit Jahren Freunde sind, wird ihre Freundschaft auf die Probe gestellt,weil Stan sich weigert ihn bei Facebook als Freund hinzuzufügen. Und als Stan auch noch den falschen bei Facebook hinzufügt, geht der Ärger erst richtig los.
@@ -166,22 +166,17 @@
   genre:
   - '48'
   ageRating: 14
-- eventId: 1515348
+- eventId:
+  - 1515348
+  - 1539820
   start: 2026-12-13T05:40:00Z
   stop: 2026-12-13T06:05:00Z
   title: South Park
-  subtitle: South Park
+  subtitle: Urlaub mit Kenny & Butters S16 E11. South Park steht für radikalen Zeichentrick-Witz und bitterböse Dialoge abseits aller Normen.
   description: 'Butters rastet aus: es stellt sich heraus, dass seine Eltern Hawaiianer sind. Ihrer alten Tradition entsprechend, schicken sie den Jungen nach Hawaii, um seine Wut durch die Hapa Noa-Zeremonie zu zähmen.'
   genre:
   - '48'
-- eventId: 1539820
-  start: 2026-12-13T05:40:00Z
-  stop: 2026-12-13T06:00:00Z
-  title: South Park
-  subtitle: South Park
-  description: 'Butters rastet aus: es stellt sich heraus, dass seine Eltern Hawaiianer sind. Ihrer alten Tradition entsprechend, schicken sie den Jungen nach Hawaii, um seine Wut durch die Hapa Noa-Zeremonie zu zähmen.'
-  genre:
-  - '48'
+  ageRating: 14
 - eventId:
   - 1357139
   - 1519297
@@ -199,10 +194,11 @@
   start: 2026-12-13T06:05:00Z
   stop: 2026-12-13T06:35:00Z
   title: South Park
-  subtitle: South Park
+  subtitle: Ein Alptraum an Halloween S16 E12. South Park steht für radikalen Zeichentrick-Witz und bitterböse Dialoge abseits aller Normen.
   description: Randy Marsh glaubt, dass man mit einer Blockbuster-Videothek noch Geld verdienen kann. Er will nicht wahrhaben, dass die Menschen heutzutage die Filme ihrer Wahl online genießen. Doch als die Kundschaft gänzlich ausbleibt, wird er paranoid.
   genre:
   - '48'
+  ageRating: 14
 - eventId:
   - 1357140
   - 1519298
@@ -220,10 +216,11 @@
   start: 2026-12-13T06:35:00Z
   stop: 2026-12-13T07:00:00Z
   title: South Park
-  subtitle: South Park
+  subtitle: Ein toller Applaus S16 E13. Die Welt wird von der Nachricht erschüttert, dass in Testergebnissen nachgewiesen wurde, dass Jesus ein leistungssteigerndes Medikament genommen hat, was dazu verwendet wurde, um seine Wunder zu vollbringen.
   description: Enttäuscht lassen sich die Southparker ihre 'Was würde Jesus tun'-Armbänder entfernen, da ein Forscherteam entdeckt hat, dass Jesus nur deshalb wiederauferstehen konnte, weil er leistungssteigernde Hormone genommen hatte. Nur Stan bleibt Jesus treu.
   genre:
   - '48'
+  ageRating: 6
 - eventId:
   - 1357141
   - 1519299
@@ -241,10 +238,11 @@
   start: 2026-12-13T07:00:00Z
   stop: 2026-12-13T07:20:00Z
   title: South Park
-  subtitle: South Park
+  subtitle: Wählt Obama! S16 E14. Obama gewinnt erneut die Präsidentschaftswahl. Das Ergebnis war äußerst knapp. Kyle glaubt an eine demokratische Wahl, zumindest bis Cartman ihm tausende gestohlene Wahlzettel zeigt.
   description: Obama wird wieder zum Präsidenten gewählt. Doch ist dieses Wahlergebnis zweifelhaft, denn Cartman klaut die Wählerstimmen der Swing States. Die Chinesen geben ihm dafür den Auftrag, dafür verlangen sie jedoch die Rechte an den Starwars-Filmen.
   genre:
   - '48'
+  ageRating: 14
 - eventId:
   - 1357142
   - 1519300
@@ -262,10 +260,11 @@
   start: 2026-12-13T07:20:00Z
   stop: 2026-12-13T07:45:00Z
   title: South Park
-  subtitle: South Park
+  subtitle: Infotainment-Mörderpornos S17 E02. Die Jungs halten ihre Eltern mithilfe des Spieles "Minecraft" davon ab, sich gegenseitig wehzutun.
   description: In South Park gehen die sogenannten Mörderpornos um. Die verschiedenen Sendungen, in denen Morde unter Eheleuten vor, während oder nach dem Sex nachgestellt werden, wirken auch auf Stans Eltern anregend.
   genre:
   - '48'
+  ageRating: 14
 - eventId:
   - 1357143
   - 1519301
@@ -281,12 +280,13 @@
   - 1515173
   - 1539839
   start: 2026-12-13T07:45:00Z
-  stop: 2026-12-13T08:00:00Z
+  stop: 2026-12-13T08:05:00Z
   title: Bob's Burgers
-  subtitle: Bob's Burgers
+  subtitle: Der Wolf von Wharf Street S08 E03. An Halloween lässt Linda die Kinder einen Wolf suchen, der die Stadt in Atem hält.
   description: 'An Halloween lässt Linda die Kinder einen Wolf suchen, der die Stadt in Atem hält. In der Zwischenzeit glaubt der verletzte Bob, der Medikamente nimmt, dass sich Teddy in einen Werwolf verwandelt hat. '
   genre:
   - '48'
+  ageRating: 6
 - eventId:
   - 1357144
   - 1519302
@@ -302,12 +302,13 @@
   - 1515174
   - 1539840
   start: 2026-12-13T08:05:00Z
-  stop: 2026-12-13T08:25:00Z
+  stop: 2026-12-13T08:30:00Z
   title: Bob's Burgers
-  subtitle: Bob's Burgers
+  subtitle: Pass noch einmal auf mich auf S08 E04. Tina muss sich gegen ihre größte Konkurrentin, Tammy, als Babysitterin durchsetzen.
   description: 'Tina gründet ein Babysitter-Unternehmen, das schon bald scheitert, als ihre größte Konkurrentin Tammy als ihre Kollegin eingestellt wird. In der Zwischenzeit mustern Bob und Linda ihre Konkurrenz in einem Burger-Restaurant. '
   genre:
   - '48'
+  ageRating: 6
 - eventId:
   - 1357145
   - 1519303
@@ -323,12 +324,13 @@
   - 1515175
   - 1539841
   start: 2026-12-13T08:30:00Z
-  stop: 2026-12-13T08:50:00Z
+  stop: 2026-12-13T08:55:00Z
   title: Bob's Burgers
-  subtitle: Bob's Burgers
+  subtitle: Nehmen statt geben S08 E05. Teddy braucht dringend Bobs Hilfe. Die Familie kommt zu Thanksgiving zu Besuch und erwartet natürlich ein rauschendes Fest mit jeder Menge Köstlichkeiten.
   description: 'Als sich Teddys Familie unerwartet zu Thanksgiving ankündigt, stimmen die Belchers widerwillig zu. Die Vorbereitung ist eine größere Herausforderung als erwartet. '
   genre:
   - '48'
+  ageRating: 6
 - eventId:
   - 1357146
   - 1519304
@@ -352,10 +354,11 @@
   start: 2026-12-13T08:55:00Z
   stop: 2026-12-13T09:15:00Z
   title: Bob's Burgers
-  subtitle: Bob's Burgers
+  subtitle: R für Rache S08 E08. After a rough break up on Valentine's Day, the Belcher women have a limo girls' night out to make Tina feel better. Meanwhile, Bob and Gene have a trapeze experience that brings them closer.
   description: Nach einer harten Trennung am Valentinstag muntern die Belcher-Frauen Tina mit einem Mädelsabend auf. In der Zwischenzeit kommen sich Bob und Gene auf einem Trapez näher.
   genre:
   - '48'
+  ageRating: 6
 - eventId:
   - 1357154
   - 1519305
@@ -371,12 +374,13 @@
   - 1515188
   - 1539618
   start: 2026-12-13T09:15:00Z
-  stop: 2026-12-13T09:35:00Z
+  stop: 2026-12-13T09:40:00Z
   title: Bob's Burgers
-  subtitle: Bob's Burgers
+  subtitle: Und du auch S08 E09. Durch ein neues Spiel auf dem Schulhof wird die Hierarchie an der Schule auf den Kopf gestellt.
   description: Durch ein neues Spiel auf dem Schulhof wird die Hierarchie an der Schule auf den Kopf gestellt. Linda springt für den Vorleser in der Bücherei ein und zieht alle Register, um ihre Erzählkünste zu perfektionieren.
   genre:
   - '48'
+  ageRating: 6
 - eventId:
   - 1357155
   - 1519306
@@ -392,12 +396,13 @@
   - 1515189
   - 1539619
   start: 2026-12-13T09:40:00Z
-  stop: 2026-12-13T10:00:00Z
+  stop: 2026-12-13T10:05:00Z
   title: American Dad!
-  subtitle: American Dad!
+  subtitle: Mord ist mein Geschäft S04 E12. Als Julies Mann vermisst wird, überrascht sie Francine mit dem Eingeständnis, dass sie und ihr Mann keine Geheimnisse voreinander haben. Francine drängt daraufhin Stan auch offener mit ihr umzugehen.
   description: Francine drängt Stan dazu, sich emotional mehr zu öffnen. Dies bereut sie aber schnell wieder, als er ihr gesteht, dass er ihren besten Freund, den Mann von Julie, getötet hat. Roger posiert als Psychologe, der ihnen teure Betreuungsdienste anbietet.
   genre:
   - '48'
+  ageRating: 11
 - eventId:
   - 1357156
   - 1519307
@@ -413,12 +418,13 @@
   - 1515190
   - 1539620
   start: 2026-12-13T10:05:00Z
-  stop: 2026-12-13T10:25:00Z
+  stop: 2026-12-13T10:30:00Z
   title: American Dad!
-  subtitle: American Dad!
+  subtitle: Kalter Krieg am Gartenzaun S04 E13. Da Stan zu beschäftigt ist, bittet er seinen neuen Nachbarn Sergei, Steve bei dem Bau einer Rakete für einen Wettbewerb zu helfen.
   description: Der neue Nachbar ist der Ex-KGB-Agent Sergei, den Stan sucht. Aus Steve hat Sergei bereits einen echten Kommunisten gemacht. Der absolute Worse-Case für einen CIA-Agenten!
   genre:
   - '48'
+  ageRating: 11
 - eventId:
   - 1357157
   - 1519308
@@ -436,10 +442,11 @@
   start: 2026-12-13T10:30:00Z
   stop: 2026-12-13T10:50:00Z
   title: American Dad!
-  subtitle: American Dad!
+  subtitle: Alien Undercover S04 E14. Eine animierte Sitcom mit Stan Smith als Oberhaupt einer typisch amerikanischen Familie.
   description: Roger versetzt die CIA in helle Aufruhr, als er Fotos von sich an lokale Medien verschickt. Als Reaktion wird die Alien Task Force gegründet und Roger wird zufällig zum führenden Mitarbeiter ernannt. Dadurch wird er Stans Vorgesetzter.
   genre:
   - '48'
+  ageRating: 11
 - eventId: 1357158
   start: 2026-12-13T10:50:00Z
   stop: 2026-12-13T11:15:00Z
@@ -469,7 +476,7 @@
   ageRating: 12
 - eventId: 1357174
   start: 2026-12-13T12:00:00Z
-  stop: 2026-12-13T12:20:00Z
+  stop: 2026-12-13T12:25:00Z
   title: Malcolm mittendrin
   subtitle: Deweys Hund S03 E17. Malcolm, ein Wunderkind, muss mit seiner dysfunktionalen Durchschnittsfamilie zurechtkommen.
   description: 'Der Tag der Rache ist gekommen: Dewey kann dank seinem Hund Marshmallow seinen Brüdern Reese und Malcolm endlich alles zurückzahlen, was diese ihm bisher angetan haben. Doch die beiden Jungs lassen sich das nicht lange gefallen.'
@@ -491,12 +498,13 @@
   - 1515207
   - 1539632
   start: 2026-12-13T12:25:00Z
-  stop: 2026-12-13T12:45:00Z
+  stop: 2026-12-13T12:50:00Z
   title: Malcolm mittendrin
-  subtitle: Malcolm mittendrin
+  subtitle: 'Wer ist der Beste? S03 E18. Was ein lustiger Pokerabend werden sollte, endet in einem Desaster: Hal ist ziemlich frustriert, als sich seine Kumpels weit weniger auf die Karten konzentrieren als auf kleinliche Machtkämpfe.'
   description: 'Was ein lustiger Pokerabend werden sollte, endet in einem völligen Desaster: Hal ist ziemlich frustriert, als sich seine Kumpels weit weniger auf die Karten konzentrieren als auf kleinliche Machtkämpfe, um zu beweisen, wer der Beste sei.'
   genre:
   - '51'
+  ageRating: 12
 - eventId:
   - 1357176
   - 1519310
@@ -514,10 +522,11 @@
   start: 2026-12-13T12:50:00Z
   stop: 2026-12-13T13:10:00Z
   title: Malcolm mittendrin
-  subtitle: Malcolm mittendrin
+  subtitle: Beim Psychiater S03 E19. Von den Jungs in die Verzweiflung getrieben, schicken Lois und Hal ihre drei Söhne zu einem Psychiater. Dieser kommt zu dem Schluss, dass nur Malcolm für das familiäre Desaster verantwortlich ist.
   description: 'Da den Jungs mit herkömmlicher Erziehung einfach nicht beizukommen ist, entscheiden sich Lois und Hal für eine etwas unkonventionelle Methode: Sie schicken ihre drei Söhne zu einem Psychiater. Dort erzählen die Kinder von ihrem Leben.'
   genre:
   - '51'
+  ageRating: 12
 - eventId: 1357177
   start: 2026-12-13T13:10:00Z
   stop: 2026-12-13T13:30:00Z
@@ -569,10 +578,11 @@
   start: 2026-12-13T15:00:00Z
   stop: 2026-12-13T15:25:00Z
   title: Modern Family
-  subtitle: Modern Family
+  subtitle: Sei doch mal so, wie du nicht bist S08 E19. Die Großfamilie des Patriarchen Jay Pritchett führt ein chaotisches und unberechenbares Leben.
   description: Endlich ist Frank Dunphys Hochzeitstag mit dem Motto 'Die Goldenen Zwanziger' gekommen. Um in Stimmung zu kommen, überredet Phil den Dunphy-Clan, verkleidet aufzutauchen.
   genre:
   - '51'
+  ageRating: 6
 - eventId:
   - 1357182
   - 1519311
@@ -590,10 +600,11 @@
   start: 2026-12-13T15:25:00Z
   stop: 2026-12-13T15:50:00Z
   title: Modern Family
-  subtitle: Modern Family
+  subtitle: Alle sind ... gleich S08 E20. Gloria, Claire, Haley, Alex, Lily, Luke und Manny wollen unbedingt an der Demo zur Frauenbewegung teilnehmen. Auf dem Weg dorthin bleiben sie mitten auf der Strecke mit dem Auto liegen.
   description: Gloria, Claire, Haley, Alex, Lily, Luke und Manny zeigen alle auf sehr unterschiedliche Weise, dass sie für Gleichberechtigung sind und die Frauenbewegung unterstützen.
   genre:
   - '51'
+  ageRating: 6
 - eventId:
   - 1357183
   - 1519312
@@ -638,10 +649,11 @@
   start: 2026-12-13T16:55:00Z
   stop: 2026-12-13T17:25:00Z
   title: American Dad!
-  subtitle: American Dad!
+  subtitle: Ein Roger sieht rot S05 E02. Roger ist stinksauer. Seine Kreditkarte wurde gesperrt. Es existiert über das gleiche Konto eine Partnerkarte. Ein Typ namens Sydney Huffman belastet die Karte mit riesigen Ausgaben.
   description: Rogers Kreditkarte wird wegen einem Sydney Huffman gesperrt wird. Roger spürt ihn auf, stellt aber fest, dass Sydney ein Alter Ego von ihm ist. Sydney setzt schließlich einen Killer auf Roger an und das Verwirrspiel ist komplett.
   genre:
   - '48'
+  ageRating: 11
 - eventId:
   - 1357187
   - 1519313
@@ -673,7 +685,7 @@
   ageRating: 11
 - eventId: 1357190
   start: 2026-12-13T18:15:00Z
-  stop: 2026-12-13T18:35:00Z
+  stop: 2026-12-13T18:40:00Z
   title: Bob's Burgers
   subtitle: 'Die geheime Keramik-Kammer des Schreckens S08 E10. Die Animationsserie folgt dem Alltag des Geschäftsmanns Bob und seiner äußerst ulkigen Familie: Gemeinsam betreiben sie das Restaurant Bob''s Burgers.'
   description: Die Kinder sollen ihrer Oma zum Geburtstag etwas Selbstgemachtes schenken. Sie entdecken in der Schule einen geheimen Raum voller selbstgemachter Keramik, der der Legende nach viele Jahre lang verbarrikadiert war.
@@ -695,12 +707,13 @@
   - 1515234
   - 1539678
   start: 2026-12-13T18:40:00Z
-  stop: 2026-12-13T19:00:00Z
+  stop: 2026-12-13T19:05:00Z
   title: Bob's Burgers
-  subtitle: Bob's Burgers
+  subtitle: 'Der Freundfeind in meinem Bett S08 E11. Die Animationsserie folgt dem Alltag des Geschäftsmanns Bob und seiner äußerst ulkigen Familie: Gemeinsam betreiben sie das Restaurant Bob''s Burgers.'
   description: Tina erlaubt Tammy, die Frühjahrsferien mit den Belchers zu verbringen. Sie spielt sogar Amor und stellt Tammy Brett vor, einen Jungen aus dem Vorort. Gene und Bob bitten Dr. Yap um einen Baby-Zahn für Lindas Sammlung.
   genre:
   - '48'
+  ageRating: 6
 - eventId:
   - 1357192
   - 1519315
@@ -718,18 +731,22 @@
   start: 2026-12-13T19:05:00Z
   stop: 2026-12-13T19:30:00Z
   title: 'Star Trek: Lower Decks'
-  subtitle: 'Star Trek: Lower Decks'
+  subtitle: Startverbot S03 E01. Im Finale der zweiten Staffel muss die USS Cerritos einem Raumschiff der Excelsior-Klasse bei einer Erstkontakt-Mission helfen.
   description: Auftakt der dritten Staffel. Mariner überzeugt ihre Freunde von einer skrupellosen Mission, um ihre Mutter vor dem Militärtribunal zu entlasten, dem sich Captain Freeman wegen der Zerstörung des Pakled-Planeten stellen muss.
+  ageRating: 12
+  genre:
+  - '16'
 - eventId:
   - 1515236
   - 1539680
   start: 2026-12-13T19:30:00Z
   stop: 2026-12-13T20:00:00Z
   title: 'Star Trek: Lower Decks'
-  subtitle: 'Star Trek: Lower Decks'
+  subtitle: 'Mondtrümmer und Liebesleid S01 E05. STAR TREK: LOWER DECKS dreht sich um die Hilfsbesatzung, die im Jahr 2380 auf der USS Cerritos dient, einem der unwichtigsten Schiffe der Sternenflotte.'
   description: Mariner ist misstrauisch gegenüber Boimlers neuer Freundin. Tendi und Rutherford sind eifersüchtig auf die Ausstattung eines größeren Raumschiffs.
   genre:
   - '51'
+  ageRating: 12
 - eventId:
   - 1357193
   - 1519316
@@ -754,7 +771,7 @@
   start: 2026-12-13T20:30:00Z
   stop: 2026-12-13T20:55:00Z
   title: American Dad!
-  subtitle: Das gruseligste Spukhaus von Langley Falls S07 E03. Stans Haus ist jedes Halloween das schaurigste! Doch dieses Jahr hat Bucket ihn übertroffen. Das kann Stan natürlich nicht über sich ergehen lassen.
+  subtitle: Steve schlägt zurück S06 E16. Stan will, dass Steve sich seinem Schläger in der Schule stellt, also mobbt er ihn. Reginald und Jeff streiten sich über Hayley, während Steve sein Mobbing-Problem auf unkonventionelle Weise löst.
   description: Stan will, dass Steve sich seinem Schläger in der Schule stellt, also mobbt er ihn selbst. Reginald und Jeff streiten sich über Hayley. Steve löst sein Mobbing-Problem auf unkonventionelle Weise.
   genre:
   - '48'
@@ -815,7 +832,7 @@
   - '16'
 - eventId: 1357202
   start: 2026-12-13T23:25:00Z
-  stop: 2026-12-13T23:50:00Z
+  stop: 2026-12-13T23:55:00Z
   title: Rick and Morty
   subtitle: 'Zurück in die Unendlichkeit S07 E05. Fragen über Fragen: Was geht bei Jerry? EVIL Summer?! Werden sie jemals wieder zur Schule gehen?! Finden wir''s raus! 100 Jahre "Rick and Morty"!'
   description: Rick und Morty kommen bei einem Projekt nicht weiter.
@@ -839,5 +856,8 @@
   start: 2026-12-13T23:55:00Z
   stop: 2026-12-14T00:20:00Z
   title: Rick and Morty
-  subtitle: Rick and Morty
+  subtitle: GoTronFellas - Robo-Frettchen in der Mafia S05 E07. Summer ermöglicht es Rick, seiner Sucht zu frönen und riesige Roboter zu sammeln, während die Familie eine Verwandlung durchläuft.
   description: Summer ermöglicht es Rick, seiner Sucht zu frönen und riesige Roboter zu sammeln, während die Familie eine Verwandlung durchläuft.
+  ageRating: 15
+  genre:
+  - '16'
