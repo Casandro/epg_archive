@@ -212,6 +212,7 @@
 - eventId:
   - 1355378
   - 1360200
+  - 1552205
   start: 2026-12-13T04:10:00Z
   stop: 2026-12-13T05:00:00Z
   title: Studio ČT24
@@ -224,17 +225,6 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1552205
-  start: 2026-12-13T04:10:00Z
-  stop: 2026-12-13T04:58:00Z
-  title: Studio ČT24
-  subtitle: Aktuální rozhovory na aktuální témata v ČR i ve světě.
-  description: |-
-    HDTV
-    Skryté titulky
-  genre:
-  - '35'
-  widescreen: true
 - eventId: 1552206
   start: 2026-12-13T04:58:00Z
   stop: 2026-12-13T05:08:00Z
@@ -248,6 +238,7 @@
 - eventId:
   - 1355379
   - 1360201
+  - 1552210
   start: 2026-12-13T05:00:00Z
   stop: 2026-12-13T05:10:00Z
   title: Zprávy
@@ -273,6 +264,7 @@
 - eventId:
   - 1355380
   - 1360202
+  - 1552211
   start: 2026-12-13T05:10:00Z
   stop: 2026-12-13T06:00:00Z
   title: Studio ČT24
@@ -346,6 +338,7 @@
 - eventId:
   - 1355384
   - 1360206
+  - 1552277
   start: 2026-12-13T07:31:00Z
   stop: 2026-12-13T08:00:00Z
   title: Věda 24
@@ -378,6 +371,7 @@
 - eventId:
   - 1355385
   - 1360207
+  - 1552283
   start: 2026-12-13T08:00:00Z
   stop: 2026-12-13T08:05:00Z
   title: Zprávy
@@ -414,7 +408,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1550783
+- eventId:
+  - 1550783
+  - 1552282
   start: 2026-12-13T08:05:00Z
   stop: 2026-12-13T08:32:00Z
   title: Týden v politice
