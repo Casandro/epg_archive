@@ -279,7 +279,7 @@
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 1489938
   start: 2026-12-13T05:20:00Z
-  stop: 2026-12-13T05:28:00Z
+  stop: 2026-12-13T05:30:00Z
   title: 'Studio 4: Znanost'
   subtitle: Kratki pregled aktualnosti iz svijeta znanosti.
   ageRating: 4
@@ -327,7 +327,7 @@
   description: Emisija Deutsche Wellea o tome kako izbjeći zdravstvene zamke, ostati u dobroj formi neovisno o godinama.
 - eventId: 1489941
   start: 2026-12-13T05:56:00Z
-  stop: 2026-12-13T06:00:00Z
+  stop: 2026-12-13T05:58:00Z
   title: Bez komentara
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   ageRating: 4
@@ -561,7 +561,7 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
 - eventId: 1489967
   start: 2026-12-13T09:35:00Z
-  stop: 2026-12-13T09:45:00Z
+  stop: 2026-12-13T09:42:00Z
   title: 'Studio 4: Sport'
   subtitle: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
   ageRating: 4
@@ -581,6 +581,7 @@
   - 1524929
   - 1525840
   - 1528677
+  - 1533934
   start: 2026-12-13T09:42:00Z
   stop: 2026-12-13T09:47:00Z
   title: Poslovne vijesti
@@ -629,6 +630,7 @@
   - 1524930
   - 1525841
   - 1528678
+  - 1533935
   start: 2026-12-13T09:47:00Z
   stop: 2026-12-13T09:55:00Z
   title: 'Studio 4: Znanost'
@@ -677,6 +679,7 @@
   - 1524931
   - 1525842
   - 1528679
+  - 1533936
   start: 2026-12-13T09:55:00Z
   stop: 2026-12-13T10:00:00Z
   title: Bez komentara
@@ -774,7 +777,7 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
 - eventId: 1489980
   start: 2026-12-13T11:20:00Z
-  stop: 2026-12-13T11:30:00Z
+  stop: 2026-12-13T11:28:00Z
   title: 'Studio 4: Kultura'
   subtitle: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja.
   ageRating: 4
@@ -794,6 +797,7 @@
   - 1524932
   - 1525843
   - 1528680
+  - 1533937
   start: 2026-12-13T11:28:00Z
   stop: 2026-12-13T11:30:00Z
   title: Bez komentara
@@ -996,14 +1000,16 @@
   description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
 - eventId: 1490002
   start: 2026-12-13T15:22:00Z
-  stop: 2026-12-13T15:25:00Z
+  stop: 2026-12-13T15:24:00Z
   title: Bez komentara
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   ageRating: 4
   genre:
   - '160'
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
-- eventId: 1528681
+- eventId:
+  - 1528681
+  - 1533938
   start: 2026-12-13T15:24:00Z
   stop: 2026-12-13T15:50:00Z
   title: Potrošački kod
@@ -1033,7 +1039,9 @@
   genre:
   - '160'
   description: Multinacionalni magazin, donosi aktualnosti o manjinama i ljudskim pravima.
-- eventId: 1528682
+- eventId:
+  - 1528682
+  - 1533939
   start: 2026-12-13T15:51:00Z
   stop: 2026-12-13T16:35:00Z
   title: Prizma, multinacionalni magazin
@@ -1058,7 +1066,9 @@
   ageRating: 4
   genre:
   - '128'
-- eventId: 1528683
+- eventId:
+  - 1528683
+  - 1533940
   start: 2026-12-13T16:36:00Z
   stop: 2026-12-13T17:00:00Z
   title: Italiana (6/6)
@@ -1083,7 +1093,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1528684
+- eventId:
+  - 1528684
+  - 1533941
   start: 2026-12-13T17:02:00Z
   stop: 2026-12-13T17:50:00Z
   title: 'Romano Bolković - 1 na 1: Savo Kentera, talk show'
@@ -1109,7 +1121,7 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
 - eventId: 1490009
   start: 2026-12-13T17:54:00Z
-  stop: 2026-12-13T17:55:00Z
+  stop: 2026-12-13T17:56:00Z
   title: Vrijeme Europa sutra
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 40 mjesta u Europi - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
@@ -1128,7 +1140,9 @@
   genre:
   - '32'
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
-- eventId: 1528685
+- eventId:
+  - 1528685
+  - 1533942
   start: 2026-12-13T17:56:00Z
   stop: 2026-12-13T18:00:00Z
   title: Vrijeme svijet sutra
