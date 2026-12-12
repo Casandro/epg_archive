@@ -2815,7 +2815,9 @@
   genre:
   - '32'
   description: Vijesti na španjolskom jeziku namijenjene turistima u Hrvatskoj.
-- eventId: 1460290
+- eventId:
+  - 1460290
+  - 1553537
   start: 2026-12-12T22:30:00Z
   stop: 2026-12-12T22:50:00Z
   title: 'Studio 4: Jutarnji intervju'
@@ -2833,7 +2835,17 @@
   genre:
   - '160'
   description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
-- eventId: 1460292
+- eventId: 1553538
+  start: 2026-12-12T22:50:00Z
+  stop: 2026-12-12T22:55:00Z
+  title: '#REPORTAŽE'
+  subtitle: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId:
+  - 1460292
+  - 1553539
   start: 2026-12-12T22:55:00Z
   stop: 2026-12-12T23:00:00Z
   title: Bez komentara
@@ -2860,7 +2872,9 @@
   genre:
   - '160'
   description: Vijesti iz kulture svakodnevno prate događaje iz različitih područja kulture i umjetnosti.
-- eventId: 1460295
+- eventId:
+  - 1460295
+  - 1553540
   start: 2026-12-12T23:17:00Z
   stop: 2026-12-12T23:19:00Z
   title: Bez komentara
