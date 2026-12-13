@@ -7,7 +7,7 @@
   widescreen: true
 - eventId: 1538244
   start: 2026-12-14T01:00:00Z
-  stop: 2026-12-14T01:40:00Z
+  stop: 2026-12-14T01:55:00Z
   title: Haber 04
   subtitle: Türkiye ve dünyanın politika, ekonomi, kültür sanat gündeminden sıcak gelişmelere yer veriliyor.
   description: Gün içinde yaşanan gelişmeler, gündemde yer alan konular izleyicilere aktarılıyor. Siyasetten ekonomiye, kültürden sanata Türkiye ve dünya gündemine ilişkin önemli gelişmeler canlı bağlantılarla ekrana geliyor.
@@ -148,7 +148,7 @@
   widescreen: true
 - eventId: 1532360
   start: 2026-12-14T17:45:00Z
-  stop: 2026-12-14T21:00:00Z
+  stop: 2026-12-14T20:00:00Z
   title: Birinci Sayfa
   subtitle: Gündemde öne çıkan haberlerin ayrıntıları değerlendirilip yorumlanıyor.
   description: Gündeme dair önemli başlıklar, muhabir bağlantıları, alanında uzman konuklarla mercek altına alınıyor...
@@ -160,6 +160,13 @@
   subtitle: Gündeme dair önemli olaylar, muhabir bağlantıları ve dosya haberler..
   description: Fuat Kozluklu moderatörlüğü'nde gündeme dair önemli olaylar, muhabir bağlantıları dosya haberler ve alanında uzman konuklarla izleyiciye aktarılıyor..
   widescreen: true
+- eventId: 1579298
+  start: 2026-12-14T20:00:00Z
+  stop: 2026-12-14T22:00:00Z
+  title: Gece Bakışı
+  subtitle: Gündeme dair önemli olaylar, muhabir bağlantıları ve dosya haberler..
+  description: Gündeme dair önemli olaylar, muhabir bağlantıları ve dosya haberler Gece Bakışı'nda izleyiciye aktarılıyor.
+  widescreen: true
 - eventId: 1578706
   start: 2026-12-14T21:00:00Z
   stop: 2026-12-14T22:55:00Z
@@ -170,7 +177,9 @@
   stop: 2026-12-14T22:00:00Z
   title: 'Hava Durumu '
   description: Türkiye ile dünya merkezlerine dair hava tahmin raporu...
-- eventId: 1556435
+- eventId:
+  - 1556435
+  - 1579306
   start: 2026-12-14T22:00:00Z
   stop: 2026-12-15T01:00:00Z
   title: Gün Sonu
