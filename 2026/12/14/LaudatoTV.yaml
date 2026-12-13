@@ -93,7 +93,7 @@
   subtitle: Informativni
 - eventId: 1455716
   start: 2026-12-14T04:32:00Z
-  stop: 2026-12-14T04:34:00Z
+  stop: 2026-12-14T04:33:00Z
   title: Osobna posveta Bezgrješnom Srcu Marijinu
   subtitle: Moliti znači razgovarati s Bogom. Zajedno uz program Laudato TV dodatno osnažite vezu sa svojim Ocem.
   description: Osobna posveta Bezgrješnom Srcu Marijinu
@@ -106,7 +106,9 @@
   title: Osobna posveta Bezgrješnom Srcu Marijinu
   subtitle: Religijski
   description: Molimo zajedno molitvu Krunice Blažene Djevice Marije.
-- eventId: 1531960
+- eventId:
+  - 1531960
+  - 1580041
   start: 2026-12-14T04:33:00Z
   stop: 2026-12-14T04:57:00Z
   title: Krunica, Krunica Blažene Djevice Marije
@@ -605,6 +607,7 @@
   title: KES Duhovni kutak - Ispred bijele Hostije
   subtitle: KES Duhovni kutak donosi Vam pjesmu 'Ispred bijele Hostije'.
   ageRating: 4
+  description: KES Duhovni kutak - Ispred bijele Hostije
 - eventId: 1532816
   start: 2026-12-14T22:28:00Z
   stop: 2026-12-14T22:29:00Z
@@ -613,14 +616,16 @@
   ageRating: 4
   genre:
   - '160'
+  description: Osobna posveta Bezgrješnom Srcu Marijinu
 - eventId: 1533358
   start: 2026-12-14T22:29:00Z
   stop: 2026-12-14T22:53:00Z
-  title: Krunica
+  title: Krunica, Krunica Blažene Djevice Marije
   subtitle: Molimo zajedno molitvu krunice Blažene Djevice Marije.
   ageRating: 4
   genre:
   - '160'
+  description: Molimo zajedno molitvu Krunice Blažene Djevice Marije.
 - eventId: 1415960
   start: 2026-12-14T22:30:00Z
   stop: 2026-12-14T22:31:00Z
@@ -644,6 +649,7 @@
   title: Marija Husar Rimac - Od svih žena
   subtitle: Glazbenica Marija Husar Rimac donosi pjesmu "Od svih žena".
   ageRating: 4
+  description: Marija Husar Rimac - Od svih žena (Ps 24)
 - eventId: 1415961
   start: 2026-12-14T23:01:00Z
   stop: 2026-12-14T23:09:00Z
