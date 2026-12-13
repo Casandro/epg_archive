@@ -164,7 +164,7 @@
   - '160'
 - eventId: 1528480
   start: 2026-12-14T02:30:00Z
-  stop: 2026-12-14T02:49:00Z
+  stop: 2026-12-14T02:50:00Z
   title: 'Studio 4: U fokusu'
   subtitle: U fokusu razgovaramo o temama koje zaokupljaju život.
   description: U fokusu razgovaramo o temama koje zaokupljaju život. Od društvenih zbivanja do kulturnih događaja, naši sugovornici progovorit će i odgovoriti na sva ponekad osjetljiva pitanja o kojima se inače možda tek šapuće na kavi s prijateljima.
@@ -268,7 +268,9 @@
   ageRating: 4
   genre:
   - '32'
-- eventId: 1578248
+- eventId:
+  - 1578248
+  - 1578316
   start: 2026-12-14T04:55:00Z
   stop: 2026-12-14T04:57:00Z
   title: Vrijeme Svijet danas
