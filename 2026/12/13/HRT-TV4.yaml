@@ -1913,6 +1913,7 @@
   - 1581600
   - 1581666
   - 1581863
+  - 1582686
   start: 2026-12-13T22:50:00Z
   stop: 2026-12-13T22:56:00Z
   title: '#REPORTAŽE'
@@ -1947,6 +1948,7 @@
   - 1581601
   - 1581667
   - 1581864
+  - 1582687
   start: 2026-12-13T22:56:00Z
   stop: 2026-12-13T23:00:00Z
   title: Bez komentara
@@ -1981,14 +1983,16 @@
   description: Pregled najnovijih vijesti iz zemlje i svijeta u kratkoj i britkoj formi.
 - eventId: 1490029
   start: 2026-12-13T23:10:00Z
-  stop: 2026-12-13T23:20:00Z
+  stop: 2026-12-13T23:17:00Z
   title: Vijesti iz kulture
   subtitle: Vijesti iz kulture svakodnevno prate događaje iz različitih područja kulture i umjetnosti.
   ageRating: 4
   genre:
   - '160'
   description: Vijesti iz kulture svakodnevno prate događaje iz različitih područja kulture i umjetnosti.
-- eventId: 1490030
+- eventId:
+  - 1490030
+  - 1582688
   start: 2026-12-13T23:17:00Z
   stop: 2026-12-14T00:05:00Z
   title: Plodovi zemlje
