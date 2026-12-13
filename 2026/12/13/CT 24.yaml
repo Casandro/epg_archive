@@ -953,6 +953,17 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1578640
+  start: 2026-12-13T17:15:02Z
+  stop: 2026-12-13T17:55:00Z
+  title: Duel ČT24
+  subtitle: 'Diskusní pořad České televize. Dva hosté odlišných postojů: z očí do očí, jeden proti jednomu. Pozvání do Duelu přijali: Jiří Pospíšil /TOP09/ - 1.místopředseda strany a Matěj Gregor /Motoristé/ - poslanec.'
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '35'
+  widescreen: true
 - eventId:
   - 1355404
   - 1360228
@@ -1003,7 +1014,7 @@
   - 1355407
   - 1360236
   start: 2026-12-13T18:52:00Z
-  stop: 2026-12-13T19:05:00Z
+  stop: 2026-12-13T19:05:01Z
   title: Branky, body, vteřiny
   description: |-
     HDTV
@@ -1029,9 +1040,11 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1578144
+- eventId:
+  - 1578144
+  - 1578570
   start: 2026-12-13T19:05:01Z
-  stop: 2026-12-13T19:31:00Z
+  stop: 2026-12-13T19:32:55Z
   subtitle: Česká armáda nemá zbraně ani lidi, ale vláda její rozpočet posilovat nebude.
   description: |-
     HDTV
@@ -1054,6 +1067,19 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId:
+  - 1578571
+  - 1578617
+  start: 2026-12-13T19:32:55Z
+  stop: 2026-12-13T20:00:00Z
+  title: Studio ČT24
+  subtitle: Aktuální rozhovory na aktuální témata v ČR i ve světě.
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '35'
+  widescreen: true
 - eventId:
   - 1355410
   - 1360239
@@ -1119,6 +1145,7 @@
 - eventId:
   - 1353823
   - 1360245
+  - 1578982
   start: 2026-12-13T22:05:00Z
   stop: 2026-12-13T22:18:00Z
   title: Zprávy ve 23
