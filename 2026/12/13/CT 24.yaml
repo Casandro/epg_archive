@@ -1151,6 +1151,19 @@
   subtitled: true
   hd: true
 - eventId:
+  - 1580212
+  - 1580268
+  start: 2026-12-13T19:31:59Z
+  stop: 2026-12-13T20:00:00Z
+  title: Studio ČT24
+  subtitle: Aktuální rozhovory na aktuální témata v ČR i ve světě.
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '35'
+  widescreen: true
+- eventId:
   - 1579530
   - 1579614
   start: 2026-12-13T19:32:17Z
@@ -1322,7 +1335,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1579803
+- eventId:
+  - 1579803
+  - 1580277
   start: 2026-12-13T22:00:00Z
   stop: 2026-12-13T22:07:28Z
   title: Předpověď počasí
@@ -1358,6 +1373,17 @@
   hd: true
 - eventId: 1579804
   start: 2026-12-13T22:07:28Z
+  stop: 2026-12-13T22:19:28Z
+  title: Zprávy ve 23
+  subtitle: Nejdůležitější události dne v ČR i ve světě.
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '32'
+  widescreen: true
+- eventId: 1580278
+  start: 2026-12-13T22:07:28Z
   stop: 2026-12-13T22:18:00Z
   title: Zprávy ve 23
   subtitle: Nejdůležitější události dne v ČR i ve světě.
@@ -1382,7 +1408,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1579805
+- eventId:
+  - 1579805
+  - 1580279
   start: 2026-12-13T22:19:28Z
   stop: 2026-12-13T23:00:00Z
   title: Duel ČT24
@@ -1396,6 +1424,7 @@
 - eventId:
   - 1353825
   - 1360247
+  - 1580195
   start: 2026-12-13T23:00:00Z
   stop: 2026-12-13T23:10:00Z
   title: Zprávy
@@ -1420,8 +1449,9 @@
 - eventId:
   - 1353826
   - 1360248
+  - 1580214
   start: 2026-12-13T23:10:00Z
-  stop: 2026-12-14T00:00:00Z
+  stop: 2026-12-13T23:59:00Z
   title: Studio ČT24
   subtitle: Aktuální rozhovory na aktuální témata v ČR i ve světě.
   description: |-
@@ -1442,4 +1472,16 @@
     Skryté titulky
   genre:
   - '35'
+  widescreen: true
+- eventId:
+  - 1580215
+  - 1580280
+  start: 2026-12-13T23:59:00Z
+  stop: 2026-12-14T00:09:00Z
+  title: Zprávy
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '32'
   widescreen: true
