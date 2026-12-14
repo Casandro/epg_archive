@@ -236,6 +236,7 @@
   - 1584029
   - 1584684
   - 1591765
+  - 1593693
   start: 2026-12-14T02:18:00Z
   stop: 2026-12-14T02:20:00Z
   title: Bez komentara
@@ -279,6 +280,7 @@
   - 1584030
   - 1584685
   - 1591766
+  - 1593694
   start: 2026-12-14T02:28:00Z
   stop: 2026-12-14T02:30:00Z
   title: Bez komentara
@@ -288,7 +290,7 @@
   - '160'
 - eventId: 1528480
   start: 2026-12-14T02:30:00Z
-  stop: 2026-12-14T02:49:00Z
+  stop: 2026-12-14T02:50:00Z
   title: 'Studio 4: U fokusu'
   subtitle: U fokusu razgovaramo o temama koje zaokupljaju život.
   description: U fokusu razgovaramo o temama koje zaokupljaju život. Od društvenih zbivanja do kulturnih događaja, naši sugovornici progovorit će i odgovoriti na sva ponekad osjetljiva pitanja o kojima se inače možda tek šapuće na kavi s prijateljima.
@@ -341,6 +343,7 @@
   - 1584031
   - 1584686
   - 1591767
+  - 1593695
   start: 2026-12-14T02:50:00Z
   stop: 2026-12-14T02:54:00Z
   title: '#REPORTAŽE'
@@ -375,6 +378,7 @@
   - 1584032
   - 1584687
   - 1591768
+  - 1593696
   start: 2026-12-14T02:54:00Z
   stop: 2026-12-14T02:58:00Z
   title: Bez komentara
@@ -401,6 +405,7 @@
   - 1584033
   - 1584688
   - 1591769
+  - 1593697
   start: 2026-12-14T02:58:00Z
   stop: 2026-12-14T03:43:00Z
   title: Pregled dana
@@ -434,6 +439,7 @@
   - 1583852
   - 1584690
   - 1591770
+  - 1593698
   start: 2026-12-14T04:00:00Z
   stop: 2026-12-14T04:53:00Z
   title: Dnevnik 2
@@ -524,7 +530,9 @@
   title: Vrijeme svijet danas
   subtitle: ' '
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
-- eventId: 1591771
+- eventId:
+  - 1591771
+  - 1593699
   start: 2026-12-14T04:56:00Z
   stop: 2026-12-14T04:58:00Z
   title: Vrijeme Svijet danas
@@ -613,6 +621,7 @@
   - 1583853
   - 1584691
   - 1591772
+  - 1593700
   start: 2026-12-14T05:08:00Z
   stop: 2026-12-14T05:10:00Z
   title: Bez komentara
@@ -648,6 +657,7 @@
   - 1583854
   - 1584692
   - 1591773
+  - 1593701
   start: 2026-12-14T05:18:00Z
   stop: 2026-12-14T05:26:00Z
   title: 'Studio 4: Znanost'
@@ -680,6 +690,14 @@
   title: TV student
   subtitle: Televizija Student je otvorena za sve mlade profesionalce, kreativce, umjetnike i novinare nove generacije, a pokrenuli su je profesori i studenti FPZG-a.
   description: Televizija Student je otvorena za sve mlade profesionalce, kreativce, umjetnike i novinare nove generacije, a pokrenuli su je profesori i studenti FPZG-a.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId: 1593702
+  start: 2026-12-14T05:26:00Z
+  stop: 2026-12-14T05:57:00Z
+  title: TV student
+  subtitle: Televizija Student je otvorena za sve mlade profesionalce, kreativce, umjetnike i novinare nove generacije, a pokrenuli su je profesori i studenti FPZG-a.
   ageRating: 4
   genre:
   - '160'
@@ -716,7 +734,9 @@
   title: 'Bez komentara: Svijet - Pregled najvažnijih događaja'
   subtitle: ' '
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
-- eventId: 1591775
+- eventId:
+  - 1591775
+  - 1593703
   start: 2026-12-14T05:57:00Z
   stop: 2026-12-14T06:00:00Z
   title: Bez komentara
@@ -762,6 +782,7 @@
   - 1583856
   - 1584694
   - 1591776
+  - 1593704
   start: 2026-12-14T06:15:00Z
   stop: 2026-12-14T06:22:00Z
   title: Vijesti iz kulture
@@ -777,6 +798,7 @@
   - 1583857
   - 1584695
   - 1591777
+  - 1593705
   start: 2026-12-14T06:22:00Z
   stop: 2026-12-14T06:23:00Z
   title: Vrijeme RH danas
@@ -792,6 +814,7 @@
   - 1583858
   - 1584696
   - 1591778
+  - 1593706
   start: 2026-12-14T06:23:00Z
   stop: 2026-12-14T06:24:00Z
   title: Vrijeme Europa danas
@@ -888,6 +911,7 @@
   - 1583859
   - 1584697
   - 1591779
+  - 1593707
   start: 2026-12-14T07:55:00Z
   stop: 2026-12-14T08:00:00Z
   title: Bez komentara
@@ -1026,6 +1050,7 @@
   - 1584698
   - 1589611
   - 1591780
+  - 1593708
   start: 2026-12-14T12:48:00Z
   stop: 2026-12-14T12:56:00Z
   title: 'Studio 4: Znanost'
@@ -1054,6 +1079,7 @@
   - 1584699
   - 1589612
   - 1591781
+  - 1593709
   start: 2026-12-14T12:56:00Z
   stop: 2026-12-14T13:00:00Z
   title: Bez komentara
@@ -1115,6 +1141,7 @@
   - 1584700
   - 1589613
   - 1591782
+  - 1593710
   start: 2026-12-14T13:55:00Z
   stop: 2026-12-14T14:00:00Z
   title: Bez komentara
@@ -1295,6 +1322,7 @@
   - 1584701
   - 1589614
   - 1591783
+  - 1593711
   start: 2026-12-14T16:40:00Z
   stop: 2026-12-14T16:43:00Z
   title: Bez komentara
@@ -1341,6 +1369,7 @@
   - 1584702
   - 1589615
   - 1591784
+  - 1593712
   start: 2026-12-14T16:48:00Z
   stop: 2026-12-14T16:57:00Z
   title: 'Studio 4: Sport'
