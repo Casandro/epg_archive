@@ -131,7 +131,7 @@
   widescreen: true
 - eventId: 1565110
   start: 2026-12-15T17:45:00Z
-  stop: 2026-12-15T21:00:00Z
+  stop: 2026-12-15T20:00:00Z
   title: Birinci Sayfa
   subtitle: Gündemde öne çıkan haberlerin ayrıntıları değerlendirilip yorumlanıyor.
   description: Gündeme dair önemli başlıklar, muhabir bağlantıları, alanında uzman konuklarla mercek altına alınıyor...
@@ -143,6 +143,13 @@
   subtitle: Gündeme dair önemli olaylar, muhabir bağlantıları ve dosya haberler..
   description: Fuat Kozluklu moderatörlüğü'nde gündeme dair önemli olaylar, muhabir bağlantıları dosya haberler ve alanında uzman konuklarla izleyiciye aktarılıyor..
   widescreen: true
+- eventId: 1612181
+  start: 2026-12-15T20:00:00Z
+  stop: 2026-12-15T22:00:00Z
+  title: Gece Bakışı
+  subtitle: Gündeme dair önemli olaylar, muhabir bağlantıları ve dosya haberler..
+  description: Gündeme dair önemli olaylar, muhabir bağlantıları ve dosya haberler Gece Bakışı'nda izleyiciye aktarılıyor.
+  widescreen: true
 - eventId: 1611660
   start: 2026-12-15T21:00:00Z
   stop: 2026-12-15T22:55:00Z
@@ -153,7 +160,9 @@
   stop: 2026-12-15T22:00:00Z
   title: 'Hava Durumu '
   description: Türkiye ile dünya merkezlerine dair hava tahmin raporu...
-- eventId: 1591643
+- eventId:
+  - 1591643
+  - 1612185
   start: 2026-12-15T22:00:00Z
   stop: 2026-12-16T01:00:00Z
   title: Gün Sonu
