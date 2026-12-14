@@ -1844,7 +1844,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1528155
+- eventId:
+  - 1528155
+  - 1616504
   start: 2026-12-14T20:46:00Z
   stop: 2026-12-14T21:13:00Z
   title: Eko zona
@@ -1868,13 +1870,23 @@
   genre:
   - '160'
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
+- eventId: 1616505
+  start: 2026-12-14T21:13:00Z
+  stop: 2026-12-14T21:16:00Z
+  title: Bez komentara
+  subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1616032
   start: 2026-12-14T21:14:00Z
   stop: 2026-12-14T21:17:00Z
   title: 'Bez komentara: UK - Stotine Djedova Božićnjaka'
   subtitle: ' '
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
-- eventId: 1528157
+- eventId:
+  - 1528157
+  - 1616506
   start: 2026-12-14T21:16:00Z
   stop: 2026-12-14T21:46:00Z
   title: Svijet zabave
@@ -1889,7 +1901,9 @@
   title: Svijet zabave
   subtitle: ' '
   description: Vodimo vas kroz svijet glazbe, filma, mode, glamura, poznatih javnih osoba, događaja, crvenih tepiha...
-- eventId: 1528158
+- eventId:
+  - 1528158
+  - 1616507
   start: 2026-12-14T21:46:00Z
   stop: 2026-12-14T22:04:00Z
   title: 'Studio 4: Dijagnoza'
@@ -1921,6 +1935,7 @@
   - 1614741
   - 1615171
   - 1615683
+  - 1616508
   start: 2026-12-14T22:04:00Z
   stop: 2026-12-14T22:07:00Z
   title: '#REPORTAŽE'
@@ -1953,6 +1968,14 @@
   genre:
   - '160'
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
+- eventId: 1616509
+  start: 2026-12-14T22:07:00Z
+  stop: 2026-12-14T22:10:00Z
+  title: Bez komentara
+  subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1616036
   start: 2026-12-14T22:08:00Z
   stop: 2026-12-14T22:10:00Z
@@ -2003,6 +2026,7 @@
   - 1614742
   - 1615172
   - 1615684
+  - 1616510
   start: 2026-12-14T22:50:00Z
   stop: 2026-12-14T22:55:00Z
   title: '#REPORTAŽE'
@@ -2030,6 +2054,7 @@
   - 1614743
   - 1615173
   - 1615685
+  - 1616511
   start: 2026-12-14T22:55:00Z
   stop: 2026-12-14T23:00:00Z
   title: Bez komentara
@@ -2051,7 +2076,7 @@
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 1528166
   start: 2026-12-14T23:00:00Z
-  stop: 2026-12-14T23:09:00Z
+  stop: 2026-12-14T23:10:00Z
   title: Vijesti flash
   subtitle: Pregled najnovijih vijesti iz zemlje i svijeta u kratkoj i britkoj formi.
   ageRating: 4
@@ -2073,6 +2098,7 @@
   - 1614744
   - 1615174
   - 1615686
+  - 1616512
   start: 2026-12-14T23:10:00Z
   stop: 2026-12-14T23:17:00Z
   title: Vijesti iz kulture
@@ -2096,6 +2122,7 @@
   - 1614745
   - 1615175
   - 1615687
+  - 1616513
   start: 2026-12-14T23:17:00Z
   stop: 2026-12-14T23:42:00Z
   title: Pogled preko granice - Hrvati u BiH
