@@ -1700,7 +1700,7 @@
   - '32'
 - eventId: 1528099
   start: 2026-12-14T17:54:00Z
-  stop: 2026-12-14T17:56:00Z
+  stop: 2026-12-14T17:55:00Z
   title: Vrijeme Europa sutra
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 40 mjesta u Europi - do 18 sati za taj dan, poslije za idući.
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 40 mjesta u Europi - do 18 sati za taj dan, poslije za idući.
@@ -1713,6 +1713,14 @@
   title: Vrijeme svijet sutra
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
+  ageRating: 4
+  genre:
+  - '32'
+- eventId: 1614738
+  start: 2026-12-14T17:55:00Z
+  stop: 2026-12-14T18:00:00Z
+  title: Vrijeme Svijet sutra
+  subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
   genre:
   - '32'
@@ -1744,7 +1752,7 @@
   - '32'
 - eventId: 1528148
   start: 2026-12-14T18:54:00Z
-  stop: 2026-12-14T18:56:00Z
+  stop: 2026-12-14T18:55:00Z
   title: Vrijeme Europa sutra
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 40 mjesta u Europi - do 18 sati za taj dan, poslije za idući.
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 40 mjesta u Europi - do 18 sati za taj dan, poslije za idući.
@@ -1757,6 +1765,14 @@
   title: Vrijeme svijet sutra
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
+  ageRating: 4
+  genre:
+  - '32'
+- eventId: 1614739
+  start: 2026-12-14T18:55:00Z
+  stop: 2026-12-14T18:59:00Z
+  title: Vrijeme Svijet sutra
+  subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
   genre:
   - '32'
@@ -1779,14 +1795,16 @@
   - '160'
 - eventId: 1528151
   start: 2026-12-14T19:00:00Z
-  stop: 2026-12-14T19:04:00Z
+  stop: 2026-12-14T19:03:00Z
   title: '#REPORTAŽE: Antikvarijat'
   subtitle: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
   description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
   ageRating: 4
   genre:
   - '160'
-- eventId: 1528152
+- eventId:
+  - 1528152
+  - 1614740
   start: 2026-12-14T19:03:00Z
   stop: 2026-12-14T19:30:00Z
   title: 'DW: Sutrašnjica danas'
@@ -1871,6 +1889,7 @@
   - 1611583
   - 1612654
   - 1613929
+  - 1614741
   start: 2026-12-14T22:04:00Z
   stop: 2026-12-14T22:07:00Z
   title: '#REPORTAŽE'
@@ -1937,6 +1956,7 @@
   - 1611584
   - 1612655
   - 1613930
+  - 1614742
   start: 2026-12-14T22:50:00Z
   stop: 2026-12-14T22:55:00Z
   title: '#REPORTAŽE'
@@ -1959,6 +1979,7 @@
   - 1611585
   - 1612656
   - 1613931
+  - 1614743
   start: 2026-12-14T22:55:00Z
   stop: 2026-12-14T23:00:00Z
   title: Bez komentara
@@ -1978,7 +1999,7 @@
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 1528166
   start: 2026-12-14T23:00:00Z
-  stop: 2026-12-14T23:09:00Z
+  stop: 2026-12-14T23:10:00Z
   title: Vijesti flash
   subtitle: Pregled najnovijih vijesti iz zemlje i svijeta u kratkoj i britkoj formi.
   ageRating: 4
@@ -1993,7 +2014,9 @@
   title: Vijesti iz kulture
   subtitle: ' '
   description: Vijesti iz kulture svakodnevno prate događaje iz različitih područja kulture i umjetnosti.
-- eventId: 1528167
+- eventId:
+  - 1528167
+  - 1614744
   start: 2026-12-14T23:10:00Z
   stop: 2026-12-14T23:17:00Z
   title: Vijesti iz kulture
@@ -2010,7 +2033,9 @@
   title: Pogled preko granice - Hrvati u BiH
   subtitle: ' '
   description: '- Predsjednik Vlade Andrej Plenković bio je u radnom posjetu Bosni i Hercegovini. Sastao se s predsjedateljicom Vijeća ministara BiH Borjanom Krišto. Posjetio je i Predsjedništvo Bosne i Hercegovine, gdje je razgovarao s novoizabranim članovima državnog vrha. U fokusu su bili bilateralni odnosi, europski put BiH, formiranje vlasti i izmjene Izbornog zakona. - Novi Travnik raste i razvija se. Više o razvojnim planovima, aktualnim projektima i izazovima koji su pred gradskom upravom razgovaramo s Stjepanom Dujom, gradonačelnikom Novog Travnika.  - Grad Visoko dodijelio priznanje fra Stipi Alandžaku za dugogodišnji doprinos zajednici. - Udruga "Kuća nade" iz Odžaka obilježila 25 godina rada i to na poseban način - predstavom koju su pripremili i izveli upravo korisnici udruge. - Sveučilište u Mostaru bilo je domaćin sjednice Rektorskog zbora Republike Hrvatske, održane u sklopu obilježavanja 49. obljetnice Sveučilišta. Tom su prigodom dodijeljene i rektorove nagrade najuspješnijim studentima.  - U sklopu tradicionalnog božićnog prijma, u Vitezu je otvorena izložba akademskog kipara Zdenka Jurišića iz Novog Travnika.'
-- eventId: 1528168
+- eventId:
+  - 1528168
+  - 1614745
   start: 2026-12-14T23:17:00Z
   stop: 2026-12-14T23:42:00Z
   title: Pogled preko granice - Hrvati u BiH
