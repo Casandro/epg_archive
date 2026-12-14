@@ -1023,7 +1023,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1607380
+- eventId:
+  - 1607380
+  - 1607944
   start: 2026-12-14T12:31:44Z
   stop: 2026-12-14T13:00:00Z
   title: Studio ČT24
@@ -1055,6 +1057,7 @@
 - eventId:
   - 1377022
   - 1393736
+  - 1607935
   start: 2026-12-14T12:33:00Z
   stop: 2026-12-14T13:00:00Z
   title: Studio ČT24
@@ -1361,6 +1364,17 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1607855
+  start: 2026-12-14T15:35:05Z
+  stop: 2026-12-14T16:00:00Z
+  title: Studio ČT24
+  subtitle: Aktuální rozhovory na aktuální témata v ČR i ve světě. Možnost přerušení vysílání v důsledku přímých přenosů z významných akcí.
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '35'
+  widescreen: true
 - eventId:
   - 1377035
   - 1393751
