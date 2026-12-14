@@ -147,7 +147,7 @@
   - 1432657
   - 1436539
   start: 2026-12-29T15:00:00Z
-  stop: 2026-12-29T16:40:00Z
+  stop: 2026-12-29T16:30:00Z
   title: ZDFsportstudio live
   genre:
   - '64'
@@ -155,7 +155,9 @@
   subtitled: true
   hd: true
   audiodesc: true
-- eventId: 1607936
+- eventId:
+  - 1607936
+  - 1609550
   start: 2026-12-29T16:30:00Z
   stop: 2026-12-29T16:35:00Z
   title: ZDFheute
@@ -163,7 +165,11 @@
   - '32'
   widescreen: true
   subtitled: true
-- eventId: 1607937
+  hd: true
+  audiodesc: true
+- eventId:
+  - 1607937
+  - 1609551
   start: 2026-12-29T16:35:00Z
   stop: 2026-12-29T18:00:00Z
   title: ZDFsportstudio live
@@ -171,6 +177,8 @@
   - '64'
   widescreen: true
   subtitled: true
+  hd: true
+  audiodesc: true
 - eventId:
   - 1432658
   - 1436540

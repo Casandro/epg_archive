@@ -1305,13 +1305,19 @@
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 1528073
   start: 2026-12-14T14:00:00Z
-  stop: 2026-12-14T14:30:00Z
+  stop: 2026-12-14T14:29:00Z
   title: Vijesti
   subtitle: Kratki pregled vijesti iz Hrvatske i svijeta.
   description: Kratki pregled vijesti iz Hrvatske i svijeta.
   ageRating: 4
   genre:
   - '32'
+- eventId: 1609057
+  start: 2026-12-14T14:29:00Z
+  stop: 2026-12-14T14:30:00Z
+  title: Vrijeme RH danas
+  subtitle: ' '
+  description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
 - eventId: 1528074
   start: 2026-12-14T14:30:00Z
   stop: 2026-12-14T14:31:00Z
@@ -1321,7 +1327,9 @@
   ageRating: 4
   genre:
   - '32'
-- eventId: 1528075
+- eventId:
+  - 1528075
+  - 1609953
   start: 2026-12-14T14:31:00Z
   stop: 2026-12-14T14:33:00Z
   title: Vrijeme Europa danas
@@ -1339,6 +1347,14 @@
   ageRating: 4
   genre:
   - '32'
+- eventId: 1609954
+  start: 2026-12-14T14:33:00Z
+  stop: 2026-12-14T14:35:00Z
+  title: Vrijeme Svijet danas
+  subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
+  ageRating: 4
+  genre:
+  - '32'
 - eventId: 1528077
   start: 2026-12-14T14:35:00Z
   stop: 2026-12-14T14:53:00Z
@@ -1348,7 +1364,17 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1528078
+- eventId: 1609955
+  start: 2026-12-14T14:35:00Z
+  stop: 2026-12-14T14:52:00Z
+  title: 'Studio 4: Dijagnoza'
+  subtitle: Od zraka koji udišemo do hrane i vode koje svakodnevno konzumiramo, mikroplastika je postala tihi pratitelj suvremenog društva. Koje su sve opasnosti po zdravlje, a kojih nismo uopće svjesni?
+  ageRating: 4
+  genre:
+  - '160'
+- eventId:
+  - 1528078
+  - 1609956
   start: 2026-12-14T14:53:00Z
   stop: 2026-12-14T15:00:00Z
   title: Bez komentara
@@ -1375,7 +1401,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1528081
+- eventId:
+  - 1528081
+  - 1609957
   start: 2026-12-14T15:22:00Z
   stop: 2026-12-14T15:25:00Z
   title: Bez komentara
@@ -1386,14 +1414,16 @@
   - '160'
 - eventId: 1528082
   start: 2026-12-14T15:25:00Z
-  stop: 2026-12-14T15:55:00Z
+  stop: 2026-12-14T15:54:00Z
   title: Oporbeni zarez
   subtitle: U Oporbenom zarezu gost je predsjednik stranke Dom i nacionalno okupljanje Mario Radić. Emisiju uređuje i vodi Marija Gerbec Njavro.
   description: U Oporbenom zarezu gost je predsjednik stranke Dom i nacionalno okupljanje Mario Radić.  Emisiju uređuje i vodi Marija Gerbec Njavro.
   ageRating: 4
   genre:
   - '160'
-- eventId: 1528083
+- eventId:
+  - 1528083
+  - 1609958
   start: 2026-12-14T15:55:00Z
   stop: 2026-12-14T16:03:00Z
   title: 'Studio 4: Kultura'
@@ -1402,7 +1432,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1528084
+- eventId:
+  - 1528084
+  - 1609959
   start: 2026-12-14T16:03:00Z
   stop: 2026-12-14T16:11:00Z
   title: 'Studio 4: Znanost'
@@ -1411,7 +1443,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1528085
+- eventId:
+  - 1528085
+  - 1609960
   start: 2026-12-14T16:11:00Z
   stop: 2026-12-14T16:12:00Z
   title: Vrijeme RH danas
@@ -1420,7 +1454,9 @@
   ageRating: 4
   genre:
   - '32'
-- eventId: 1528086
+- eventId:
+  - 1528086
+  - 1609961
   start: 2026-12-14T16:12:00Z
   stop: 2026-12-14T16:13:00Z
   title: Vrijeme Europa danas
@@ -1449,7 +1485,7 @@
   - '160'
 - eventId: 1528089
   start: 2026-12-14T16:20:00Z
-  stop: 2026-12-14T16:40:00Z
+  stop: 2026-12-14T16:42:00Z
   title: 'Studio 4: Jutarnji intervju'
   subtitle: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja.
   description: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života. Prvi, najbrži i najrelevantniji - Studio 4.
@@ -1498,14 +1534,18 @@
   - 1606459
   - 1607024
   - 1607172
+  - 1608843
   start: 2026-12-14T16:42:00Z
   stop: 2026-12-14T16:43:00Z
   title: Bez komentara
-  subtitle: ' '
+  subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1528091
   start: 2026-12-14T16:43:00Z
-  stop: 2026-12-14T16:48:00Z
+  stop: 2026-12-14T16:47:00Z
   title: Poslovne vijesti
   subtitle: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
   description: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
@@ -1527,11 +1567,15 @@
   - 1606460
   - 1607025
   - 1607173
+  - 1608844
   start: 2026-12-14T16:47:00Z
   stop: 2026-12-14T16:57:00Z
   title: 'Studio 4: Sport'
-  subtitle: ' '
+  subtitle: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
   description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 1528092
   - 1582698
@@ -1757,6 +1801,14 @@
   genre:
   - '160'
   description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+- eventId: 1609962
+  start: 2026-12-14T22:04:00Z
+  stop: 2026-12-14T22:07:00Z
+  title: '#REPORTAŽE'
+  subtitle: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1528160
   start: 2026-12-14T22:07:00Z
   stop: 2026-12-14T22:10:00Z
@@ -1802,7 +1854,17 @@
   genre:
   - '160'
   description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
-- eventId: 1528165
+- eventId: 1609963
+  start: 2026-12-14T22:50:00Z
+  stop: 2026-12-14T22:55:00Z
+  title: '#REPORTAŽE'
+  subtitle: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId:
+  - 1528165
+  - 1609964
   start: 2026-12-14T22:55:00Z
   stop: 2026-12-14T23:00:00Z
   title: Bez komentara

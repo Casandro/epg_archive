@@ -9,12 +9,13 @@
   start: 2026-12-23T01:45:00Z
   stop: 2026-12-23T03:15:00Z
   title: Der Wunschzettel
-  subtitle: Spielfilm Deutschland 2018
+  subtitle: Fernsehfilm Deutschland 2018
   genre:
   - '16'
   widescreen: true
   subtitled: true
   hd: true
+  ageRating: 6
 - eventId: 1016808
   start: 2026-12-23T03:15:00Z
   stop: 2026-12-23T03:58:00Z
@@ -59,6 +60,9 @@
   widescreen: true
   subtitled: true
   hd: true
+  ageRating: 12
+  genre:
+  - '16'
 - eventId: 1016897
   start: 2026-12-23T08:55:00Z
   stop: 2026-12-23T09:40:00Z
@@ -67,6 +71,9 @@
   widescreen: true
   subtitled: true
   hd: true
+  ageRating: 12
+  genre:
+  - '16'
 - eventId: 1016969
   start: 2026-12-23T09:40:00Z
   stop: 2026-12-23T09:45:00Z
@@ -78,7 +85,7 @@
   start: 2026-12-23T09:45:00Z
   stop: 2026-12-23T10:15:00Z
   title: Meister des Alltags (178)
-  subtitle: mit Florian Weber
+  subtitle: 'Moderation: Florian Weber'
   widescreen: true
   subtitled: true
   hd: true
@@ -108,12 +115,13 @@
   start: 2026-12-23T13:03:00Z
   stop: 2026-12-23T14:30:00Z
   title: Auf einmal war es Liebe
-  subtitle: Spielfilm Deutschland 2019
+  subtitle: Fernsehfilm Deutschland 2019
   genre:
   - '16'
   widescreen: true
   subtitled: true
   hd: true
+  ageRating: 6
 - eventId: 1017026
   start: 2026-12-23T14:30:00Z
   stop: 2026-12-23T16:00:00Z
@@ -124,6 +132,7 @@
   widescreen: true
   subtitled: true
   hd: true
+  ageRating: 6
 - eventId: 1017101
   start: 2026-12-23T16:00:00Z
   stop: 2026-12-23T16:15:00Z
@@ -142,7 +151,7 @@
   start: 2026-12-23T17:00:00Z
   stop: 2026-12-23T17:50:00Z
   title: Wer weiß denn sowas? (1464)
-  subtitle: mit Kai Pflaume
+  subtitle: 'Moderation: Kai Pflaume'
   widescreen: true
   subtitled: true
   hd: true
@@ -157,10 +166,11 @@
 - eventId: 1017205
   start: 2026-12-23T18:45:00Z
   stop: 2026-12-23T18:50:00Z
-  title: Wir singen! vor acht
+  title: Wir singen! vor acht (7/7)
   widescreen: true
   subtitled: true
   hd: true
+  subtitle: O du fröhliche
 - eventId: 1017206
   start: 2026-12-23T18:50:00Z
   stop: 2026-12-23T18:55:00Z
@@ -232,3 +242,4 @@
   widescreen: true
   subtitled: true
   hd: true
+  ageRating: 6

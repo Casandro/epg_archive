@@ -35,9 +35,18 @@
   audiodesc: true
 - eventId: 1121207
   start: 2026-12-26T02:40:00Z
-  stop: 2026-12-26T04:00:00Z
+  stop: 2026-12-26T03:45:00Z
   title: Space Night classics
   subtitle: moon-walks
+  widescreen: true
+  subtitled: true
+  hd: true
+  audiodesc: true
+- eventId: 1609484
+  start: 2026-12-26T03:45:00Z
+  stop: 2026-12-26T04:00:00Z
+  title: alpha-centauri
+  subtitle: Gab es den Stern von Bethlehem?
   widescreen: true
   subtitled: true
   hd: true
@@ -72,7 +81,7 @@
 - eventId: 1121257
   start: 2026-12-26T05:30:00Z
   stop: 2026-12-26T06:00:00Z
-  title: TELEKOLLEG Politik und Gesellschaft
+  title: TELEKOLLEG Politik und Gesellschaft (9)
   subtitle: 'Grenzenlos: Das neue Europa'
   widescreen: true
   subtitled: true
@@ -99,7 +108,7 @@
 - eventId: 1121943
   start: 2026-12-26T07:00:00Z
   stop: 2026-12-26T07:15:00Z
-  title: Tele-Gym (6)
+  title: Tele-Gym (6/8)
   subtitle: Gesunder Rücken
   widescreen: true
   subtitled: true
@@ -117,7 +126,7 @@
 - eventId: 1121945
   start: 2026-12-26T08:30:00Z
   stop: 2026-12-26T09:00:00Z
-  title: Selbstbestimmt
+  title: Gaming ohne Grenzen? fragt Gina Rühl
   subtitle: Gaming ohne Grenzen? fragt Gina Rühl
   widescreen: true
   subtitled: true
@@ -159,6 +168,8 @@
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '112'
 - eventId: 1121359
   start: 2026-12-26T11:00:00Z
   stop: 2026-12-26T11:30:00Z
@@ -172,7 +183,7 @@
   start: 2026-12-26T11:30:00Z
   stop: 2026-12-26T12:00:00Z
   title: Campus Talks
-  subtitle: Neue Materialien für Wasserstoff-Energie
+  subtitle: 'Neue Materialien für Wasserstoff-Energie / Wohnungslose: Leben ohne Privatsphäre'
   widescreen: true
   subtitled: true
   hd: true
@@ -180,7 +191,7 @@
 - eventId: 1121446
   start: 2026-12-26T12:00:00Z
   stop: 2026-12-26T12:15:00Z
-  title: Tele-Gym (1)
+  title: Tele-Gym (1/8)
   subtitle: Gesund & schön - funktionelles Figurtraining
   widescreen: true
   subtitled: true
@@ -189,12 +200,14 @@
 - eventId: 1121447
   start: 2026-12-26T12:15:00Z
   stop: 2026-12-26T12:30:00Z
-  title: Tele-Gym (6)
-  subtitle: Gesunder Rücken
+  title: Tele-Gym (1/8)
+  subtitle: Yoga-Pilates-50plus
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '144'
 - eventId: 1121448
   start: 2026-12-26T12:30:00Z
   stop: 2026-12-26T12:45:00Z
@@ -229,6 +242,7 @@
   subtitled: true
   hd: true
   audiodesc: true
+  subtitle: Deutschland 2026
 - eventId: 1121544
   start: 2026-12-26T15:00:00Z
   stop: 2026-12-26T16:00:00Z
@@ -267,7 +281,7 @@
 - eventId: 1121612
   start: 2026-12-26T18:00:00Z
   stop: 2026-12-26T18:30:00Z
-  title: Eisenbahn-Romantik
+  title: Eisenbahn-Romantik (1055)
   subtitle: Von Dublin nach Nordirland
   widescreen: true
   subtitled: true
@@ -303,7 +317,7 @@
   start: 2026-12-26T19:15:00Z
   stop: 2026-12-26T20:05:00Z
   title: 'Geheimnisvolle Unterwelten: Das unsichtbare Kairo'
-  subtitle: Großbritannien
+  subtitle: Großbritannien 2018
   widescreen: true
   subtitled: true
   hd: true
@@ -312,7 +326,7 @@
   start: 2026-12-26T20:05:00Z
   stop: 2026-12-26T20:55:00Z
   title: 'Geheimnisvolle Unterwelten: Das unsichtbare Athen'
-  subtitle: Großbritannien
+  subtitle: Großbritannien 2018
   widescreen: true
   subtitled: true
   hd: true
@@ -321,7 +335,7 @@
   start: 2026-12-26T20:55:00Z
   stop: 2026-12-26T21:50:00Z
   title: 'Geheimnisvolle Unterwelten: Das unsichtbare Istanbul'
-  subtitle: Großbritannien
+  subtitle: Großbritannien/Irland 2018
   widescreen: true
   subtitled: true
   hd: true
