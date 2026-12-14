@@ -390,7 +390,7 @@
   - 939050
   - 945836
   start: 2026-12-14T16:10:00Z
-  stop: 2026-12-14T17:00:00Z
+  stop: 2026-12-14T17:10:00Z
   title: hallo deutschland
   genre:
   - '32'
@@ -434,7 +434,9 @@
     Schnitt: Jens Müller
     Musik: Leonard Petersen
     HD-Produktion
-- eventId: 1597358
+- eventId:
+  - 1597358
+  - 1602982
   start: 2026-12-14T17:10:00Z
   stop: 2026-12-14T18:00:00Z
   title: SOKO Potsdam
@@ -461,6 +463,8 @@
   - '17'
   widescreen: true
   subtitled: true
+  hd: true
+  audiodesc: true
 - eventId:
   - 939068
   - 945869
