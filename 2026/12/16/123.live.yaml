@@ -30,6 +30,7 @@
   - 1602938
   - 1610047
   - 1630381
+  - 1641909
   start: 2026-12-16T01:05:00Z
   stop: 2026-12-16T01:20:00Z
   title: Teleshopping
@@ -40,6 +41,7 @@
   - 1602939
   - 1610048
   - 1630382
+  - 1641910
   start: 2026-12-16T01:20:00Z
   stop: 2026-12-16T03:00:00Z
   title: Josefine Mutzenbacher - Meine 365 Liebhaber
@@ -61,7 +63,7 @@
   - 1610049
   - 1630385
   start: 2026-12-16T03:00:00Z
-  stop: 2026-12-16T04:00:00Z
+  stop: 2026-12-16T03:15:00Z
   title: Crystal Dreams
   subtitle: 1-2-3.tv Programmvorschau 16.12.2026, 4-5 Uhr
   description: In dieser Stunde erwarten Sie diverse Highlights.
@@ -73,6 +75,7 @@
   - 1602941
   - 1610050
   - 1630386
+  - 1641911
   start: 2026-12-16T03:15:00Z
   stop: 2026-12-16T05:00:00Z
   title: Josefine Mutzenbacher - Mein Leben für die Liebe
@@ -118,7 +121,9 @@
   description: In dieser Stunde erwarten Sie diverse Highlights.
   genre:
   - '166'
-- eventId: 1570825
+- eventId:
+  - 1570825
+  - 1641912
   start: 2026-12-16T06:05:00Z
   stop: 2026-12-16T11:00:00Z
   title: Teleshopping
@@ -157,7 +162,7 @@
   - '166'
 - eventId: 1570875
   start: 2026-12-16T11:00:00Z
-  stop: 2026-12-16T12:00:00Z
+  stop: 2026-12-16T13:00:00Z
   title: Vier Mädels aus der Wachau
   subtitle: 1-2-3.tv Programmvorschau 16.12.2026, 12-13 Uhr
   description: Zwei gleichzeitig geborene Zwillingspärchen wachsen unter der Obhut des alten Hausdieners Anton in einem Gasthof in der der Wachau auf. Nur er weiß, dass zwei von ihnen der in die USA ausgewanderten Küchenkraft Rosina gehören. Der geschäftstüchtige Bürgermeister Schechinger weiß die Mädchen als "Wachauer Vierlinge" als Fremdenverkehrsattraktion zu nutzen. Aber auf ihn wartet noch eine Überraschung... Ös 1957
@@ -174,7 +179,7 @@
   - '166'
 - eventId: 1570925
   start: 2026-12-16T13:00:00Z
-  stop: 2026-12-16T14:00:00Z
+  stop: 2026-12-16T16:25:00Z
   title: 100 % KASCHMIR
   subtitle: 1-2-3.tv Programmvorschau 16.12.2026, 14-15 Uhr
   description: In dieser Stunde erwarten Sie diverse Highlights.
@@ -204,7 +209,9 @@
   description: In dieser Stunde erwarten Sie diverse Highlights.
   genre:
   - '166'
-- eventId: 1570978
+- eventId:
+  - 1570978
+  - 1641913
   start: 2026-12-16T16:25:00Z
   stop: 2026-12-16T17:35:00Z
   title: Schlager Total
@@ -223,6 +230,11 @@
   stop: 2026-12-16T18:05:00Z
   title: Teleshopping
   subtitle: Teleshopping
+- eventId: 1641914
+  start: 2026-12-16T17:35:00Z
+  stop: 2026-12-16T18:00:00Z
+  title: Teleshopping
+  subtitle: Teleshopping
 - eventId: 1641682
   start: 2026-12-16T18:00:00Z
   stop: 2026-12-16T19:00:00Z
@@ -231,13 +243,17 @@
   description: In dieser Stunde erwarten Sie diverse Highlights.
   genre:
   - '166'
-- eventId: 1571032
+- eventId:
+  - 1571032
+  - 1641915
   start: 2026-12-16T18:05:00Z
   stop: 2026-12-16T18:40:00Z
   title: Unvergessene Legenden - Ronny
   subtitle: Unvergessene Legenden - Ronny
   description: Ronny ist unsere unvergessene Legende. Noch als Wolfgang Roloff  hat diesen besonderen Klang seiner Stimme entdeckt, perferktioniert  und damit etwas Legendäres geschaffen. Dieser Klang war sein Streben. Weniger der Ruhm. Darum gibt es Ronny auch nur ganz selten auf Fotos oder mit Videos. Seine Zurückhaltung bei öffentlichen Auftritten ist sicher einer der Gründe dafür, dass ihn auch osthum ein geheimnisvoller Mythos umweht und  so den Sänger Ronny zu einer Legende werden ließ. Ge 2020
-- eventId: 1571033
+- eventId:
+  - 1571033
+  - 1641916
   start: 2026-12-16T18:40:00Z
   stop: 2026-12-16T19:15:00Z
   title: Teleshopping
@@ -250,7 +266,9 @@
   description: In dieser Stunde erwarten Sie diverse Highlights.
   genre:
   - '166'
-- eventId: 1571034
+- eventId:
+  - 1571034
+  - 1641917
   start: 2026-12-16T19:15:00Z
   stop: 2026-12-16T21:15:00Z
   title: Legenden der Volksmusik - Ronny
@@ -272,7 +290,9 @@
   description: In dieser Stunde erwarten Sie diverse Highlights.
   genre:
   - '166'
-- eventId: 1571083
+- eventId:
+  - 1571083
+  - 1641918
   start: 2026-12-16T21:15:00Z
   stop: 2026-12-16T23:15:00Z
   title: Teleshopping

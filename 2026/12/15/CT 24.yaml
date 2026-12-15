@@ -433,11 +433,34 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1642297
+  start: 2026-12-15T11:10:00Z
+  stop: 2026-12-15T11:20:00Z
+  title: Zprávy ve 12
+  subtitle: Nejdůležitější události dne v ČR i ve světě.
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '32'
+  widescreen: true
+- eventId: 1641927
+  start: 2026-12-15T11:10:10Z
+  stop: 2026-12-15T11:20:05Z
+  title: Předpověď počasí, sportovní zprávy
+  subtitle: Souhrn meteorologických informací uplynulých 24 hodin a prognóza vývoje počasí na příští dny.
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '33'
+  widescreen: true
 - eventId:
   - 1408367
   - 1410904
   - 1637570
   - 1638646
+  - 1642300
   start: 2026-12-15T11:20:00Z
   stop: 2026-12-15T11:30:00Z
   title: Předpověď počasí, sportovní zprávy
@@ -450,6 +473,27 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1641928
+  start: 2026-12-15T11:20:05Z
+  stop: 2026-12-15T11:23:05Z
+  title: Zprávy
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '32'
+  widescreen: true
+- eventId: 1641929
+  start: 2026-12-15T11:23:05Z
+  stop: 2026-12-15T12:00:00Z
+  title: Studio ČT24
+  subtitle: Aktuální rozhovory na aktuální témata v ČR i ve světě. Možnost přerušení vysílání v důsledku přímých přenosů z významných akcí.
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '35'
+  widescreen: true
 - eventId:
   - 1408368
   - 1410905
@@ -512,6 +556,7 @@
 - eventId:
   - 1408467
   - 1411026
+  - 1641932
   start: 2026-12-15T12:00:00Z
   stop: 2026-12-15T12:03:00Z
   title: Zprávy
@@ -528,6 +573,7 @@
   - 1411027
   - 1636779
   - 1636922
+  - 1641933
   start: 2026-12-15T12:03:00Z
   stop: 2026-12-15T12:29:55Z
   title: Studio ČT24
@@ -556,6 +602,7 @@
 - eventId:
   - 1637153
   - 1637515
+  - 1641934
   start: 2026-12-15T12:29:55Z
   stop: 2026-12-15T12:32:55Z
   title: Zprávy
@@ -582,6 +629,7 @@
 - eventId:
   - 1637154
   - 1637516
+  - 1641935
   start: 2026-12-15T12:32:55Z
   stop: 2026-12-15T13:00:00Z
   title: Studio ČT24
