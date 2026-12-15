@@ -121,7 +121,7 @@
   hd: true
 - eventId: 1625593
   start: 2026-12-17T05:25:00Z
-  stop: 2026-12-17T07:00:00Z
+  stop: 2026-12-17T06:00:00Z
   title: RTS Info
   subtitle: L'actualité en continu
   description: En direct.
@@ -130,7 +130,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1471537
+- eventId:
+  - 1471537
+  - 1649694
   start: 2026-12-17T06:00:00Z
   stop: 2026-12-17T07:00:00Z
   title: La Matinale
@@ -248,6 +250,17 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1649695
+  start: 2026-12-17T18:05:00Z
+  stop: 2026-12-17T18:30:00Z
+  title: RTS Info
+  subtitle: L'actualité en continu
+  description: En direct.
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1496166
   start: 2026-12-17T18:30:00Z
   stop: 2026-12-17T19:00:00Z
@@ -294,6 +307,15 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1649697
+  start: 2026-12-17T21:56:00Z
+  stop: 2026-12-17T22:00:00Z
+  title: Zap RTS Sport
+  genre:
+  - '64'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1496198
   start: 2026-12-17T21:57:00Z
   stop: 2026-12-17T22:00:00Z
@@ -305,10 +327,22 @@
   hd: true
 - eventId: 1496199
   start: 2026-12-17T22:00:00Z
-  stop: 2026-12-17T22:45:00Z
+  stop: 2026-12-17T22:40:00Z
   title: Homejacking
   subtitle: Episode 5
   description: (Inédit) Mini-série (5/6) Retour 25 ans plus tôt, à l'origine des faits. Isabelle et Richard s'installent dans leur maison, pleins de désir et d'ambition. Mais le temps passe et leur réussite professionnelle, inégale, crée un déséquilibre difficile à combler. (France-2024)
+  ageRating: 10
+  genre:
+  - '16'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1649698
+  start: 2026-12-17T22:40:00Z
+  stop: 2026-12-17T23:30:00Z
+  title: Homejacking
+  subtitle: Episode 6
+  description: (Inédit) Mini-série (6/6) L'heure de vérité approche pour Yasmine et Bilal. Un indice de dernière minute prouve que leur mère connaissait la vérité sur la disparition de Mohamed. Si elle a gardé le silence, c'était pour protéger ses enfants d'un incroyable secret. (France-2024)
   ageRating: 10
   genre:
   - '16'
