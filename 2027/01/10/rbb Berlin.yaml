@@ -221,13 +221,15 @@
   audiodesc: true
 - eventId: 1591993
   start: 2027-01-10T18:30:00Z
-  stop: 2027-01-10T19:00:00Z
+  stop: 2027-01-10T18:59:00Z
   title: rbb24 Abendschau
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
-- eventId: 1602541
+- eventId:
+  - 1602541
+  - 1637649
   start: 2027-01-10T18:59:00Z
   stop: 2027-01-10T19:15:00Z
   title: Tagesschau
