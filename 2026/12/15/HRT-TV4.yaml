@@ -1702,7 +1702,7 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
 - eventId: 1554635
   start: 2026-12-15T17:54:00Z
-  stop: 2026-12-15T17:56:00Z
+  stop: 2026-12-15T17:55:00Z
   title: Vrijeme Europa sutra
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 40 mjesta u Europi - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
@@ -1735,7 +1735,9 @@
   genre:
   - '32'
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
-- eventId: 1646394
+- eventId:
+  - 1646394
+  - 1646917
   start: 2026-12-15T17:55:00Z
   stop: 2026-12-15T18:00:00Z
   title: Vrijeme svijet sutra
@@ -1813,7 +1815,7 @@
   description: Aktualne informacije o cestovnom i trajektnom prometu, uz javljanja iz Hrvatskog autokluba.
 - eventId: 1554642
   start: 2026-12-15T19:01:00Z
-  stop: 2026-12-15T19:05:00Z
+  stop: 2026-12-15T19:04:00Z
   title: '#REPORTAŽE: Park Atlas'
   subtitle: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
   ageRating: 4
@@ -1826,6 +1828,7 @@
   - 1644050
   - 1644355
   - 1646395
+  - 1646918
   start: 2026-12-15T19:04:00Z
   stop: 2026-12-15T19:55:00Z
   title: 'Romano Bolković - 1 na 1: Dario Zurovec, talk show'
@@ -1884,7 +1887,7 @@
   description: Emisija Deutsche Wellea o tome kako izbjeći zdravstvene zamke, ostati u dobroj formi neovisno o godinama.
 - eventId: 1554647
   start: 2026-12-15T21:13:00Z
-  stop: 2026-12-15T21:44:00Z
+  stop: 2026-12-15T21:42:00Z
   title: 'Zadar: More'
   subtitle: Mozaična informativna emisija posvećena bogatstvu našeg Jadranskog mora, obale i priobalja. Donosi zanimljive reportaže o temama vezanim za život na moru i uz njega.
   ageRating: 4
@@ -1897,6 +1900,7 @@
   - 1644051
   - 1644356
   - 1646396
+  - 1646919
   start: 2026-12-15T21:42:00Z
   stop: 2026-12-15T22:02:00Z
   title: 'Studio 4: Sportske minute'
@@ -1932,6 +1936,7 @@
   - 1644052
   - 1644357
   - 1646397
+  - 1646920
   start: 2026-12-15T22:02:00Z
   stop: 2026-12-15T22:05:00Z
   title: '#REPORTAŽE: Adrian karting'
@@ -1967,6 +1972,7 @@
   - 1644053
   - 1644358
   - 1646398
+  - 1646921
   start: 2026-12-15T22:05:00Z
   stop: 2026-12-15T22:10:00Z
   title: Bez komentara
@@ -2046,6 +2052,7 @@
   - 1644054
   - 1644359
   - 1646399
+  - 1646922
   start: 2026-12-15T22:53:00Z
   stop: 2026-12-15T22:59:00Z
   title: '#REPORTAŽE: Park Atlas'
@@ -2074,6 +2081,7 @@
   - 1644055
   - 1644360
   - 1646400
+  - 1646923
   start: 2026-12-15T22:59:00Z
   stop: 2026-12-15T23:00:00Z
   title: Bez komentara
