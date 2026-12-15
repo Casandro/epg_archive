@@ -42,6 +42,8 @@
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '16'
 - eventId: 1329193
   start: 2027-01-01T05:40:00Z
   stop: 2027-01-01T07:10:00Z
@@ -51,6 +53,8 @@
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '16'
 - eventId: 1329212
   start: 2027-01-01T07:10:00Z
   stop: 2027-01-01T07:15:00Z
@@ -59,6 +63,8 @@
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '112'
 - eventId: 1329213
   start: 2027-01-01T07:15:00Z
   stop: 2027-01-01T08:20:00Z
@@ -73,7 +79,7 @@
 - eventId: 1329214
   start: 2027-01-01T08:20:00Z
   stop: 2027-01-01T09:25:00Z
-  title: Zur See (9)
+  title: Zur See (9/9)
   subtitle: Zwei Kapitäne
   ageRating: 6
   widescreen: true
@@ -83,13 +89,15 @@
 - eventId: 1329229
   start: 2027-01-01T09:25:00Z
   stop: 2027-01-01T09:55:00Z
-  title: Spuk von draußen (9)
+  title: Spuk von draußen (9/9)
   subtitle: Die entscheidende Nacht
   ageRating: 6
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '16'
 - eventId: 1329230
   start: 2027-01-01T09:55:00Z
   stop: 2027-01-01T11:05:00Z
@@ -105,7 +113,7 @@
   start: 2027-01-01T11:05:00Z
   stop: 2027-01-01T12:43:00Z
   title: Das doppelte Lottchen
-  subtitle: Spielfilm Deutschland 1950
+  subtitle: Fernsehfilm Deutschland 1950
   genre:
   - '16'
   widescreen: true
@@ -251,10 +259,11 @@
   start: 2027-01-01T22:30:00Z
   stop: 2027-01-02T00:00:00Z
   title: Im Abgrund
-  subtitle: Spielfilm Deutschland 2020
+  subtitle: Fernsehfilm Deutschland 2020
   genre:
   - '16'
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 12
