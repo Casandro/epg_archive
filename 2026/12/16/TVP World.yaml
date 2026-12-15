@@ -107,11 +107,12 @@
   title: Weather
 - eventId: 1432810
   start: 2026-12-16T04:00:00Z
-  stop: 2026-12-16T04:15:00Z
+  stop: 2026-12-16T04:59:35Z
   title: World News Flash
   description: Summary of the most important information. The programme provides the most important information in an accessible way.
   genre:
   - '149'
+  ageRating: 12
 - eventId: 1432811
   start: 2026-12-16T04:15:00Z
   stop: 2026-12-16T04:59:55Z
@@ -126,7 +127,10 @@
 - eventId: 1432813
   start: 2026-12-16T05:30:00Z
   stop: 2026-12-16T06:00:00Z
-  title: Document
+  title: The Anatomy of Disinformation - ep. 102
+  ageRating: 12
+  genre:
+  - '149'
 - eventId: 1432828
   start: 2026-12-16T06:00:00Z
   stop: 2026-12-16T06:10:00Z
@@ -427,12 +431,26 @@
   - '34'
 - eventId: 1432907
   start: 2026-12-16T15:30:00Z
+  stop: 2026-12-16T15:45:00Z
+  title: Linia ognia - odc. 11 ENG
+  ageRating: 12
+  genre:
+  - '36'
+- eventId: 1637375
+  start: 2026-12-16T15:45:00Z
+  stop: 2026-12-16T15:48:00Z
+  title: Weather
+- eventId: 1637376
+  start: 2026-12-16T15:48:00Z
   stop: 2026-12-16T16:00:00Z
-  title: Document
+  title: TVP World Special Report
+  ageRating: 12
+  genre:
+  - '36'
 - eventId: 1432908
   start: 2026-12-16T16:00:00Z
   stop: 2026-12-16T16:10:00Z
-  title: World News
+  title: World News Flash
   description: The flagship news programme of TVP World, created for Poles living abroad and for foreigners looking for information about Poland. The show includes information on politics, economy, culture, history, science, new technologies, sport.
   genre:
   - '149'
@@ -440,6 +458,12 @@
   start: 2026-12-16T16:10:00Z
   stop: 2026-12-16T16:30:00Z
   title: News in Depth - ep. 338
+  genre:
+  - '149'
+- eventId: 1637377
+  start: 2026-12-16T16:15:00Z
+  stop: 2026-12-16T16:30:00Z
+  title: World Talks - Rozmowa Wybrana
   genre:
   - '149'
 - eventId: 1432910
@@ -605,10 +629,15 @@
   title: Weather
 - eventId: 1432949
   start: 2026-12-16T22:00:00Z
-  stop: 2026-12-16T22:20:00Z
+  stop: 2026-12-16T22:15:00Z
   title: News in Depth - ep. 338
   genre:
   - '149'
+  description: Summary of the most important information. The programme provides the most important information in an accessible way.
+- eventId: 1637396
+  start: 2026-12-16T22:15:00Z
+  stop: 2026-12-16T22:20:00Z
+  title: Weather
 - eventId: 1432950
   start: 2026-12-16T22:20:00Z
   stop: 2026-12-16T22:25:00Z

@@ -412,6 +412,8 @@
   - 1408366
   - 1410903
   - 1637268
+  - 1637537
+  - 1637569
   start: 2026-12-15T11:00:00Z
   stop: 2026-12-15T11:20:00Z
   title: Zprávy ve 12
@@ -427,6 +429,7 @@
 - eventId:
   - 1408367
   - 1410904
+  - 1637570
   start: 2026-12-15T11:20:00Z
   stop: 2026-12-15T11:30:00Z
   title: Předpověď počasí, sportovní zprávy
@@ -442,6 +445,7 @@
 - eventId:
   - 1408368
   - 1410905
+  - 1637571
   start: 2026-12-15T11:30:00Z
   stop: 2026-12-15T11:33:05Z
   title: Zprávy
@@ -471,6 +475,7 @@
 - eventId:
   - 1636592
   - 1636632
+  - 1637572
   start: 2026-12-15T11:33:05Z
   stop: 2026-12-15T12:00:00Z
   title: Studio ČT24
@@ -512,19 +517,7 @@
   - 1408468
   - 1411027
   - 1636779
-  start: 2026-12-15T12:03:00Z
-  stop: 2026-12-15T12:30:00Z
-  title: Studio ČT24
-  subtitle: Aktuální rozhovory na aktuální témata v ČR i ve světě. Možnost přerušení vysílání v důsledku přímých přenosů z významných akcí.
-  description: |-
-    HDTV
-    Skryté titulky
-  genre:
-  - '35'
-  widescreen: true
-  subtitled: true
-  hd: true
-- eventId: 1636922
+  - 1636922
   start: 2026-12-15T12:03:00Z
   stop: 2026-12-15T12:29:55Z
   title: Studio ČT24
@@ -535,6 +528,8 @@
   genre:
   - '35'
   widescreen: true
+  subtitled: true
+  hd: true
 - eventId:
   - 1636633
   - 1636746
@@ -548,7 +543,9 @@
   genre:
   - '35'
   widescreen: true
-- eventId: 1637153
+- eventId:
+  - 1637153
+  - 1637515
   start: 2026-12-15T12:29:55Z
   stop: 2026-12-15T12:32:55Z
   title: Zprávy
@@ -572,7 +569,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1637154
+- eventId:
+  - 1637154
+  - 1637516
   start: 2026-12-15T12:32:55Z
   stop: 2026-12-15T13:00:00Z
   title: Studio ČT24
