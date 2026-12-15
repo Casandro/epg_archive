@@ -9,7 +9,7 @@
   description: Najvažnije vijesti iz zemlje i svijeta, brojne reportaže, gostovanja istaknutih stručnjaka i komentatora u Dnevniku 2, u najgledanijoj informativnoj emisiji HTV-a. Uz sportske aktualnosti pogledajte i detaljnu vremensku prognozu za sljedeće dane.
 - eventId: 1584710
   start: 2026-12-16T00:58:00Z
-  stop: 2026-12-16T00:59:00Z
+  stop: 2026-12-16T01:00:00Z
   title: Vrijeme RH danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
@@ -34,7 +34,7 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 40 mjesta u Europi - do 18 sati za taj dan, poslije za idući.
 - eventId: 1584712
   start: 2026-12-16T01:00:00Z
-  stop: 2026-12-16T01:02:00Z
+  stop: 2026-12-16T01:01:00Z
   title: Vrijeme Svijet danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
@@ -46,6 +46,7 @@
   - 1643355
   - 1644056
   - 1644361
+  - 1646401
   start: 2026-12-16T01:01:00Z
   stop: 2026-12-16T01:03:00Z
   title: Vrijeme svijet danas
@@ -72,6 +73,7 @@
   - 1643356
   - 1644057
   - 1644362
+  - 1646402
   start: 2026-12-16T01:03:00Z
   stop: 2026-12-16T01:22:00Z
   title: 'Studio 4: Jutarnji intervju'
@@ -107,6 +109,7 @@
   - 1643357
   - 1644058
   - 1644363
+  - 1646403
   start: 2026-12-16T01:27:00Z
   stop: 2026-12-16T01:30:00Z
   title: '#REPORTAŽE: Adrian karting'
@@ -330,7 +333,7 @@
   description: Središnji politički talk show HTV-a u kojem se svake večeri od ponedjeljka do četvrtka uz relevantne goste suprotstavljenih stajališta analizira politička tema dana.
 - eventId: 1584741
   start: 2026-12-16T05:56:00Z
-  stop: 2026-12-16T06:00:00Z
+  stop: 2026-12-16T05:58:00Z
   title: Bez komentara
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   ageRating: 4
@@ -564,14 +567,16 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
 - eventId: 1584771
   start: 2026-12-16T09:35:00Z
-  stop: 2026-12-16T09:45:00Z
+  stop: 2026-12-16T09:42:00Z
   title: 'Studio 4: Sport'
   subtitle: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
   ageRating: 4
   genre:
   - '160'
   description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
-- eventId: 1644364
+- eventId:
+  - 1644364
+  - 1646404
   start: 2026-12-16T09:42:00Z
   stop: 2026-12-16T09:47:00Z
   title: Poslovne vijesti
@@ -588,7 +593,9 @@
   genre:
   - '32'
   description: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
-- eventId: 1644365
+- eventId:
+  - 1644365
+  - 1646405
   start: 2026-12-16T09:47:00Z
   stop: 2026-12-16T09:55:00Z
   title: 'Studio 4: Znanost'
@@ -605,7 +612,9 @@
   genre:
   - '160'
   description: Kratki pregled aktualnosti iz svijeta znanosti.
-- eventId: 1644366
+- eventId:
+  - 1644366
+  - 1646406
   start: 2026-12-16T09:55:00Z
   stop: 2026-12-16T10:00:00Z
   title: Bez komentara
@@ -1213,14 +1222,16 @@
   - '160'
 - eventId: 1584158
   start: 2026-12-16T20:45:00Z
-  stop: 2026-12-16T21:15:00Z
+  stop: 2026-12-16T21:13:00Z
   title: turizam.hrt
   subtitle: U tjednoj emisiji o turizmu pratimo, propitkujemo i analiziramo turističke aktualnosti na obali, otocima i u unutrašnjosti.
   description: Uz nezaobilazno istraživanje dubrovačke i osječke adventske ponude istražujemo i kako mali iznajmljivači u Istri prihvaćaju niz promjena koje ih očekuju u 2027. Kako komentiraju obveznu rekategorizaciju svakih 10 godina, uvođenje registracijskog broja bez kojega se neće moći oglašavati na platformama, ali i nove veće paušalne namete za smještaj prve i druge kategorije. Hoće li se broj kreveta i dalje smanjivati, a čemu - nakon dugogodišnjeg rasta - svjedočimo posljednje dvije godine!?
   ageRating: 4
   genre:
   - '160'
-- eventId: 1644339
+- eventId:
+  - 1644339
+  - 1646407
   start: 2026-12-16T21:13:00Z
   stop: 2026-12-16T21:30:00Z
   title: 'Manjinski mozaik: Palčavih 20'
@@ -1243,7 +1254,9 @@
   ageRating: 4
   genre:
   - '128'
-- eventId: 1644340
+- eventId:
+  - 1644340
+  - 1646408
   start: 2026-12-16T21:30:00Z
   stop: 2026-12-16T21:43:00Z
   title: 'DW: Shift'
@@ -1260,7 +1273,9 @@
   genre:
   - '160'
   description: Emisija Deutsche Wellea donosi odgovore na pitanje kako živjeti u digitalno doba.
-- eventId: 1644341
+- eventId:
+  - 1644341
+  - 1646409
   start: 2026-12-16T21:43:00Z
   stop: 2026-12-16T22:03:00Z
   title: 'Studio 4: U fokusu'
@@ -1277,7 +1292,9 @@
   genre:
   - '160'
   description: U fokusu razgovaramo o temama koje zaokupljaju život. Od društvenih zbivanja do kulturnih događaja, naši sugovornici progovorit će i odgovoriti na sva ponekad osjetljiva pitanja o kojima se inače možda tek šapuće na kavi s prijateljima.
-- eventId: 1644342
+- eventId:
+  - 1644342
+  - 1646410
   start: 2026-12-16T22:03:00Z
   stop: 2026-12-16T22:07:00Z
   title: '#REPORTAŽE: Zabok'
@@ -1300,7 +1317,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1644343
+- eventId:
+  - 1644343
+  - 1646411
   start: 2026-12-16T22:07:00Z
   stop: 2026-12-16T22:10:00Z
   title: Bez komentara
