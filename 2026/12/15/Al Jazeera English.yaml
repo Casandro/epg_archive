@@ -394,7 +394,9 @@
   episodeUri: crid://onid-70/5002828286313
   genre:
   - '32'
-- eventId: 1648849
+- eventId:
+  - 1648849
+  - 1649547
   start: 2026-12-15T19:00:00Z
   stop: 2026-12-15T19:30:00Z
   title: News Live
@@ -403,3 +405,12 @@
   episodeUri: crid://onid-70/5002828286312
   genre:
   - '48'
+- eventId: 1649545
+  start: 2026-12-15T19:30:00Z
+  stop: 2026-12-15T20:00:00Z
+  title: Counting the Cost
+  subtitle: (Ep 67/s2026) News, 2026.
+  description: Is OPEC Plus losing its grip on global oil markets?
+  episodeUri: crid://onid-70/5002828717942
+  genre:
+  - '128'

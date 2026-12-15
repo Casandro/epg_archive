@@ -53,6 +53,7 @@
   - 1647188
   - 1647477
   - 1647660
+  - 1649187
   start: 2026-12-17T00:40:00Z
   stop: 2026-12-17T01:00:00Z
   title: Fillere
@@ -77,6 +78,7 @@
   - 1647189
   - 1647478
   - 1647661
+  - 1649188
   start: 2026-12-17T01:00:00Z
   stop: 2026-12-17T02:40:00Z
   title: Baschet
@@ -141,6 +143,7 @@
   - 1647190
   - 1647479
   - 1647662
+  - 1649189
   start: 2026-12-17T02:40:00Z
   stop: 2026-12-17T02:55:00Z
   title: Fillere
@@ -197,6 +200,7 @@
   - 1648334
   - 1648817
   - 1649030
+  - 1649454
   start: 2026-12-17T03:00:00Z
   stop: 2026-12-17T04:30:00Z
   title: Reportazhe
@@ -304,6 +308,7 @@
   - 1648335
   - 1648818
   - 1649031
+  - 1649455
   start: 2026-12-17T04:30:00Z
   stop: 2026-12-17T05:30:00Z
   title: Muzike Top 10
@@ -363,6 +368,7 @@
   - 1648336
   - 1648819
   - 1649032
+  - 1649456
   start: 2026-12-17T05:30:00Z
   stop: 2026-12-17T06:00:00Z
   title: Muzikë për fëmijë
@@ -400,6 +406,14 @@
   - 1649033
   start: 2026-12-17T06:00:00Z
   stop: 2026-12-17T08:05:00Z
+  title: Pastel
+  subtitle: ' '
+  ageRating: 4
+  genre:
+  - '160'
+- eventId: 1649457
+  start: 2026-12-17T06:00:00Z
+  stop: 2026-12-17T08:00:00Z
   title: Pastel
   subtitle: ' '
   ageRating: 4
@@ -505,6 +519,7 @@
   - 1648338
   - 1648821
   - 1649034
+  - 1649458
   start: 2026-12-17T08:05:00Z
   stop: 2026-12-17T10:00:00Z
   title: Programi i mëngjesit
@@ -618,7 +633,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1649143
+- eventId:
+  - 1649143
+  - 1649459
   start: 2026-12-17T10:00:00Z
   stop: 2026-12-17T11:10:00Z
   title: Daily Click
@@ -702,6 +719,7 @@
   - 1648340
   - 1648823
   - 1649144
+  - 1649460
   start: 2026-12-17T11:15:00Z
   stop: 2026-12-17T11:35:00Z
   title: Çka ka me honger
@@ -743,7 +761,9 @@
   ageRating: 4
   genre:
   - '128'
-- eventId: 1649145
+- eventId:
+  - 1649145
+  - 1649461
   start: 2026-12-17T11:35:00Z
   stop: 2026-12-17T13:30:00Z
   title: Farewell Letter
@@ -875,6 +895,7 @@
   - 1648342
   - 1648825
   - 1649146
+  - 1649462
   start: 2026-12-17T13:35:00Z
   stop: 2026-12-17T13:59:00Z
   title: Reportazhe
@@ -947,6 +968,7 @@
   - 1648343
   - 1648826
   - 1649147
+  - 1649463
   start: 2026-12-17T14:20:00Z
   stop: 2026-12-17T14:30:00Z
   title: Promo
@@ -982,6 +1004,7 @@
   - 1648344
   - 1648827
   - 1649148
+  - 1649464
   start: 2026-12-17T14:30:00Z
   stop: 2026-12-17T15:00:00Z
   title: Reportazhe
@@ -1033,6 +1056,7 @@
   - 1648345
   - 1648828
   - 1649149
+  - 1649465
   start: 2026-12-17T16:55:00Z
   stop: 2026-12-17T17:00:00Z
   title: Promo
@@ -1068,6 +1092,7 @@
   - 1648346
   - 1648829
   - 1649150
+  - 1649466
   start: 2026-12-17T17:00:00Z
   stop: 2026-12-17T17:30:00Z
   title: Reportazhe
@@ -1119,6 +1144,7 @@
   - 1648347
   - 1648830
   - 1649061
+  - 1649467
   start: 2026-12-17T18:30:00Z
   stop: 2026-12-17T19:00:00Z
   title: Live News MK
@@ -1186,6 +1212,7 @@
   - 1648348
   - 1648831
   - 1649062
+  - 1649468
   start: 2026-12-17T19:45:00Z
   stop: 2026-12-17T20:30:00Z
   title: Firefly
@@ -1221,6 +1248,7 @@
   - 1648349
   - 1648832
   - 1649063
+  - 1649469
   start: 2026-12-17T20:30:00Z
   stop: 2026-12-17T21:55:00Z
   title: Film artistik
@@ -1332,6 +1360,14 @@
   ageRating: 4
   genre:
   - '128'
+- eventId: 1649470
+  start: 2026-12-17T22:20:00Z
+  stop: 2026-12-17T23:00:00Z
+  title: Farewell Letter
+  subtitle: Alanur's life, once centered on Ziya, unravels after receiving a letter. Thirty years later, fate reconnects the Y1ld1z and Karl1 families through their children, Asl1 and Mehmet. Despite family...
+  ageRating: 4
+  genre:
+  - '128'
 - eventId:
   - 1511298
   - 1624818
@@ -1386,6 +1422,7 @@
   - 1648351
   - 1648834
   - 1649065
+  - 1649471
   start: 2026-12-17T23:05:00Z
   stop: 2026-12-18T00:25:00Z
   title: Click Plus

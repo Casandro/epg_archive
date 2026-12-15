@@ -100,6 +100,7 @@
   widescreen: true
   subtitled: true
   hd: true
+  ageRating: 6
 - eventId: 1038127
   start: 2026-12-24T06:05:00Z
   stop: 2026-12-24T06:35:00Z
@@ -150,7 +151,7 @@
   start: 2026-12-24T09:05:00Z
   stop: 2026-12-24T10:05:00Z
   title: Das Wasser des Lebens
-  subtitle: Spielfilm Deutschland 2017
+  subtitle: Fernsehfilm Deutschland 2017
   ageRating: 6
   genre:
   - '16'
@@ -190,6 +191,8 @@
   widescreen: true
   subtitled: true
   hd: true
+  genre:
+  - '16'
 - eventId: 1038168
   start: 2026-12-24T12:25:00Z
   stop: 2026-12-24T12:55:00Z
@@ -198,6 +201,8 @@
   widescreen: true
   subtitled: true
   hd: true
+  genre:
+  - '16'
 - eventId: 1038169
   start: 2026-12-24T12:55:00Z
   stop: 2026-12-24T13:00:00Z
@@ -242,23 +247,27 @@
   start: 2026-12-24T16:00:00Z
   stop: 2026-12-24T17:30:00Z
   title: Abenteuer Weihnachten - Familie kann nie groß genug sein
-  subtitle: Spielfilm Österreich/Deutschland 2023
+  subtitle: Fernsehfilm Österreich/Deutschland 2023
   genre:
   - '16'
   widescreen: true
   subtitled: true
   hd: true
+  ageRating: 6
 - eventId: 1038187
   start: 2026-12-24T17:30:00Z
-  stop: 2026-12-24T19:15:00Z
+  stop: 2026-12-24T19:00:00Z
   title: Wenn das fünfte Lichtlein brennt
-  subtitle: Spielfilm Deutschland 2021
+  subtitle: Fernsehfilm Deutschland 2021
   genre:
   - '16'
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1038200
+  ageRating: 6
+- eventId:
+  - 1038200
+  - 1649542
   start: 2026-12-24T19:00:00Z
   stop: 2026-12-24T19:15:00Z
   title: Tagesschau
@@ -275,6 +284,7 @@
   widescreen: true
   subtitled: true
   hd: true
+  ageRating: 6
 - eventId: 1038202
   start: 2026-12-24T20:45:00Z
   stop: 2026-12-24T22:15:00Z
@@ -285,6 +295,7 @@
   widescreen: true
   subtitled: true
   hd: true
+  ageRating: 6
 - eventId: 1038219
   start: 2026-12-24T22:15:00Z
   stop: 2026-12-24T22:30:00Z
@@ -310,3 +321,4 @@
   widescreen: true
   subtitled: true
   hd: true
+  ageRating: 6

@@ -264,6 +264,12 @@
   title: PMU
   widescreen: true
   hd: true
+- eventId: 1649696
+  start: 2026-12-17T19:03:00Z
+  stop: 2026-12-17T19:05:00Z
+  title: PMU
+  widescreen: true
+  hd: true
 - eventId: 1496168
   start: 2026-12-17T19:05:00Z
   stop: 2026-12-17T19:50:00Z
@@ -279,7 +285,7 @@
   hd: true
 - eventId: 1496169
   start: 2026-12-17T19:50:00Z
-  stop: 2026-12-17T21:57:00Z
+  stop: 2026-12-17T21:56:00Z
   title: Football
   subtitle: UEFA Conférence League
   description: En direct. FC Lugano - Sint-Truidense 6e journée En direct de Lugano
@@ -323,9 +329,19 @@
   hd: true
 - eventId: 1496201
   start: 2026-12-17T23:30:00Z
-  stop: 2026-12-17T23:50:00Z
+  stop: 2026-12-17T23:45:00Z
   title: Couleurs locales
   description: (Rediffusion)
+  genre:
+  - '33'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1649699
+  start: 2026-12-17T23:45:00Z
+  stop: 2026-12-18T00:15:00Z
+  title: 19h30 - Signé
+  description: (Rediffusion)  "Langue des signes"
   genre:
   - '33'
   widescreen: true
