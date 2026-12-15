@@ -1614,7 +1614,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1649251
+- eventId:
+  - 1649251
+  - 1649855
   start: 2026-12-15T19:07:00Z
   stop: 2026-12-15T20:30:14Z
   title: Na dosah
@@ -1641,7 +1643,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1649248
+- eventId:
+  - 1649248
+  - 1649852
   start: 2026-12-15T20:30:14Z
   stop: 2026-12-15T21:00:00Z
   title: Horizont ČT24
@@ -1706,6 +1710,7 @@
   - 1649067
   - 1649230
   - 1649257
+  - 1649875
   start: 2026-12-15T22:32:00Z
   stop: 2026-12-15T23:00:00Z
   title: Interview ČT24
@@ -1747,6 +1752,17 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1649876
+  start: 2026-12-15T23:10:00Z
+  stop: 2026-12-15T23:59:00Z
+  title: Studio ČT24
+  subtitle: Aktuální rozhovory na aktuální témata v ČR i ve světě.
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '32'
+  widescreen: true
 - eventId:
   - 1649231
   - 1649258
@@ -1754,6 +1770,16 @@
   stop: 2026-12-16T00:00:00Z
   title: Studio ČT24
   subtitle: Aktuální rozhovory na aktuální témata v ČR i ve světě.
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '32'
+  widescreen: true
+- eventId: 1649877
+  start: 2026-12-15T23:59:00Z
+  stop: 2026-12-16T00:09:00Z
+  title: Zprávy
   description: |-
     HDTV
     Skryté titulky
