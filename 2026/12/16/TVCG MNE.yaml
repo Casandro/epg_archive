@@ -150,6 +150,14 @@
   ageRating: 4
   genre:
   - '128'
+- eventId: 1648676
+  start: 2026-12-16T04:34:00Z
+  stop: 2026-12-16T05:04:00Z
+  title: Ciklus crnogorskog studentskog filma
+  subtitle: U želji da se profilišemo u Javni servis koji u kontinuitetu podržava razvoj i produkciju u oblasti dramskog i audio - vizuelnog stvaralaštva, u saradnji sa Fakultetom dramskih umjetnosti Cetinje,...
+  ageRating: 4
+  genre:
+  - '128'
 - eventId: 1584396
   start: 2026-12-16T05:04:00Z
   stop: 2026-12-16T05:30:00Z
@@ -294,7 +302,9 @@
   ageRating: 4
   genre:
   - '128'
-- eventId: 1584414
+- eventId:
+  - 1584414
+  - 1648781
   start: 2026-12-16T12:41:00Z
   stop: 2026-12-16T13:11:00Z
   title: Neobični i važni
