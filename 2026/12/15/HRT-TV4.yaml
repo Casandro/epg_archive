@@ -2134,6 +2134,7 @@
   - 1650560
   - 1650789
   - 1650980
+  - 1651545
   start: 2026-12-15T22:50:00Z
   stop: 2026-12-15T22:55:00Z
   title: '#REPORTAŽE'
@@ -2186,6 +2187,7 @@
   - 1650561
   - 1650790
   - 1650981
+  - 1651546
   start: 2026-12-15T22:55:00Z
   stop: 2026-12-15T23:00:00Z
   title: Bez komentara
@@ -2220,7 +2222,7 @@
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 1554656
   start: 2026-12-15T23:00:00Z
-  stop: 2026-12-15T23:09:00Z
+  stop: 2026-12-15T23:10:00Z
   title: Vijesti flash
   subtitle: Pregled najnovijih vijesti iz zemlje i svijeta u kratkoj i britkoj formi.
   ageRating: 4
@@ -2233,7 +2235,9 @@
   title: Vijesti iz kulture
   subtitle: ' '
   description: Vijesti iz kulture svakodnevno prate događaje iz različitih područja kulture i umjetnosti.
-- eventId: 1554657
+- eventId:
+  - 1554657
+  - 1651547
   start: 2026-12-15T23:10:00Z
   stop: 2026-12-15T23:17:00Z
   title: Vijesti iz kulture
@@ -2244,14 +2248,16 @@
   description: Vijesti iz kulture svakodnevno prate događaje iz različitih područja kulture i umjetnosti.
 - eventId: 1554658
   start: 2026-12-15T23:17:00Z
-  stop: 2026-12-15T23:43:00Z
+  stop: 2026-12-15T23:42:00Z
   title: Glas domovine
   subtitle: Mozaična emisija o hrvatskim iseljenicima, hrvatskoj manjini u europskim državama i povratnicima u domovinu.
   ageRating: 4
   genre:
   - '160'
   description: Mozaična emisija o hrvatskim iseljenicima, hrvatskoj manjini u europskim državama i povratnicima u domovinu.
-- eventId: 1554659
+- eventId:
+  - 1554659
+  - 1651548
   start: 2026-12-15T23:42:00Z
   stop: 2026-12-16T00:05:00Z
   title: Regionalni dnevnik

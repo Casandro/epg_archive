@@ -5,6 +5,7 @@
   - 1650562
   - 1650791
   - 1650982
+  - 1651549
   start: 2026-12-16T00:05:00Z
   stop: 2026-12-16T00:58:00Z
   title: Dnevnik 2
@@ -117,7 +118,7 @@
   - 1649139
   - 1649999
   start: 2026-12-16T01:02:00Z
-  stop: 2026-12-16T01:04:00Z
+  stop: 2026-12-16T01:22:00Z
   title: 'Studio 4: Jutarnji intervju'
   subtitle: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja.
   ageRating: 4
@@ -197,6 +198,7 @@
   - 1650565
   - 1650794
   - 1650985
+  - 1651550
   start: 2026-12-16T01:26:00Z
   stop: 2026-12-16T01:30:00Z
   title: Bez komentara
@@ -238,7 +240,7 @@
   - 1650795
   - 1650986
   start: 2026-12-16T01:30:00Z
-  stop: 2026-12-16T01:54:00Z
+  stop: 2026-12-16T01:53:00Z
   title: Regionalni dnevnik
   subtitle: Ekipe HTV-a iz svih hrvatskih županija donose najzanimljivije aktualne događaje i priče iz cijele zemlje, a tu je i detaljna regionalna vremenska prognoza.
   ageRating: 4
@@ -254,7 +256,9 @@
   title: Regionalni dnevnik
   subtitle: ' '
   description: Ekipe HTV-a iz svih hrvatskih županija donose najzanimljivije aktualne događaje i priče iz cijele zemlje, a tu je i detaljna regionalna vremenska prognoza.
-- eventId: 1584717
+- eventId:
+  - 1584717
+  - 1651551
   start: 2026-12-16T01:53:00Z
   stop: 2026-12-16T01:55:00Z
   title: Bez komentara
@@ -269,7 +273,9 @@
   title: Poslovne vijesti
   subtitle: ' '
   description: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
-- eventId: 1584718
+- eventId:
+  - 1584718
+  - 1651552
   start: 2026-12-16T01:55:00Z
   stop: 2026-12-16T02:00:00Z
   title: Poslovne vijesti
@@ -280,7 +286,7 @@
   description: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
 - eventId: 1584719
   start: 2026-12-16T02:00:00Z
-  stop: 2026-12-16T02:09:00Z
+  stop: 2026-12-16T02:10:00Z
   title: Vijesti flash
   subtitle: Pregled najnovijih vijesti iz zemlje i svijeta u kratkoj i britkoj formi.
   ageRating: 4
@@ -293,7 +299,9 @@
   title: Vijesti na engleskom jeziku
   subtitle: ' '
   description: Vijesti na engleskom jeziku namijenjene turistima u Hrvatskoj.
-- eventId: 1584720
+- eventId:
+  - 1584720
+  - 1651553
   start: 2026-12-16T02:10:00Z
   stop: 2026-12-16T02:18:00Z
   title: Vijesti na engleskom jeziku
@@ -317,13 +325,23 @@
   genre:
   - '160'
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
+- eventId: 1651554
+  start: 2026-12-16T02:18:00Z
+  stop: 2026-12-16T02:20:00Z
+  title: Bez komentara
+  subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1651232
   start: 2026-12-16T02:19:00Z
   stop: 2026-12-16T02:28:00Z
   title: Vijesti na španjolskom jeziku
   subtitle: ' '
   description: Vijesti na španjolskom jeziku namijenjene turistima u Hrvatskoj.
-- eventId: 1584722
+- eventId:
+  - 1584722
+  - 1651555
   start: 2026-12-16T02:20:00Z
   stop: 2026-12-16T02:28:00Z
   title: Vijesti na španjolskom jeziku
@@ -376,7 +394,7 @@
   description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
 - eventId: 1584726
   start: 2026-12-16T02:53:00Z
-  stop: 2026-12-16T02:56:00Z
+  stop: 2026-12-16T02:58:00Z
   title: 'Bez komentara: Palm Beach, SAD - Kineski predsjednik Xi došao u Mar-a-Lago na večeru s Trumpom i svjetskim čelnicima'
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   ageRating: 4
@@ -400,6 +418,7 @@
   - 1650568
   - 1650797
   - 1650988
+  - 1651556
   start: 2026-12-16T02:58:00Z
   stop: 2026-12-16T03:43:00Z
   title: Pregled dana
