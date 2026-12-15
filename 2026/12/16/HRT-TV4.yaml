@@ -9,7 +9,7 @@
   description: Najvažnije vijesti iz zemlje i svijeta, brojne reportaže, gostovanja istaknutih stručnjaka i komentatora u Dnevniku 2, u najgledanijoj informativnoj emisiji HTV-a. Uz sportske aktualnosti pogledajte i detaljnu vremensku prognozu za sljedeće dane.
 - eventId: 1584710
   start: 2026-12-16T00:58:00Z
-  stop: 2026-12-16T01:00:00Z
+  stop: 2026-12-16T00:59:00Z
   title: Vrijeme RH danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
@@ -25,6 +25,7 @@
   - 1644215
   - 1645222
   - 1646525
+  - 1647099
   start: 2026-12-16T00:59:00Z
   stop: 2026-12-16T01:00:00Z
   title: Vrijeme Europa danas
@@ -35,7 +36,7 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 40 mjesta u Europi - do 18 sati za taj dan, poslije za idući.
 - eventId: 1584712
   start: 2026-12-16T01:00:00Z
-  stop: 2026-12-16T01:01:00Z
+  stop: 2026-12-16T01:02:00Z
   title: Vrijeme Svijet danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
@@ -63,6 +64,7 @@
   - 1644216
   - 1645223
   - 1646526
+  - 1647100
   start: 2026-12-16T01:02:00Z
   stop: 2026-12-16T01:22:00Z
   title: 'Studio 4: Jutarnji intervju'
@@ -101,6 +103,7 @@
   - 1644217
   - 1645224
   - 1646527
+  - 1647101
   start: 2026-12-16T01:26:00Z
   stop: 2026-12-16T01:30:00Z
   title: Bez komentara
@@ -339,7 +342,7 @@
   description: 'Hoće li opstati koalicija HDZ-a i Domovinskog pokreta? Kakve će biti posljedice razmirica u vladajućoj većini? Komu sukobi i kompromisi u koaliciji donose korist, a komu štetu? Može li HDZ za vrijeme saborske blagdanske stanke složiti novu većinu? Što potresi u Vladi donose oporbi? Gosti su: - prof. emer. dr. sc. Smiljana Leinert Novosel, komunikacijska stručnjakinja, - Krešimir Macan, politički analitičar, - Jerko Trogrlić, komunikacijski stručnjak i politički analitičar Urednica i voditeljica: Zrinka Grancarić'
 - eventId: 1584741
   start: 2026-12-16T05:56:00Z
-  stop: 2026-12-16T05:58:00Z
+  stop: 2026-12-16T06:00:00Z
   title: Bez komentara
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   ageRating: 4
@@ -573,7 +576,7 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
 - eventId: 1584771
   start: 2026-12-16T09:35:00Z
-  stop: 2026-12-16T09:42:00Z
+  stop: 2026-12-16T09:45:00Z
   title: 'Studio 4: Sport'
   subtitle: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
   ageRating: 4
@@ -593,6 +596,7 @@
   - 1584772
   - 1645236
   - 1646528
+  - 1647102
   start: 2026-12-16T09:45:00Z
   stop: 2026-12-16T09:50:00Z
   title: Poslovne vijesti
@@ -614,6 +618,7 @@
   - 1584773
   - 1645237
   - 1646529
+  - 1647103
   start: 2026-12-16T09:50:00Z
   stop: 2026-12-16T10:00:00Z
   title: 'Studio 4: Znanost'
@@ -1268,6 +1273,14 @@
   ageRating: 4
   genre:
   - '128'
+- eventId: 1647104
+  start: 2026-12-16T21:15:00Z
+  stop: 2026-12-16T21:30:00Z
+  title: Manjinski mozaik
+  subtitle: Etnografska zbirka Palčava šiša ove je jeseni proslavila 20 godina postojanja. Rijedak je to i važan jubilej.
+  ageRating: 4
+  genre:
+  - '128'
 - eventId:
   - 1644340
   - 1646408
@@ -1289,6 +1302,14 @@
   genre:
   - '160'
   description: Emisija Deutsche Wellea donosi odgovore na pitanje kako živjeti u digitalno doba.
+- eventId: 1647105
+  start: 2026-12-16T21:31:00Z
+  stop: 2026-12-16T21:43:00Z
+  title: 'DW: Shift'
+  subtitle: Emisija Deutsche Wellea donosi odgovore na pitanje kako živjeti u digitalno doba.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 1644341
   - 1646409
@@ -1310,6 +1331,14 @@
   genre:
   - '160'
   description: U fokusu razgovaramo o temama koje zaokupljaju život. Od društvenih zbivanja do kulturnih događaja, naši sugovornici progovorit će i odgovoriti na sva ponekad osjetljiva pitanja o kojima se inače možda tek šapuće na kavi s prijateljima.
+- eventId: 1647106
+  start: 2026-12-16T21:44:00Z
+  stop: 2026-12-16T22:03:00Z
+  title: 'Studio 4: U fokusu'
+  subtitle: U fokusu razgovaramo o temama koje zaokupljaju život.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 1644342
   - 1646410
@@ -1331,6 +1360,7 @@
 - eventId:
   - 1645228
   - 1646533
+  - 1647107
   start: 2026-12-16T22:04:00Z
   stop: 2026-12-16T22:08:00Z
   title: '#REPORTAŽE'
@@ -1351,6 +1381,7 @@
   - 1585725
   - 1645229
   - 1646534
+  - 1647108
   start: 2026-12-16T22:08:00Z
   stop: 2026-12-16T22:10:00Z
   title: Bez komentara
