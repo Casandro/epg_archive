@@ -16,12 +16,20 @@
   - '160'
 - eventId: 1584596
   start: 2026-12-16T00:45:00Z
-  stop: 2026-12-16T04:40:00Z
+  stop: 2026-12-16T04:35:00Z
   title: Napovedujemo
   subtitle: Napovednik programa.
   ageRating: 4
   genre:
   - '160'
+- eventId: 1625513
+  start: 2026-12-16T04:35:00Z
+  stop: 2026-12-16T05:05:00Z
+  title: Odmevi
+  subtitle: Odmevi vsak delavnik ob 22.10 ponudijo sveže večerne novice ter analize najpomembnejših dogodkov dneva.
+  ageRating: 4
+  genre:
+  - '32'
 - eventId: 1584597
   start: 2026-12-16T04:40:00Z
   stop: 2026-12-16T05:10:00Z
@@ -30,6 +38,14 @@
   ageRating: 4
   genre:
   - '32'
+- eventId: 1625514
+  start: 2026-12-16T05:05:00Z
+  stop: 2026-12-16T05:20:00Z
+  title: Kultura
+  subtitle: Kultura je kratka aktualna informativna oddaja o kulturi in umetnosti, v kateri se praviloma izpostavljajo osrednji dogodki dneva. V njej najdejo prostor tudi mednarodne novice in problemske teme.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1584598
   start: 2026-12-16T05:10:00Z
   stop: 2026-12-16T05:20:00Z
@@ -40,12 +56,20 @@
   - '160'
 - eventId: 1584599
   start: 2026-12-16T05:20:00Z
-  stop: 2026-12-16T05:35:00Z
+  stop: 2026-12-16T05:30:00Z
   title: Šport
   subtitle: Zadnji pregled športnega dogajanja v dnevu je prelet dneva z vsemi najpomembnejšimi novicami, zlasti popoldanskimi in svežimi večernimi, ter napoved novega tekmovalnega dne.
   ageRating: 4
   genre:
   - '32'
+- eventId: 1625515
+  start: 2026-12-16T05:30:00Z
+  stop: 2026-12-16T06:00:00Z
+  title: Za sosedovo mizo
+  subtitle: Tokrat se podamo v Libanon. Spremljamo Rano, oblikovalko zvoka, ki rada kuha skupaj z drugimi ženskami.
+  ageRating: 4
+  genre:
+  - '128'
 - eventId: 1584600
   start: 2026-12-16T05:35:00Z
   stop: 2026-12-16T06:00:00Z
@@ -110,9 +134,17 @@
   ageRating: 4
 - eventId: 1584609
   start: 2026-12-16T09:40:00Z
-  stop: 2026-12-16T10:10:00Z
+  stop: 2026-12-16T10:05:00Z
   title: Na vrtu
   subtitle: S poljskim floristom vas tokrat popeljemo na vrh cvetličarskega mojstrstva. Nedavno smo imeli priložnost, da smo pri izdelovanju dekoracij spoznali aktualnega svetovnega prvaka v cvetličarstvu.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId: 1625516
+  start: 2026-12-16T10:05:00Z
+  stop: 2026-12-16T10:20:00Z
+  title: Televizijsko prodajno okno
+  subtitle: TV izložba.
   ageRating: 4
   genre:
   - '160'
@@ -124,6 +156,12 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1625517
+  start: 2026-12-16T10:20:00Z
+  stop: 2026-12-16T11:00:00Z
+  title: Vem!
+  subtitle: V posebni dobrodelni izdaji kviza Vem! v okviru akcije Eno srce bodo svoje znanje za pomoč otrokom iz socialno manj spodbudnih okolij preizkusile tri predstavnice Zveze prijateljev mladine.
+  ageRating: 4
 - eventId: 1584611
   start: 2026-12-16T10:25:00Z
   stop: 2026-12-16T11:00:00Z
@@ -175,6 +213,14 @@
   stop: 2026-12-16T13:00:00Z
   title: Globus
   subtitle: Kako živijo Sirci dve leti po strmoglavljenju diktature Bašarja Al Asada?
+  ageRating: 4
+  genre:
+  - '160'
+- eventId: 1625518
+  start: 2026-12-16T12:35:00Z
+  stop: 2026-12-16T13:00:00Z
+  title: Globus
+  subtitle: Silovita eksplozija v srbski tovarni razstreliva ni popolnoma uničila le tovarne, temveč je za seboj pustila tudi številne smrtne žrtve in veliko poškodovanih.
   ageRating: 4
   genre:
   - '160'
@@ -268,12 +314,18 @@
   - '32'
 - eventId: 1584632
   start: 2026-12-16T16:15:00Z
-  stop: 2026-12-16T16:45:00Z
+  stop: 2026-12-16T16:40:00Z
   title: TV klinika z Davidom Zupančičem
   subtitle: V tokratni oddaji bomo govorili o zdravljenju težav z medeničnim dnom pri ženskah.
   ageRating: 4
   genre:
   - '160'
+- eventId: 1625519
+  start: 2026-12-16T16:40:00Z
+  stop: 2026-12-16T17:20:00Z
+  title: Besedolov
+  subtitle: V posebni, dobrodelni različici Besedolova bomo moč besed uporabili za dober namen.
+  ageRating: 4
 - eventId: 1584633
   start: 2026-12-16T16:45:00Z
   stop: 2026-12-16T17:20:00Z
@@ -394,7 +446,7 @@
   start: 2026-12-16T23:30:00Z
   stop: 2026-12-16T23:50:00Z
   title: Takšno je življenje na kavču
-  subtitle: Oddaja o seriji Takšno je življenje.
+  subtitle: Vesna Slapar in Nina Rakovec, ki v nadaljevanki Takšno je življenje upodabljata Ireno in Nadjo, razkrivata, kaj prinaša druga sezona, kako se razvijata njuna lika in kaj se je dogajalo za kamerami.
   ageRating: 4
   genre:
   - '160'

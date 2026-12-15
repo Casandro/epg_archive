@@ -24,17 +24,25 @@
   - '32'
 - eventId: 1554663
   start: 2026-12-15T05:15:00Z
-  stop: 2026-12-15T05:30:00Z
+  stop: 2026-12-15T05:25:00Z
   title: Kultura
   subtitle: Kultura je kratka aktualna informativna oddaja o kulturi in umetnosti, v kateri se praviloma izpostavljajo osrednji dogodki dneva. V njej najdejo prostor tudi mednarodne novice in problemske teme.
   ageRating: 4
   genre:
   - '160'
-- eventId: 1554664
-  start: 2026-12-15T05:30:00Z
-  stop: 2026-12-15T05:35:00Z
+- eventId: 1625501
+  start: 2026-12-15T05:25:00Z
+  stop: 2026-12-15T05:30:00Z
   title: Šport
   subtitle: Zadnji pregled športnega dogajanja v dnevu je prelet dneva z vsemi najpomembnejšimi novicami, zlasti popoldanskimi in svežimi večernimi, ter napoved novega tekmovalnega dne.
+  ageRating: 4
+  genre:
+  - '32'
+- eventId: 1554664
+  start: 2026-12-15T05:30:00Z
+  stop: 2026-12-15T06:00:00Z
+  title: Za sosedovo mizo
+  subtitle: Finistčre je najzahodnejši del Bretanje in se kot velik rt zajeda v Atlantik. Ime izvira iz latinskega Finis Terrć in pomeni konec zemlje. Onkraj skalnatih otokov ob obali je le še ocean. Prebivalci...
   ageRating: 4
   genre:
   - '32'
@@ -96,10 +104,18 @@
   - '32'
 - eventId: 1554672
   start: 2026-12-15T09:05:00Z
-  stop: 2026-12-15T09:45:00Z
+  stop: 2026-12-15T09:40:00Z
   title: Besedolov
   subtitle: Uganjena beseda v Besedolovu lahko pomeni napredovanje v naslednji krog, uvrstitev v finale in na koncu morda tudi denarno nagrado 1000 evrov. Kdo bo tokat najbolj prepričljiv lovec na besede?
   ageRating: 4
+- eventId: 1625502
+  start: 2026-12-15T09:40:00Z
+  stop: 2026-12-15T09:55:00Z
+  title: Televizijsko prodajno okno
+  subtitle: TV izložba.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1554673
   start: 2026-12-15T09:45:00Z
   stop: 2026-12-15T10:00:00Z
@@ -108,6 +124,12 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1625503
+  start: 2026-12-15T09:55:00Z
+  stop: 2026-12-15T10:30:00Z
+  title: Vem!
+  subtitle: V zabavnem kvizu trije tekmovalci odgovarjajo na enostavna vprašanja.
+  ageRating: 4
 - eventId: 1554674
   start: 2026-12-15T10:00:00Z
   stop: 2026-12-15T10:45:00Z
@@ -118,7 +140,7 @@
   start: 2026-12-15T10:45:00Z
   stop: 2026-12-15T11:00:00Z
   title: Televizijsko prodajno okno
-  subtitle: TV izložba.
+  subtitle: Decembrskih dni ne zaznamujejo le vonj po cimetu in božične pesmi na radiju, temveč tudi praznična filmska nostalgija.
   ageRating: 4
   genre:
   - '160'
@@ -156,9 +178,17 @@
   - '32'
 - eventId: 1554680
   start: 2026-12-15T12:35:00Z
-  stop: 2026-12-15T12:50:00Z
+  stop: 2026-12-15T12:45:00Z
   title: Zrcalo tedna
   subtitle: Redna tedenska oddaja Zunanjepolitične redakcije, ki gledalcu ponuja pregled dogajanj po svetu v politiki, gospodarstvu in kulturi, ustvarjajo pa jo novinarke in novinarji Zunanjepolitične redakcije.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId: 1625505
+  start: 2026-12-15T12:45:00Z
+  stop: 2026-12-15T13:15:00Z
+  title: Mestne promenade
+  subtitle: Tržič se je kot urbano naselje izoblikoval med hribi ob pomembni prometni cesti, ki je povezovala Kranjsko in Koroško, kulturni spomeniki pa pričajo o njegovem nekdanjem ugledu.
   ageRating: 4
   genre:
   - '160'
@@ -170,11 +200,27 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1625506
+  start: 2026-12-15T13:15:00Z
+  stop: 2026-12-15T13:45:00Z
+  title: Rojaki
+  subtitle: Oddaja "Rojaki" je most med domovino in Slovenci, ki živijo zunaj njenih meja. Pesem, literatura, folklora in številne druge oblike izražanja ohranjajo živo slovensko besedo in tradicijo.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1554682
   start: 2026-12-15T13:20:00Z
   stop: 2026-12-15T13:50:00Z
   title: Rojaki
   subtitle: Oddaja "Rojaki" je most med domovino in Slovenci, ki živijo zunaj njenih meja. Pesem, literatura, folklora in številne druge oblike izražanja ohranjajo živo slovensko besedo in tradicijo.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId: 1625507
+  start: 2026-12-15T13:45:00Z
+  stop: 2026-12-15T14:00:00Z
+  title: Televizijsko prodajno okno
+  subtitle: TV izložba.
   ageRating: 4
   genre:
   - '160'
@@ -186,6 +232,14 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1625508
+  start: 2026-12-15T14:00:00Z
+  stop: 2026-12-15T14:30:00Z
+  title: Kanape/Kanapé
+  subtitle: Oddaja Kanape/Kanapé je namenjena mladim. V njej objavljamo prispevke o življenu mladih v Prekmurju, pogovori s predstavniki estrade.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1554684
   start: 2026-12-15T14:05:00Z
   stop: 2026-12-15T14:35:00Z
@@ -194,11 +248,27 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1625509
+  start: 2026-12-15T14:30:00Z
+  stop: 2026-12-15T14:40:00Z
+  title: Brina
+  subtitle: Mami in oči se odpravita na pohodniško potepanje. Otroci Brina, Binka, Mufka in Sami so njuni nahrbtniki.
+  ageRating: 4
+  genre:
+  - '128'
 - eventId: 1554685
   start: 2026-12-15T14:35:00Z
   stop: 2026-12-15T14:45:00Z
   title: Brina
   subtitle: Mami in oči se odpravita na pohodniško potepanje. Otroci Brina, Binka, Mufka in Sami so njuni nahrbtniki.
+  ageRating: 4
+  genre:
+  - '128'
+- eventId: 1625510
+  start: 2026-12-15T14:40:00Z
+  stop: 2026-12-15T14:45:00Z
+  title: Brina
+  subtitle: Brina z Binko in starši uživa počitnice na taborjenju. Spoprijatelji se z Jean-Lucom.
   ageRating: 4
   genre:
   - '128'
@@ -212,6 +282,14 @@
   - '128'
 - eventId: 1554687
   start: 2026-12-15T14:55:00Z
+  stop: 2026-12-15T15:50:00Z
+  title: Stoletje pisanja za mir
+  subtitle: Dokumentarni film Stoletje pisanja za mir ob stoletnici Slovenskega PEN-a predstavlja ključne mejnike njegove zgodovine ter dolgoletna prizadevanja slovenskih književnikov in književnic za svobodo.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId: 1625511
+  start: 2026-12-15T15:00:00Z
   stop: 2026-12-15T15:50:00Z
   title: Stoletje pisanja za mir
   subtitle: Dokumentarni film Stoletje pisanja za mir ob stoletnici Slovenskega PEN-a predstavlja ključne mejnike njegove zgodovine ter dolgoletna prizadevanja slovenskih književnikov in književnic za svobodo.
@@ -254,7 +332,7 @@
   start: 2026-12-15T16:15:00Z
   stop: 2026-12-15T16:45:00Z
   title: O živalih in ljudeh
-  subtitle: Človeku so živali že od začetka njegovega obstoja pomagale preživeti. Vsak, ki ima za družabnika psa, mačko, konja ali drugo žival, ve, da so živali za človeka preprosto zdravilne.
+  subtitle: Predstavili bomo delo organizacije SVSP, ki pomaga zapuščenim živalim, spoznali ilustratorko Hano Stupica in njeno psičko ter izvedeli, kako lahko živalim olajšamo decembrski in novoletni stres.
   ageRating: 4
   genre:
   - '160'
@@ -279,6 +357,12 @@
   stop: 2026-12-15T17:55:00Z
   title: Vem!
   subtitle: V zabavnem kvizu trije tekmovalci odgovarjajo na enostavna vprašanja.
+  ageRating: 4
+- eventId: 1625512
+  start: 2026-12-15T17:20:00Z
+  stop: 2026-12-15T17:55:00Z
+  title: Vem!
+  subtitle: V posebni dobrodelni izdaji kviza Vem! v okviru akcije Eno srce bodo svoje znanje za pomoč otrokom iz socialno manj spodbudnih okolij preizkusile tri predstavnice Zveze prijateljev mladine.
   ageRating: 4
 - eventId: 1554696
   start: 2026-12-15T17:55:00Z
@@ -338,7 +422,7 @@
   start: 2026-12-15T20:35:00Z
   stop: 2026-12-15T21:05:00Z
   title: Globus
-  subtitle: Kako živijo Sirci dve leti po strmoglavljenju diktature Bašarja Al Asada?
+  subtitle: Silovita eksplozija v srbski tovarni razstreliva ni popolnoma uničila le tovarne, temveč je za seboj pustila tudi številne smrtne žrtve in veliko poškodovanih.
   ageRating: 4
   genre:
   - '160'
