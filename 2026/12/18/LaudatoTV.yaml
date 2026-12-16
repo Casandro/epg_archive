@@ -12,6 +12,7 @@
   ageRating: 4
   genre:
   - '160'
+  description: Postoje putovanja koja se gledaju. I putovanja koja se pamte. Gdje kamen čuva korake, a tišina govori više od riječi. Pridružite nam se na hrvatskom hodočašću u Svetu Zemlju - na putu kroz Nazaret, Galileju, Betlehem i Jeruzalem. U zemlji gdje je Isus živio, učio i činio čudesa... i ostavio trag koji i danas mijenja čovjeka. Od trenutaka svjetla i radosti - do trenutaka kušnje, križa... i nade koja pobjeđuje.
 - eventId: 1654525
   start: 2026-12-18T00:08:00Z
   stop: 2026-12-18T01:48:00Z
@@ -34,6 +35,7 @@
   ageRating: 4
   genre:
   - '160'
+  description: 'Emisija "Otvori spomenar!" posvećena je heroju Domovinskog rata, Jean Michelu Nicolieru i svim hrvatskim braniteljima koji su položili svoj život za domovinu. Gosti emisije su Jean Michelova majka, draga gospođa Lyliane Fournier i obiteljski prijatelj, gospodin Herve Rousseau. Prepuna emocija i istovremeno snage koja dolazi od dragog Boga, Jean Michelova majka govorit će o teškim i bolnim godinama, ali se prisjetiti i djetinjstva Jean Michela i njegove braće. Gospođa Lilian će nam otkriti i kako joj je Gospodin darovao snagu da izdrži sve i kako se osjeća nakon svega što je prošla. Kako i sama kaže: "Jean Michel je živ, jer živi u njenom srcu i srcu njenih sinova." Jean Michel i svi naši branitelji zauvijek žive i u srcima hrvatskog naroda, jer kako kaže dobro nam znana pjesma: Heroji se nikad ne zaboravljaju.'
 - eventId: 1654526
   start: 2026-12-18T01:48:00Z
   stop: 2026-12-18T02:44:00Z
@@ -49,12 +51,13 @@
   description: Isus ispunjava čežnju Izraela za savršenim kraljem, savršenim Davidom. Kako bi uspostavio novo Božje kraljevstvo, Isus mora slomiti zlo i nefunkcionalno svjetovno kraljevstvo Sotone. Ali on to čini na vrlo neobičan način - kroz oprost, nenasilje i mir.
 - eventId: 1658503
   start: 2026-12-18T02:43:00Z
-  stop: 2026-12-18T03:08:00Z
-  title: Svećenik, prorok, kralj
+  stop: 2026-12-18T03:09:00Z
+  title: Svećenik, prorok, kralj, Priest, Prophet, King
   subtitle: Isus ispunjava čežnju Izraela za savršenim kraljem, savršenim Davidom. Kako bi uspostavio novo Božje kraljevstvo, Isus mora slomiti zlo i nefunkcionalno svjetovno kraljevstvo Sotone.
   ageRating: 4
   genre:
   - '160'
+  description: Isus ispunjava čežnju Izraela za savršenim kraljem, savršenim Davidom. Kako bi uspostavio novo Božje kraljevstvo, Isus mora slomiti zlo i nefunkcionalno svjetovno kraljevstvo Sotone. Ali on to čini na vrlo neobičan način - kroz oprost, nenasilje i mir.
 - eventId: 1654527
   start: 2026-12-18T02:44:00Z
   stop: 2026-12-18T03:09:00Z
@@ -77,7 +80,9 @@
   ageRating: 4
   genre:
   - '128'
-- eventId: 1613687
+- eventId:
+  - 1613687
+  - 1684036
   start: 2026-12-18T03:09:00Z
   stop: 2026-12-18T03:54:00Z
   title: Nova misija
@@ -107,6 +112,11 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1684037
+  start: 2026-12-18T03:54:00Z
+  stop: 2026-12-18T04:23:00Z
+  title: Život na stijeni
+  subtitle: Religijski
 - eventId: 1658985
   start: 2026-12-18T04:22:00Z
   stop: 2026-12-18T04:30:00Z
@@ -115,6 +125,11 @@
   ageRating: 4
   genre:
   - '32'
+- eventId: 1684038
+  start: 2026-12-18T04:23:00Z
+  stop: 2026-12-18T04:31:00Z
+  title: Vijesti iz Vatikana
+  subtitle: Informativni
 - eventId: 1613689
   start: 2026-12-18T04:24:00Z
   stop: 2026-12-18T04:32:00Z
@@ -138,12 +153,13 @@
   - '160'
 - eventId: 1658987
   start: 2026-12-18T04:31:00Z
-  stop: 2026-12-18T05:00:00Z
-  title: Krunica
+  stop: 2026-12-18T04:32:00Z
+  title: Osobna posveta Bezgrješnom Srcu Marijinu
   subtitle: Molimo zajedno molitvu krunice Blažene Djevice Marije.
   ageRating: 4
   genre:
   - '160'
+  description: Osobna posveta Bezgrješnom Srcu Marijinu
 - eventId: 1613690
   start: 2026-12-18T04:32:00Z
   stop: 2026-12-18T04:34:00Z
@@ -153,6 +169,12 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1684039
+  start: 2026-12-18T04:32:00Z
+  stop: 2026-12-18T04:56:00Z
+  title: Krunica, Krunica Blažene Djevice Marije
+  subtitle: Religijski
+  description: Molimo zajedno molitvu Krunice Blažene Djevice Marije.
 - eventId: 1579635
   start: 2026-12-18T04:33:00Z
   stop: 2026-12-18T05:00:00Z
@@ -167,6 +189,16 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1684040
+  start: 2026-12-18T04:56:00Z
+  stop: 2026-12-18T04:59:00Z
+  title: Klapa sv. Juraj HRM - Zdravo Djevo, Klapa sv. Juraj HRM - Zdravo Djevo
+  subtitle: Glazbeni
+- eventId: 1684041
+  start: 2026-12-18T04:59:00Z
+  stop: 2026-12-18T05:50:00Z
+  title: 'Sveta Misa Zornica: Karlovac, Sveta Misa: Karlovac'
+  subtitle: Religijski
 - eventId: 1579636
   start: 2026-12-18T05:00:00Z
   stop: 2026-12-18T05:55:00Z
@@ -175,6 +207,18 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1684042
+  start: 2026-12-18T05:50:00Z
+  stop: 2026-12-18T05:54:00Z
+  title: Zbor mladih varaždinske katedrale - Rosite nebesa odozgor
+  subtitle: Glazbeni
+  description: Zbor mladih varaždinske katedrale - Rosite nebesa odozgor
+- eventId: 1684043
+  start: 2026-12-18T05:54:00Z
+  stop: 2026-12-18T06:41:00Z
+  title: Izdvojeno
+  subtitle: Religijski
+  description: Nakon višegodišnjeg čekanja zajednica Arka Korablja dobila je sve potrebne dozvole za gradnju novog centra zajednice u zagrebačkoj Trnavi. U tom procesu potrebna im je pomoć svih nas kako bi 23 člana, a uskoro, nadamo se i više njih, mogli živjeti u sigurnosti, prijateljstvu, miru i s osjećajem da negdje pripadaju. O novim projektima Arke govori Miron Perić, predsjednik Udruge Arka Korablja Zagreb.
 - eventId: 1579637
   start: 2026-12-18T05:55:00Z
   stop: 2026-12-18T06:45:00Z
@@ -414,13 +458,18 @@
   - '32'
 - eventId: 1580162
   start: 2026-12-18T18:10:00Z
-  stop: 2026-12-18T19:02:00Z
+  stop: 2026-12-18T19:01:00Z
   title: Generacija plus
   subtitle: '"Ne treba ti nitko, bolje ti je da si sama.." Ovakve savjete često čujemo, ali zapravo nas dovode do usamljenosti. Je li danas u trendu biti sam i je li normalno osjećati se usamljeno?'
   description: '"Ne treba ti nitko, bolje ti je da si sama.." Ovakve savjete često čujemo, ali zapravo nas dovode do usamljenosti. Je li danas u trendu biti sam i je li normalno osjećati se usamljeno? Zašto je usamljenost toliko bolno iskustvo i kakve posljedice ostavlja na nas? Što učiniti ako si usamljen i je li u redu ponekad biti sam?'
   ageRating: 4
   genre:
   - '160'
+- eventId: 1684352
+  start: 2026-12-18T19:01:00Z
+  stop: 2026-12-18T19:09:00Z
+  title: Vijesti iz Vatikana
+  subtitle: Informativni
 - eventId: 1580163
   start: 2026-12-18T19:02:00Z
   stop: 2026-12-18T19:10:00Z
@@ -429,6 +478,12 @@
   ageRating: 4
   genre:
   - '32'
+- eventId: 1684353
+  start: 2026-12-18T19:09:00Z
+  stop: 2026-12-18T20:00:00Z
+  title: Izdvojeno
+  subtitle: Religijski
+  description: Istinsko oslobođenje dolazi kroz vjeru i aktivan odnos s Bogom. Francesco Vaiasuso, poznat po knjizi Moje posjednuće, podijelit će svoje osobno iskustvo duhovne borbe i puta do oslobođenja, ističući važnost obraćenja, življenja vjere i pouzdanja u Kristovu prisutnost. Njegovo svjedočanstvo poticaj je da osvijestimo svoj identitet u Kristu i snagu vjere koja nas vodi kroz sve životne i duhovne borbe.
 - eventId: 1580164
   start: 2026-12-18T19:10:00Z
   stop: 2026-12-18T20:00:00Z
@@ -472,6 +527,12 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1684074
+  start: 2026-12-18T22:16:00Z
+  stop: 2026-12-18T22:30:00Z
+  title: Uđi u Arku, Uđi u Arku
+  subtitle: Dokumentarni
+  description: U društvu postoje predrasude o tome da su osobe s intelektualnim teškoćama teret, često i sramota. Zajednica Arka ruši te predrasude tvrdeći da oni nisu samo ranjiva skupina u društvu koja treba pomoć, nego da i oni svijetu mogu mnogo toga pružiti- radost, autentičnost, ljubav, najtopliju podršku potrebnu svakom od nas i prijateljstvo koje nas mijenja. Uđi u arku poziv je svima da zajedno gradimo čovječnije društvo za svakog njegovog člana.
 - eventId: 1580169
   start: 2026-12-18T22:30:00Z
   stop: 2026-12-18T22:31:00Z
@@ -484,11 +545,12 @@
 - eventId: 1654551
   start: 2026-12-18T22:31:00Z
   stop: 2026-12-18T23:02:00Z
-  title: Krunica
+  title: Krunica, Krunica Blažene Djevice Marije
   subtitle: Molimo zajedno molitvu krunice Blažene Djevice Marije.
   ageRating: 4
   genre:
   - '160'
+  description: Molimo zajedno molitvu Krunice Blažene Djevice Marije.
 - eventId: 1580170
   start: 2026-12-18T23:01:00Z
   stop: 2026-12-18T23:09:00Z
