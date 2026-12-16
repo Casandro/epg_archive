@@ -57,6 +57,8 @@
   widescreen: true
   subtitled: true
   hd: true
+  genre:
+  - '16'
 - eventId: 1080560
   start: 2026-12-25T05:20:00Z
   stop: 2026-12-25T05:25:00Z
@@ -77,7 +79,7 @@
 - eventId: 1080666
   start: 2026-12-25T06:45:00Z
   stop: 2026-12-25T07:15:00Z
-  title: Shaun das Schaf - Die Lamas des Farmers
+  title: Shaun, das Schaf - Die Lamas des Farmers
   subtitle: Spielfilm Großbritannien 2015
   genre:
   - '16'
@@ -106,7 +108,7 @@
   start: 2026-12-25T09:00:00Z
   stop: 2026-12-25T10:00:00Z
   title: Frau Holle
-  subtitle: Spielfilm Deutschland 2008
+  subtitle: Fernsehfilm Deutschland 2008
   genre:
   - '16'
   widescreen: true
@@ -116,12 +118,13 @@
   start: 2026-12-25T10:00:00Z
   stop: 2026-12-25T11:00:00Z
   title: Schneewittchen
-  subtitle: Spielfilm Deutschland 2009
+  subtitle: Fernsehfilm Deutschland 2009
   genre:
   - '16'
   widescreen: true
   subtitled: true
   hd: true
+  ageRating: 6
 - eventId: 1080769
   start: 2026-12-25T11:00:00Z
   stop: 2026-12-25T11:10:00Z
@@ -133,7 +136,7 @@
   start: 2026-12-25T11:10:00Z
   stop: 2026-12-25T12:10:00Z
   title: Die Prinzessin auf der Erbse
-  subtitle: Spielfilm Deutschland 2010
+  subtitle: Fernsehfilm Deutschland 2010
   genre:
   - '16'
   widescreen: true
@@ -187,6 +190,7 @@
   widescreen: true
   subtitled: true
   hd: true
+  ageRating: 6
 - eventId: 1080843
   start: 2026-12-25T17:30:00Z
   stop: 2026-12-25T19:00:00Z
@@ -195,6 +199,8 @@
   widescreen: true
   subtitled: true
   hd: true
+  genre:
+  - '112'
 - eventId: 1080872
   start: 2026-12-25T19:00:00Z
   stop: 2026-12-25T19:10:00Z
@@ -240,17 +246,18 @@
   start: 2026-12-25T22:25:00Z
   stop: 2026-12-25T23:55:00Z
   title: Ottilie von Faber-Castell - Eine mutige Frau (1/2)
-  subtitle: Spielfilm Deutschland 2019
+  subtitle: Fernsehfilm Deutschland 2019
   genre:
   - '16'
   widescreen: true
   subtitled: true
   hd: true
+  ageRating: 12
 - eventId: 1080984
   start: 2026-12-25T23:55:00Z
   stop: 2026-12-26T01:28:00Z
   title: Ottilie von Faber-Castell - Eine mutige Frau (2/2)
-  subtitle: Spielfilm Deutschland 2019
+  subtitle: Fernsehfilm Deutschland 2019
   ageRating: 12
   genre:
   - '16'
