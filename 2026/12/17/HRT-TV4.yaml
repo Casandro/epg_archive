@@ -279,7 +279,7 @@
   description: Središnji politički talk show HTV-a u kojem se svake večeri od ponedjeljka do četvrtka uz relevantne goste suprotstavljenih stajališta analizira politička tema dana.
 - eventId: 1618808
   start: 2026-12-17T05:56:00Z
-  stop: 2026-12-17T06:00:00Z
+  stop: 2026-12-17T05:58:00Z
   title: Bez komentara
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   ageRating: 4
@@ -522,14 +522,16 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
 - eventId: 1618858
   start: 2026-12-17T09:35:00Z
-  stop: 2026-12-17T09:45:00Z
+  stop: 2026-12-17T09:42:00Z
   title: 'Studio 4: Sport'
   subtitle: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
   ageRating: 4
   genre:
   - '160'
   description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
-- eventId: 1672094
+- eventId:
+  - 1672094
+  - 1672815
   start: 2026-12-17T09:42:00Z
   stop: 2026-12-17T09:47:00Z
   title: Poslovne vijesti
@@ -546,7 +548,9 @@
   genre:
   - '32'
   description: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
-- eventId: 1672095
+- eventId:
+  - 1672095
+  - 1672816
   start: 2026-12-17T09:47:00Z
   stop: 2026-12-17T09:55:00Z
   title: 'Studio 4: Znanost'
@@ -563,7 +567,9 @@
   genre:
   - '160'
   description: Kratki pregled aktualnosti iz svijeta znanosti.
-- eventId: 1672096
+- eventId:
+  - 1672096
+  - 1672817
   start: 2026-12-17T09:55:00Z
   stop: 2026-12-17T10:00:00Z
   title: Bez komentara
@@ -661,14 +667,16 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
 - eventId: 1618871
   start: 2026-12-17T11:20:00Z
-  stop: 2026-12-17T11:30:00Z
+  stop: 2026-12-17T11:28:00Z
   title: 'Studio 4: Kultura'
   subtitle: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja.
   ageRating: 4
   genre:
   - '160'
   description: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života. Prvi, najbrži i najrelevantniji - Studio 4.
-- eventId: 1672097
+- eventId:
+  - 1672097
+  - 1672818
   start: 2026-12-17T11:28:00Z
   stop: 2026-12-17T11:30:00Z
   title: Bez komentara
@@ -1141,7 +1149,7 @@
   description: Tjedni vanjskopolitički magazin koji informira, približava i analizira svjetske događaje, procese, izazove i prijetnje.
 - eventId: 1618957
   start: 2026-12-17T19:30:00Z
-  stop: 2026-12-17T19:55:00Z
+  stop: 2026-12-17T20:00:00Z
   title: 'Labirint: Ivan Šibl - Ličnost protiv dvoličnosti'
   subtitle: Od zagrebačkog ilegalca i partizanskog generala do čelnog čovjeka Radiotelevizije Zagreb, predsjednika Dinama i književnika čija su djela ostavila trag u hrvatskoj kinematografiji - životni put.
   ageRating: 4
@@ -1176,6 +1184,12 @@
   title: Pregled dana
   subtitle: ' '
   description: Pregled sadržaja iz zemlje i svijeta prikazanih u emisiji Studio 4. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života.
+- eventId: 1672819
+  start: 2026-12-17T20:05:00Z
+  stop: 2026-12-17T20:45:00Z
+  title: Pregled dana
+  subtitle: ' '
+  description: Pregled sadržaja iz zemlje i svijeta prikazanih u emisiji Studio 4. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života.
 - eventId: 1618960
   start: 2026-12-17T20:45:00Z
   stop: 2026-12-17T21:12:00Z
@@ -1199,6 +1213,12 @@
   title: 'DW: Global Us'
   subtitle: ' '
   description: Osam milijardi ljudi živi na Zemlji i povezani smo bolje no što je to bilo ikada prije. Nove ideje o tome kako to najbolje iskoristiti, donosi Global Us.
+- eventId: 1672820
+  start: 2026-12-17T20:50:00Z
+  stop: 2026-12-17T21:12:00Z
+  title: 'DW: Global Us'
+  subtitle: ' '
+  description: Osam milijardi ljudi živi na Zemlji i povezani smo bolje no što je to bilo ikada prije. Nove ideje o tome kako to najbolje iskoristiti, donosi Global Us.
 - eventId:
   - 1618962
   - 1672613
@@ -1216,6 +1236,12 @@
   title: Svijet znanosti
   subtitle: ' '
   description: NASA je nedavno objavila prve fotografije koja je zabilježio svemirski Teleskop Roman. Prvih sedam objavljenih fotografija oduševilo je svijet nevjerojatnom rezolucijom, a tim povodom razgovaramo sa znanstvenicom Ivom Laginjom, koja radi na toj uzbudljivoj misiji. Koliko su traumatske dentalne ozljede česte među djecom istražili su na Stomatološkom fakultetu u Zagrebu.  Sjećate li se Nema, male narančasto-bijele ribe proslavljene u animiranom filmu? Što im se događa tijekom morskog toplinskog vala?
+- eventId: 1672821
+  start: 2026-12-17T21:16:00Z
+  stop: 2026-12-17T21:44:00Z
+  title: Svijet znanosti
+  subtitle: ' '
+  description: NASA je nedavno objavila prve fotografije koja je zabilježio svemirski Teleskop Roman. Prvih sedam objavljenih fotografija oduševilo je svijet nevjerojatnom rezolucijom, a tim povodom razgovaramo sa znanstvenicom Ivom Laginjom, koja radi na toj uzbudljivoj misiji. Koliko su traumatske dentalne ozljede česte među djecom istražili su na Stomatološkom fakultetu u Zagrebu.  Sjećate li se Nema, male narančasto-bijele ribe proslavljene u animiranom filmu? Što im se događa tijekom morskog toplinskog vala?
 - eventId:
   - 1618963
   - 1672614
@@ -1227,7 +1253,9 @@
   genre:
   - '160'
   description: Tjednih 20 zelenih minuta razgovora o svim aspektima zaštite okoliša, prirode i održivog razvoja.
-- eventId: 1672102
+- eventId:
+  - 1672102
+  - 1672822
   start: 2026-12-17T21:47:00Z
   stop: 2026-12-17T22:04:00Z
   title: 'Studio 4: Zelena linija'
