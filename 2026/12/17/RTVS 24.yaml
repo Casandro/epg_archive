@@ -413,7 +413,7 @@
   - '33'
 - eventId: 1669742
   start: 2026-12-17T22:50:00Z
-  stop: 2026-12-17T22:55:00Z
+  stop: 2026-12-17T23:00:00Z
   title: Hymna SR (14)
   description: ' (2025)'
   genre:
@@ -426,7 +426,9 @@
   genre:
   - '32'
   subtitle: Aktuálne témy z rôznych uhlov pohľadu. Moderovaná diskusia so zaujímavými hosťami.
-- eventId: 1482964
+- eventId:
+  - 1482964
+  - 1672534
   start: 2026-12-17T23:00:00Z
   stop: 2026-12-17T23:50:00Z
   title: Komentáre dňa (152)
@@ -447,5 +449,13 @@
   stop: 2026-12-18T00:40:00Z
   title: Správy "N" (351)
   description: ' (2026)'
+  genre:
+  - '33'
+- eventId: 1672535
+  start: 2026-12-17T23:50:00Z
+  stop: 2026-12-18T00:00:00Z
+  title: Počasie (351)
+  subtitle: Každý pracovný deň vám prinášame predpoveď počasia.
+  description: Každý pracovný deň vám prinášame predpoveď počasia. (2026)
   genre:
   - '33'
