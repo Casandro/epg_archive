@@ -1555,6 +1555,17 @@
   widescreen: true
 - eventId: 1684317
   start: 2026-12-16T22:07:02Z
+  stop: 2026-12-16T22:32:03Z
+  title: Zprávy ve 23
+  subtitle: Nejdůležitější události dne v ČR i ve světě.
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '32'
+  widescreen: true
+- eventId: 1684570
+  start: 2026-12-16T22:07:02Z
   stop: 2026-12-16T22:32:00Z
   title: Zprávy ve 23
   subtitle: Nejdůležitější události dne v ČR i ve světě.
@@ -1620,19 +1631,7 @@
 - eventId:
   - 1438887
   - 1442065
-  start: 2026-12-16T23:10:00Z
-  stop: 2026-12-17T00:00:00Z
-  title: Studio ČT24
-  subtitle: Aktuální rozhovory na aktuální témata v ČR i ve světě.
-  description: |-
-    HDTV
-    Skryté titulky
-  genre:
-  - '32'
-  widescreen: true
-  subtitled: true
-  hd: true
-- eventId: 1683222
+  - 1683222
   start: 2026-12-16T23:10:00Z
   stop: 2026-12-16T23:59:00Z
   title: Studio ČT24
@@ -1643,6 +1642,8 @@
   genre:
   - '32'
   widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1683132
   start: 2026-12-16T23:14:44Z
   stop: 2026-12-17T00:03:44Z
@@ -1654,7 +1655,9 @@
   genre:
   - '32'
   widescreen: true
-- eventId: 1683223
+- eventId:
+  - 1683223
+  - 1684572
   start: 2026-12-16T23:59:00Z
   stop: 2026-12-17T00:09:00Z
   title: Zprávy
