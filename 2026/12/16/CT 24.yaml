@@ -741,6 +741,16 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1673855
+  start: 2026-12-16T14:29:50Z
+  stop: 2026-12-16T14:32:50Z
+  title: Zprávy
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '32'
+  widescreen: true
 - eventId:
   - 1438917
   - 1442027
@@ -755,6 +765,17 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1673856
+  start: 2026-12-16T14:32:50Z
+  stop: 2026-12-16T14:39:50Z
+  title: Studio ČT24
+  subtitle: 'Téma: AfD chce vypovědět smlouvy o veřejnoprávním vysílání.'
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '35'
+  widescreen: true
 - eventId:
   - 1438918
   - 1442028
@@ -770,7 +791,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1673528
+- eventId:
+  - 1673528
+  - 1673779
   start: 2026-12-16T14:34:55Z
   stop: 2026-12-16T14:41:55Z
   title: Studio ČT24
@@ -780,6 +803,17 @@
     Skryté titulky
   genre:
   - '35'
+  widescreen: true
+- eventId: 1673857
+  start: 2026-12-16T14:39:50Z
+  stop: 2026-12-16T15:00:00Z
+  title: Ekonomika ČT24
+  subtitle: 'Témata: Ceny průmyslových výrobců, Jak moc se ceny výrobců promítnou do spotřebitelských cen, Předvánoční brigády v Česku, Vývoj odměn sezónních pracovníků, Poptávka zaměstnavatelů po sezónní pracovní síle.'
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '128'
   widescreen: true
 - eventId:
   - 1438919
@@ -799,7 +833,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1673529
+- eventId:
+  - 1673529
+  - 1673780
   start: 2026-12-16T14:41:55Z
   stop: 2026-12-16T15:00:00Z
   title: Ekonomika ČT24
@@ -813,6 +849,7 @@
 - eventId:
   - 1438920
   - 1442035
+  - 1673858
   start: 2026-12-16T15:00:00Z
   stop: 2026-12-16T15:30:00Z
   title: Zprávy v 16
