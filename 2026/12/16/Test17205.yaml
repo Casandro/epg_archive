@@ -149,7 +149,7 @@
   hd: true
 - eventId: 1649655
   start: 2026-12-16T05:15:00Z
-  stop: 2026-12-16T05:30:00Z
+  stop: 2026-12-16T06:00:00Z
   title: Couleurs locales
   description: (Rediffusion)
   genre:
@@ -189,7 +189,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1445103
+- eventId:
+  - 1445103
+  - 1660352
   start: 2026-12-16T06:00:00Z
   stop: 2026-12-16T07:00:00Z
   title: La Matinale

@@ -170,7 +170,7 @@
   hd: true
 - eventId: 1515795
   start: 2026-12-16T01:35:00Z
-  stop: 2026-12-16T01:40:00Z
+  stop: 2026-12-16T02:00:00Z
   title: Sportflash
   subtitle: Die Sportnews des Tages
   description: |-
@@ -180,6 +180,7 @@
   - '64'
   widescreen: true
   hd: true
+  subtitled: true
 - eventId: 1515796
   start: 2026-12-16T01:40:00Z
   stop: 2026-12-16T01:45:00Z
@@ -229,6 +230,16 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1660346
+  start: 2026-12-16T02:00:00Z
+  stop: 2026-12-16T02:05:00Z
+  title: Meteo
+  subtitle: Spätausgabe
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1443667
   start: 2026-12-16T02:05:00Z
   stop: 2026-12-16T02:30:00Z
@@ -237,6 +248,18 @@
   - '32'
   widescreen: true
   subtitled: true
+  hd: true
+- eventId: 1660347
+  start: 2026-12-16T02:05:00Z
+  stop: 2026-12-16T02:15:00Z
+  title: Sportflash
+  subtitle: Die Sportnews des Tages
+  description: |-
+    Aktionen, Reaktionen, Emotionen - der «Sportflash» bringt das Sportgeschehen aus aller Welt in wenigen Minuten auf den Punkt. Immer mit den wichtigsten News und den besten Bildern des Tages.
+    Schweiz 2026
+  genre:
+  - '64'
+  widescreen: true
   hd: true
 - eventId: 1515798
   start: 2026-12-16T02:10:00Z
@@ -251,7 +274,7 @@
 - eventId: 1515799
   start: 2026-12-16T02:15:00Z
   stop: 2026-12-16T02:20:00Z
-  title: Sportflash
+  title: Newsflash SRF 1
   subtitle: Die Sportnews des Tages
   description: |-
     Aktionen, Reaktionen, Emotionen - der «Sportflash» bringt das Sportgeschehen aus aller Welt in wenigen Minuten auf den Punkt. Immer mit den wichtigsten News und den besten Bildern des Tages.
@@ -260,15 +283,21 @@
   - '64'
   widescreen: true
   hd: true
+  subtitled: true
 - eventId: 1515800
   start: 2026-12-16T02:20:00Z
-  stop: 2026-12-16T02:25:00Z
+  stop: 2026-12-16T02:40:00Z
   title: Newsflash SRF 1
   genre:
   - '32'
   widescreen: true
   subtitled: true
   hd: true
+  description: |-
+    Albtraum auf der Piste
+    Kraftstoff oder Klimaschutz?
+    Gaumenschmaus der Mächtigen
+    Schweiz 2026
 - eventId: 1515801
   start: 2026-12-16T02:25:00Z
   stop: 2026-12-16T02:40:00Z
@@ -349,6 +378,11 @@
   widescreen: true
   subtitled: true
   hd: true
+  description: |-
+    Albtraum auf der Piste
+    Kraftstoff oder Klimaschutz?
+    Gaumenschmaus der Mächtigen
+    Schweiz 2026
 - eventId: 1443675
   start: 2026-12-16T03:10:00Z
   stop: 2026-12-16T03:15:00Z
@@ -392,7 +426,7 @@
   subtitle: Spätausgabe
 - eventId: 1515807
   start: 2026-12-16T03:30:00Z
-  stop: 2026-12-16T03:35:00Z
+  stop: 2026-12-16T03:40:00Z
   title: Sportflash
   subtitle: Die Sportnews des Tages
   description: |-
@@ -413,8 +447,22 @@
   hd: true
 - eventId: 1515809
   start: 2026-12-16T03:40:00Z
-  stop: 2026-12-16T03:55:00Z
+  stop: 2026-12-16T03:45:00Z
+  title: Newsflash SRF 1
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1660348
+  start: 2026-12-16T03:45:00Z
+  stop: 2026-12-16T04:05:00Z
   title: 10 vor 10
+  description: |-
+    Albtraum auf der Piste
+    Kraftstoff oder Klimaschutz?
+    Gaumenschmaus der Mächtigen
+    Schweiz 2026
   genre:
   - '32'
   widescreen: true
@@ -474,10 +522,27 @@
   widescreen: true
   subtitled: true
   hd: true
+  subtitle: Spätausgabe
 - eventId: 1515811
   start: 2026-12-16T04:15:00Z
+  stop: 2026-12-16T04:20:00Z
+  title: Sportflash
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+  subtitle: Die Sportnews des Tages
+  description: |-
+    Aktionen, Reaktionen, Emotionen - der «Sportflash» bringt das Sportgeschehen aus aller Welt in wenigen Minuten auf den Punkt. Immer mit den wichtigsten News und den besten Bildern des Tages.
+    Schweiz 2026
+- eventId: 1660349
+  start: 2026-12-16T04:20:00Z
   stop: 2026-12-16T04:35:00Z
-  title: 10 vor 10
+  title: Telesguard
+  description: |-
+    Wer und was bewegt den Kanton Graubünden und die rätoromanische Schweiz? Den Überblick bietet die tägliche Informationssendung «Telesguard» mit Beiträgen, Nachrichtenblöcken und Livereportagen von aktuellen Schauplätzen in den Regionen. Lokal und regional zuhause.
+    Schweiz 2026
   genre:
   - '32'
   widescreen: true
@@ -495,8 +560,8 @@
   hd: true
 - eventId: 1443684
   start: 2026-12-16T04:35:00Z
-  stop: 2026-12-16T04:40:00Z
-  title: Sportflash
+  stop: 2026-12-16T04:50:00Z
+  title: Schweiz aktuell
   subtitle: Die Sportnews des Tages
   description: |-
     Aktionen, Reaktionen, Emotionen - der «Sportflash» bringt das Sportgeschehen aus aller Welt in wenigen Minuten auf den Punkt. Immer mit den wichtigsten News und den besten Bildern des Tages.
@@ -505,6 +570,7 @@
   - '64'
   widescreen: true
   hd: true
+  subtitled: true
 - eventId: 1443766
   start: 2026-12-16T04:40:00Z
   stop: 2026-12-16T04:45:00Z
@@ -538,10 +604,25 @@
   hd: true
 - eventId: 1445096
   start: 2026-12-16T04:55:00Z
-  stop: 2026-12-16T05:05:00Z
+  stop: 2026-12-16T05:00:00Z
   title: Telesguard
   description: |-
     Wer und was bewegt den Kanton Graubünden und die rätoromanische Schweiz? Den Überblick bietet die tägliche Informationssendung «Telesguard» mit Beiträgen, Nachrichtenblöcken und Livereportagen von aktuellen Schauplätzen in den Regionen. Lokal und regional zuhause.
+    Schweiz 2026
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+  subtitle: Die Sportnews des Tages
+- eventId: 1660350
+  start: 2026-12-16T05:00:00Z
+  stop: 2026-12-16T05:20:00Z
+  title: Schweiz aktuell
+  description: |-
+    Alois Huber im Gegenwind
+    Kohlenpulver als Klimahelfer
+    Engel mit Baseballmütze
     Schweiz 2026
   genre:
   - '32'
@@ -562,6 +643,18 @@
     Kohlenpulver als Klimahelfer
     Engel mit Baseballmütze
     Schweiz 2026
+- eventId: 1660351
+  start: 2026-12-16T05:20:00Z
+  stop: 2026-12-16T05:30:00Z
+  title: Sportflash
+  subtitle: Die Sportnews des Tages
+  description: |-
+    Aktionen, Reaktionen, Emotionen - der «Sportflash» bringt das Sportgeschehen aus aller Welt in wenigen Minuten auf den Punkt. Immer mit den wichtigsten News und den besten Bildern des Tages.
+    Schweiz 2026
+  genre:
+  - '64'
+  widescreen: true
+  hd: true
 - eventId: 1445098
   start: 2026-12-16T05:25:00Z
   stop: 2026-12-16T05:30:00Z
@@ -590,7 +683,7 @@
     Schweiz 2026
 - eventId: 1445100
   start: 2026-12-16T05:50:00Z
-  stop: 2026-12-16T05:55:00Z
+  stop: 2026-12-16T06:00:00Z
   title: Sportflash
   subtitle: Die Sportnews des Tages
   description: |-
@@ -614,6 +707,20 @@
     Kohlenpulver als Klimahelfer
     Engel mit Baseballmütze
     Schweiz 2026
+- eventId: 1660354
+  start: 2026-12-16T06:00:00Z
+  stop: 2026-12-16T06:15:00Z
+  title: Schweiz aktuell
+  description: |-
+    Alois Huber im Gegenwind
+    Kohlenpulver als Klimahelfer
+    Engel mit Baseballmütze
+    Schweiz 2026
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1445104
   start: 2026-12-16T06:15:00Z
   stop: 2026-12-16T06:20:00Z
@@ -628,7 +735,7 @@
   hd: true
 - eventId: 1445105
   start: 2026-12-16T06:20:00Z
-  stop: 2026-12-16T06:40:00Z
+  stop: 2026-12-16T06:25:00Z
   title: Schweiz aktuell
   genre:
   - '32'
@@ -636,10 +743,23 @@
   subtitled: true
   hd: true
   description: |-
+    Aktionen, Reaktionen, Emotionen - der «Sportflash» bringt das Sportgeschehen aus aller Welt in wenigen Minuten auf den Punkt. Immer mit den wichtigsten News und den besten Bildern des Tages.
+    Schweiz 2026
+  subtitle: Die Sportnews des Tages
+- eventId: 1660355
+  start: 2026-12-16T06:25:00Z
+  stop: 2026-12-16T06:45:00Z
+  title: Schweiz aktuell
+  description: |-
     Alois Huber im Gegenwind
     Kohlenpulver als Klimahelfer
     Engel mit Baseballmütze
     Schweiz 2026
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1447050
   start: 2026-12-16T06:40:00Z
   stop: 2026-12-16T06:45:00Z
@@ -666,6 +786,27 @@
     Kohlenpulver als Klimahelfer
     Engel mit Baseballmütze
     Schweiz 2026
+- eventId: 1660356
+  start: 2026-12-16T06:50:00Z
+  stop: 2026-12-16T06:55:00Z
+  title: Sportflash
+  subtitle: Die Sportnews des Tages
+  description: |-
+    Aktionen, Reaktionen, Emotionen - der «Sportflash» bringt das Sportgeschehen aus aller Welt in wenigen Minuten auf den Punkt. Immer mit den wichtigsten News und den besten Bildern des Tages.
+    Schweiz 2026
+  genre:
+  - '64'
+  widescreen: true
+  hd: true
+- eventId: 1660357
+  start: 2026-12-16T06:55:00Z
+  stop: 2026-12-16T07:30:00Z
+  title: Kassensturz in Gebärdensprache
+  subtitle: Tiergerechtere Pouletproduktion - was haben die Hühner davon?
+  description: "Migros will Masthühnern ein längeres Leben schenken. «Kassensturz» zeigt, was die Hühner davon haben, und blickt hinter die Gitter der Schweizer Pouletproduzenten. \nSchweiz 2026"
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1447052
   start: 2026-12-16T07:05:00Z
   stop: 2026-12-16T07:10:00Z
@@ -687,6 +828,19 @@
   subtitled: true
   hd: true
   description: "Migros will Masthühnern ein längeres Leben schenken. «Kassensturz» zeigt, was die Hühner davon haben, und blickt hinter die Gitter der Schweizer Pouletproduzenten. \nSchweiz 2026"
+- eventId: 1660358
+  start: 2026-12-16T07:30:00Z
+  stop: 2026-12-16T08:05:00Z
+  title: Puls in Gebärdensprache
+  subtitle: Aromatherapie - Die positive Kraft der Düfte
+  description: |-
+    Düfte sollen beruhigen, Schmerzen lindern oder das Wohlbefinden stärken. Immer mehr Spitäler setzen ätherische Öle als komplementäre Therapie ein. «Puls» zeigt, wie die Aromatherapie angewendet wird und geht den tatsächlichen Wirkungen und Risiken des wohlriechenden Trends nach.
+    Schweiz 2026
+  genre:
+  - '144'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1447292
   start: 2026-12-16T07:45:00Z
   stop: 2026-12-16T08:15:00Z
@@ -697,6 +851,17 @@
     Schweiz 2026
   genre:
   - '144'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1660359
+  start: 2026-12-16T08:05:00Z
+  stop: 2026-12-16T08:40:00Z
+  title: Eco Talk
+  subtitle: Weihnachtsmärkte - wie viel Geschäft steckt hinter dem Adventszauber?
+  description: |-
+    Der Glühwein ist teuer, die Gassen sind voll. Die Schweiz ist das Land der Weihnachtsmärkte. Macht sie das für die Veranstalter zur Goldgrube?
+    Schweiz 2026
   widescreen: true
   subtitled: true
   hd: true
@@ -711,6 +876,18 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1660360
+  start: 2026-12-16T08:40:00Z
+  stop: 2026-12-16T09:05:00Z
+  title: Cuntrasts
+  subtitle: 'Gesucht: Ein neues Regionalspital - Die Kontroverse rund um Geld, Identität und Qualität'
+  description: |-
+    Neubau, Geburtsabteilung, Zukunftsfragen: Das Regionalspital Ilanz steht im Spannungsfeld zwischen Wirtschaftlichkeit, Versorgung und Heimatgefühl.
+    Schweiz 2026
+  genre:
+  - '130'
+  widescreen: true
+  hd: true
 - eventId: 1450562
   start: 2026-12-16T08:50:00Z
   stop: 2026-12-16T09:15:00Z
@@ -723,6 +900,15 @@
   - '130'
   widescreen: true
   hd: true
+- eventId: 1660361
+  start: 2026-12-16T09:05:00Z
+  stop: 2026-12-16T09:35:00Z
+  title: Kassensturz
+  subtitle: Tiergerechtere Pouletproduktion - was haben die Hühner davon?
+  description: "Migros will Masthühnern ein längeres Leben schenken. «Kassensturz» zeigt, was die Hühner davon haben, und blickt hinter die Gitter der Schweizer Pouletproduzenten. \nSchweiz 2026"
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1450581
   start: 2026-12-16T09:15:00Z
   stop: 2026-12-16T09:50:00Z
@@ -732,6 +918,18 @@
   subtitled: true
   hd: true
   description: "Migros will Masthühnern ein längeres Leben schenken. «Kassensturz» zeigt, was die Hühner davon haben, und blickt hinter die Gitter der Schweizer Pouletproduzenten. \nSchweiz 2026"
+- eventId: 1660362
+  start: 2026-12-16T09:35:00Z
+  stop: 2026-12-16T10:05:00Z
+  title: Cuntrasts
+  subtitle: 'Gesucht: Ein neues Regionalspital - Die Kontroverse rund um Geld, Identität und Qualität'
+  description: |-
+    Neubau, Geburtsabteilung, Zukunftsfragen: Das Regionalspital Ilanz steht im Spannungsfeld zwischen Wirtschaftlichkeit, Versorgung und Heimatgefühl.
+    Schweiz 2026
+  genre:
+  - '130'
+  widescreen: true
+  hd: true
 - eventId: 1450582
   start: 2026-12-16T09:50:00Z
   stop: 2026-12-16T10:15:00Z
@@ -743,6 +941,17 @@
   genre:
   - '130'
   widescreen: true
+  hd: true
+- eventId: 1660363
+  start: 2026-12-16T10:05:00Z
+  stop: 2026-12-16T11:20:00Z
+  title: Club
+  subtitle: 'Crans-Montana: «Die Farah von früher ist im Feuer gestorben»'
+  description: |-
+    Farah und Meïssa überlebten das Feuer in Crans-Montana. Ein Jahr danach sprechen sie im «Club» über Trauma, den Weg zurück ins Leben und ihre Wut, die bleibt.
+    Schweiz 2026
+  widescreen: true
+  subtitled: true
   hd: true
 - eventId: 1450583
   start: 2026-12-16T10:15:00Z
@@ -778,13 +987,23 @@
   hd: true
 - eventId: 1452823
   start: 2026-12-16T12:20:00Z
-  stop: 2026-12-16T12:55:00Z
+  stop: 2026-12-16T12:50:00Z
   title: Kassensturz
   subtitle: Tiergerechtere Pouletproduktion - was haben die Hühner davon?
   widescreen: true
   subtitled: true
   hd: true
   description: "Migros will Masthühnern ein längeres Leben schenken. «Kassensturz» zeigt, was die Hühner davon haben, und blickt hinter die Gitter der Schweizer Pouletproduzenten. \nSchweiz 2026"
+- eventId: 1660364
+  start: 2026-12-16T12:50:00Z
+  stop: 2026-12-16T12:55:00Z
+  title: Tagesschau kompakt
+  subtitle: Mittagsausgabe
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1452824
   start: 2026-12-16T12:55:00Z
   stop: 2026-12-16T13:00:00Z
@@ -797,14 +1016,17 @@
   hd: true
 - eventId: 1452825
   start: 2026-12-16T13:00:00Z
-  stop: 2026-12-16T13:05:00Z
+  stop: 2026-12-16T13:35:00Z
   title: Tagesschau kompakt
-  subtitle: Mittagsausgabe
+  subtitle: Aromatherapie - Die positive Kraft der Düfte
   genre:
   - '32'
   widescreen: true
   subtitled: true
   hd: true
+  description: |-
+    Düfte sollen beruhigen, Schmerzen lindern oder das Wohlbefinden stärken. Immer mehr Spitäler setzen ätherische Öle als komplementäre Therapie ein. «Puls» zeigt, wie die Aromatherapie angewendet wird und geht den tatsächlichen Wirkungen und Risiken des wohlriechenden Trends nach.
+    Schweiz 2026
 - eventId: 1452826
   start: 2026-12-16T13:05:00Z
   stop: 2026-12-16T13:10:00Z
@@ -828,6 +1050,16 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1660365
+  start: 2026-12-16T13:35:00Z
+  stop: 2026-12-16T13:40:00Z
+  title: Tagesschau kompakt
+  subtitle: Mittagsausgabe
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1452828
   start: 2026-12-16T13:40:00Z
   stop: 2026-12-16T13:45:00Z
@@ -840,14 +1072,17 @@
   hd: true
 - eventId: 1452829
   start: 2026-12-16T13:45:00Z
-  stop: 2026-12-16T13:50:00Z
-  title: Meteo
-  subtitle: Mittagsausgabe
+  stop: 2026-12-16T14:10:00Z
+  title: Tagesgespräch
+  subtitle: 'Christoph Brand: «Nichts tun ist das Schlimmste»'
   genre:
   - '32'
   widescreen: true
   subtitled: true
   hd: true
+  description: |-
+    Der heisse Sommer hinterlässt bei der Axpo Spuren. Die grösste Sorge für den Axpo-Chef Christoph Brand ist jedoch der fehlende Strom im Winter.
+    Schweiz 2026
 - eventId: 1452830
   start: 2026-12-16T13:50:00Z
   stop: 2026-12-16T14:15:00Z
@@ -859,6 +1094,16 @@
   subtitled: true
   hd: true
   subtitle: 'Christoph Brand: «Nichts tun ist das Schlimmste»'
+- eventId: 1660366
+  start: 2026-12-16T14:10:00Z
+  stop: 2026-12-16T14:15:00Z
+  title: Tagesschau kompakt
+  subtitle: Mittagsausgabe
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1452831
   start: 2026-12-16T14:15:00Z
   stop: 2026-12-16T14:20:00Z
@@ -871,14 +1116,17 @@
   hd: true
 - eventId: 1452832
   start: 2026-12-16T14:20:00Z
-  stop: 2026-12-16T14:25:00Z
-  title: Meteo
-  subtitle: Mittagsausgabe
+  stop: 2026-12-16T14:50:00Z
+  title: Gredig direkt
+  subtitle: 'Take That: «Ruhm ist zu 100 Prozent ungesund»'
   genre:
   - '32'
   widescreen: true
   subtitled: true
   hd: true
+  description: |-
+    Fast 40 Jahre nach ihrer Gründung sprechen Take That bei «Gredig direkt» über Weltruhm, Erfolgsdruck, Freundschaft und das Älterwerden im Popgeschäft.
+    Schweiz 2026
 - eventId: 1452833
   start: 2026-12-16T14:25:00Z
   stop: 2026-12-16T15:00:00Z
@@ -890,9 +1138,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1467639
-  start: 2026-12-16T15:00:00Z
-  stop: 2026-12-16T15:05:00Z
+- eventId: 1660367
+  start: 2026-12-16T14:50:00Z
+  stop: 2026-12-16T14:55:00Z
   title: Tagesschau kompakt
   subtitle: Mittagsausgabe
   genre:
@@ -900,6 +1148,27 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1660368
+  start: 2026-12-16T14:55:00Z
+  stop: 2026-12-16T15:00:00Z
+  title: Meteo
+  subtitle: Mittagsausgabe
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1467639
+  start: 2026-12-16T15:00:00Z
+  stop: 2026-12-16T15:35:00Z
+  title: Tagesschau kompakt
+  subtitle: Tiergerechtere Pouletproduktion - was haben die Hühner davon?
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+  description: "Migros will Masthühnern ein längeres Leben schenken. «Kassensturz» zeigt, was die Hühner davon haben, und blickt hinter die Gitter der Schweizer Pouletproduzenten. \nSchweiz 2026"
 - eventId: 1467640
   start: 2026-12-16T15:05:00Z
   stop: 2026-12-16T15:10:00Z
@@ -919,6 +1188,17 @@
   subtitled: true
   hd: true
   description: "Migros will Masthühnern ein längeres Leben schenken. «Kassensturz» zeigt, was die Hühner davon haben, und blickt hinter die Gitter der Schweizer Pouletproduzenten. \nSchweiz 2026"
+- eventId: 1660369
+  start: 2026-12-16T15:35:00Z
+  stop: 2026-12-16T17:00:00Z
+  title: Club
+  subtitle: 'Crans-Montana: «Die Farah von früher ist im Feuer gestorben»'
+  description: |-
+    Farah und Meïssa überlebten das Feuer in Crans-Montana. Ein Jahr danach sprechen sie im «Club» über Trauma, den Weg zurück ins Leben und ihre Wut, die bleibt.
+    Schweiz 2026
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1467642
   start: 2026-12-16T15:45:00Z
   stop: 2026-12-16T15:50:00Z
@@ -1006,7 +1286,7 @@
   hd: true
 - eventId: 1467650
   start: 2026-12-16T17:40:00Z
-  stop: 2026-12-16T17:50:00Z
+  stop: 2026-12-16T17:45:00Z
   title: Tagesschau kompakt
   description: |-
     Wer und was bewegt den Kanton Graubünden und die rätoromanische Schweiz? Den Überblick bietet die tägliche Informationssendung «Telesguard» mit Beiträgen, Nachrichtenblöcken und Livereportagen von aktuellen Schauplätzen in den Regionen. Lokal und regional zuhause.
@@ -1017,6 +1297,16 @@
   subtitled: true
   hd: true
   subtitle: Vorabendausgabe
+- eventId: 1660370
+  start: 2026-12-16T17:45:00Z
+  stop: 2026-12-16T17:50:00Z
+  title: Tagesschau kompakt
+  subtitle: Vorabendausgabe
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1467651
   start: 2026-12-16T17:50:00Z
   stop: 2026-12-16T18:00:00Z
