@@ -72,14 +72,16 @@
   description: Ekipe HTV-a iz svih hrvatskih županija donose najzanimljivije aktualne događaje i priče iz cijele zemlje, a tu je i detaljna regionalna vremenska prognoza.
 - eventId: 1618785
   start: 2026-12-17T01:53:00Z
-  stop: 2026-12-17T01:56:00Z
+  stop: 2026-12-17T01:55:00Z
   title: 'Bez komentara: Bolivija - Mural'
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   ageRating: 4
   genre:
   - '160'
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
-- eventId: 1618786
+- eventId:
+  - 1618786
+  - 1678008
   start: 2026-12-17T01:55:00Z
   stop: 2026-12-17T02:00:00Z
   title: Poslovne vijesti
@@ -150,14 +152,16 @@
   description: U fokusu razgovaramo o temama koje zaokupljaju život. Od društvenih zbivanja do kulturnih događaja, naši sugovornici progovorit će i odgovoriti na sva ponekad osjetljiva pitanja o kojima se inače možda tek šapuće na kavi s prijateljima.
 - eventId: 1618793
   start: 2026-12-17T02:50:00Z
-  stop: 2026-12-17T02:54:00Z
+  stop: 2026-12-17T02:53:00Z
   title: '#REPORTAŽE: Košarka za sve'
   subtitle: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
   ageRating: 4
   genre:
   - '160'
   description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
-- eventId: 1618794
+- eventId:
+  - 1618794
+  - 1678009
   start: 2026-12-17T02:53:00Z
   stop: 2026-12-17T02:58:00Z
   title: Bez komentara
@@ -273,7 +277,7 @@
   description: Vijesti na engleskom jeziku namijenjene turistima u Hrvatskoj.
 - eventId: 1618806
   start: 2026-12-17T05:18:00Z
-  stop: 2026-12-17T05:25:00Z
+  stop: 2026-12-17T05:26:00Z
   title: 'Studio 4: Znanost'
   subtitle: Kratki pregled aktualnosti iz svijeta znanosti.
   ageRating: 4
@@ -295,13 +299,23 @@
   genre:
   - '160'
   description: Središnji politički talk show HTV-a u kojem se svake večeri od ponedjeljka do četvrtka uz relevantne goste suprotstavljenih stajališta analizira politička tema dana.
+- eventId: 1678051
+  start: 2026-12-17T05:26:00Z
+  stop: 2026-12-17T05:55:00Z
+  title: Otvoreno
+  subtitle: Središnji politički talk show HTV-a u kojem se svake večeri od ponedjeljka do četvrtka uz relevantne goste suprotstavljenih stajališta analizira politička tema dana.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1677840
   start: 2026-12-17T05:55:00Z
   stop: 2026-12-17T05:58:00Z
   title: 'Bez komentara: Svijet - Pregled najvažnijih događaja'
   subtitle: ' '
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
-- eventId: 1618808
+- eventId:
+  - 1618808
+  - 1678052
   start: 2026-12-17T05:56:00Z
   stop: 2026-12-17T06:00:00Z
   title: Bez komentara
@@ -1301,7 +1315,7 @@
   - 1672821
   - 1676738
   start: 2026-12-17T21:16:00Z
-  stop: 2026-12-17T21:47:00Z
+  stop: 2026-12-17T21:48:00Z
   title: Svijet znanosti
   subtitle: NASA je nedavno objavila prve fotografije koja je zabilježio svemirski Teleskop Roman.
   description: NASA je nedavno objavila prve fotografije koja je zabilježio svemirski Teleskop Roman. Prvih sedam objavljenih fotografija oduševilo je svijet nevjerojatnom rezolucijom, a tim povodom razgovaramo sa znanstvenicom Ivom Laginjom, koja radi na toj uzbudljivoj misiji. Koliko su traumatske dentalne ozljede česte među djecom istražili su na Stomatološkom fakultetu u Zagrebu.  Sjećate li se Nema, male narančasto-bijele ribe proslavljene u animiranom filmu? Što im se događa tijekom morskog toplinskog vala?
@@ -1331,7 +1345,9 @@
   title: 'Studio 4: Zelena linija'
   subtitle: ' '
   description: Tjednih 20 zelenih minuta razgovora o svim aspektima zaštite okoliša, prirode i održivog razvoja.
-- eventId: 1676739
+- eventId:
+  - 1676739
+  - 1678010
   start: 2026-12-17T21:48:00Z
   stop: 2026-12-17T22:04:00Z
   title: 'Studio 4: Zelena linija'
@@ -1359,7 +1375,9 @@
   genre:
   - '160'
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
-- eventId: 1676740
+- eventId:
+  - 1676740
+  - 1678011
   start: 2026-12-17T22:08:00Z
   stop: 2026-12-17T22:10:00Z
   title: Bez komentara
