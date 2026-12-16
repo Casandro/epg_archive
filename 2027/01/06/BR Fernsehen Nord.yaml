@@ -107,9 +107,18 @@
   audiodesc: true
 - eventId: 1464653
   start: 2027-01-06T04:35:00Z
-  stop: 2027-01-06T05:30:00Z
+  stop: 2027-01-06T05:00:00Z
   title: Space Night
   subtitle: How to become an Astronaut
+  widescreen: true
+  subtitled: true
+  hd: true
+  audiodesc: true
+- eventId: 1682052
+  start: 2027-01-06T05:00:00Z
+  stop: 2027-01-06T05:30:00Z
+  title: Waldhäuser - Das Künstlerdorf
+  subtitle: DE
   widescreen: true
   subtitled: true
   hd: true
@@ -201,12 +210,14 @@
   start: 2027-01-06T11:40:00Z
   stop: 2027-01-06T13:20:00Z
   title: Der kleine Lord
-  subtitle: (Little Lord Fauntleroy)
+  subtitle: Spielfilm Großbritannien 1980 (Little Lord Fauntleroy)
   ageRating: 6
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '16'
 - eventId: 1464731
   start: 2027-01-06T13:20:00Z
   stop: 2027-01-06T15:20:00Z
