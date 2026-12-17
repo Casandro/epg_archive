@@ -2275,7 +2275,7 @@
   description: Vijesti na španjolskom jeziku namijenjene turistima u Hrvatskoj.
 - eventId: 1618968
   start: 2026-12-17T22:30:00Z
-  stop: 2026-12-17T22:50:00Z
+  stop: 2026-12-17T22:52:00Z
   title: 'Studio 4: Jutarnji intervju'
   subtitle: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja.
   ageRating: 4
@@ -2304,7 +2304,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1717485
+- eventId:
+  - 1717485
+  - 1719283
   start: 2026-12-17T22:52:00Z
   stop: 2026-12-17T22:58:00Z
   title: '#REPORTAŽE: Botoks'
@@ -2325,7 +2327,9 @@
   genre:
   - '160'
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
-- eventId: 1717486
+- eventId:
+  - 1717486
+  - 1719284
   start: 2026-12-17T22:58:00Z
   stop: 2026-12-17T23:00:00Z
   title: 'Bez komentara: Kina - Konji na snijegu - tradicionalna zimska turistička atrakcija'
