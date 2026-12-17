@@ -279,7 +279,9 @@
   episodeUri: crid://onid-70/5002812538247
   genre:
   - '129'
-- eventId: 1708747
+- eventId:
+  - 1708747
+  - 1710372
   start: 2026-12-17T13:00:00Z
   stop: 2026-12-17T14:00:00Z
   title: 'NEWSHOUR: The World Now'
@@ -288,3 +290,12 @@
   episodeUri: crid://onid-70/5002828286366
   genre:
   - '32'
+- eventId: 1710374
+  start: 2026-12-17T14:00:00Z
+  stop: 2026-12-17T14:30:00Z
+  title: News Live
+  subtitle: (/s2026) News, 2026.
+  description: Up-to-date news and analysis from around the world.
+  episodeUri: crid://onid-70/5002828286377
+  genre:
+  - '48'

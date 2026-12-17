@@ -1,18 +1,35 @@
+- eventId: 1710248
+  start: 2026-12-24T00:25:00Z
+  stop: 2026-12-24T00:30:00Z
+  title: Autofocus
+  subtitle: Was verlangt ein Familienauto?
 - eventId: 1693257
   start: 2026-12-24T00:30:00Z
   stop: 2026-12-24T00:35:00Z
   title: Autofocus
   subtitle: Was verlangt ein Familienauto?
+- eventId: 1710251
+  start: 2026-12-24T03:30:00Z
+  stop: 2026-12-24T03:54:30Z
+  title: Silvia kocht
+  genre:
+  - '165'
 - eventId: 1706917
   start: 2026-12-24T03:35:00Z
   stop: 2026-12-24T03:59:30Z
   title: Silvia kocht
   genre:
   - '165'
+- eventId: 1710252
+  start: 2026-12-24T03:55:00Z
+  stop: 2026-12-24T04:00:00Z
+  title: Seitenblicke
+  genre:
+  - '35'
 - eventId: 1706918
   start: 2026-12-24T04:00:00Z
-  stop: 2026-12-24T04:05:00Z
-  title: Seitenblicke
+  stop: 2026-12-24T04:30:00Z
+  title: Hinter den Schlagzeilen
   genre:
   - '35'
 - eventId: 1706919
@@ -21,10 +38,18 @@
   title: Hinter den Schlagzeilen
   genre:
   - '51'
+- eventId: 1710253
+  start: 2026-12-24T04:30:00Z
+  stop: 2026-12-24T05:25:00Z
+  title: Weihnachten mit dem ORF-Friedenslicht
 - eventId: 1706920
   start: 2026-12-24T04:35:00Z
   stop: 2026-12-24T05:30:00Z
   title: Weihnachten mit dem ORF-Friedenslicht
+- eventId: 1710254
+  start: 2026-12-24T05:25:00Z
+  stop: 2026-12-24T06:15:00Z
+  title: Text Aktuell
 - eventId: 1706921
   start: 2026-12-24T05:30:00Z
   stop: 2026-12-24T06:15:00Z
@@ -33,7 +58,9 @@
   start: 2026-12-24T06:15:00Z
   stop: 2026-12-24T07:54:40Z
   title: Wetter-Panorama
-- eventId: 1706943
+- eventId:
+  - 1706943
+  - 1710259
   start: 2026-12-24T08:00:00Z
   stop: 2026-12-24T08:05:00Z
   title: ZIB
