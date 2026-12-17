@@ -164,7 +164,7 @@
   description: Weil sie am Valentinstag alleine sind, erhoffen sich die Jungs ein wenig Romantik von einem Webcam Girl.
 - eventId: 1584362
   start: 2026-12-21T04:45:00Z
-  stop: 2026-12-21T04:59:00Z
+  stop: 2026-12-21T05:00:00Z
   title: CC:N - Comedy Central News Mit Ingmar Stadelmann
   subtitle: Neue Rechte S02 E18. Die Neonazis von heute tragen keine vollgepinkelten Jogginghosen und sind auch nicht mehr alle fett und hässlich, also viele schon noch, aber eben nicht mehr alle.
   ageRating: 12
@@ -307,7 +307,9 @@
   description: Vanessa "hilft" Mandy und Kyle bei der Suche nach ihrer ersten Wohnung.
   genre:
   - '51'
-- eventId: 1595012
+- eventId:
+  - 1595012
+  - 1716046
   start: 2026-12-21T10:30:00Z
   stop: 2026-12-21T10:50:00Z
   title: Last Man Standing
@@ -369,6 +371,14 @@
   genre:
   - '48'
   ageRating: 11
+- eventId: 1716047
+  start: 2026-12-21T12:25:00Z
+  stop: 2026-12-21T12:45:00Z
+  title: American Dad
+  subtitle: Wer ist dein Daddy? S21 E08. Klaus will für Snot zur Vaterfigur werden, um bei dessen Mutter zu landen. Währenddessen eröffnet Hayley ein Katzencafé und stellt Roger in seiner berüchtigten Verkleidung als Katze Marmalade ein.
+  ageRating: 11
+  genre:
+  - '16'
 - eventId: 1715094
   start: 2026-12-21T12:45:00Z
   stop: 2026-12-21T13:05:00Z
@@ -386,6 +396,14 @@
   genre:
   - '48'
   ageRating: 11
+- eventId: 1716048
+  start: 2026-12-21T12:50:00Z
+  stop: 2026-12-21T13:05:00Z
+  title: American Dad!
+  subtitle: In dunkler Mission S09 E13. Eine animierte Sitcom mit Stan Smith als Oberhaupt einer typisch amerikanischen Familie.
+  ageRating: 11
+  genre:
+  - '16'
 - eventId: 1715095
   start: 2026-12-21T13:05:00Z
   stop: 2026-12-21T13:30:00Z
@@ -394,7 +412,9 @@
   description: 'Fry lädt sich bei nappster.com eine Lucy Liu herunter und programmiert mit ihr einen neuen Roboter. Fry verliebt sich in den Lucy-Roboter, und dieser verliebt sich auch in Fry! '
   genre:
   - '48'
-- eventId: 1595027
+- eventId:
+  - 1595027
+  - 1716049
   start: 2026-12-21T13:10:00Z
   stop: 2026-12-21T13:30:00Z
   title: Futurama
@@ -465,6 +485,14 @@
   genre:
   - '48'
   ageRating: 6
+- eventId: 1716050
+  start: 2026-12-21T15:30:00Z
+  stop: 2026-12-21T15:50:00Z
+  title: South Park
+  subtitle: Wird wohl ... S04 E10. Nachdem Cartman den Pfarrer in einer verfänglichen Pose in flagranti im Beichtstuhl erwischt hat, ist für ihn klar, dass es nur eine Lösung geben kann, um zu Gott zu finden.
+  ageRating: 6
+  genre:
+  - '16'
 - eventId: 1715104
   start: 2026-12-21T15:50:00Z
   stop: 2026-12-21T16:10:00Z
@@ -482,6 +510,14 @@
   genre:
   - '48'
   ageRating: 11
+- eventId: 1716051
+  start: 2026-12-21T15:55:00Z
+  stop: 2026-12-21T16:10:00Z
+  title: American Dad!
+  subtitle: Buchstabensalat S09 E14. Angeregt durch Hikos strenge Erziehung setzt Francine alles daran, dass Steve auf ein Elite-College kommen kann.
+  ageRating: 11
+  genre:
+  - '16'
 - eventId: 1715105
   start: 2026-12-21T16:10:00Z
   stop: 2026-12-21T16:35:00Z
@@ -490,7 +526,9 @@
   description: Francine langweilt der Sex mit Stan. Immer nur die Missionarsstellung ist ihr zu wenig. Und als sie Stan beichtet, dass sie es mag wenn er ihren Hintern versohlt, rastet Stan völlig aus, weil das für ihn moralisch nicht vertretbar ist...
   genre:
   - '48'
-- eventId: 1595042
+- eventId:
+  - 1595042
+  - 1716052
   start: 2026-12-21T16:15:00Z
   stop: 2026-12-21T16:35:00Z
   title: American Dad!
@@ -544,7 +582,9 @@
   genre:
   - '48'
   ageRating: 11
-- eventId: 1595048
+- eventId:
+  - 1595048
+  - 1716053
   start: 2026-12-21T18:35:00Z
   stop: 2026-12-21T19:00:00Z
   title: Bob's Burgers
@@ -561,7 +601,9 @@
   description: Bob will die Kinder nicht um ihre Sommerferien bringen und feuert sie deshalb im Restaurant. Aus Langeweile lassen sie sich dafür von Hippies als "Graspflücker" anheuern. Bob stellt den Bankräuber Mickey ein, bereut es aber bald.
   genre:
   - '48'
-- eventId: 1595049
+- eventId:
+  - 1595049
+  - 1716054
   start: 2026-12-21T19:00:00Z
   stop: 2026-12-21T19:25:00Z
   title: Futurama
@@ -587,7 +629,9 @@
   genre:
   - '48'
   ageRating: 11
-- eventId: 1595051
+- eventId:
+  - 1595051
+  - 1716055
   start: 2026-12-21T19:50:00Z
   stop: 2026-12-21T20:15:00Z
   title: Futurama
@@ -604,7 +648,9 @@
   description: Während Leela und Lars ihre Hochzeit vorbereiten, erfahren wir, was Fry auf seiner Rückkehr ins 21. Jahrhundert zustieß.
   genre:
   - '48'
-- eventId: 1595052
+- eventId:
+  - 1595052
+  - 1716056
   start: 2026-12-21T20:15:00Z
   stop: 2026-12-21T20:40:00Z
   title: Futurama
@@ -621,7 +667,9 @@
   description: Die Menschen setzen sich gegen die Aliens zur Wehr, und Lars' Geheimnis wird aufgedeckt.
   genre:
   - '48'
-- eventId: 1595053
+- eventId:
+  - 1595053
+  - 1716057
   start: 2026-12-21T20:40:00Z
   stop: 2026-12-21T21:05:00Z
   title: South Park
@@ -638,7 +686,9 @@
   description: In South Park hat das neue Fulfillment Center von Amazon eröffnet.
   genre:
   - '48'
-- eventId: 1595054
+- eventId:
+  - 1595054
+  - 1716058
   start: 2026-12-21T21:05:00Z
   stop: 2026-12-21T21:30:00Z
   title: Rick and Morty
@@ -653,7 +703,9 @@
   title: Rick and Morty
   subtitle: Rick and Morty
   description: Mithilfe eines Sonambulators lässt Rick unliebsame Aufgaben schlafwandlerisch in der Nacht erledigen. Als der Rest der Familie das Gerät mitbenutzt, entwickelt die NachtFamilie ein ungewolltes Eigenleben.
-- eventId: 1595055
+- eventId:
+  - 1595055
+  - 1716059
   start: 2026-12-21T21:30:00Z
   stop: 2026-12-21T22:00:00Z
   title: Rick and Morty
@@ -668,7 +720,9 @@
   title: Rick and Morty
   subtitle: Rick and Morty
   description: Rick sucht das Unendliche, Morty versucht zu helfen.
-- eventId: 1595056
+- eventId:
+  - 1595056
+  - 1716060
   start: 2026-12-21T22:00:00Z
   stop: 2026-12-21T22:30:00Z
   title: Krapopolis
@@ -692,7 +746,9 @@
   ageRating: 15
   genre:
   - '16'
-- eventId: 1595058
+- eventId:
+  - 1595058
+  - 1716061
   start: 2026-12-21T22:50:00Z
   stop: 2026-12-21T23:00:00Z
   title: Beavis and Butt-Head
