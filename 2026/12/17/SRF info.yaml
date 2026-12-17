@@ -244,7 +244,7 @@
   hd: true
 - eventId: 1469828
   start: 2026-12-17T04:05:00Z
-  stop: 2026-12-17T04:10:00Z
+  stop: 2026-12-17T04:45:00Z
   title: Newsflash SRF 1
   genre:
   - '32'
@@ -291,7 +291,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1471532
+- eventId:
+  - 1471532
+  - 1697394
   start: 2026-12-17T04:50:00Z
   stop: 2026-12-17T05:00:00Z
   title: Telesguard
@@ -315,7 +317,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1471533
+- eventId:
+  - 1471533
+  - 1697395
   start: 2026-12-17T05:00:00Z
   stop: 2026-12-17T05:10:00Z
   title: Sportflash
@@ -350,6 +354,10 @@
   widescreen: true
   subtitled: true
   hd: true
+  description: |-
+    Masernalarm
+    Anpassung im Wahlsystem
+    Schweiz 2026
 - eventId: 1644530
   start: 2026-12-17T05:15:00Z
   stop: 2026-12-17T05:35:00Z
@@ -394,6 +402,10 @@
   widescreen: true
   subtitled: true
   hd: true
+  description: |-
+    Masernalarm
+    Anpassung im Wahlsystem
+    Schweiz 2026
 - eventId:
   - 1471539
   - 1679616
@@ -429,9 +441,13 @@
   widescreen: true
   subtitled: true
   hd: true
+  description: |-
+    Masernalarm
+    Anpassung im Wahlsystem
+    Schweiz 2026
 - eventId: 1475542
   start: 2026-12-17T06:30:00Z
-  stop: 2026-12-17T06:35:00Z
+  stop: 2026-12-17T06:40:00Z
   title: Sportflash
   subtitle: Die Sportnews des Tages
   description: |-
@@ -450,7 +466,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1475543
+- eventId:
+  - 1475543
+  - 1697401
   start: 2026-12-17T06:40:00Z
   stop: 2026-12-17T07:00:00Z
   title: Schweiz aktuell
@@ -459,9 +477,13 @@
   widescreen: true
   subtitled: true
   hd: true
+  description: |-
+    Masernalarm
+    Anpassung im Wahlsystem
+    Schweiz 2026
 - eventId: 1475544
   start: 2026-12-17T07:00:00Z
-  stop: 2026-12-17T07:05:00Z
+  stop: 2026-12-17T07:10:00Z
   title: Sportflash
   subtitle: Die Sportnews des Tages
   description: |-
@@ -482,7 +504,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1475545
+- eventId:
+  - 1475545
+  - 1697402
   start: 2026-12-17T07:10:00Z
   stop: 2026-12-17T07:55:00Z
   title: Rundschau in Gebärdensprache
@@ -496,6 +520,20 @@
 - eventId: 1475546
   start: 2026-12-17T07:55:00Z
   stop: 2026-12-17T08:33:00Z
+  title: Einstein in Gebärdensprache
+  subtitle: 'Windkraft: Deutschland baut, Schweiz blockiert'
+  description: |-
+    Die Schweiz braucht mehr Winterstrom. Doch während Deutschland tausende Windräder baut, stecken Schweizer Projekte fest. Was läuft beim Nachbarn anders?
+
+    Schweiz 2026
+  genre:
+  - '112'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1697403
+  start: 2026-12-17T08:00:00Z
+  stop: 2026-12-17T08:35:00Z
   title: Einstein in Gebärdensprache
   subtitle: 'Windkraft: Deutschland baut, Schweiz blockiert'
   description: |-
@@ -540,6 +578,28 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1697404
+  start: 2026-12-17T08:40:00Z
+  stop: 2026-12-17T08:45:00Z
+  title: mitenand in Gebärdensprache
+  subtitle: Die Notschlafstelle - ein Dach über dem Kopf in schweren Zeiten
+  description: |-
+    Die meisten Menschen fallen ungewollt in die Obdachlosigkeit. Viele von ihnen haben ihre Arbeit und ihre Familie verloren. In der Notschlafstelle «Schlafguet» in Olten finden sie zumindest für die Nacht einen Ort, an dem sie Energie tanken können. Ein Bericht von Michèle Rüedi.
+    Schweiz 2026
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1697405
+  start: 2026-12-17T08:45:00Z
+  stop: 2026-12-17T09:10:00Z
+  title: rec. Reportage in Gebärdensprache
+  subtitle: Jung und todkrank - Wie Julia das Leben umarmt
+  description: |-
+    Julia lebt mit unheilbarem, metastasiertem Brustkrebs. Trotz der drastisch verkürzten Lebenserwartung gelingt es der 30-Jährigen immer wieder, sich dem Leben zuzuwenden. In der «rec.»-Reportage gewährt Julia tiefe Einblicke in ihre Gefühlswelt und spricht über die Auseinandersetzung mit dem Tod.
+    Schweiz 2026
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1483621
   start: 2026-12-17T09:10:00Z
   stop: 2026-12-17T10:00:00Z
@@ -551,6 +611,17 @@
   description: |-
     Am 1.1.2027 jährt sich die Brandkatastrophe. Betroffene und Angehörige erzählen. Weiter: Bundespräsident Parmelin im Interview. Und: Ein Sorgerechtsstreit eskaliert.
     Schweiz 2026
+- eventId: 1697407
+  start: 2026-12-17T09:15:00Z
+  stop: 2026-12-17T10:00:00Z
+  title: Rundschau
+  subtitle: Ein Jahr Crans-Montana - Kampf um Aufklärung
+  description: |-
+    Am 1.1.2027 jährt sich die Brandkatastrophe. Betroffene und Angehörige erzählen. Weiter: Bundespräsident Parmelin im Interview.
+    Schweiz 2026
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1483622
   start: 2026-12-17T10:00:00Z
   stop: 2026-12-17T10:30:00Z
@@ -573,7 +644,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1644533
+- eventId:
+  - 1644533
+  - 1697408
   start: 2026-12-17T10:05:00Z
   stop: 2026-12-17T10:35:00Z
   title: Reporter
@@ -608,6 +681,18 @@
   - '130'
   widescreen: true
   hd: true
+- eventId: 1697409
+  start: 2026-12-17T10:40:00Z
+  stop: 2026-12-17T11:00:00Z
+  title: Cuntrasts
+  subtitle: 'Gesucht: Ein neues Regionalspital - Die Kontroverse rund um Geld, Identität und Qualität'
+  description: |-
+    Neubau, Geburtsabteilung, Zukunftsfragen: Das Regionalspital Ilanz steht im Spannungsfeld zwischen Wirtschaftlichkeit, Versorgung und Heimatgefühl.
+    Schweiz 2026
+  genre:
+  - '130'
+  widescreen: true
+  hd: true
 - eventId: 1483624
   start: 2026-12-17T10:55:00Z
   stop: 2026-12-17T12:00:00Z
@@ -618,6 +703,17 @@
   subtitle: 'Crans-Montana: "Die Farah von früher ist im Feuer gestorben"'
 - eventId: 1644535
   start: 2026-12-17T11:00:00Z
+  stop: 2026-12-17T12:15:00Z
+  title: Club
+  subtitle: 'Crans-Montana: «Die Farah von früher ist im Feuer gestorben»'
+  description: |-
+    Farah und Meïssa überlebten das Feuer in Crans-Montana. Ein Jahr danach sprechen sie im «Club» über Trauma, den Weg zurück ins Leben und ihre Wut, die bleibt.
+    Schweiz 2026
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1697410
+  start: 2026-12-17T11:05:00Z
   stop: 2026-12-17T12:15:00Z
   title: Club
   subtitle: 'Crans-Montana: «Die Farah von früher ist im Feuer gestorben»'
@@ -656,6 +752,17 @@
   subtitle: Ein Jahr Crans-Montana - Kampf um Aufklärung
   description: |-
     Am 1.1.2027 jährt sich die Brandkatastrophe. Betroffene und Angehörige erzählen. Weiter: Bundespräsident Parmelin im Interview. Und: Ein Sorgerechtsstreit eskaliert.
+    Schweiz 2026
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1697422
+  start: 2026-12-17T12:20:00Z
+  stop: 2026-12-17T13:05:00Z
+  title: Rundschau
+  subtitle: Ein Jahr Crans-Montana - Kampf um Aufklärung
+  description: |-
+    Am 1.1.2027 jährt sich die Brandkatastrophe. Betroffene und Angehörige erzählen. Weiter: Bundespräsident Parmelin im Interview.
     Schweiz 2026
   widescreen: true
   subtitled: true
@@ -700,7 +807,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1483636
+- eventId:
+  - 1483636
+  - 1697423
   start: 2026-12-17T13:10:00Z
   stop: 2026-12-17T13:15:00Z
   title: Tagesschau kompakt
@@ -725,7 +834,20 @@
   hd: true
 - eventId: 1642094
   start: 2026-12-17T13:15:00Z
-  stop: 2026-12-17T13:40:00Z
+  stop: 2026-12-17T13:20:00Z
+  title: Reporter
+  subtitle: Durchhalten im Krieg - Ukraine vor dem Winter
+  description: |-
+    Eine Reise durch eine versehrte, aber lebendige Ukraine.
+    Schweiz 2026
+  widescreen: true
+  subtitled: true
+  hd: true
+  genre:
+  - '32'
+- eventId: 1697424
+  start: 2026-12-17T13:20:00Z
+  stop: 2026-12-17T13:45:00Z
   title: Reporter
   subtitle: Durchhalten im Krieg - Ukraine vor dem Winter
   description: |-
@@ -757,7 +879,7 @@
 - eventId: 1483639
   start: 2026-12-17T13:50:00Z
   stop: 2026-12-17T13:55:00Z
-  title: Forum
+  title: Tagesschau kompakt
   subtitle: Die aktuelle Debatte
   description: |-
     Im «Forum» diskutiert Radio SRF 1 mit Gästen und dem Publikum über aktuelle Themen aus Gesellschaft, Politik, Wirtschaft und Kultur. In die Live-Sendung fliessen Meinungen und Fragen ein, die das Moderationsteam per Telefon, E-Mail oder Online-Kommentar erreichen.
@@ -769,6 +891,16 @@
   - '32'
 - eventId: 1642095
   start: 2026-12-17T13:55:00Z
+  stop: 2026-12-17T14:00:00Z
+  title: Focus
+  subtitle: mit Patrizia Laeri
+  genre:
+  - '112'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1697425
+  start: 2026-12-17T14:00:00Z
   stop: 2026-12-17T14:40:00Z
   title: Focus
   subtitle: mit Patrizia Laeri
@@ -835,7 +967,7 @@
 - eventId: 1496132
   start: 2026-12-17T15:15:00Z
   stop: 2026-12-17T15:20:00Z
-  title: Meteo
+  title: Tagesschau kompakt
   subtitle: Mittagsausgabe
   genre:
   - '32'
@@ -844,13 +976,24 @@
   hd: true
 - eventId: 1496133
   start: 2026-12-17T15:20:00Z
-  stop: 2026-12-17T16:05:00Z
+  stop: 2026-12-17T15:25:00Z
   title: Kassensturz
   subtitle: Tiergerechtere Pouletproduktion - was haben die Hühner davon?
   widescreen: true
   subtitled: true
   hd: true
   description: "Migros will Masthühnern ein längeres Leben schenken. «Kassensturz» zeigt, was die Hühner davon haben, und blickt hinter die Gitter der Schweizer Pouletproduzenten. \nSchweiz 2026"
+  genre:
+  - '32'
+- eventId: 1697426
+  start: 2026-12-17T15:25:00Z
+  stop: 2026-12-17T16:00:00Z
+  title: Kassensturz
+  subtitle: Tiergerechtere Pouletproduktion - was haben die Hühner davon?
+  description: "Migros will Masthühnern ein längeres Leben schenken. «Kassensturz» zeigt, was die Hühner davon haben, und blickt hinter die Gitter der Schweizer Pouletproduzenten. \nSchweiz 2026"
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1496134
   start: 2026-12-17T15:55:00Z
   stop: 2026-12-17T16:05:00Z
@@ -868,6 +1011,17 @@
   subtitle: Mittagsausgabe
   genre:
   - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1697427
+  start: 2026-12-17T16:00:00Z
+  stop: 2026-12-17T17:00:00Z
+  title: Rundschau
+  subtitle: Ein Jahr Crans-Montana - Kampf um Aufklärung
+  description: |-
+    Am 1.1.2027 jährt sich die Brandkatastrophe. Betroffene und Angehörige erzählen. Weiter: Bundespräsident Parmelin im Interview.
+    Schweiz 2026
   widescreen: true
   subtitled: true
   hd: true
@@ -1113,7 +1267,7 @@
   hd: true
 - eventId: 1679624
   start: 2026-12-17T21:30:00Z
-  stop: 2026-12-17T21:50:00Z
+  stop: 2026-12-17T21:54:00Z
   title: Schweiz aktuell
   genre:
   - '32'
@@ -1193,7 +1347,7 @@
   hd: true
 - eventId: 1679628
   start: 2026-12-17T22:05:00Z
-  stop: 2026-12-17T22:30:00Z
+  stop: 2026-12-17T22:33:00Z
   title: 10 vor 10
   genre:
   - '32'
@@ -1291,7 +1445,7 @@
   hd: true
 - eventId: 1679633
   start: 2026-12-17T23:10:00Z
-  stop: 2026-12-17T23:30:00Z
+  stop: 2026-12-17T23:35:00Z
   title: 10 vor 10
   genre:
   - '32'
@@ -1356,7 +1510,7 @@
   hd: true
 - eventId: 1679636
   start: 2026-12-17T23:40:00Z
-  stop: 2026-12-18T00:05:00Z
+  stop: 2026-12-18T00:10:00Z
   title: UEFA Conference League - Highlights Männer
   subtitle: Die besten Spiele, Szenen und Tore
   description: |-
