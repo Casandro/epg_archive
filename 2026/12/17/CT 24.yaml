@@ -718,7 +718,7 @@
   - 1462621
   - 1473238
   start: 2026-12-17T11:20:00Z
-  stop: 2026-12-17T11:30:00Z
+  stop: 2026-12-17T11:30:32Z
   title: Předpověď počasí, sportovní zprávy
   subtitle: Souhrn meteorologických informací uplynulých 24 hodin a prognóza vývoje počasí na příští dny.
   description: |-
@@ -744,6 +744,18 @@
   subtitled: true
   hd: true
 - eventId:
+  - 1705467
+  - 1705480
+  start: 2026-12-17T11:30:32Z
+  stop: 2026-12-17T11:34:32Z
+  title: Zprávy
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '32'
+  widescreen: true
+- eventId:
   - 1462623
   - 1473240
   start: 2026-12-17T11:33:00Z
@@ -766,6 +778,17 @@
   stop: 2026-12-17T12:00:00Z
   title: Studio ČT24
   subtitle: Aktuální rozhovory na aktuální témata v ČR i ve světě. Možnost přerušení vysílání v důsledku přímých přenosů z významných akcí.
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '35'
+  widescreen: true
+- eventId: 1705468
+  start: 2026-12-17T11:34:32Z
+  stop: 2026-12-17T12:00:00Z
+  title: Studio ČT24
+  subtitle: 'Témata: Babiš a Klempíř se sejdou se zástupci kulturních organizací; Obleva v Krkonoších.'
   description: |-
     HDTV
     Skryté titulky
@@ -844,7 +867,7 @@
   start: 2026-12-17T12:32:30Z
   stop: 2026-12-17T13:00:00Z
   title: Studio ČT24
-  subtitle: Aktuální rozhovory na aktuální témata v ČR i ve světě. Možnost přerušení vysílání v důsledku přímých přenosů z významných akcí.
+  subtitle: 'Témata: Schůzka prezidenta Zelenského s Layenovou a Costou; Budoucnost péče o novorozence a děti ve Valašském Meziříčí (příspěvek TS Brno).'
   description: |-
     HDTV
     Skryté titulky
@@ -1016,6 +1039,7 @@
 - eventId:
   - 1462632
   - 1471796
+  - 1705473
   start: 2026-12-17T14:00:00Z
   stop: 2026-12-17T14:03:00Z
   title: Zprávy
@@ -1030,6 +1054,7 @@
 - eventId:
   - 1462633
   - 1471797
+  - 1705474
   start: 2026-12-17T14:03:00Z
   stop: 2026-12-17T14:30:00Z
   title: Studio ČT24
