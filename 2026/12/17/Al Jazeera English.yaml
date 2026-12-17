@@ -27,9 +27,7 @@
   start: 2026-12-17T02:00:00Z
   stop: 2026-12-17T03:00:00Z
   title: NEWSHOUR
-  subtitle: |-
-    Journal - 2026.
-    News.
+  subtitle: (/s2026) In-depth global news is presented.
   description: |-
     Journal - 2026.
     News.
@@ -44,6 +42,16 @@
   - '144'
   widescreen: true
   subtitled: true
+  episodeUri: crid://onid-70/5002828286344
+- eventId: 1696552
+  start: 2026-12-17T03:00:00Z
+  stop: 2026-12-17T03:30:00Z
+  title: News Live
+  subtitle: (/s2026) News, 2026.
+  description: Up-to-date news and analysis from around the world.
+  episodeUri: crid://onid-70/5002828286353
+  genre:
+  - '48'
 - eventId: 1668740
   start: 2026-12-17T05:00:00Z
   stop: 2026-12-18T05:00:00Z
