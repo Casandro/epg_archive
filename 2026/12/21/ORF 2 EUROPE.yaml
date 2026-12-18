@@ -4,6 +4,12 @@
   title: Rezeptfrei!
   genre:
   - '112'
+- eventId: 1740468
+  start: 2026-12-21T02:03:20Z
+  stop: 2026-12-21T02:10:16Z
+  title: Rezeptfrei!
+  genre:
+  - '112'
 - eventId: 1596401
   start: 2026-12-21T02:55:00Z
   stop: 2026-12-21T03:26:03Z
@@ -11,9 +17,23 @@
   subtitle: Piotr Beczala
   genre:
   - '112'
+- eventId: 1740508
+  start: 2026-12-21T03:05:54Z
+  stop: 2026-12-21T03:36:57Z
+  title: Orte der Kindheit
+  subtitle: Piotr Beczala
+  genre:
+  - '112'
 - eventId: 1596315
   start: 2026-12-21T03:30:00Z
   stop: 2026-12-21T03:40:00Z
+  title: Ikonen Österreichs
+  subtitle: Die Schneekugel
+  genre:
+  - '112'
+- eventId: 1740509
+  start: 2026-12-21T03:37:37Z
+  stop: 2026-12-21T03:45:00Z
   title: Ikonen Österreichs
   subtitle: Die Schneekugel
   genre:
@@ -28,9 +48,25 @@
   start: 2026-12-21T03:45:00Z
   stop: 2026-12-21T04:15:00Z
   title: Dober dan, Koroška
+- eventId: 1740510
+  start: 2026-12-21T03:48:51Z
+  stop: 2026-12-21T03:54:03Z
+  title: kulturWOCHE
+  genre:
+  - '122'
+- eventId: 1740511
+  start: 2026-12-21T03:56:04Z
+  stop: 2026-12-21T04:26:04Z
+  title: Dober dan, Koroška
 - eventId: 1599307
   start: 2026-12-21T04:15:00Z
   stop: 2026-12-21T04:45:00Z
+  title: Dobar dan Hrvati
+  genre:
+  - '130'
+- eventId: 1740512
+  start: 2026-12-21T04:26:04Z
+  stop: 2026-12-21T04:56:04Z
   title: Dobar dan Hrvati
   genre:
   - '130'
@@ -39,7 +75,9 @@
   stop: 2026-12-21T05:10:00Z
   title: Erlebnis Österreich
   subtitle: Blau-Gelbe Biergeschichten - Bierkultur in Niederösterreich
-- eventId: 1599309
+- eventId:
+  - 1599309
+  - 1740514
   start: 2026-12-21T05:10:00Z
   stop: 2026-12-21T05:29:30Z
   title: Wetter-Panorama und Programmvorschau
@@ -129,6 +167,7 @@
   - 1736853
   - 1737180
   - 1739718
+  - 1740573
   start: 2026-12-21T08:00:00Z
   stop: 2026-12-21T08:08:30Z
   title: ZIB
