@@ -81,12 +81,14 @@
   description: Türkiye ile dünya merkezlerine dair hava tahmin raporu...
 - eventId: 1729450
   start: 2026-12-20T11:00:00Z
-  stop: 2026-12-20T12:00:00Z
+  stop: 2026-12-20T11:40:00Z
   title: Haber 14
   subtitle: Gündemin öne çıkan  başlıkları, sıcak noktalara canlı bağlantılar, dosya haberler ve uzman konuklar eşliğinde izleyiciye aktarılıyor.
   description: Gün içinde yaşanan gelişmeler, gündemde yer alan konular izleyicilere aktarılıyor. Siyasetten ekonomiye, kültürden sanata Türkiye ve dünya gündemine ilişkin önemli gelişmeler canlı bağlantılarla ekrana geliyor.
   widescreen: true
-- eventId: 1739561
+- eventId:
+  - 1739561
+  - 1744414
   start: 2026-12-20T11:40:00Z
   stop: 2026-12-20T12:00:00Z
   title: İşte Bu Benim Hikayem / 50
@@ -140,12 +142,14 @@
   widescreen: true
 - eventId: 1729600
   start: 2026-12-20T18:00:00Z
-  stop: 2026-12-20T21:00:00Z
+  stop: 2026-12-20T20:00:00Z
   title: Odak Gündem
   subtitle: Günün öne çıkan başlıkları konuşuluyor.
   description: Gündemin öne çıkan başlıkları uzman konuklarla Odak Gündem'de değerlendiriliyor.
   widescreen: true
-- eventId: 1739325
+- eventId:
+  - 1739325
+  - 1744415
   start: 2026-12-20T20:00:00Z
   stop: 2026-12-20T21:00:00Z
   title: Dünya Hali
