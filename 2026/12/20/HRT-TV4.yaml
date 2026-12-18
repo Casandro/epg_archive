@@ -279,7 +279,7 @@
   - '160'
 - eventId: 1720255
   start: 2026-12-20T05:20:00Z
-  stop: 2026-12-20T05:28:00Z
+  stop: 2026-12-20T05:29:00Z
   title: 'Studio 4: Znanost'
   subtitle: Kratki pregled aktualnosti iz svijeta znanosti.
   description: Kratki pregled aktualnosti iz svijeta znanosti.
@@ -298,7 +298,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1737326
+- eventId:
+  - 1737326
+  - 1739700
   start: 2026-12-20T05:29:00Z
   stop: 2026-12-20T05:55:00Z
   title: 'DW: U dobroj formi'
@@ -316,7 +318,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1737327
+- eventId:
+  - 1737327
+  - 1739701
   start: 2026-12-20T05:55:00Z
   stop: 2026-12-20T05:58:00Z
   title: Bez komentara
@@ -400,7 +404,7 @@
 - eventId: 1720266
   start: 2026-12-20T06:31:00Z
   stop: 2026-12-20T06:56:00Z
-  title: Prometej
+  title: 'Prometej: Miroslav Gjurašin'
   subtitle: Tjedna emisija o znanosti, novim spoznajama i inovacijama koje praktično mijenjaju naš svijet poboljšavajući nam svakodnevicu, predstavlja stručna i znanstvena postignuća naših znanstvenika u svim.
   description: Postoje područja medicine u kojima se znanje i stručnost susreću s najuzvišenijim oblikom ljudskosti. Dječji neurokirug doc. dr. sc. Miroslav Gjurašin predstavlja takvu prirodu kirurške angažiranosti na najzahtjevnijim operacijama tumora na mozgu djece. Kakve sve dileme i koja etička pitanja stoje pred tim zahtjevnim, delikatnim i odgovornim područjem medicine, doznajte u ovoj emisiji Prometej koja vam približava kirurgiju posvećenu djeci, koja je izraz poslanja stručnosti i humanosti.
   ageRating: 4
@@ -561,13 +565,19 @@
   - '32'
 - eventId: 1720284
   start: 2026-12-20T09:35:00Z
-  stop: 2026-12-20T09:45:00Z
+  stop: 2026-12-20T09:42:00Z
   title: 'Studio 4: Sport'
   subtitle: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
   description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
   ageRating: 4
   genre:
   - '160'
+- eventId: 1739702
+  start: 2026-12-20T09:42:00Z
+  stop: 2026-12-20T09:47:00Z
+  title: Poslovne vijesti
+  subtitle: ' '
+  description: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
 - eventId: 1720285
   start: 2026-12-20T09:45:00Z
   stop: 2026-12-20T09:50:00Z
@@ -577,6 +587,12 @@
   ageRating: 4
   genre:
   - '32'
+- eventId: 1739703
+  start: 2026-12-20T09:47:00Z
+  stop: 2026-12-20T09:55:00Z
+  title: 'Studio 4: Znanost'
+  subtitle: ' '
+  description: Kratki pregled aktualnosti iz svijeta znanosti.
 - eventId: 1720286
   start: 2026-12-20T09:50:00Z
   stop: 2026-12-20T10:00:00Z
@@ -586,6 +602,12 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1739704
+  start: 2026-12-20T09:55:00Z
+  stop: 2026-12-20T10:00:00Z
+  title: Bez komentara
+  subtitle: ' '
+  description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 1720287
   start: 2026-12-20T10:00:00Z
   stop: 2026-12-20T10:30:00Z
@@ -678,13 +700,19 @@
   - '32'
 - eventId: 1720297
   start: 2026-12-20T11:20:00Z
-  stop: 2026-12-20T11:30:00Z
+  stop: 2026-12-20T11:28:00Z
   title: 'Studio 4: Kultura'
   subtitle: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja.
   description: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života. Prvi, najbrži i najrelevantniji - Studio 4.
   ageRating: 4
   genre:
   - '160'
+- eventId: 1739705
+  start: 2026-12-20T11:28:00Z
+  stop: 2026-12-20T11:30:00Z
+  title: Bez komentara
+  subtitle: ' '
+  description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 1720298
   start: 2026-12-20T11:30:00Z
   stop: 2026-12-20T11:55:00Z
@@ -849,13 +877,19 @@
   - '32'
 - eventId: 1720316
   start: 2026-12-20T14:35:00Z
-  stop: 2026-12-20T15:00:00Z
+  stop: 2026-12-20T14:55:00Z
   title: 'Studio 4: U fokusu'
   subtitle: U fokusu razgovaramo o temama koje zaokupljaju život.
   description: U fokusu razgovaramo o temama koje zaokupljaju život. Od društvenih zbivanja do kulturnih događaja, naši sugovornici progovorit će i odgovoriti na sva ponekad osjetljiva pitanja o kojima se inače možda tek šapuće na kavi s prijateljima.
   ageRating: 4
   genre:
   - '160'
+- eventId: 1739706
+  start: 2026-12-20T14:55:00Z
+  stop: 2026-12-20T15:00:00Z
+  title: Bez komentara
+  subtitle: ' '
+  description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 1723468
   start: 2026-12-20T15:00:00Z
   stop: 2026-12-20T15:15:00Z
