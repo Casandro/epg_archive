@@ -1605,7 +1605,7 @@
   audiodesc: true
 - eventId: 1749045
   start: 2026-12-18T22:32:28Z
-  stop: 2026-12-18T23:01:00Z
+  stop: 2026-12-18T23:00:00Z
   title: Interview ČT24
   subtitle: 'Host: Břetislav Rychlík  /nestr. za TOP 09/, senátor a režisér. Moderuje: Tereza Willoughby.'
   description: |-
@@ -1618,6 +1618,7 @@
 - eventId:
   - 1492627
   - 1494122
+  - 1749459
   start: 2026-12-18T23:00:00Z
   stop: 2026-12-18T23:10:00Z
   title: Zprávy
@@ -1664,6 +1665,17 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1749460
+  start: 2026-12-18T23:10:00Z
+  stop: 2026-12-18T23:59:00Z
+  title: Studio ČT24
+  subtitle: Aktuální rozhovory na aktuální témata v ČR i ve světě.
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '35'
+  widescreen: true
 - eventId: 1749125
   start: 2026-12-18T23:11:00Z
   stop: 2026-12-19T00:00:00Z
@@ -1696,4 +1708,14 @@
     Skryté titulky
   genre:
   - '35'
+  widescreen: true
+- eventId: 1749461
+  start: 2026-12-18T23:59:00Z
+  stop: 2026-12-19T00:09:00Z
+  title: Zprávy
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '33'
   widescreen: true
