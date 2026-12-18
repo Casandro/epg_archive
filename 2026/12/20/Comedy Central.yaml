@@ -164,7 +164,7 @@
   description: Im Haus der Roomies scheint es zu spuken! Foxxy geht der Sache nach und findet heraus, dass 1000 indianische Seelen im Haus herumirren. Um ihnen etwas Gutes zu tun, beschließen die Bewohner, einen Teil des Platzes abzugeben.
 - eventId: 1555144
   start: 2026-12-20T04:45:00Z
-  stop: 2026-12-20T04:59:00Z
+  stop: 2026-12-20T05:00:00Z
   title: CC:N - Comedy Central News Mit Ingmar Stadelmann
   subtitle: Narzissmus S02 E17. Warum nehmen wir uns alle so übermäßig wichtig und denken, dass alle anderen Menschen weniger wert sind? Ist die Generation Instagram das Teufelswerk verkommener Obernarzissten?
   ageRating: 12
@@ -444,7 +444,9 @@
   description: Malcolm entdeckt das Interesse am anderen Geschlecht. Doch so unerfahren, wie er in Sachen Small Talk ist, gelingt es ihm einfach nicht, seine Angebetete Alison in ein Gespräch zu verwickeln. Doch dann gibt ihm Reese einen sehr guten Tipp...
   genre:
   - '51'
-- eventId: 1564563
+- eventId:
+  - 1564563
+  - 1746501
   start: 2026-12-20T11:40:00Z
   stop: 2026-12-20T12:00:00Z
   title: Malcolm mittendrin
@@ -542,7 +544,9 @@
   genre:
   - '51'
   ageRating: 11
-- eventId: 1564584
+- eventId:
+  - 1564584
+  - 1746504
   start: 2026-12-20T14:15:00Z
   stop: 2026-12-20T14:40:00Z
   title: Modern Family
