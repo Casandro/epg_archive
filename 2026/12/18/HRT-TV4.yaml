@@ -1924,7 +1924,17 @@
   genre:
   - '160'
   description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
-- eventId: 1654426
+- eventId: 1750607
+  start: 2026-12-18T22:50:00Z
+  stop: 2026-12-18T22:55:00Z
+  title: '#REPORTAŽE'
+  subtitle: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId:
+  - 1654426
+  - 1750608
   start: 2026-12-18T22:55:00Z
   stop: 2026-12-18T23:00:00Z
   title: Bez komentara
@@ -1951,7 +1961,9 @@
   genre:
   - '160'
   description: Vijesti iz kulture svakodnevno prate događaje iz različitih područja kulture i umjetnosti.
-- eventId: 1654429
+- eventId:
+  - 1654429
+  - 1750609
   start: 2026-12-18T23:17:00Z
   stop: 2026-12-18T23:42:00Z
   title: Potrošački kod
@@ -1960,7 +1972,9 @@
   genre:
   - '160'
   description: Tjedna emisija namijenjena potrošačima. Otkriva probleme s kojima se svakodnevno susreću pri kupnji robe i usluga, donosi savjete i upute.
-- eventId: 1654430
+- eventId:
+  - 1654430
+  - 1750610
   start: 2026-12-18T23:42:00Z
   stop: 2026-12-19T00:05:00Z
   title: Regionalni dnevnik
