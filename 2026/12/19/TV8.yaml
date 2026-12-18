@@ -18,13 +18,20 @@
   start: 2026-12-19T03:30:00Z
   stop: 2026-12-19T05:00:00Z
   title: Intreaba Ghetu.
-- eventId: 1548414
+- eventId:
+  - 1548414
+  - 1736821
   start: 2026-12-19T04:00:00Z
   stop: 2026-12-19T04:30:00Z
   title: Teleshoppingové pásmo
   ageRating: 12
   description: ' (2026)'
-- eventId: 1548415
+  subtitle: Teleshoppingové pásmo
+  genre:
+  - '32'
+- eventId:
+  - 1548415
+  - 1736822
   start: 2026-12-19T04:30:00Z
   stop: 2026-12-19T04:45:00Z
   title: Horoskopy
@@ -32,12 +39,18 @@
   genre:
   - '32'
   description: ' (2026)'
-- eventId: 1548416
+  subtitle: Horoskopy
+- eventId:
+  - 1548416
+  - 1736823
   start: 2026-12-19T04:45:00Z
   stop: 2026-12-19T05:00:00Z
   title: Teleshoppingové pásmo
   ageRating: 12
   description: ' (2026)'
+  subtitle: Teleshoppingové pásmo
+  genre:
+  - '32'
 - eventId: 1548417
   start: 2026-12-19T05:00:00Z
   stop: 2026-12-19T06:40:00Z
@@ -49,8 +62,12 @@
   description: Relácia, v ktorej sa dozviete ako riešiť problémy a nájsť zmysel života. (2026)
 - eventId: 1603609
   start: 2026-12-19T05:00:00Z
-  stop: 2026-12-19T06:00:00Z
+  stop: 2026-12-19T06:40:00Z
   title: Stirile TV8 cu Angela Gonta.
+  subtitle: Relácia, v ktorej sa dozviete ako riešiť problémy a nájsť zmysel života.
+  ageRating: 12
+  genre:
+  - '128'
 - eventId: 1603518
   start: 2026-12-19T06:00:00Z
   stop: 2026-12-19T06:15:00Z
@@ -63,12 +80,17 @@
   start: 2026-12-19T06:30:00Z
   stop: 2026-12-19T07:30:00Z
   title: Iubeste viata. Confesiunile.
-- eventId: 1548418
+- eventId:
+  - 1548418
+  - 1736824
   start: 2026-12-19T06:40:00Z
   stop: 2026-12-19T07:30:00Z
   title: Teleshoppingové pásmo
   ageRating: 12
   description: ' (2026)'
+  subtitle: Teleshoppingové pásmo
+  genre:
+  - '32'
 - eventId: 1548419
   start: 2026-12-19T07:30:00Z
   stop: 2026-12-19T07:45:00Z
@@ -77,14 +99,23 @@
   description: ' (2026)'
 - eventId: 1603521
   start: 2026-12-19T07:30:00Z
-  stop: 2026-12-19T08:00:00Z
+  stop: 2026-12-19T07:45:00Z
   title: Magazin la tine acasa.
-- eventId: 1548420
+  subtitle: Teleshoppingové pásmo
+  ageRating: 12
+  genre:
+  - '32'
+- eventId:
+  - 1548420
+  - 1736825
   start: 2026-12-19T07:45:00Z
   stop: 2026-12-19T08:00:00Z
   title: Teleshoppingové pásmo
   ageRating: 12
   description: ' (2026)'
+  subtitle: Teleshoppingové pásmo
+  genre:
+  - '32'
 - eventId: 1548421
   start: 2026-12-19T08:00:00Z
   stop: 2026-12-19T09:40:00Z
@@ -96,26 +127,45 @@
   description: Nazrite do Vašej budúcnosti a nezostávajte v pochybnostiach. (2026)
 - eventId: 1603522
   start: 2026-12-19T08:00:00Z
-  stop: 2026-12-19T12:00:00Z
+  stop: 2026-12-19T09:40:00Z
   title: Т/с "Маруся. Возвращение", 61-64 с.
-- eventId: 1551295
+  subtitle: Nazrite do Vašej budúcnosti a nezostávajte v pochybnostiach.
+  ageRating: 12
+  genre:
+  - '128'
+- eventId:
+  - 1551295
+  - 1736826
   start: 2026-12-19T09:40:00Z
   stop: 2026-12-19T10:00:00Z
   title: Teleshoppingové pásmo
   ageRating: 12
   description: ' (2026)'
-- eventId: 1551296
+  subtitle: Teleshoppingové pásmo
+  genre:
+  - '32'
+- eventId:
+  - 1551296
+  - 1736827
   start: 2026-12-19T10:00:00Z
   stop: 2026-12-19T11:40:00Z
   title: Teleshoppingové pásmo
   ageRating: 12
   description: ' (2026)'
-- eventId: 1551297
+  subtitle: Teleshoppingové pásmo
+  genre:
+  - '32'
+- eventId:
+  - 1551297
+  - 1736828
   start: 2026-12-19T11:40:00Z
   stop: 2026-12-19T12:00:00Z
   title: Teleshoppingové pásmo
   ageRating: 12
   description: ' (2026)'
+  subtitle: Teleshoppingové pásmo
+  genre:
+  - '32'
 - eventId: 1551298
   start: 2026-12-19T12:00:00Z
   stop: 2026-12-19T13:50:00Z
@@ -127,9 +177,15 @@
   description: Nazrite do Vašej budúcnosti a nezostávajte v pochybnostiach. (2026)
 - eventId: 1603616
   start: 2026-12-19T12:00:00Z
-  stop: 2026-12-19T17:00:00Z
+  stop: 2026-12-19T13:50:00Z
   title: Т/с "В чём вина Фатмагюль?".
-- eventId: 1551299
+  subtitle: Nazrite do Vašej budúcnosti a nezostávajte v pochybnostiach.
+  ageRating: 12
+  genre:
+  - '128'
+- eventId:
+  - 1551299
+  - 1736829
   start: 2026-12-19T13:50:00Z
   stop: 2026-12-19T14:00:00Z
   title: Horoskopy
@@ -137,7 +193,10 @@
   genre:
   - '32'
   description: ' (2026)'
-- eventId: 1551300
+  subtitle: Horoskopy
+- eventId:
+  - 1551300
+  - 1736830
   start: 2026-12-19T14:00:00Z
   stop: 2026-12-19T16:30:00Z
   title: Výklad osudu
@@ -146,12 +205,17 @@
   genre:
   - '32'
   description: Nazrite do Vašej budúcnosti a nezostávajte v pochybnostiach. (2026)
-- eventId: 1551301
+- eventId:
+  - 1551301
+  - 1736831
   start: 2026-12-19T16:30:00Z
   stop: 2026-12-19T17:00:00Z
   title: Teleshoppingové pásmo
   ageRating: 12
   description: ' (2026)'
+  subtitle: Teleshoppingové pásmo
+  genre:
+  - '32'
 - eventId: 1551302
   start: 2026-12-19T17:00:00Z
   stop: 2026-12-19T20:30:00Z
@@ -163,8 +227,12 @@
   description: Rýchle riešenie vašich problémov prostredníctvom telefonického veštenia v priamom prenose. (2026)
 - eventId: 1603620
   start: 2026-12-19T17:00:00Z
-  stop: 2026-12-19T17:30:00Z
+  stop: 2026-12-19T20:30:00Z
   title: Stiri de week-end.
+  subtitle: Rýchle riešenie vašich problémov prostredníctvom telefonického veštenia v priamom prenose.
+  ageRating: 12
+  genre:
+  - '128'
 - eventId: 1603621
   start: 2026-12-19T17:30:00Z
   stop: 2026-12-19T18:00:00Z
@@ -182,7 +250,9 @@
   start: 2026-12-19T20:00:00Z
   stop: 2026-12-19T21:00:00Z
   title: Business UP.
-- eventId: 1551303
+- eventId:
+  - 1551303
+  - 1736832
   start: 2026-12-19T20:30:00Z
   stop: 2026-12-19T21:00:00Z
   title: O Zdraví
@@ -190,6 +260,7 @@
   genre:
   - '147'
   description: ' (2026)'
+  subtitle: O Zdraví
 - eventId: 1546321
   start: 2026-12-19T21:00:00Z
   stop: 2026-12-19T23:00:00Z
@@ -201,8 +272,12 @@
   description: Rýchle riešenie vašich problémov prostredníctvom telefonického veštenia v priamom prenose. (2026)
 - eventId: 1603625
   start: 2026-12-19T21:00:00Z
-  stop: 2026-12-19T22:00:00Z
+  stop: 2026-12-19T23:00:00Z
   title: Istorii Mistice.
+  subtitle: Rýchle riešenie vašich problémov prostredníctvom telefonického veštenia v priamom prenose.
+  ageRating: 12
+  genre:
+  - '128'
 - eventId: 1603626
   start: 2026-12-19T22:00:00Z
   stop: 2026-12-19T22:30:00Z
@@ -211,20 +286,25 @@
   start: 2026-12-19T22:30:00Z
   stop: 2026-12-19T23:00:00Z
   title: ZDG Reporter de Garda.
-- eventId: 1573877
+- eventId:
+  - 1573877
+  - 1603628
   start: 2026-12-19T23:00:00Z
   stop: 2026-12-19T23:20:00Z
   title: Teleshoppingové pásmo
   ageRating: 12
   description: ' (2026)'
-- eventId: 1603628
-  start: 2026-12-19T23:00:00Z
-  stop: 2026-12-20T00:00:00Z
-  title: Cutia Neagra Plus.
-- eventId: 1573878
+  subtitle: Teleshoppingové pásmo
+  genre:
+  - '32'
+- eventId:
+  - 1573878
+  - 1736833
   start: 2026-12-19T23:20:00Z
   stop: 2026-12-20T04:00:00Z
   title: Nočné vysielanie pre pánov
   subtitle: Šteklivé videá nielen pre pánov.
   ageRating: 18
   description: Šteklivé videá nielen pre pánov. (2024)
+  genre:
+  - '24'
