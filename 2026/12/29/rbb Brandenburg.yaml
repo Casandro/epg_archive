@@ -103,6 +103,7 @@
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 6
 - eventId: 1228820
   start: 2026-12-29T08:45:00Z
   stop: 2026-12-29T09:30:00Z
@@ -112,6 +113,7 @@
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 6
 - eventId: 1228838
   start: 2026-12-29T09:30:00Z
   stop: 2026-12-29T10:15:00Z
@@ -121,6 +123,7 @@
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 12
 - eventId: 1228839
   start: 2026-12-29T10:15:00Z
   stop: 2026-12-29T11:05:00Z
@@ -144,11 +147,13 @@
   start: 2026-12-29T11:55:00Z
   stop: 2026-12-29T12:40:00Z
   title: Die Gesundmacher
-  subtitle: Diäten-Challenge
+  subtitle: Die Diäten-Challenge - Vollwert, Low Carb und Intervallfasten im Vergleich
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '144'
 - eventId: 1228864
   start: 2026-12-29T12:40:00Z
   stop: 2026-12-29T13:30:00Z
@@ -163,13 +168,14 @@
   start: 2026-12-29T13:30:00Z
   stop: 2026-12-29T15:00:00Z
   title: Vier Drillinge sind einer zu viel
-  subtitle: Spielfilm Deutschland 2014
+  subtitle: Fernsehfilm Deutschland 2014
   genre:
   - '16'
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 6
 - eventId: 1228889
   start: 2026-12-29T15:00:00Z
   stop: 2026-12-29T15:10:00Z
@@ -195,6 +201,7 @@
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 12
 - eventId: 1228892
   start: 2026-12-29T16:05:00Z
   stop: 2026-12-29T16:53:00Z
@@ -340,6 +347,8 @@
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '112'
 - eventId: 1228948
   start: 2026-12-29T20:00:00Z
   stop: 2026-12-29T20:45:00Z
@@ -349,6 +358,8 @@
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '112'
 - eventId: 1228949
   start: 2026-12-29T20:45:00Z
   stop: 2026-12-29T21:15:00Z
