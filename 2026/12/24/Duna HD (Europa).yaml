@@ -224,7 +224,7 @@
   start: 2026-12-24T16:55:00Z
   stop: 2026-12-24T16:56:00Z
   title: SzerencsePerc
-  subtitle: '(magyar magazinműsor, 2026)  A Dunán látható egypercesek a Szerencsejáték Zrt. aktuális eseményeivel, jelentős mérföldköveivel, a társadalmi felelősségvállalás témáival... '
+  subtitle: '(magyar magazinműsor, 2026) (HD)  A Dunán látható egypercesek a Szerencsejáték Zrt. aktuális eseményeivel, jelentős mérföldköveivel, a társadalmi felelősségvállalás témáival... '
   description: foglalkoznak.
   ageRating: 12
   genre:
@@ -240,9 +240,18 @@
   - '48'
 - eventId: 1729108
   start: 2026-12-24T17:00:00Z
-  stop: 2026-12-24T17:25:00Z
-  title: Híradó
-  subtitle: '(magyar hírműsor) (HD)  A műsor naponta többször jelentkezik a Kárpát-medence és a nagyvilág legfrissebb híreivel. '
+  stop: 2026-12-24T17:20:00Z
+  title: A Tenkes kapitánya
+  subtitle: '(magyar ifj. kalandf. sor., 11. rész, 1964) (HD) - Fogságban - Béri Balogh Ádám kuruc brigadéros parancsára a furfangos Eke Máté összegyűjti a szegényeket. A tenkeshegyi várban... '
+  genre:
+  - '128'
+  description: 'felütött tanyájukról indulnak a labancok elleni portyákra. rendező:  Fejér Tamás szereplő(k): Eke Máté, a Tenkes kapitánya: Zenthe Ferenc Eberstein Amália bárón?: Krencsey Marianne Báró Eckbert Eberstein császári ezredes: Ungváry László Helén: Ambrus Edit Tábornok: Kovács Károly'
+  ageRating: 12
+- eventId: 1743466
+  start: 2026-12-24T17:20:00Z
+  stop: 2026-12-24T17:26:00Z
+  title: Időjárás-jelentés
+  subtitle: '(magyar hírműsor, 2026) '
   genre:
   - '128'
 - eventId: 1729109
@@ -252,20 +261,29 @@
   subtitle: '(magyar sportműsor) (HD) '
   genre:
   - '64'
-- eventId: 1729110
-  start: 2026-12-24T17:30:00Z
-  stop: 2026-12-24T17:31:00Z
-  title: Időjárás-jelentés
-  subtitle: '(magyar hírműsor, 2026) '
-  genre:
-  - '128'
-- eventId: 1729111
-  start: 2026-12-24T17:31:00Z
-  stop: 2026-12-24T17:32:00Z
+- eventId: 1743467
+  start: 2026-12-24T17:26:00Z
+  stop: 2026-12-24T17:30:00Z
   title: Hójelentés
   subtitle: '(magyar magazinműsor, 2026) '
   genre:
   - '32'
+- eventId: 1729110
+  start: 2026-12-24T17:30:00Z
+  stop: 2026-12-24T17:31:00Z
+  title: Időjárás-jelentés
+  subtitle: '(magyar magazinműsor, 2023) (HD) - Itt van a szép karácsony - Versek és prózarészletek, idézetek, gondolatok egy percben. '
+  genre:
+  - '128'
+  description: 'rendező:  Gál Katalin'
+- eventId: 1729111
+  start: 2026-12-24T17:31:00Z
+  stop: 2026-12-24T17:35:00Z
+  title: Hójelentés
+  subtitle: '(magyar magazinműsor, 2026) (HD) - Nagy Bandó András - '
+  genre:
+  - '32'
+  description: 'rendező:  Bozsánovits Anita'
 - eventId: 1729112
   start: 2026-12-24T17:32:00Z
   stop: 2026-12-24T17:33:00Z
@@ -309,10 +327,10 @@
   - '48'
 - eventId: 1729160
   start: 2026-12-24T20:20:00Z
-  stop: 2026-12-24T21:25:00Z
+  stop: 2026-12-24T21:30:00Z
   title: André Rieu karácsonyi koncertje
   subtitle: '(magyar dokumentumf., 2026)  Maastricht karácsonyi fényekbe öltözött utcái, az ünnep varázsa és a zene különleges találkozása André Rieu szemével. Az André Rieu - Ünnepi varázs... '
-  description: Maastrichtban című werkfilmben a művész mesél arról, hogyan készült idei maastrichti koncertjére, szülővárosához fűződő mély kötődéséről, valamint arról, mennyire különleges számára, amikor hazai közönsége előtt léphet színpadra.
+  description: csillárral, velencei kandeláberekkel és két jégpályával díszített téli csodaországban a Johann Strauss Zenekar mellett olyan vendégművészek léptek színpadra, mint Emma Kok és a The Platin Tenors, a finálét pedig 400 rézfúvós zenész és 170 táncospár tette felejthetetlenné.
   genre:
   - '96'
 - eventId: 1729200
@@ -320,6 +338,14 @@
   stop: 2026-12-24T22:25:00Z
   title: André Rieu karácsonyi koncertje
   subtitle: '(koncertf., 2026) '
+  genre:
+  - '96'
+- eventId: 1743470
+  start: 2026-12-24T21:30:00Z
+  stop: 2026-12-24T22:32:00Z
+  title: André Rieu karácsonyi koncertje
+  subtitle: '(koncertf., 2026)  2024 decemberében André Rieu hat varázslatos estén keresztül ünnepelte a karácsonyt szülővárosában, a maastrichti MECC rendezvényközpontban. A 150 csillárral,... '
+  description: velencei kandeláberekkel és két jégpályával díszített téli csodaországban a Johann Strauss Zenekar mellett olyan vendégművészek léptek színpadra, mint Emma Kok és a The Platin Tenors, a finálét pedig 400 rézfúvós zenész és 170 táncospár tette felejthetetlenné.
   genre:
   - '96'
 - eventId: 1729201
@@ -338,6 +364,13 @@
   ageRating: 12
   genre:
   - '112'
+- eventId: 1743471
+  start: 2026-12-24T22:32:00Z
+  stop: 2026-12-24T22:35:00Z
+  title: Időjárás-jelentés
+  subtitle: '(magyar hírműsor, 2026) '
+  genre:
+  - '128'
 - eventId: 1729203
   start: 2026-12-24T22:35:00Z
   stop: 2026-12-24T22:55:00Z
