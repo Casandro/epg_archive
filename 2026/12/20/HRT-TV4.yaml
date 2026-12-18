@@ -279,14 +279,16 @@
   - '160'
 - eventId: 1720255
   start: 2026-12-20T05:20:00Z
-  stop: 2026-12-20T05:29:00Z
+  stop: 2026-12-20T05:28:00Z
   title: 'Studio 4: Znanost'
   subtitle: Kratki pregled aktualnosti iz svijeta znanosti.
   description: Kratki pregled aktualnosti iz svijeta znanosti.
   ageRating: 4
   genre:
   - '160'
-- eventId: 1720256
+- eventId:
+  - 1720256
+  - 1737573
   start: 2026-12-20T05:28:00Z
   stop: 2026-12-20T05:30:00Z
   title: Bez komentara
@@ -310,13 +312,23 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1737574
+  start: 2026-12-20T05:30:00Z
+  stop: 2026-12-20T05:55:00Z
+  title: 'DW: U dobroj formi'
+  subtitle: Emisija Deutsche Wellea o tome kako izbjeći zdravstvene zamke, ostati u dobroj formi neovisno o godinama.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1737327
   start: 2026-12-20T05:55:00Z
   stop: 2026-12-20T05:58:00Z
   title: Bez komentara
   subtitle: ' '
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
-- eventId: 1720258
+- eventId:
+  - 1720258
+  - 1737575
   start: 2026-12-20T05:56:00Z
   stop: 2026-12-20T06:00:00Z
   title: Bez komentara

@@ -279,7 +279,7 @@
   description: U novim Pričama iz Hrvatske upoznajemo šaroliko društvo! Neki ne mogu bez dobre knjige, neki bez svježeg zraka, a neki se najbolje snalaze kad treba nešto uloviti. Otkrit ćemo kako nastaje svila, i sjetiti se vremena kad je odlazak u kupovinu bio prava mala avantura. Naša avantura počinje u jednoj zagrebačkoj školi u kojoj postoji netko tko ne piše zadaće i ne odgovara pred pločom. Njegovo ime je Aš i gotovo svakoga jutra dolazi u školu s ravnateljem. Osvojio je i učenike i profesore te postao prava školska zvijezda.
 - eventId: 1685937
   start: 2026-12-19T05:56:00Z
-  stop: 2026-12-19T05:58:00Z
+  stop: 2026-12-19T06:00:00Z
   title: Bez komentara
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   ageRating: 4
@@ -351,14 +351,16 @@
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 1685946
   start: 2026-12-19T06:30:00Z
-  stop: 2026-12-19T06:56:00Z
+  stop: 2026-12-19T06:55:00Z
   title: Treća dob
   subtitle: Već dugo ponavljamo kako smo nacija koja ubrzano stari, no sustavna podrška društva i dalje izostaje, osobito kada je riječ o zdravstvenom i socijalnom sustavu.
   ageRating: 4
   genre:
   - '160'
   description: Već dugo ponavljamo kako smo nacija koja ubrzano stari, no sustavna podrška društva i dalje izostaje, osobito kada je riječ o zdravstvenom i socijalnom sustavu. Liste čekanja u domovima za starije sve su duže, a skrb o osobama koje boluju od kroničnih i neizlječivih bolesti daleko je od dostatne. Oboljeli od Alzheimerove bolesti i drugih oblika demencije, kao i njihove obitelji, često se osjećaju prepuštenima sami sebi. O zdravstvenoj skrbi za starije osobe, primjerima dobre prakse iz razvijenih zdravstvenih sustava te podršci oboljelima i njihovim obiteljima razgovarat ćemo s dr. Nenadom Bogdanovićem, profesorom gerijatrijske medicine na Karolinska Institutetu u Stockholmu, u Švedskoj.
-- eventId: 1685947
+- eventId:
+  - 1685947
+  - 1737566
   start: 2026-12-19T06:55:00Z
   stop: 2026-12-19T07:00:00Z
   title: Bez komentara
@@ -519,7 +521,7 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
 - eventId: 1685967
   start: 2026-12-19T09:35:00Z
-  stop: 2026-12-19T09:42:00Z
+  stop: 2026-12-19T09:45:00Z
   title: 'Studio 4: Sport'
   subtitle: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
   ageRating: 4
@@ -532,7 +534,9 @@
   title: Poslovne vijesti
   subtitle: ' '
   description: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
-- eventId: 1685968
+- eventId:
+  - 1685968
+  - 1737567
   start: 2026-12-19T09:45:00Z
   stop: 2026-12-19T09:50:00Z
   title: Poslovne vijesti
@@ -547,7 +551,9 @@
   title: 'Studio 4: Znanost'
   subtitle: ' '
   description: Kratki pregled aktualnosti iz svijeta znanosti.
-- eventId: 1685969
+- eventId:
+  - 1685969
+  - 1737568
   start: 2026-12-19T09:50:00Z
   stop: 2026-12-19T10:00:00Z
   title: 'Studio 4: Znanost'
@@ -654,7 +660,7 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
 - eventId: 1685980
   start: 2026-12-19T11:20:00Z
-  stop: 2026-12-19T11:28:00Z
+  stop: 2026-12-19T11:30:00Z
   title: 'Studio 4: Kultura'
   subtitle: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja.
   ageRating: 4
@@ -891,7 +897,7 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
 - eventId: 1686010
   start: 2026-12-19T15:26:00Z
-  stop: 2026-12-19T15:29:00Z
+  stop: 2026-12-19T15:30:00Z
   title: Bez komentara
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   ageRating: 4
@@ -913,6 +919,14 @@
   genre:
   - '160'
   description: Tjedni vanjskopolitički magazin koji informira, približava i analizira svjetske događaje, procese, izazove i prijetnje.
+- eventId: 1737569
+  start: 2026-12-19T15:30:00Z
+  stop: 2026-12-19T15:55:00Z
+  title: 'Agenda: Svijet'
+  subtitle: Tjedni vanjskopolitički magazin koji informira, približava i analizira svjetske događaje, procese, izazove i prijetnje.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1686012
   start: 2026-12-19T15:55:00Z
   stop: 2026-12-19T16:20:00Z
@@ -924,14 +938,16 @@
   description: Europska komisija poziva građane Europske unije da se pripreme za izvanredne situacije i katastrofe. To uključuje zalihe hrane, vode i osnovnih potrepština dovoljnih za preživljavanje prva tri dana, dok ne stigne organizirana pomoć javnih službi. A što su zaboravili, a prvo vam je na pameti ako se nesreća dogodi? Odgovara stručnjak za operativne sustave i kibernetičku sigurnost te strastveni radioamater Jasmin Redžepagić.
 - eventId: 1686013
   start: 2026-12-19T16:20:00Z
-  stop: 2026-12-19T17:03:00Z
+  stop: 2026-12-19T17:00:00Z
   title: Globalna Hrvatska
   subtitle: Emisija posvećena Hrvatima u domovini i svijetu.
   ageRating: 4
   genre:
   - '160'
   description: Emisija posvećena Hrvatima u domovini i svijetu.
-- eventId: 1686014
+- eventId:
+  - 1686014
+  - 1737570
   start: 2026-12-19T17:00:00Z
   stop: 2026-12-19T17:32:00Z
   title: TV student
@@ -946,7 +962,9 @@
   title: TV student
   subtitle: ' '
   description: Televizija Student je otvorena za sve mlade profesionalce, kreativce, umjetnike i novinare nove generacije, a pokrenuli su je profesori i studenti FPZG-a.
-- eventId: 1686015
+- eventId:
+  - 1686015
+  - 1737571
   start: 2026-12-19T17:32:00Z
   stop: 2026-12-19T17:50:00Z
   title: Regionalni dnevnik
@@ -981,14 +999,16 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
 - eventId: 1686018
   start: 2026-12-19T17:54:00Z
-  stop: 2026-12-19T17:56:00Z
+  stop: 2026-12-19T17:55:00Z
   title: Vrijeme Europa sutra
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 40 mjesta u Europi - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
   genre:
   - '32'
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 40 mjesta u Europi - do 18 sati za taj dan, poslije za idući.
-- eventId: 1686019
+- eventId:
+  - 1686019
+  - 1737572
   start: 2026-12-19T17:55:00Z
   stop: 2026-12-19T18:00:00Z
   title: Vrijeme Svijet sutra
