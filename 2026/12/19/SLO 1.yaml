@@ -1,3 +1,11 @@
+- eventId: 1727640
+  start: 2026-12-19T00:15:00Z
+  stop: 2026-12-19T00:35:00Z
+  title: Takšno je življenje na kavču
+  subtitle: Lea Mihevc in Vladimir Vlaškalić, novi igralski okrepitvi nadaljevanke Takšno je življenje, pripovedujeta o svojem vstopu v priljubljeno serijo ter razkrivata, kakšno svežo energijo in zaplete v.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1686872
   start: 2026-12-19T00:20:00Z
   stop: 2026-12-19T00:40:00Z
@@ -6,7 +14,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1686873
+- eventId:
+  - 1686873
+  - 1727641
   start: 2026-12-19T00:35:00Z
   stop: 2026-12-19T05:15:00Z
   title: Napovedujemo
@@ -24,7 +34,7 @@
   - '160'
 - eventId: 1686874
   start: 2026-12-19T05:15:00Z
-  stop: 2026-12-19T05:40:00Z
+  stop: 2026-12-19T05:45:00Z
   title: Odmevi
   subtitle: Odmevi vsak delavnik ob 22.10 ponudijo sveže večerne novice ter analize najpomembnejših dogodkov dneva.
   ageRating: 4
@@ -46,6 +56,14 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1727674
+  start: 2026-12-19T05:45:00Z
+  stop: 2026-12-19T05:55:00Z
+  title: Kultura
+  subtitle: Kultura je kratka aktualna informativna oddaja o kulturi in umetnosti, v kateri se praviloma izpostavljajo osrednji dogodki dneva. V njej najdejo prostor tudi mednarodne novice in problemske teme.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1686876
   start: 2026-12-19T05:50:00Z
   stop: 2026-12-19T06:00:00Z
@@ -54,14 +72,30 @@
   ageRating: 4
   genre:
   - '32'
+- eventId: 1727675
+  start: 2026-12-19T05:55:00Z
+  stop: 2026-12-19T06:00:00Z
+  title: Šport
+  subtitle: Zadnji pregled športnega dogajanja v dnevu je prelet dneva z vsemi najpomembnejšimi novicami, zlasti popoldanskimi in svežimi večernimi, ter napoved novega tekmovalnega dne.
+  ageRating: 4
+  genre:
+  - '32'
 - eventId: 1686877
   start: 2026-12-19T06:00:00Z
-  stop: 2026-12-19T06:15:00Z
+  stop: 2026-12-19T06:10:00Z
   title: Zgodbe iz školjke
   subtitle: Borček in Klemen sta se zapletla. V pogovor in v nit, saj pleteta ... Kaj sploh pleteta? Predvsem toplo prijateljstvo ... In če ob tem prebereta še Čebelico, je dan popoln.
   ageRating: 4
   genre:
   - '80'
+- eventId: 1727676
+  start: 2026-12-19T06:10:00Z
+  stop: 2026-12-19T06:20:00Z
+  title: Sara in Raček
+  subtitle: Tik pred božičem gresta Sara in Raček v mesto kupovat lučke za smrečico. Toda Sari niso nobene všeč.
+  ageRating: 4
+  genre:
+  - '128'
 - eventId: 1686878
   start: 2026-12-19T06:15:00Z
   stop: 2026-12-19T06:20:00Z
@@ -72,17 +106,25 @@
   - '128'
 - eventId: 1686879
   start: 2026-12-19T06:20:00Z
-  stop: 2026-12-19T06:30:00Z
+  stop: 2026-12-19T06:25:00Z
   title: Mali Huhu
   subtitle: Božič je in v Gornjem Gradu je veliko snega. Pikcu se ga ne ljubi kidati, potem pa za darilo od Božička dobi prav lopato za sneg. Ta mu pride prav, ko plaz zasuje železniški predor.
   ageRating: 4
   genre:
   - '128'
-- eventId: 1686880
-  start: 2026-12-19T06:30:00Z
-  stop: 2026-12-19T06:35:00Z
+- eventId: 1727677
+  start: 2026-12-19T06:25:00Z
+  stop: 2026-12-19T06:30:00Z
   title: Cmokci
   subtitle: Božič je in cmokci se pod božičnim drevescem zabavajo z darili. Nenadoma spoznajo novega prijatelja. Ime mu je Brstični ohrovt.
+  ageRating: 4
+  genre:
+  - '128'
+- eventId: 1686880
+  start: 2026-12-19T06:30:00Z
+  stop: 2026-12-19T06:40:00Z
+  title: Reaktivčki
+  subtitle: Zafrk pelje robotke v Italijo. Prelevi se v cesarja in sklene, da bo v rimskem Koloseju priredil igre robotkov. Toda najprej hoče to znamenitost popraviti. Ji dodati streho in tla ter jo dozidati.
   ageRating: 4
   genre:
   - '128'
@@ -96,9 +138,17 @@
   - '128'
 - eventId: 1686882
   start: 2026-12-19T06:40:00Z
-  stop: 2026-12-19T06:55:00Z
+  stop: 2026-12-19T06:50:00Z
   title: Obalna straža
   subtitle: Kadeti se pripravljajo na čudovit božič na Kengurujski plaži. Murko pa pogreša beli božič, kot ga je vajen od doma.
+  ageRating: 4
+  genre:
+  - '128'
+- eventId: 1727678
+  start: 2026-12-19T06:50:00Z
+  stop: 2026-12-19T07:00:00Z
+  title: Kocke
+  subtitle: Številke spoznajo novega prijatelja, ki rad meče igralne kocke. Številka šest se vedno rada igra. Naučite se vse o številki šest v družbi naše kockice.
   ageRating: 4
   genre:
   - '128'
@@ -144,10 +194,18 @@
   - '80'
 - eventId: 1686888
   start: 2026-12-19T08:05:00Z
-  stop: 2026-12-19T08:50:00Z
+  stop: 2026-12-19T08:45:00Z
   title: Male sive celice
   subtitle: Začenja se osmina finala, Rok pa oddajo otvori s šahovsko partijo.
   ageRating: 4
+- eventId: 1727679
+  start: 2026-12-19T08:45:00Z
+  stop: 2026-12-19T09:00:00Z
+  title: Infodrom
+  subtitle: Infodrom je informativna oddaja za mlade.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1686889
   start: 2026-12-19T08:50:00Z
   stop: 2026-12-19T09:00:00Z
@@ -166,9 +224,17 @@
   - '80'
 - eventId: 1686891
   start: 2026-12-19T09:55:00Z
-  stop: 2026-12-19T10:25:00Z
+  stop: 2026-12-19T10:20:00Z
   title: Ugriznimo znanost
   subtitle: V Slovenskih goricah poznamo posebne geološke značilnosti. Nekatere so videti kot majhni vulkani, iz katerih se lahko sliši sikanje ali intenzivno brbotanje, ob dežju pa se pojavijo še mehurčki.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId: 1727642
+  start: 2026-12-19T10:20:00Z
+  stop: 2026-12-19T10:40:00Z
+  title: Televizijsko prodajno okno
+  subtitle: TV izložba.
   ageRating: 4
   genre:
   - '160'
@@ -190,9 +256,17 @@
   - '160'
 - eventId: 1686894
   start: 2026-12-19T11:05:00Z
-  stop: 2026-12-19T11:25:00Z
+  stop: 2026-12-19T11:20:00Z
   title: Televizijsko prodajno okno
   subtitle: TV izložba.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId: 1727643
+  start: 2026-12-19T11:20:00Z
+  stop: 2026-12-19T11:35:00Z
+  title: Slastna kuhinja
+  subtitle: Danes bomo pripravili musako. Ta jed iz zelenjave in mesa je doma v Grčiji. Sestavljajo jo jajčevci, paradižnik, mleto meso - najpogosteje jagnječje - in bešamelna omaka.
   ageRating: 4
   genre:
   - '160'
@@ -230,7 +304,7 @@
   - '32'
 - eventId: 1686899
   start: 2026-12-19T12:15:00Z
-  stop: 2026-12-19T12:25:00Z
+  stop: 2026-12-19T12:30:00Z
   title: Šport
   subtitle: 'Prvi pregled športnega dogajanja v dnevu je namenjen svežim športnim novicam: v oddajo strnemo najpomembnejše rezultate in dogodke prejšnjega večera, noči in jutra.'
   ageRating: 4
@@ -238,6 +312,14 @@
   - '32'
 - eventId: 1686900
   start: 2026-12-19T12:25:00Z
+  stop: 2026-12-19T13:20:00Z
+  title: Doživetje praznika
+  subtitle: Krsna slava je značilna tradicija srbskega pravoslavja. Družina praznuje svetnika, ki velja za njenega zavetnika, ta pa se prenaša iz roda v rod.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId: 1727644
+  start: 2026-12-19T12:30:00Z
   stop: 2026-12-19T13:20:00Z
   title: Doživetje praznika
   subtitle: Krsna slava je značilna tradicija srbskega pravoslavja. Družina praznuje svetnika, ki velja za njenega zavetnika, ta pa se prenaša iz roda v rod.
@@ -300,13 +382,15 @@
   - '32'
 - eventId: 1686907
   start: 2026-12-19T16:15:00Z
-  stop: 2026-12-19T17:15:00Z
+  stop: 2026-12-19T17:10:00Z
   title: Odnosologija
   subtitle: Se spomnimo svojega otroštva? Ko smo plezali po drevju, z odrgnjenimi kolena tekali po soseski, domov pa smo prišli, samo če smo bili lačni ali utrujeni. Kako pa je danes?
   ageRating: 4
   genre:
   - '160'
-- eventId: 1686908
+- eventId:
+  - 1686908
+  - 1727752
   start: 2026-12-19T17:10:00Z
   stop: 2026-12-19T17:55:00Z
   title: Ambienti
@@ -394,7 +478,7 @@
   - '32'
 - eventId: 1686918
   start: 2026-12-19T21:15:00Z
-  stop: 2026-12-19T21:20:00Z
+  stop: 2026-12-19T21:25:00Z
   title: Šport
   subtitle: Zadnji pregled športnega dogajanja v dnevu je prelet dneva z vsemi najpomembnejšimi novicami, zlasti popoldanskimi in svežimi večernimi, ter napoved novega tekmovalnega dne.
   ageRating: 4
@@ -408,6 +492,22 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1727645
+  start: 2026-12-19T21:25:00Z
+  stop: 2026-12-19T22:20:00Z
+  title: Kaj ima ljubezen s tem
+  subtitle: Morda je ena najvišjih oblik ljubezni prav to, da svoje znanje in življenje posvetiš drugemu človeku. Gosta oddaje sta rekonstrukcijski kirurg prof. dr.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId: 1727646
+  start: 2026-12-19T22:20:00Z
+  stop: 2026-12-20T00:20:00Z
+  title: 'Sedmi pečat: Babičin vnuk'
+  subtitle: Mladi tajski režiser pomembna vprašanja o družini, medgeneracijskih vezeh in iskanju sreče zapakira v ganljivo dramsko komedijo, ki je doma porušila vse rekorde gledanosti in prerasla v pravi.
+  ageRating: 4
+  genre:
+  - '16'
 - eventId: 1686920
   start: 2026-12-19T22:25:00Z
   stop: 2026-12-20T00:35:00Z

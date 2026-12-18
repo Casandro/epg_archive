@@ -8,7 +8,7 @@
   - '160'
 - eventId: 1660441
   start: 2026-12-18T04:30:00Z
-  stop: 2026-12-18T05:05:00Z
+  stop: 2026-12-18T05:15:00Z
   title: Odmevi
   subtitle: Odmevi vsak delavnik ob 22.10 ponudijo sveže večerne novice ter analize najpomembnejših dogodkov dneva.
   ageRating: 4
@@ -32,13 +32,15 @@
   - '160'
 - eventId: 1660442
   start: 2026-12-18T05:15:00Z
-  stop: 2026-12-18T05:30:00Z
-  title: Šport
+  stop: 2026-12-18T05:20:00Z
+  title: Kultura
   subtitle: Zadnji pregled športnega dogajanja v dnevu je prelet dneva z vsemi najpomembnejšimi novicami, zlasti popoldanskimi in svežimi večernimi, ter napoved novega tekmovalnega dne.
   ageRating: 4
   genre:
   - '32'
-- eventId: 1654563
+- eventId:
+  - 1654563
+  - 1727638
   start: 2026-12-18T05:20:00Z
   stop: 2026-12-18T05:30:00Z
   title: Šport
@@ -252,6 +254,14 @@
   - '128'
 - eventId: 1654585
   start: 2026-12-18T15:30:00Z
+  stop: 2026-12-18T15:35:00Z
+  title: Zdravnica Mica
+  subtitle: Zdravnica Mica in Tinko se poglobita v delovanje možganov človeka z avtizmom. Avtizma se ne moremo znebiti, lahko pa se ga naučimo obvladovati.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId: 1727751
+  start: 2026-12-18T15:35:00Z
   stop: 2026-12-18T15:50:00Z
   title: Infodrom
   subtitle: Infodrom je informativna oddaja za mlade.
@@ -430,7 +440,7 @@
   - '16'
 - eventId: 1660446
   start: 2026-12-18T22:20:00Z
-  stop: 2026-12-18T23:55:00Z
+  stop: 2026-12-18T23:50:00Z
   title: 'Kinoteka: Dvoboj'
   subtitle: 'Cikel Stevena Spielberga: napet psihološki triler o smrtonosni igri mačke in miši v ameriški puščavi§§Prodajalec David Mann se med vožnjo po kalifornijski puščavi znajde za starim tovornjakom.'
   ageRating: 4
@@ -439,6 +449,14 @@
 - eventId: 1654607
   start: 2026-12-18T23:50:00Z
   stop: 2026-12-19T00:20:00Z
+  title: Dnevnik Slovencev v Italiji
+  subtitle: Dnevnik Slovencev v Italiji je informativna oddaja, v kateri novinarji poročajo predvsem o dnevnih dogodkih med Slovenci v Italiji.
+  ageRating: 4
+  genre:
+  - '32'
+- eventId: 1727639
+  start: 2026-12-18T23:50:00Z
+  stop: 2026-12-19T00:15:00Z
   title: Dnevnik Slovencev v Italiji
   subtitle: Dnevnik Slovencev v Italiji je informativna oddaja, v kateri novinarji poročajo predvsem o dnevnih dogodkih med Slovenci v Italiji.
   ageRating: 4
