@@ -331,7 +331,7 @@
   hd: true
 - eventId: 1515677
   start: 2026-12-18T04:05:00Z
-  stop: 2026-12-18T04:07:00Z
+  stop: 2026-12-18T04:15:00Z
   title: Sportflash
   subtitle: Die Sportnews des Tages
   description: |-
@@ -366,10 +366,22 @@
   - '64'
   widescreen: true
   hd: true
+- eventId: 1730578
+  start: 2026-12-18T04:15:00Z
+  stop: 2026-12-18T04:30:00Z
+  title: Telesguard
+  description: |-
+    Wer und was bewegt den Kanton Graubünden und die rätoromanische Schweiz? Den Überblick bietet die tägliche Informationssendung «Telesguard» mit Beiträgen, Nachrichtenblöcken und Livereportagen von aktuellen Schauplätzen in den Regionen. Lokal und regional zuhause.
+    Schweiz 2026
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1679652
   start: 2026-12-18T04:30:00Z
-  stop: 2026-12-18T04:40:00Z
-  title: Telesguard
+  stop: 2026-12-18T04:50:00Z
+  title: Schweiz aktuell
   description: |-
     Wer und was bewegt den Kanton Graubünden und die rätoromanische Schweiz? Den Überblick bietet die tägliche Informationssendung «Telesguard» mit Beiträgen, Nachrichtenblöcken und Livereportagen von aktuellen Schauplätzen in den Regionen. Lokal und regional zuhause.
     Schweiz 2026
@@ -399,12 +411,37 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1730579
+  start: 2026-12-18T04:50:00Z
+  stop: 2026-12-18T04:55:00Z
+  title: Sportflash
+  subtitle: Die Sportnews des Tages
+  description: |-
+    Aktionen, Reaktionen, Emotionen - der «Sportflash» bringt das Sportgeschehen aus aller Welt in wenigen Minuten auf den Punkt. Immer mit den wichtigsten News und den besten Bildern des Tages.
+    Schweiz 2026
+  genre:
+  - '64'
+  widescreen: true
+  hd: true
 - eventId: 1515681
   start: 2026-12-18T04:55:00Z
   stop: 2026-12-18T05:15:00Z
   title: Schweiz aktuell
   genre:
   - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1730580
+  start: 2026-12-18T04:55:00Z
+  stop: 2026-12-18T05:25:00Z
+  title: UEFA Conference League - Highlights Männer
+  subtitle: Die besten Spiele, Szenen und Tore
+  description: |-
+    Das Fussballmagazin liefert die Matchberichte zu den Topspielen in der Europa League und der Europa Conference League. Ein besonderer Fokus gilt den Schweizer Vertretern.
+    Schweiz 2026
+  genre:
+  - '64'
   widescreen: true
   subtitled: true
   hd: true
@@ -456,6 +493,20 @@
   - '64'
   widescreen: true
   hd: true
+- eventId: 1730581
+  start: 2026-12-18T05:25:00Z
+  stop: 2026-12-18T05:50:00Z
+  title: Schweiz aktuell
+  description: |-
+    Windalarm ignoriert
+    Arbeitsbedingungen kritisiert
+    Jubel verdoppelt
+    Schweiz 2026
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1679655
   start: 2026-12-18T05:35:00Z
   stop: 2026-12-18T05:55:00Z
@@ -474,9 +525,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1679656
-  start: 2026-12-18T05:55:00Z
-  stop: 2026-12-18T06:00:00Z
+- eventId: 1730582
+  start: 2026-12-18T05:50:00Z
+  stop: 2026-12-18T05:55:00Z
   title: Sportflash
   subtitle: Die Sportnews des Tages
   description: |-
@@ -486,6 +537,19 @@
   - '64'
   widescreen: true
   hd: true
+- eventId: 1679656
+  start: 2026-12-18T05:55:00Z
+  stop: 2026-12-18T06:25:00Z
+  title: UEFA Conference League - Highlights Männer
+  subtitle: Die besten Spiele, Szenen und Tore
+  description: |-
+    Aktionen, Reaktionen, Emotionen - der «Sportflash» bringt das Sportgeschehen aus aller Welt in wenigen Minuten auf den Punkt. Immer mit den wichtigsten News und den besten Bildern des Tages.
+    Schweiz 2026
+  genre:
+  - '64'
+  widescreen: true
+  hd: true
+  subtitled: true
 - eventId: 1679657
   start: 2026-12-18T06:00:00Z
   stop: 2026-12-18T06:30:00Z
@@ -522,6 +586,17 @@
   - '64'
   widescreen: true
   hd: true
+- eventId: 1730590
+  start: 2026-12-18T06:25:00Z
+  stop: 2026-12-18T07:00:00Z
+  title: Gredig direkt
+  subtitle: 'Erich Gysling: Wohin steuert die Welt im Krisenmodus?'
+  description: |-
+    Kriege und Machtverschiebungen prägen das Weltgeschehen. Bei «Gredig direkt» ordnet der Nahost-Experte Erich Gysling ein Jahr geopolitischer Erschütterungen ein.
+    Schweiz 2026
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1679658
   start: 2026-12-18T06:30:00Z
   stop: 2026-12-18T07:00:00Z
@@ -543,7 +618,7 @@
   subtitle: 'Erich Gysling: Wohin steuert die Welt im Krisenmodus?'
 - eventId: 1679659
   start: 2026-12-18T07:00:00Z
-  stop: 2026-12-18T07:40:00Z
+  stop: 2026-12-18T07:35:00Z
   title: Einstein
   subtitle: 'Päckli-Wahnsinn: Der Blick hinter die Kulissen'
   description: |-
@@ -564,6 +639,19 @@
     Schweiz 2026
   genre:
   - '144'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1730591
+  start: 2026-12-18T07:35:00Z
+  stop: 2026-12-18T08:10:00Z
+  title: Kulturplatz - Swiss Success Stories
+  subtitle: Ein Engadiner Künstler sucht das Weite | Folge 1
+  description: |-
+    Ein Pferd als Ehemann, ein Hotel als Zuhause und Ideen, die immer verrückter werden: Not Vital nimmt uns mit in seine Welt - von Shanghai zurück ins Engadin, zu seiner Familie, seiner Jugend und zu den Anfängen eines aussergewöhnlichen Künstlerlebens.
+    Schweiz 2026
+  genre:
+  - '112'
   widescreen: true
   subtitled: true
   hd: true
@@ -595,7 +683,7 @@
   hd: true
 - eventId: 1679661
   start: 2026-12-18T08:10:00Z
-  stop: 2026-12-18T08:50:00Z
+  stop: 2026-12-18T08:45:00Z
   title: Einstein
   subtitle: 'Päckli-Wahnsinn: Der Blick hinter die Kulissen'
   description: |-
@@ -616,6 +704,17 @@
     Schweiz 2026
   genre:
   - '144'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1730592
+  start: 2026-12-18T08:45:00Z
+  stop: 2026-12-18T10:00:00Z
+  title: Club
+  subtitle: 'Crans-Montana: «Die Farah von früher ist im Feuer gestorben»'
+  description: |-
+    Farah und Meïssa überlebten das Feuer in Crans-Montana. Ein Jahr danach sprechen sie im «Club» über Trauma, den Weg zurück ins Leben und ihre Wut, die bleibt.
+    Schweiz 2026
   widescreen: true
   subtitled: true
   hd: true
@@ -641,6 +740,19 @@
   description: |-
     Farah und Meïssa überlebten das Feuer in Crans-Montana. Ein Jahr danach sprechen sie im «Club» über Trauma, den Weg zurück ins Leben und ihre Wut, die bleibt.
     Schweiz 2026
+- eventId: 1730594
+  start: 2026-12-18T10:00:00Z
+  stop: 2026-12-18T10:35:00Z
+  title: Kulturplatz - Swiss Success Stories
+  subtitle: Ein Engadiner Künstler sucht das Weite | Folge 1
+  description: |-
+    Ein Pferd als Ehemann, ein Hotel als Zuhause und Ideen, die immer verrückter werden: Not Vital nimmt uns mit in seine Welt - von Shanghai zurück ins Engadin, zu seiner Familie, seiner Jugend und zu den Anfängen eines aussergewöhnlichen Künstlerlebens.
+    Schweiz 2026
+  genre:
+  - '112'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1515705
   start: 2026-12-18T10:05:00Z
   stop: 2026-12-18T10:35:00Z
