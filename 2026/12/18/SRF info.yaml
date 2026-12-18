@@ -997,6 +997,19 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1746084
+  start: 2026-12-18T15:45:00Z
+  stop: 2026-12-18T16:25:00Z
+  title: Einstein
+  subtitle: 'Heute bestellt, morgen da: Der Päckli-Wahnsinn'
+  description: |-
+    Black Friday und Co. ... klick, klick. Immer mehr Päckli in immer kürzerer Zeit zur Kundschaft. Kollabiert bald die letzte Meile? Der Blick hinter die Liefer-Realität.
+    Schweiz 2026
+  genre:
+  - '144'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1516149
   start: 2026-12-18T16:20:00Z
   stop: 2026-12-18T17:00:00Z
@@ -1010,7 +1023,9 @@
   description: |-
     Ein Pferd als Ehemann, ein Hotel als Zuhause und Ideen, die immer verrückter werden: Not Vital nimmt uns mit in seine Welt - von Shanghai zurück ins Engadin, zu seiner Familie, seiner Jugend und zu den Anfängen eines aussergewöhnlichen Künstlerlebens.
     Schweiz 2026
-- eventId: 1516296
+- eventId:
+  - 1516296
+  - 1746058
   start: 2026-12-18T16:25:00Z
   stop: 2026-12-18T17:00:00Z
   title: Kulturplatz - Swiss Success Stories
@@ -1079,7 +1094,7 @@
   hd: true
 - eventId: 1537625
   start: 2026-12-18T17:35:00Z
-  stop: 2026-12-18T17:40:00Z
+  stop: 2026-12-18T17:50:00Z
   title: Meteo
   subtitle: Vorabendausgabe
   genre:
