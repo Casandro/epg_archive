@@ -293,7 +293,7 @@
   subtitle: (magyar 130/118. rész, 2026) - 2026.12.19-i adás
 - eventId: 1571365
   start: 2026-12-19T16:00:00Z
-  stop: 2026-12-19T16:05:00Z
+  stop: 2026-12-19T16:06:00Z
   title: Kossuth hírek
   subtitle: (magyar 130/118. rész, 2026) - 2026.12.19-i adás
 - eventId: 1733465
@@ -302,7 +302,9 @@
   title: Jelenlét - Romák és a közélet
   subtitle: (magyar 52/51. rész, 2026) - 2026.12.19-i adás
   description: A műsorban színes riportok, portrék, programajánlók hallhatók a roma kulturális és közélet szereplőivel. Példák, amiket érdemes követni.
-- eventId: 1571366
+- eventId:
+  - 1571366
+  - 1767816
   start: 2026-12-19T16:06:00Z
   stop: 2026-12-19T16:30:00Z
   title: Jelenlét - Romák és a közélet
@@ -356,11 +358,13 @@
   subtitle: (magyar 130/118. rész, 2026) - 2026.12.19-i adás
 - eventId: 1571375
   start: 2026-12-19T19:05:00Z
-  stop: 2026-12-19T19:15:00Z
+  stop: 2026-12-19T19:14:00Z
   title: Esti mese
   subtitle: (magyar) - Igó, a rigó és a Mikulás
   description: 'Tordon Ákos meséjét Győry Franciska mondja el Szerkesztő: Molnár Miklósné Rendező: Kőváry Katalin (1972)'
-- eventId: 1571376
+- eventId:
+  - 1571376
+  - 1767817
   start: 2026-12-19T19:14:00Z
   stop: 2026-12-19T20:12:00Z
   title: A kis herceg
@@ -375,6 +379,13 @@
 - eventId: 1571377
   start: 2026-12-19T20:12:00Z
   stop: 2026-12-19T20:59:00Z
+  title: Éjszakai repülés
+  subtitle: '(magyar, 1963) fsz.: Prókai István (Fabien, pilóta), Pécsi Sándor (Riviere, igazgató), Sütő Irén'
+  description: 'Antoine de Saint-Exupéry kisregényét Rónai György fordításának felhasználásával rádióra alkalmazta: Zolnay Vilmos Szereplők: Fabien, pilóta - Prókay István, Prevot, navigátor - Árva János, Riviere, igazgató - Pécsi Sándor, Robineau, felügyelő -.'
+  ageRating: 16
+- eventId: 1767818
+  start: 2026-12-19T20:12:00Z
+  stop: 2026-12-19T21:00:00Z
   title: Éjszakai repülés
   subtitle: '(magyar, 1963) fsz.: Prókai István (Fabien, pilóta), Pécsi Sándor (Riviere, igazgató), Sütő Irén'
   description: 'Antoine de Saint-Exupéry kisregényét Rónai György fordításának felhasználásával rádióra alkalmazta: Zolnay Vilmos Szereplők: Fabien, pilóta - Prókay István, Prevot, navigátor - Árva János, Riviere, igazgató - Pécsi Sándor, Robineau, felügyelő -.'
