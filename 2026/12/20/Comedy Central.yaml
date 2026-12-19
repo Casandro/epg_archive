@@ -164,7 +164,7 @@
   description: Im Haus der Roomies scheint es zu spuken! Foxxy geht der Sache nach und findet heraus, dass 1000 indianische Seelen im Haus herumirren. Um ihnen etwas Gutes zu tun, beschließen die Bewohner, einen Teil des Platzes abzugeben.
 - eventId: 1555144
   start: 2026-12-20T04:45:00Z
-  stop: 2026-12-20T05:00:00Z
+  stop: 2026-12-20T04:59:00Z
   title: CC:N - Comedy Central News Mit Ingmar Stadelmann
   subtitle: Narzissmus S02 E17. Warum nehmen wir uns alle so übermäßig wichtig und denken, dass alle anderen Menschen weniger wert sind? Ist die Generation Instagram das Teufelswerk verkommener Obernarzissten?
   ageRating: 12
@@ -429,14 +429,16 @@
   ageRating: 11
 - eventId: 1564562
   start: 2026-12-20T11:15:00Z
-  stop: 2026-12-20T11:40:00Z
+  stop: 2026-12-20T11:35:00Z
   title: Malcolm mittendrin
   subtitle: Das Familienfest S04 E03. Lois und Hal fahren samt Kindern und Schwiegertochter Piama zu einer Familienfeier anlässlich Walters Geburtstag. Bereits kurz nach der Ankunft bei Hals Eltern ist klar, dass es einige Probleme gibt.
   description: Lois und Hal fahren samt Kindern und Schwiegertochter Piama zu einer Familienfeier anlässlich Walters Geburtstag. Bereits kurz nach der Ankunft bei Hals Eltern ist klar, dass es einige Probleme gibt.
   genre:
   - '51'
   ageRating: 12
-- eventId: 1745776
+- eventId:
+  - 1745776
+  - 1762205
   start: 2026-12-20T11:35:00Z
   stop: 2026-12-20T12:00:00Z
   title: Malcolm mittendrin
@@ -555,7 +557,9 @@
   genre:
   - '51'
   ageRating: 6
-- eventId: 1745778
+- eventId:
+  - 1745778
+  - 1762217
   start: 2026-12-20T14:20:00Z
   stop: 2026-12-20T14:40:00Z
   title: Modern Family
