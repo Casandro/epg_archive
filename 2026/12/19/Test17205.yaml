@@ -324,7 +324,7 @@
   hd: true
 - eventId: 1559978
   start: 2026-12-19T19:10:00Z
-  stop: 2026-12-19T22:17:00Z
+  stop: 2026-12-19T22:15:00Z
   title: Tennis
   description: En direct. One Last Backhand - Stan Wawrinka En direct de Genève
   genre:
@@ -332,12 +332,27 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1559987
-  start: 2026-12-19T22:17:00Z
-  stop: 2026-12-19T22:18:00Z
+- eventId: 1781834
+  start: 2026-12-19T22:15:00Z
+  stop: 2026-12-19T22:16:00Z
   title: PMU
   widescreen: true
   hd: true
+- eventId: 1781866
+  start: 2026-12-19T22:16:00Z
+  stop: 2026-12-19T22:17:00Z
+  title: Swiss Loto
+  widescreen: true
+  hd: true
+- eventId: 1559987
+  start: 2026-12-19T22:17:00Z
+  stop: 2026-12-19T22:20:00Z
+  title: Zap RTS Sport
+  widescreen: true
+  hd: true
+  genre:
+  - '64'
+  subtitled: true
 - eventId: 1559988
   start: 2026-12-19T22:18:00Z
   stop: 2026-12-19T22:20:00Z
@@ -346,13 +361,16 @@
   hd: true
 - eventId: 1559989
   start: 2026-12-19T22:20:00Z
-  stop: 2026-12-19T22:25:00Z
+  stop: 2026-12-19T23:10:00Z
   title: Zap RTS Sport
   genre:
   - '64'
   widescreen: true
   subtitled: true
   hd: true
+  description: |-
+    She Who Flies - Mathilde Gremaud Doc Portrait  Entre exploits historiques, blessures, doutes et défis personnels, She Who Flies plonge au c_ur du parcours d'une athlète devenue l'une des figures les plus créatives et accomplies du freeski mondial.
+     (Suisse Romande-2025)
 - eventId: 1559990
   start: 2026-12-19T22:25:00Z
   stop: 2026-12-19T23:15:00Z
@@ -365,7 +383,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1559991
+- eventId:
+  - 1559991
+  - 1781867
   start: 2026-12-19T23:10:00Z
   stop: 2026-12-20T00:55:00Z
   title: Elizabeth, l'âge d'or
