@@ -151,7 +151,7 @@
   hd: true
 - eventId: 1697310
   start: 2026-12-19T05:10:00Z
-  stop: 2026-12-19T05:30:00Z
+  stop: 2026-12-19T06:00:00Z
   title: Couleurs locales
   description: (Rediffusion)  "Langue des signes"
   genre:
@@ -181,7 +181,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1548818
+- eventId:
+  - 1548818
+  - 1764500
   start: 2026-12-19T06:00:00Z
   stop: 2026-12-19T07:15:00Z
   title: RTS Info
