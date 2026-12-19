@@ -1194,7 +1194,7 @@
   audiodesc: true
 - eventId: 1780040
   start: 2026-12-19T17:55:07Z
-  stop: 2026-12-19T18:00:18Z
+  stop: 2026-12-19T18:00:08Z
   title: Události za okamžik a počasí
   subtitle: Hlavní události a předpověď počasí.
   description: |-
@@ -1222,6 +1222,19 @@
   subtitled: true
   hd: true
   audiodesc: true
+- eventId: 1780062
+  start: 2026-12-19T18:00:08Z
+  stop: 2026-12-19T18:50:08Z
+  title: Události
+  subtitle: Hlavní zpravodajská relace České televize. Souhrn nejdůležitějších událostí dne v ČR i ve světě.
+  description: |-
+    HDTV
+    Znakový jazyk
+    Zvukový popis
+    Skryté titulky
+  genre:
+  - '32'
+  widescreen: true
 - eventId: 1780043
   start: 2026-12-19T18:00:18Z
   stop: 2026-12-19T18:50:00Z
@@ -1246,6 +1259,14 @@
   - '33'
   widescreen: true
   hd: true
+- eventId: 1780063
+  start: 2026-12-19T18:50:08Z
+  stop: 2026-12-19T18:52:00Z
+  title: Sněhové zpravodajství
+  description: HDTV
+  genre:
+  - '33'
+  widescreen: true
 - eventId: 1780044
   start: 2026-12-19T18:50:18Z
   stop: 2026-12-19T18:52:00Z
@@ -1298,7 +1319,7 @@
   hd: true
 - eventId: 1780045
   start: 2026-12-19T19:06:00Z
-  stop: 2026-12-19T20:00:19Z
+  stop: 2026-12-19T20:00:09Z
   title: Hyde Park Civilizace
   subtitle: Hostem Daniela Stacha bude mistr světa v baristice, autor bestsellerů o jednom z nejpopulárnějších nápojů a jeden z nejvlivnějších kávových expertů - James Hoffmann.
   description: |-
@@ -1327,6 +1348,7 @@
   - 1530705
   - 1531049
   - 1780047
+  - 1780067
   start: 2026-12-19T20:05:00Z
   stop: 2026-12-19T20:33:00Z
   title: Zóna ČT24
