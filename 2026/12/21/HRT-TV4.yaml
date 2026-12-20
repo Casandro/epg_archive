@@ -1,12 +1,18 @@
 - eventId: 1755192
   start: 2026-12-21T00:07:00Z
-  stop: 2026-12-21T01:00:00Z
+  stop: 2026-12-21T00:59:00Z
   title: Dnevnik 2
   subtitle: Najvažnije vijesti iz zemlje i svijeta, brojne reportaže, gostovanja istaknutih stručnjaka i komentatora u Dnevniku 2, u najgledanijoj informativnoj emisiji HTV-a.
   ageRating: 4
   genre:
   - '32'
   description: Najvažnije vijesti iz zemlje i svijeta, brojne reportaže, gostovanja istaknutih stručnjaka i komentatora u Dnevniku 2, u najgledanijoj informativnoj emisiji HTV-a. Uz sportske aktualnosti pogledajte i detaljnu vremensku prognozu za sljedeće dane.
+- eventId: 1807456
+  start: 2026-12-21T00:59:00Z
+  stop: 2026-12-21T01:00:00Z
+  title: Vrijeme RH danas
+  subtitle: ' '
+  description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
 - eventId: 1755193
   start: 2026-12-21T01:00:00Z
   stop: 2026-12-21T01:01:00Z
@@ -16,7 +22,9 @@
   genre:
   - '32'
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
-- eventId: 1755194
+- eventId:
+  - 1755194
+  - 1807505
   start: 2026-12-21T01:01:00Z
   stop: 2026-12-21T01:02:00Z
   title: Vrijeme Europa danas
@@ -34,7 +42,9 @@
   genre:
   - '32'
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
-- eventId: 1755196
+- eventId:
+  - 1755196
+  - 1807506
   start: 2026-12-21T01:04:00Z
   stop: 2026-12-21T01:24:00Z
   title: 'Studio 4: Intervju'
@@ -68,6 +78,7 @@
   - 1806081
   - 1806282
   - 1806722
+  - 1807507
   start: 2026-12-21T01:55:00Z
   stop: 2026-12-21T01:58:00Z
   title: '#REPORTAŽE'
@@ -94,6 +105,7 @@
   - 1806082
   - 1806283
   - 1806723
+  - 1807508
   start: 2026-12-21T01:58:00Z
   stop: 2026-12-21T02:00:00Z
   title: Bez komentara
@@ -301,6 +313,7 @@
   - 1806083
   - 1806284
   - 1806724
+  - 1807509
   start: 2026-12-21T05:18:00Z
   stop: 2026-12-21T05:26:00Z
   title: 'Studio 4: Znanost'
