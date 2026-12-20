@@ -3355,13 +3355,23 @@
   genre:
   - '128'
   description: Magazin posvećen talijanskoj kulturi, znamenitostima, umjetnosti, gastronomiji, stilu života. Prikazuje ljude, mjesta i gradove, prirodne ljepote, poslovne uspjehe koji najbolje pokazuju ono po čemu je Italija prepoznatljiva.
+- eventId: 1813387
+  start: 2026-12-20T20:45:00Z
+  stop: 2026-12-20T21:44:00Z
+  title: Italiana
+  subtitle: Magazin posvećen talijanskoj kulturi, znamenitostima, umjetnosti, gastronomiji, stilu života.
+  ageRating: 4
+  genre:
+  - '128'
 - eventId: 1813252
   start: 2026-12-20T21:44:00Z
   stop: 2026-12-20T22:05:00Z
   title: 'Studio 4: U fokusu'
   subtitle: ' '
   description: U fokusu razgovaramo o temama koje zaokupljaju život. Od društvenih zbivanja do kulturnih događaja, naši sugovornici progovorit će i odgovoriti na sva ponekad osjetljiva pitanja o kojima se inače možda tek šapuće na kavi s prijateljima.
-- eventId: 1723487
+- eventId:
+  - 1723487
+  - 1813388
   start: 2026-12-20T21:45:00Z
   stop: 2026-12-20T22:05:00Z
   title: 'Studio 4: U fokusu'
@@ -3372,14 +3382,16 @@
   description: U fokusu razgovaramo o temama koje zaokupljaju život. Od društvenih zbivanja do kulturnih događaja, naši sugovornici progovorit će i odgovoriti na sva ponekad osjetljiva pitanja o kojima se inače možda tek šapuće na kavi s prijateljima.
 - eventId: 1723488
   start: 2026-12-20T22:05:00Z
-  stop: 2026-12-20T22:10:00Z
+  stop: 2026-12-20T22:08:00Z
   title: '#REPORTAŽE: Pas Meghan'
   subtitle: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
   ageRating: 4
   genre:
   - '160'
   description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
-- eventId: 1723489
+- eventId:
+  - 1723489
+  - 1813389
   start: 2026-12-20T22:08:00Z
   stop: 2026-12-20T22:10:00Z
   title: Bez komentara
@@ -3399,7 +3411,7 @@
   description: Vijesti na engleskom jeziku namijenjene turistima u Hrvatskoj.
 - eventId: 1723491
   start: 2026-12-20T22:20:00Z
-  stop: 2026-12-20T22:29:00Z
+  stop: 2026-12-20T22:30:00Z
   title: Vijesti na španjolskom jeziku
   subtitle: Vijesti na španjolskom jeziku namijenjene turistima u Hrvatskoj.
   ageRating: 4
@@ -3412,7 +3424,9 @@
   title: 'Studio 4: Jutarnji intervju'
   subtitle: ' '
   description: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života. Prvi, najbrži i najrelevantniji - Studio 4.
-- eventId: 1723492
+- eventId:
+  - 1723492
+  - 1813390
   start: 2026-12-20T22:30:00Z
   stop: 2026-12-20T22:50:00Z
   title: 'Studio 4: Jutarnji intervju'
@@ -3439,6 +3453,7 @@
   - 1812157
   - 1812915
   - 1813019
+  - 1813391
   start: 2026-12-20T22:50:00Z
   stop: 2026-12-20T22:55:00Z
   title: '#REPORTAŽE'
@@ -3456,6 +3471,7 @@
   - 1812158
   - 1812916
   - 1813020
+  - 1813392
   start: 2026-12-20T22:55:00Z
   stop: 2026-12-20T23:00:00Z
   title: Bez komentara
