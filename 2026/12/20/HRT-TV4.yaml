@@ -2702,13 +2702,19 @@
   - '160'
 - eventId: 1720306
   start: 2026-12-20T13:00:00Z
-  stop: 2026-12-20T13:29:00Z
+  stop: 2026-12-20T13:25:00Z
   title: Vijesti
   subtitle: Kratki pregled vijesti iz Hrvatske i svijeta.
   description: Kratki pregled vijesti iz Hrvatske i svijeta.
   ageRating: 4
   genre:
   - '32'
+- eventId: 1808681
+  start: 2026-12-20T13:25:00Z
+  stop: 2026-12-20T13:26:00Z
+  title: Vrijeme RH danas
+  subtitle: ' '
+  description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
 - eventId: 1807447
   start: 2026-12-20T13:29:00Z
   stop: 2026-12-20T13:30:00Z
@@ -2717,7 +2723,7 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
 - eventId: 1720307
   start: 2026-12-20T13:30:00Z
-  stop: 2026-12-20T13:31:00Z
+  stop: 2026-12-20T13:32:00Z
   title: Vrijeme Europa danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
@@ -2736,7 +2742,9 @@
   ageRating: 4
   genre:
   - '32'
-- eventId: 1807896
+- eventId:
+  - 1807896
+  - 1808645
   start: 2026-12-20T13:32:00Z
   stop: 2026-12-20T13:34:00Z
   title: Vrijeme svijet danas
@@ -2767,6 +2775,12 @@
   title: Studio 4
   subtitle: ' '
   description: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života. Prvi, najbrži i najrelevantniji - Studio 4.
+- eventId: 1808646
+  start: 2026-12-20T13:34:00Z
+  stop: 2026-12-20T13:55:00Z
+  title: Studio 4
+  subtitle: ' '
+  description: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života. Prvi, najbrži i najrelevantniji - Studio 4.
 - eventId:
   - 1720310
   - 1807496
@@ -2791,7 +2805,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1807898
+- eventId:
+  - 1807898
+  - 1808647
   start: 2026-12-20T13:56:00Z
   stop: 2026-12-20T14:00:00Z
   title: 'Bez komentara: Meksiko - Ekološka katastrofa: otpad iz tvornice tekile izazvao pomor ribe'
@@ -2862,7 +2878,7 @@
   description: Kratki pregled vijesti iz Hrvatske i svijeta.
 - eventId: 1723469
   start: 2026-12-20T15:15:00Z
-  stop: 2026-12-20T15:22:00Z
+  stop: 2026-12-20T15:21:00Z
   title: 'Studio 4: Sport'
   subtitle: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
   ageRating: 4
@@ -2876,6 +2892,7 @@
   - 1806442
   - 1806691
   - 1807899
+  - 1808648
   start: 2026-12-20T15:21:00Z
   stop: 2026-12-20T15:23:00Z
   title: Bez komentara
@@ -2915,6 +2932,7 @@
   - 1806443
   - 1806692
   - 1807900
+  - 1808649
   start: 2026-12-20T15:23:00Z
   stop: 2026-12-20T15:48:00Z
   title: Potrošački kod
@@ -2986,6 +3004,7 @@
   - 1806444
   - 1806693
   - 1807901
+  - 1808650
   start: 2026-12-20T15:48:00Z
   stop: 2026-12-20T16:33:00Z
   title: Prizma, multinacionalni magazin
@@ -3063,6 +3082,7 @@
   - 1806445
   - 1806694
   - 1807902
+  - 1808651
   start: 2026-12-20T16:33:00Z
   stop: 2026-12-20T17:00:00Z
   title: 'DW: Global Us'
@@ -3253,7 +3273,7 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
 - eventId: 1723483
   start: 2026-12-20T18:59:00Z
-  stop: 2026-12-20T19:00:00Z
+  stop: 2026-12-20T20:00:00Z
   title: HAK - promet info
   subtitle: Aktualne informacije o cestovnom i trajektnom prometu, uz javljanja iz Hrvatskog autokluba.
   ageRating: 4
@@ -3343,7 +3363,7 @@
   description: Vijesti na španjolskom jeziku namijenjene turistima u Hrvatskoj.
 - eventId: 1723492
   start: 2026-12-20T22:30:00Z
-  stop: 2026-12-20T22:50:00Z
+  stop: 2026-12-20T22:55:00Z
   title: 'Studio 4: Jutarnji intervju'
   subtitle: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja.
   ageRating: 4
@@ -3381,7 +3401,9 @@
   genre:
   - '160'
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
-- eventId: 1807903
+- eventId:
+  - 1807903
+  - 1808652
   start: 2026-12-20T22:56:00Z
   stop: 2026-12-20T23:00:00Z
   title: '#REPORTAŽE: Vinko Šarkanji'
