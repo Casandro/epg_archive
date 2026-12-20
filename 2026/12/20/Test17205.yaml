@@ -110,7 +110,7 @@
   hd: true
 - eventId: 1781873
   start: 2026-12-20T02:55:00Z
-  stop: 2026-12-20T03:20:00Z
+  stop: 2026-12-20T03:15:00Z
   title: 19h30 - Signé
   description: (Rediffusion)  "Langue des signes"
   genre:
@@ -121,6 +121,16 @@
 - eventId: 1730522
   start: 2026-12-20T03:05:00Z
   stop: 2026-12-20T03:30:00Z
+  title: 19h30 - Signé
+  description: (Rediffusion)  "Langue des signes"
+  genre:
+  - '33'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1793911
+  start: 2026-12-20T03:15:00Z
+  stop: 2026-12-20T03:40:00Z
   title: 19h30 - Signé
   description: (Rediffusion)  "Langue des signes"
   genre:
@@ -190,7 +200,7 @@
   hd: true
 - eventId: 1781881
   start: 2026-12-20T04:30:00Z
-  stop: 2026-12-20T04:55:00Z
+  stop: 2026-12-20T04:50:00Z
   title: 19h30 - Signé
   description: (Rediffusion)  "Langue des signes"
   genre:
@@ -201,6 +211,16 @@
 - eventId: 1730526
   start: 2026-12-20T04:45:00Z
   stop: 2026-12-20T05:10:00Z
+  title: 19h30 - Signé
+  description: (Rediffusion)  "Langue des signes"
+  genre:
+  - '33'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1793912
+  start: 2026-12-20T04:50:00Z
+  stop: 2026-12-20T05:15:00Z
   title: 19h30 - Signé
   description: (Rediffusion)  "Langue des signes"
   genre:
@@ -241,10 +261,10 @@
   hd: true
 - eventId: 1781883
   start: 2026-12-20T05:15:00Z
-  stop: 2026-12-20T08:15:00Z
-  title: RTS Info
+  stop: 2026-12-20T06:00:00Z
+  title: 19h30 - Signé
   subtitle: L'actualité en continu
-  description: En direct.
+  description: (Rediffusion)  "Langue des signes"
   genre:
   - '32'
   widescreen: true
@@ -261,7 +281,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1577546
+- eventId:
+  - 1577546
+  - 1793933
   start: 2026-12-20T06:00:00Z
   stop: 2026-12-20T08:15:00Z
   title: RTS Info

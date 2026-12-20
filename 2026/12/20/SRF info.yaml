@@ -95,6 +95,17 @@
   description: |-
     Am 1.1.2027 jährt sich die Brandkatastrophe. Betroffene und Angehörige erzählen. Weiter: Bundespräsident Parmelin im Interview. Und: Ein Sorgerechtsstreit eskaliert.
     Schweiz 2026
+- eventId: 1793906
+  start: 2026-12-20T01:30:00Z
+  stop: 2026-12-20T02:25:00Z
+  title: Rundschau
+  subtitle: Ein Jahr Crans-Montana - Kampf um Aufklärung
+  description: |-
+    Am 1.1.2027 jährt sich die Brandkatastrophe. Betroffene und Angehörige erzählen. Weiter: Bundespräsident Parmelin im Interview.
+    Schweiz 2026
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1746045
   start: 2026-12-20T01:35:00Z
   stop: 2026-12-20T02:25:00Z
@@ -139,8 +150,17 @@
   hd: true
 - eventId: 1746046
   start: 2026-12-20T02:25:00Z
-  stop: 2026-12-20T02:35:00Z
+  stop: 2026-12-20T02:30:00Z
   title: Tagesschau
+  subtitle: Spätausgabe
+  genre:
+  - '32'
+  widescreen: true
+  hd: true
+- eventId: 1793907
+  start: 2026-12-20T02:30:00Z
+  stop: 2026-12-20T02:35:00Z
+  title: Meteo
   subtitle: Spätausgabe
   genre:
   - '32'
@@ -148,13 +168,17 @@
   hd: true
 - eventId: 1746047
   start: 2026-12-20T02:35:00Z
-  stop: 2026-12-20T02:40:00Z
-  title: Meteo
-  subtitle: Spätausgabe
+  stop: 2026-12-20T03:15:00Z
+  title: Super League - Highlights
+  subtitle: Alle Spiele, alle Tore
   genre:
   - '32'
   widescreen: true
   hd: true
+  description: |-
+    Das Magazin bietet den Komplettservice zur höchsten Schweizer Fussballliga mit den Matchberichten zur aktuellen Runde. Dazu: ausgewählte Highlights aus der Women's Super League, der Challenge League und von Schweizer Akteuren in ausländischen Ligen.
+    Schweiz 2026
+  subtitled: true
 - eventId: 1746048
   start: 2026-12-20T02:40:00Z
   stop: 2026-12-20T03:15:00Z
@@ -278,7 +302,7 @@
   hd: true
 - eventId: 1679598
   start: 2026-12-20T04:45:00Z
-  stop: 2026-12-20T04:55:00Z
+  stop: 2026-12-20T06:00:00Z
   title: Arena
   subtitle: Milliarden-Streit im Bundeshaus
   widescreen: true
@@ -319,7 +343,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1577539
+- eventId:
+  - 1577539
+  - 1793920
   start: 2026-12-20T06:00:00Z
   stop: 2026-12-20T06:35:00Z
   title: Super League - Highlights
@@ -355,6 +381,17 @@
   - '64'
   widescreen: true
   hd: true
+- eventId: 1793921
+  start: 2026-12-20T06:35:00Z
+  stop: 2026-12-20T07:10:00Z
+  title: Gredig direkt
+  subtitle: 'Erich Gysling: Wohin steuert die Welt im Krisenmodus?'
+  description: |-
+    Kriege und Machtverschiebungen prägen das Weltgeschehen. Bei «Gredig direkt» ordnet der Nahost-Experte Erich Gysling ein Jahr geopolitischer Erschütterungen ein.
+    Schweiz 2026
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1577541
   start: 2026-12-20T06:45:00Z
   stop: 2026-12-20T07:15:00Z
@@ -366,6 +403,19 @@
 - eventId: 1679601
   start: 2026-12-20T07:05:00Z
   stop: 2026-12-20T07:35:00Z
+  title: Kulturplatz - Swiss Success Stories
+  subtitle: Ein Engadiner Künstler sucht das Weite | Folge 1
+  description: |-
+    Ein Pferd als Ehemann, ein Hotel als Zuhause und Ideen, die immer verrückter werden: Not Vital nimmt uns mit in seine Welt - von Shanghai zurück ins Engadin, zu seiner Familie, seiner Jugend und zu den Anfängen eines aussergewöhnlichen Künstlerlebens.
+    Schweiz 2026
+  genre:
+  - '112'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1793922
+  start: 2026-12-20T07:10:00Z
+  stop: 2026-12-20T07:43:00Z
   title: Kulturplatz - Swiss Success Stories
   subtitle: Ein Engadiner Künstler sucht das Weite | Folge 1
   description: |-
@@ -411,6 +461,28 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1793923
+  start: 2026-12-20T07:43:00Z
+  stop: 2026-12-20T07:45:00Z
+  title: mitenand in Gebärdensprache
+  subtitle: Die Notschlafstelle - ein Dach über dem Kopf in schweren Zeiten
+  description: |-
+    Die meisten Menschen fallen ungewollt in die Obdachlosigkeit. Viele von ihnen haben ihre Arbeit und ihre Familie verloren. In der Notschlafstelle «Schlafguet» in Olten finden sie zumindest für die Nacht einen Ort, an dem sie Energie tanken können. Ein Bericht von Michèle Rüedi.
+    Schweiz 2026
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1793924
+  start: 2026-12-20T07:45:00Z
+  stop: 2026-12-20T08:35:00Z
+  title: Rundschau in Gebärdensprache
+  subtitle: Ein Jahr Crans-Montana - Kampf um Aufklärung
+  description: |-
+    Am 1.1.27 jährt sich die Brandkatastrophe. Betroffene und Angehörige erzählen. Weiter: Bundespräsident Parmelin im Interview.
+    Schweiz 2026
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1577543
   start: 2026-12-20T07:50:00Z
   stop: 2026-12-20T07:55:00Z
@@ -442,6 +514,15 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1793925
+  start: 2026-12-20T08:35:00Z
+  stop: 2026-12-20T09:10:00Z
+  title: Kassensturz in Gebärdensprache
+  subtitle: Tiergerechtere Pouletproduktion - was haben die Hühner davon?
+  description: "Migros will Masthühnern ein längeres Leben schenken. «Kassensturz» zeigt, was die Hühner davon haben, und blickt hinter die Gitter der Schweizer Pouletproduzenten. \nSchweiz 2026"
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1577545
   start: 2026-12-20T08:40:00Z
   stop: 2026-12-20T09:15:00Z
@@ -454,6 +535,19 @@
 - eventId: 1679606
   start: 2026-12-20T09:05:00Z
   stop: 2026-12-20T09:40:00Z
+  title: Puls in Gebärdensprache
+  subtitle: Aromatherapie - Die positive Kraft der Düfte
+  description: |-
+    Düfte sollen beruhigen, Schmerzen lindern oder das Wohlbefinden stärken. Immer mehr Spitäler setzen ätherische Öle als komplementäre Therapie ein. «Puls» zeigt, wie die Aromatherapie angewendet wird und geht den tatsächlichen Wirkungen und Risiken des wohlriechenden Trends nach.
+    Schweiz 2026
+  genre:
+  - '144'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1793939
+  start: 2026-12-20T09:10:00Z
+  stop: 2026-12-20T09:45:00Z
   title: Puls in Gebärdensprache
   subtitle: Aromatherapie - Die positive Kraft der Düfte
   description: |-
@@ -503,9 +597,33 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1793940
+  start: 2026-12-20T09:45:00Z
+  stop: 2026-12-20T10:20:00Z
+  title: Einstein in Gebärdensprache
+  subtitle: 'Heute bestellt, morgen da: Der Päckli-Wahnsinn'
+  description: |-
+    Black Friday und Co. ... klick, klick. Immer mehr Päckli in immer kürzerer Zeit zur Kundschaft. Kollabiert bald die letzte Meile? Der Blick hinter die Liefer-Realität.
+    Schweiz 2026
+  genre:
+  - '112'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1679608
   start: 2026-12-20T10:15:00Z
   stop: 2026-12-20T10:50:00Z
+  title: Eco Talk
+  subtitle: Weihnachtsmärkte - wie viel Geschäft steckt hinter dem Adventszauber?
+  description: |-
+    Der Glühwein ist teuer, die Gassen sind voll. Die Schweiz ist das Land der Weihnachtsmärkte. Macht sie das für die Veranstalter zur Goldgrube?
+    Schweiz 2026
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1793941
+  start: 2026-12-20T10:20:00Z
+  stop: 2026-12-20T10:55:00Z
   title: Eco Talk
   subtitle: Weihnachtsmärkte - wie viel Geschäft steckt hinter dem Adventszauber?
   description: |-
@@ -532,6 +650,17 @@
   subtitle: Ein Jahr Crans-Montana - Kampf um Aufklärung
   description: |-
     Am 1.1.2027 jährt sich die Brandkatastrophe. Betroffene und Angehörige erzählen. Weiter: Bundespräsident Parmelin im Interview. Und: Ein Sorgerechtsstreit eskaliert.
+    Schweiz 2026
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1793942
+  start: 2026-12-20T10:55:00Z
+  stop: 2026-12-20T11:45:00Z
+  title: Rundschau
+  subtitle: Ein Jahr Crans-Montana - Kampf um Aufklärung
+  description: |-
+    Am 1.1.2027 jährt sich die Brandkatastrophe. Betroffene und Angehörige erzählen. Weiter: Bundespräsident Parmelin im Interview.
     Schweiz 2026
   widescreen: true
   subtitled: true
