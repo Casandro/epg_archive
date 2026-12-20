@@ -897,7 +897,9 @@
   subtitled: true
   hd: true
   audiodesc: true
-- eventId: 1812466
+- eventId:
+  - 1812466
+  - 1812609
   start: 2026-12-20T19:04:46Z
   stop: 2026-12-20T19:34:00Z
   title: 'Bilance: Bludný kruh intenzivního zemědělství'
@@ -923,6 +925,17 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1812612
+  start: 2026-12-20T19:05:00Z
+  stop: 2026-12-20T19:33:51Z
+  title: 'Bilance: Bludný kruh intenzivního zemědělství'
+  subtitle: Sucho drtí české farmáře. Přitom je zemědělská půda největším rezervoárem vody v krajině. Co se musí změnit, aby úrodná půda přežila?
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '128'
+  widescreen: true
 - eventId: 1811147
   start: 2026-12-20T19:05:02Z
   stop: 2026-12-20T19:34:00Z
@@ -944,6 +957,17 @@
     Skryté titulky
   genre:
   - '128'
+  widescreen: true
+- eventId: 1812613
+  start: 2026-12-20T19:33:51Z
+  stop: 2026-12-20T20:29:51Z
+  title: Studio ČT24
+  subtitle: Aktuální rozhovory na aktuální témata v ČR i ve světě.
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '35'
   widescreen: true
 - eventId:
   - 1557600
@@ -967,6 +991,18 @@
   title: Studio ČT24
   subtitle: Aktuální rozhovory na aktuální témata v ČR i ve světě.
   description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '35'
+  widescreen: true
+- eventId: 1812632
+  start: 2026-12-20T20:29:51Z
+  stop: 2026-12-20T21:00:00Z
+  title: Jiří Baum - Okolo zeměkoule
+  subtitle: V obytné tatrovce kolem světa. Zoolog Jiří Baum zachycoval fotoaparátem místa, která většina Čechoslováků znala jen z map. Fotografickou zkušenost i techniku využil následně v odboji. Dokument ČT24 o
+  description: |-
+    dobrodružném životě, do kterého zasáhla druhá světová válka.
     HDTV
     Skryté titulky
   genre:
@@ -1027,6 +1063,7 @@
 - eventId:
   - 1557738
   - 1559411
+  - 1812633
   start: 2026-12-20T21:00:00Z
   stop: 2026-12-20T22:00:00Z
   title: Události, komentáře týdne
@@ -1076,6 +1113,17 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1812634
+  start: 2026-12-20T22:00:00Z
+  stop: 2026-12-20T22:07:06Z
+  title: Předpověď počasí
+  subtitle: Souhrn meteorologických informací.
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '33'
+  widescreen: true
 - eventId:
   - 1557740
   - 1559413
@@ -1098,6 +1146,17 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1812635
+  start: 2026-12-20T22:07:06Z
+  stop: 2026-12-20T22:32:06Z
+  title: Zprávy ve 23
+  subtitle: Nejdůležitější události dne v ČR i ve světě.
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '32'
+  widescreen: true
 - eventId:
   - 1557741
   - 1559414
@@ -1115,9 +1174,22 @@
   subtitled: true
   hd: true
   audiodesc: true
+- eventId: 1812636
+  start: 2026-12-20T22:32:06Z
+  stop: 2026-12-20T23:00:00Z
+  title: Interview ČT24
+  subtitle: Profilový rozhovor s významnou osobností, která má co říci k aktuálnímu dění v ČR nebo ve světě.
+  description: |-
+    HDTV
+    Zvukový popis
+    Skryté titulky
+  genre:
+  - '35'
+  widescreen: true
 - eventId:
   - 1557742
   - 1559415
+  - 1812651
   start: 2026-12-20T23:00:00Z
   stop: 2026-12-20T23:10:00Z
   title: Zprávy
@@ -1144,3 +1216,24 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1812652
+  start: 2026-12-20T23:10:00Z
+  stop: 2026-12-20T23:59:00Z
+  title: Studio ČT24
+  subtitle: Aktuální rozhovory na aktuální témata v ČR i ve světě.
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '35'
+  widescreen: true
+- eventId: 1812653
+  start: 2026-12-20T23:59:00Z
+  stop: 2026-12-21T00:09:00Z
+  title: Zprávy
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '32'
+  widescreen: true
