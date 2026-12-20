@@ -341,7 +341,9 @@
   widescreen: true
   subtitled: true
   episodeUri: crid://onid-70/5002828988298
-- eventId: 1811553
+- eventId:
+  - 1811553
+  - 1811829
   start: 2026-12-20T17:30:00Z
   stop: 2026-12-20T18:00:00Z
   title: INSIDE STORY
@@ -358,3 +360,24 @@
   widescreen: true
   subtitled: true
   episodeUri: crid://onid-70/5002828320251
+- eventId: 1811830
+  start: 2026-12-20T18:00:00Z
+  stop: 2026-12-20T19:00:00Z
+  title: NEWSHOUR
+  subtitle: |-
+    Journal - 2026.
+    News.
+  description: |-
+    Journal - 2026.
+    News.
+    ''Newshour'' is an extensive 60-minute
+    television programme that shows all the
+    latest in global news and sport.
+    Find out everything you need to know
+    about current events from around the
+    globe with the help from various notable
+    presenters from Doha and London.
+  genre:
+  - '144'
+  widescreen: true
+  subtitled: true
