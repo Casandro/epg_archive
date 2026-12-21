@@ -7,7 +7,9 @@
   ageRating: 12
   genre:
   - '16'
-- eventId: 1225365
+- eventId:
+  - 1225365
+  - 1846176
   start: 2026-12-22T00:30:00Z
   stop: 2026-12-22T02:05:00Z
   title: Die Farbe des Windes
@@ -25,6 +27,12 @@
 - eventId: 1225366
   start: 2026-12-22T02:05:00Z
   stop: 2026-12-22T02:22:00Z
+  title: Was ist wahrer Genuss?
+  subtitle: 42 - Die Antwort auf fast alles
+  description: 'Genuss könnte so einfach sein. Wir sehen etwas Schönes, wollen es haben, genießen es und sind danach zufrieden. Ein perfektes System, um gesund und glücklich durchs Leben zu kommen. Aber: Unser Gehirn kann uns auch auf die Jagd nach Dingen schicken, die wir gar nicht mögen. Dann kann sinnliches Vergnügen sogar in Betäubung kippen. Kann man also falsch genießen - bzw. richtig?'
+- eventId: 1846177
+  start: 2026-12-22T02:05:00Z
+  stop: 2026-12-22T02:26:00Z
   title: Was ist wahrer Genuss?
   subtitle: 42 - Die Antwort auf fast alles
   description: 'Genuss könnte so einfach sein. Wir sehen etwas Schönes, wollen es haben, genießen es und sind danach zufrieden. Ein perfektes System, um gesund und glücklich durchs Leben zu kommen. Aber: Unser Gehirn kann uns auch auf die Jagd nach Dingen schicken, die wir gar nicht mögen. Dann kann sinnliches Vergnügen sogar in Betäubung kippen. Kann man also falsch genießen - bzw. richtig?'
@@ -52,6 +60,12 @@
   stop: 2026-12-22T02:40:00Z
   title: Mit offenen Augen
   subtitle: Magazin Frankreich 2026
+- eventId: 1846178
+  start: 2026-12-22T02:30:00Z
+  stop: 2026-12-22T02:45:00Z
+  title: Mit offenen Augen
+  subtitle: 'Der Tod von Renée Good: Aufnahmen ohne Beweiskraft'
+  description: Die Aufnahmen vom Tod der US-Amerikanerin Renée Good, die von einem Beamten der US-Einwanderungsbehörde ICE erschossen wurde, gingen in Windeseile um die Welt. Dass sie nicht zur Aufklärung des Tathergangs beitragen konnten, sondern vielmehr die unterschiedlichsten Deutungen nährten, lässt Zweifel an der Beweiskraft von Bildern aufkommen.
 - eventId: 1225368
   start: 2026-12-22T02:40:00Z
   stop: 2026-12-22T02:45:00Z
@@ -60,13 +74,15 @@
   genre:
   - '16'
   description: 'Die Organisation eines Banketts auf dem Olymp wird kein einfaches Unterfangen: Artemis hat eine Laktoseintoleranz, Hestia muss auf Gluten verzichten und Athena ernährt sich neuerdings vegetarisch ...'
-- eventId: 1225369
+- eventId:
+  - 1225369
+  - 1846179
   start: 2026-12-22T02:45:00Z
   stop: 2026-12-22T04:05:00Z
   title: 28 Minuten
-  subtitle: Magazin Frankreich 2026
+  subtitle: Literatur gegen KI / Der Amazonas nach dem Tod von Raoni Metuktire (16.12.2026)
   subtitled: true
-  description: '"28 Minuten" ist das Polit-Magazin bei ARTE, täglich frisch und frech aus Paris. Jede Sendung nimmt aktuelle Themen aus Gesellschaft, Politik, Wirtschaft oder Wissenschaft unter die Lupe.'
+  description: Die Zeitung Le Monde veröffentlichte einen offenen Brief, der von mehr als 170 Schriftstellerinnen und Schriftstellern verfasst wurde. Darin fordern sie, dass mithilfe von KI verfasste Texte nicht als Bücher bezeichnet und beworben werden. / Raoni Metuktire, eine Symbolfigur im Kampf für den Erhalt des Amazonasregenwalds und den Schutz indigener Völker, ist gestorben.
 - eventId: 1225396
   start: 2026-12-22T04:05:00Z
   stop: 2026-12-22T04:55:00Z
