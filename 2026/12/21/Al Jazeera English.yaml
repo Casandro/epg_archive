@@ -374,24 +374,14 @@
   episodeUri: crid://onid-70/5002827944952
   genre:
   - '48'
-- eventId: 1849208
-  start: 2026-12-21T17:00:00Z
-  stop: 2026-12-21T17:30:00Z
-  title: 'NEWS 30min: Lives in Focus'
-  subtitle: (/s2026) News, United States, 2026.
-  description: A people-centred show amplifying human stories and voices, bringing attention to global events and underreported regions.
-  episodeUri: crid://onid-70/5002828463468
-  genre:
-  - '32'
 - eventId:
+  - 1849208
   - 1849433
   - 1849664
   start: 2026-12-21T17:00:00Z
   stop: 2026-12-21T17:30:00Z
-  title: NEWS LIVE
-  subtitle: |-
-    Journal - 2026.
-    News.
+  title: 'NEWS 30min: Lives in Focus'
+  subtitle: (/s2026) News, United States, 2026.
   description: |-
     Journal - 2026.
     News.
@@ -402,8 +392,9 @@
     Americas.
     Stay informed with live, breaking, and
     in-depth coverage from across the globe.
+  episodeUri: crid://onid-70/5002828463468
   genre:
-  - '144'
+  - '32'
   widescreen: true
   subtitled: true
 - eventId:
@@ -412,9 +403,7 @@
   start: 2026-12-21T17:30:00Z
   stop: 2026-12-21T18:00:00Z
   title: INSIDE STORY
-  subtitle: |-
-    Journal - 2026.
-    News.
+  subtitle: (Ep 1535/s2026) News, 2026.
   description: |-
     Journal - 2026.
     News.
@@ -426,3 +415,4 @@
   - '144'
   widescreen: true
   subtitled: true
+  episodeUri: crid://onid-70/5002828463488
