@@ -1473,7 +1473,7 @@
   - 1588392
   - 1589731
   start: 2026-12-21T22:00:00Z
-  stop: 2026-12-21T22:05:00Z
+  stop: 2026-12-21T22:07:32Z
   title: Předpověď počasí
   subtitle: Souhrn meteorologických informací.
   description: |-
@@ -1510,6 +1510,17 @@
   genre:
   - '32'
   widescreen: true
+- eventId: 1852944
+  start: 2026-12-21T22:07:32Z
+  stop: 2026-12-21T22:32:00Z
+  title: Zprávy ve 23
+  subtitle: Nejdůležitější události dne v ČR i ve světě.
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '32'
+  widescreen: true
 - eventId:
   - 1588394
   - 1589733
@@ -1527,7 +1538,9 @@
   subtitled: true
   hd: true
   audiodesc: true
-- eventId: 1852439
+- eventId:
+  - 1852439
+  - 1852945
   start: 2026-12-21T22:33:56Z
   stop: 2026-12-21T23:00:00Z
   title: Interview ČT24
