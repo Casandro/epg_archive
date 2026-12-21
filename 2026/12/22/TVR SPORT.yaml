@@ -45,6 +45,7 @@
   - 1848886
   - 1849309
   - 1849790
+  - 1852693
   start: 2026-12-22T00:25:00Z
   stop: 2026-12-22T01:30:00Z
   title: Për ditë të mbarë
@@ -145,6 +146,7 @@
   - 1848887
   - 1849310
   - 1849791
+  - 1852694
   start: 2026-12-22T01:30:00Z
   stop: 2026-12-22T03:00:00Z
   title: Pastel
@@ -201,6 +203,14 @@
   - 1849792
   start: 2026-12-22T03:00:00Z
   stop: 2026-12-22T03:30:00Z
+  title: Reportazhe
+  subtitle: ' '
+  ageRating: 4
+  genre:
+  - '160'
+- eventId: 1852677
+  start: 2026-12-22T03:00:00Z
+  stop: 2026-12-22T03:25:00Z
   title: Reportazhe
   subtitle: ' '
   ageRating: 4
@@ -299,6 +309,7 @@
   - 1848889
   - 1849312
   - 1849793
+  - 1852678
   start: 2026-12-22T03:30:00Z
   stop: 2026-12-22T04:30:00Z
   title: Reportazhe
@@ -400,7 +411,7 @@
   subtitle: ' * Arhiva TVR  (Reluare)'
 - eventId: 1738685
   start: 2026-12-22T04:30:00Z
-  stop: 2026-12-22T05:00:00Z
+  stop: 2026-12-22T05:10:00Z
   title: Çikat n'Trip
   subtitle: '  * Arhiva TVR  (Reluare)'
   ageRating: 4
@@ -500,6 +511,7 @@
   - 1848890
   - 1849313
   - 1849794
+  - 1852679
   start: 2026-12-22T05:10:00Z
   stop: 2026-12-22T05:40:00Z
   title: Muzike Top 10
@@ -554,6 +566,7 @@
   - 1848891
   - 1849314
   - 1849795
+  - 1852680
   start: 2026-12-22T05:40:00Z
   stop: 2026-12-22T06:00:00Z
   title: Muzikë për fëmijë
@@ -1043,7 +1056,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1849836
+- eventId:
+  - 1849836
+  - 1852695
   start: 2026-12-22T10:00:00Z
   stop: 2026-12-22T11:10:00Z
   title: Daily Click
@@ -1192,6 +1207,7 @@
   - 1848895
   - 1849318
   - 1849837
+  - 1852696
   start: 2026-12-22T11:15:00Z
   stop: 2026-12-22T11:35:00Z
   title: Muzikë argëtuese
@@ -1252,7 +1268,9 @@
   ageRating: 4
   genre:
   - '128'
-- eventId: 1849838
+- eventId:
+  - 1849838
+  - 1852697
   start: 2026-12-22T11:35:00Z
   stop: 2026-12-22T12:10:00Z
   title: Farewell Letter
@@ -1407,7 +1425,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1849839
+- eventId:
+  - 1849839
+  - 1852698
   start: 2026-12-22T12:15:00Z
   stop: 2026-12-22T13:30:00Z
   title: Reportazhe
@@ -1555,6 +1575,7 @@
   - 1848898
   - 1849321
   - 1849840
+  - 1852699
   start: 2026-12-22T13:35:00Z
   stop: 2026-12-22T13:55:00Z
   title: Promo
@@ -1609,6 +1630,7 @@
   - 1848899
   - 1849322
   - 1849841
+  - 1852700
   start: 2026-12-22T13:55:00Z
   stop: 2026-12-22T14:00:00Z
   title: Promo
@@ -1665,7 +1687,7 @@
   subtitle: ' ... '
 - eventId: 1738701
   start: 2026-12-22T14:00:00Z
-  stop: 2026-12-22T14:10:00Z
+  stop: 2026-12-22T14:20:00Z
   title: JURNAL SPORT
   subtitle: ' Transmisiune directa  '
   ageRating: 4
@@ -1765,6 +1787,7 @@
   - 1848900
   - 1849323
   - 1849842
+  - 1852701
   start: 2026-12-22T14:20:00Z
   stop: 2026-12-22T14:30:00Z
   title: Promo
@@ -1819,6 +1842,7 @@
   - 1848901
   - 1849324
   - 1849843
+  - 1852702
   start: 2026-12-22T14:30:00Z
   stop: 2026-12-22T15:00:00Z
   title: Reportazhe
@@ -1836,7 +1860,7 @@
   - '160'
 - eventId: 1738704
   start: 2026-12-22T16:00:00Z
-  stop: 2026-12-22T16:10:00Z
+  stop: 2026-12-22T16:55:00Z
   title: JURNAL SPORT
   subtitle: ' Transmisiune directa '
   ageRating: 4
@@ -1935,6 +1959,7 @@
   - 1848902
   - 1849325
   - 1849844
+  - 1852681
   start: 2026-12-22T16:55:00Z
   stop: 2026-12-22T17:00:00Z
   title: Promo
@@ -1989,6 +2014,7 @@
   - 1848903
   - 1849326
   - 1849845
+  - 1852682
   start: 2026-12-22T17:00:00Z
   stop: 2026-12-22T17:30:00Z
   title: Reportazhe
@@ -2043,6 +2069,7 @@
   - 1848904
   - 1849327
   - 1849846
+  - 1852683
   start: 2026-12-22T17:30:00Z
   stop: 2026-12-22T18:00:00Z
   title: Live news AL
@@ -2441,7 +2468,7 @@
   - '160'
 - eventId: 1738710
   start: 2026-12-22T22:00:00Z
-  stop: 2026-12-22T23:00:00Z
+  stop: 2026-12-22T22:20:00Z
   title: Live News MK
   subtitle: ' Preluare TVR Iasi  (Reluare)'
   ageRating: 4
@@ -2489,6 +2516,7 @@
   - 1841553
   - 1845133
   - 1847753
+  - 1852703
   start: 2026-12-22T22:20:00Z
   stop: 2026-12-22T23:05:00Z
   title: Farewell Letter
@@ -2601,6 +2629,7 @@
   - 1848911
   - 1849334
   - 1849853
+  - 1852704
   start: 2026-12-22T23:05:00Z
   stop: 2026-12-23T00:25:00Z
   title: Click Plus
