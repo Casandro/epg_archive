@@ -300,7 +300,9 @@
   widescreen: true
   subtitled: true
   episodeUri: crid://onid-70/5002828948994
-- eventId: 1845741
+- eventId:
+  - 1845741
+  - 1847574
   start: 2026-12-21T15:00:00Z
   stop: 2026-12-21T16:00:00Z
   title: 'NEWSHOUR: The Wider Story'
@@ -309,3 +311,12 @@
   episodeUri: crid://onid-70/5002828463469
   genre:
   - '32'
+- eventId: 1847569
+  start: 2026-12-21T16:00:00Z
+  stop: 2026-12-21T16:30:00Z
+  title: News Live
+  subtitle: (/s2026) News, 2026.
+  description: Up-to-date news and analysis from around the world.
+  episodeUri: crid://onid-70/5002828463463
+  genre:
+  - '48'
