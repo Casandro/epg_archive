@@ -1077,6 +1077,18 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1845000
+  start: 2026-12-21T16:29:30Z
+  stop: 2026-12-21T16:32:30Z
+  title: Zprávy
+  description: |-
+    HDTV
+    Znakový jazyk
+    Zvukový popis
+    Skryté titulky
+  genre:
+  - '32'
+  widescreen: true
 - eventId:
   - 1586043
   - 1588772
@@ -1094,6 +1106,17 @@
   subtitled: true
   hd: true
   audiodesc: true
+- eventId: 1845001
+  start: 2026-12-21T16:32:30Z
+  stop: 2026-12-21T16:55:00Z
+  title: Studio ČT24
+  subtitle: 'Téma: Situace na akciových trzích v závěru roku.'
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '35'
+  widescreen: true
 - eventId:
   - 1586044
   - 1588773
@@ -1123,6 +1146,7 @@
 - eventId:
   - 1586045
   - 1588774
+  - 1845066
   start: 2026-12-21T16:55:00Z
   stop: 2026-12-21T17:00:00Z
   title: Předpověď počasí
@@ -1141,6 +1165,7 @@
 - eventId:
   - 1586046
   - 1588775
+  - 1845013
   start: 2026-12-21T17:00:00Z
   stop: 2026-12-21T17:03:00Z
   title: Zprávy
@@ -1155,6 +1180,7 @@
 - eventId:
   - 1586047
   - 1588776
+  - 1844939
   start: 2026-12-21T17:03:00Z
   stop: 2026-12-21T17:27:50Z
   title: Studio ČT24
