@@ -51,6 +51,7 @@
   - 1853588
   - 1853706
   - 1853963
+  - 1854406
   start: 2026-12-22T00:25:00Z
   stop: 2026-12-22T01:30:00Z
   title: Për ditë të mbarë
@@ -160,6 +161,7 @@
   - 1853589
   - 1853707
   - 1853964
+  - 1854407
   start: 2026-12-22T01:30:00Z
   stop: 2026-12-22T03:00:00Z
   title: Pastel
@@ -228,6 +230,7 @@
   - 1853257
   - 1853590
   - 1853708
+  - 1854408
   start: 2026-12-22T03:00:00Z
   stop: 2026-12-22T03:25:00Z
   title: Reportazhe
@@ -337,6 +340,7 @@
   - 1853591
   - 1853709
   - 1853966
+  - 1854409
   start: 2026-12-22T03:30:00Z
   stop: 2026-12-22T04:30:00Z
   title: Reportazhe
@@ -444,7 +448,7 @@
   subtitle: ' * Arhiva TVR  (Reluare)'
 - eventId: 1738685
   start: 2026-12-22T04:30:00Z
-  stop: 2026-12-22T05:00:00Z
+  stop: 2026-12-22T05:10:00Z
   title: Çikat n'Trip
   subtitle: '  * Arhiva TVR  (Reluare)'
   ageRating: 4
@@ -553,6 +557,7 @@
   - 1853592
   - 1853710
   - 1853967
+  - 1854410
   start: 2026-12-22T05:10:00Z
   stop: 2026-12-22T05:40:00Z
   title: Muzike Top 10
@@ -613,6 +618,7 @@
   - 1853593
   - 1853711
   - 1853968
+  - 1854411
   start: 2026-12-22T05:40:00Z
   stop: 2026-12-22T06:00:00Z
   title: Muzikë për fëmijë
@@ -679,6 +685,7 @@
   - 1853261
   - 1853594
   - 1853712
+  - 1854412
   start: 2026-12-22T06:00:00Z
   stop: 2026-12-22T08:00:00Z
   title: Pastel
@@ -933,6 +940,7 @@
   - 1853595
   - 1853713
   - 1853970
+  - 1854413
   start: 2026-12-22T08:05:00Z
   stop: 2026-12-22T10:00:00Z
   title: Programi i mëngjesit
@@ -1149,6 +1157,14 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1854414
+  start: 2026-12-22T10:00:00Z
+  stop: 2026-12-22T11:10:00Z
+  title: Daily Click
+  subtitle: ' '
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 1738694
   - 1788907
@@ -1304,6 +1320,7 @@
   - 1853597
   - 1853715
   - 1853972
+  - 1854415
   start: 2026-12-22T11:15:00Z
   stop: 2026-12-22T11:35:00Z
   title: Muzikë argëtuese
@@ -1366,6 +1383,14 @@
   - 1853973
   start: 2026-12-22T11:35:00Z
   stop: 2026-12-22T12:15:00Z
+  title: Farewell Letter
+  subtitle: 'Actor: System.Linq.Enumerable+WhereSelectEnumerableIterator''2[MediaPress.Exporter.Common.V2.Model.ExportPerson,System.String]'
+  ageRating: 4
+  genre:
+  - '128'
+- eventId: 1854416
+  start: 2026-12-22T11:35:00Z
+  stop: 2026-12-22T12:10:00Z
   title: Farewell Letter
   subtitle: 'Actor: System.Linq.Enumerable+WhereSelectEnumerableIterator''2[MediaPress.Exporter.Common.V2.Model.ExportPerson,System.String]'
   ageRating: 4
@@ -1533,6 +1558,14 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1854417
+  start: 2026-12-22T12:15:00Z
+  stop: 2026-12-22T13:30:00Z
+  title: Reportazhe
+  subtitle: ' '
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 1738698
   - 1788911
@@ -1692,6 +1725,7 @@
   - 1853600
   - 1853718
   - 1853975
+  - 1854418
   start: 2026-12-22T13:35:00Z
   stop: 2026-12-22T13:55:00Z
   title: Promo
@@ -1752,6 +1786,7 @@
   - 1853601
   - 1853719
   - 1853976
+  - 1854419
   start: 2026-12-22T13:55:00Z
   stop: 2026-12-22T14:00:00Z
   title: Promo
@@ -1812,7 +1847,7 @@
   subtitle: ' ... '
 - eventId: 1738701
   start: 2026-12-22T14:00:00Z
-  stop: 2026-12-22T14:10:00Z
+  stop: 2026-12-22T14:20:00Z
   title: JURNAL SPORT
   subtitle: ' Transmisiune directa  '
   ageRating: 4
@@ -1922,6 +1957,7 @@
   - 1853602
   - 1853720
   - 1853977
+  - 1854420
   start: 2026-12-22T14:20:00Z
   stop: 2026-12-22T14:30:00Z
   title: Promo
@@ -1982,6 +2018,7 @@
   - 1853603
   - 1853721
   - 1853978
+  - 1854421
   start: 2026-12-22T14:30:00Z
   stop: 2026-12-22T15:00:00Z
   title: Reportazhe
@@ -1999,7 +2036,7 @@
   - '160'
 - eventId: 1738704
   start: 2026-12-22T16:00:00Z
-  stop: 2026-12-22T16:10:00Z
+  stop: 2026-12-22T16:55:00Z
   title: JURNAL SPORT
   subtitle: ' Transmisiune directa '
   ageRating: 4
@@ -2108,6 +2145,7 @@
   - 1853604
   - 1853722
   - 1853979
+  - 1854422
   start: 2026-12-22T16:55:00Z
   stop: 2026-12-22T17:00:00Z
   title: Promo
@@ -2168,6 +2206,7 @@
   - 1853605
   - 1853723
   - 1853980
+  - 1854423
   start: 2026-12-22T17:00:00Z
   stop: 2026-12-22T17:30:00Z
   title: Reportazhe
@@ -2228,6 +2267,7 @@
   - 1853606
   - 1853724
   - 1853981
+  - 1854424
   start: 2026-12-22T17:30:00Z
   stop: 2026-12-22T18:00:00Z
   title: Live news AL
@@ -2287,6 +2327,7 @@
   - 1853607
   - 1853725
   - 1853982
+  - 1854425
   start: 2026-12-22T18:00:00Z
   stop: 2026-12-22T18:10:00Z
   title: Promo
@@ -2346,6 +2387,7 @@
   - 1853608
   - 1853726
   - 1853983
+  - 1854426
   start: 2026-12-22T18:10:00Z
   stop: 2026-12-22T18:20:00Z
   title: 10 minuta
@@ -2355,7 +2397,7 @@
   - '160'
 - eventId: 1738706
   start: 2026-12-22T18:20:00Z
-  stop: 2026-12-22T19:00:00Z
+  stop: 2026-12-22T18:30:00Z
   title: SPORTS REPLAY
   subtitle: ' '
   ageRating: 4
@@ -2413,6 +2455,7 @@
   - 1853609
   - 1853727
   - 1853984
+  - 1854427
   start: 2026-12-22T18:30:00Z
   stop: 2026-12-22T19:00:00Z
   title: Live News MK
@@ -2422,7 +2465,7 @@
   - '32'
 - eventId: 1738707
   start: 2026-12-22T19:00:00Z
-  stop: 2026-12-22T19:10:00Z
+  stop: 2026-12-22T19:45:00Z
   title: Farewell Letter
   subtitle: 'Actor: System.Linq.Enumerable+WhereSelectEnumerableIterator''2[MediaPress.Exporter.Common.V2.Model.ExportPerson,System.String]'
   ageRating: 4
@@ -2529,6 +2572,7 @@
   - 1853610
   - 1853728
   - 1853985
+  - 1854428
   start: 2026-12-22T19:45:00Z
   stop: 2026-12-22T20:30:00Z
   title: Firefly
@@ -2587,6 +2631,7 @@
   - 1853611
   - 1853729
   - 1853986
+  - 1854429
   start: 2026-12-22T20:30:00Z
   stop: 2026-12-22T21:55:00Z
   title: Film artistik
@@ -2657,7 +2702,7 @@
   - '160'
 - eventId: 1738710
   start: 2026-12-22T22:00:00Z
-  stop: 2026-12-22T23:00:00Z
+  stop: 2026-12-22T22:20:00Z
   title: Live News MK
   subtitle: ' Preluare TVR Iasi  (Reluare)'
   ageRating: 4
@@ -2717,6 +2762,14 @@
   - 1853987
   start: 2026-12-22T22:20:00Z
   stop: 2026-12-22T23:05:00Z
+  title: Farewell Letter
+  subtitle: 'Actor: System.Linq.Enumerable+WhereSelectEnumerableIterator''2[MediaPress.Exporter.Common.V2.Model.ExportPerson,System.String]'
+  ageRating: 4
+  genre:
+  - '128'
+- eventId: 1854430
+  start: 2026-12-22T22:20:00Z
+  stop: 2026-12-22T23:00:00Z
   title: Farewell Letter
   subtitle: 'Actor: System.Linq.Enumerable+WhereSelectEnumerableIterator''2[MediaPress.Exporter.Common.V2.Model.ExportPerson,System.String]'
   ageRating: 4
@@ -2824,6 +2877,7 @@
   - 1853515
   - 1853731
   - 1853988
+  - 1854431
   start: 2026-12-22T23:05:00Z
   stop: 2026-12-23T00:25:00Z
   title: Click Plus
