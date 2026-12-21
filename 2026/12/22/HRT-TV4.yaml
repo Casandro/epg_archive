@@ -58,13 +58,23 @@
   genre:
   - '160'
   description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+- eventId: 1852888
+  start: 2026-12-22T01:22:00Z
+  stop: 2026-12-22T01:25:00Z
+  title: '#REPORTAŽE'
+  subtitle: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1852460
   start: 2026-12-22T01:24:00Z
   stop: 2026-12-22T01:27:00Z
   title: '#REPORTAŽE: Tai chi'
   subtitle: ' '
   description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
-- eventId: 1785313
+- eventId:
+  - 1785313
+  - 1852889
   start: 2026-12-22T01:25:00Z
   stop: 2026-12-22T01:30:00Z
   title: Bez komentara
@@ -94,7 +104,9 @@
   title: 'Bez komentara: Sydney, Australija - Božićno doba'
   subtitle: ' '
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
-- eventId: 1785315
+- eventId:
+  - 1785315
+  - 1852890
   start: 2026-12-22T01:53:00Z
   stop: 2026-12-22T01:55:00Z
   title: Bez komentara
@@ -177,7 +189,7 @@
   description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
 - eventId: 1785324
   start: 2026-12-22T02:53:00Z
-  stop: 2026-12-22T02:57:00Z
+  stop: 2026-12-22T02:58:00Z
   title: 'Bez komentara: Madrid, Španjolska - Grad blista od božićnih svjetala'
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   ageRating: 4
@@ -190,7 +202,9 @@
   title: Pregled dana
   subtitle: ' '
   description: Pregled sadržaja iz zemlje i svijeta prikazanih u emisiji Studio 4. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života.
-- eventId: 1785325
+- eventId:
+  - 1785325
+  - 1852891
   start: 2026-12-22T02:58:00Z
   stop: 2026-12-22T03:43:00Z
   title: Pregled dana
@@ -469,6 +483,14 @@
   title: Bez komentara
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId: 1852892
+  start: 2026-12-22T05:57:00Z
+  stop: 2026-12-22T06:00:00Z
+  title: Bez komentara
+  subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   ageRating: 4
   genre:
   - '160'
