@@ -1441,6 +1441,7 @@
   - 1587713
   - 1589698
   - 1850815
+  - 1851997
   start: 2026-12-21T20:30:00Z
   stop: 2026-12-21T21:00:00Z
   title: Horizont ČT24
@@ -1498,6 +1499,17 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1852082
+  start: 2026-12-21T22:07:32Z
+  stop: 2026-12-21T22:33:56Z
+  title: Zprávy ve 23
+  subtitle: Nejdůležitější události dne v ČR i ve světě.
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '32'
+  widescreen: true
 - eventId:
   - 1588394
   - 1589733
@@ -1515,9 +1527,22 @@
   subtitled: true
   hd: true
   audiodesc: true
+- eventId: 1852439
+  start: 2026-12-21T22:33:56Z
+  stop: 2026-12-21T23:00:00Z
+  title: Interview ČT24
+  subtitle: 'Host: Veronika Slámová, ředitelka Státního fondu audiovize. Moderuje: Daniel Takáč.'
+  description: |-
+    HDTV
+    Zvukový popis
+    Skryté titulky
+  genre:
+  - '35'
+  widescreen: true
 - eventId:
   - 1588395
   - 1589734
+  - 1852440
   start: 2026-12-21T23:00:00Z
   stop: 2026-12-21T23:10:00Z
   title: Zprávy
@@ -1544,3 +1569,14 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1852441
+  start: 2026-12-21T23:10:00Z
+  stop: 2026-12-21T23:59:00Z
+  title: Studio ČT24
+  subtitle: Aktuální rozhovory na aktuální témata v ČR i ve světě.
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '32'
+  widescreen: true
