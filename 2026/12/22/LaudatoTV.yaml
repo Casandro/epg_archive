@@ -395,12 +395,22 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1854999
+  start: 2026-12-22T22:45:00Z
+  stop: 2026-12-22T23:11:00Z
+  title: Krunica
+  subtitle: Molimo zajedno molitvu krunice Blažene Djevice Marije.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1684313
   start: 2026-12-22T23:10:00Z
   stop: 2026-12-22T23:18:00Z
   title: Vijesti iz Vatikana
   subtitle: Informativni
-- eventId: 1747332
+- eventId:
+  - 1747332
+  - 1855000
   start: 2026-12-22T23:11:00Z
   stop: 2026-12-22T23:19:00Z
   title: Vijesti iz Vatikana
@@ -413,7 +423,9 @@
   stop: 2026-12-23T00:18:00Z
   title: Radost ljubavi
   subtitle: Religijski/Magazin
-- eventId: 1747333
+- eventId:
+  - 1747333
+  - 1855001
   start: 2026-12-22T23:19:00Z
   stop: 2026-12-23T00:19:00Z
   title: Radost ljubavi u braku
