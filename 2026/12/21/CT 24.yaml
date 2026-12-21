@@ -1375,6 +1375,14 @@
   - '33'
   widescreen: true
   hd: true
+- eventId: 1850480
+  start: 2026-12-21T18:54:07Z
+  stop: 2026-12-21T18:56:00Z
+  title: Sněhové zpravodajství
+  description: HDTV
+  genre:
+  - '33'
+  widescreen: true
 - eventId:
   - 1587711
   - 1589696
@@ -1405,6 +1413,7 @@
 - eventId:
   - 1587712
   - 1589697
+  - 1850525
   start: 2026-12-21T19:07:00Z
   stop: 2026-12-21T20:30:00Z
   title: 90' ČT24
@@ -1420,6 +1429,7 @@
 - eventId:
   - 1587713
   - 1589698
+  - 1850815
   start: 2026-12-21T20:30:00Z
   stop: 2026-12-21T21:00:00Z
   title: Horizont ČT24
@@ -1486,12 +1496,14 @@
   subtitle: Profilový rozhovor s významnou osobností, která má co říci k aktuálnímu dění v ČR nebo ve světě.
   description: |-
     HDTV
+    Zvukový popis
     Skryté titulky
   genre:
   - '35'
   widescreen: true
   subtitled: true
   hd: true
+  audiodesc: true
 - eventId:
   - 1588395
   - 1589734
