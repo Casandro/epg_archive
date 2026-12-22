@@ -83,7 +83,7 @@
   start: 2026-12-31T04:55:00Z
   stop: 2026-12-31T06:25:00Z
   title: Frühling auf Immenhof
-  subtitle: Spielfilm /BRD 1974
+  subtitle: Spielfilm Deutschland 1974
   ageRating: 6
   genre:
   - '16'
@@ -95,7 +95,7 @@
   start: 2026-12-31T06:25:00Z
   stop: 2026-12-31T07:55:00Z
   title: Die Zwillinge vom Immenhof
-  subtitle: Spielfilm /BRD 1973
+  subtitle: Spielfilm Deutschland 1973
   ageRating: 6
   genre:
   - '16'
@@ -149,6 +149,8 @@
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '112'
 - eventId: 1298082
   start: 2026-12-31T13:15:00Z
   stop: 2026-12-31T13:40:00Z
@@ -158,6 +160,8 @@
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '112'
 - eventId: 1298083
   start: 2026-12-31T13:40:00Z
   stop: 2026-12-31T14:10:00Z
@@ -167,15 +171,19 @@
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '112'
 - eventId: 1298084
   start: 2026-12-31T14:10:00Z
   stop: 2026-12-31T14:40:00Z
   title: Eine halbe Stunde ist viel Zeit
-  subtitle: Die Hochzeit
+  subtitle: Kurzfilm-Komödie mit Anke Engelke und Michael Ostrowski
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '112'
 - eventId: 1298085
   start: 2026-12-31T14:40:00Z
   stop: 2026-12-31T14:55:00Z
@@ -196,11 +204,13 @@
   start: 2026-12-31T15:10:00Z
   stop: 2026-12-31T15:40:00Z
   title: Eine halbe Stunde ist viel Zeit 2
-  subtitle: Der Diebstahl
+  subtitle: Der Diebstahl Kurzfilm-Komödie mit Anke Engelke und Michael Ostrowski
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '16'
 - eventId: 1298154
   start: 2026-12-31T15:40:00Z
   stop: 2026-12-31T16:10:00Z
@@ -236,6 +246,8 @@
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '16'
 - eventId: 1298158
   start: 2026-12-31T17:45:00Z
   stop: 2026-12-31T18:30:00Z
@@ -272,8 +284,16 @@
   audiodesc: true
 - eventId: 1298209
   start: 2026-12-31T19:15:00Z
-  stop: 2026-12-31T23:10:00Z
+  stop: 2026-12-31T23:00:00Z
   title: 100 Silvester-Kracher - Die Countdown-Show 2026
+  widescreen: true
+  subtitled: true
+  hd: true
+  audiodesc: true
+- eventId: 1862869
+  start: 2026-12-31T23:00:00Z
+  stop: 2026-12-31T23:10:00Z
+  title: Silvester in NRW - Live aus Köln, Düsseldorf, Essen und Münster
   widescreen: true
   subtitled: true
   hd: true
