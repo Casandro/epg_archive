@@ -1412,7 +1412,9 @@
   genre:
   - '160'
   description: Kratki pregled aktualnosti iz svijeta znanosti.
-- eventId: 1882679
+- eventId:
+  - 1882679
+  - 1882866
   start: 2026-12-22T16:04:00Z
   stop: 2026-12-22T16:14:00Z
   title: 'Studio 4: Znanost'
@@ -1438,6 +1440,7 @@
 - eventId:
   - 1785433
   - 1882680
+  - 1882867
   start: 2026-12-22T16:16:00Z
   stop: 2026-12-22T16:18:00Z
   title: Vrijeme Europa danas
@@ -1455,6 +1458,7 @@
 - eventId:
   - 1785434
   - 1882681
+  - 1882868
   start: 2026-12-22T16:18:00Z
   stop: 2026-12-22T16:20:00Z
   title: Vrijeme Svijet danas
@@ -1472,6 +1476,7 @@
 - eventId:
   - 1785435
   - 1882682
+  - 1882869
   start: 2026-12-22T16:20:00Z
   stop: 2026-12-22T16:40:00Z
   title: 'Studio 4: Jutarnji intervju'
@@ -1483,6 +1488,7 @@
 - eventId:
   - 1785436
   - 1882683
+  - 1882870
   start: 2026-12-22T16:40:00Z
   stop: 2026-12-22T16:45:00Z
   title: Poslovne vijesti
@@ -1497,7 +1503,9 @@
   title: Poslovne vijesti
   subtitle: ' '
   description: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
-- eventId: 1785437
+- eventId:
+  - 1785437
+  - 1882871
   start: 2026-12-22T16:45:00Z
   stop: 2026-12-22T16:52:00Z
   title: 'Studio 4: Sport'
@@ -1515,6 +1523,7 @@
 - eventId:
   - 1785438
   - 1882684
+  - 1882872
   start: 2026-12-22T16:52:00Z
   stop: 2026-12-22T16:56:00Z
   title: Bez komentara
@@ -1541,6 +1550,14 @@
   genre:
   - '160'
   description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
+- eventId: 1882873
+  start: 2026-12-22T16:58:00Z
+  stop: 2026-12-22T17:18:00Z
+  title: Sportske minute
+  subtitle: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1785441
   start: 2026-12-22T17:18:00Z
   stop: 2026-12-22T17:30:00Z
@@ -1613,6 +1630,7 @@
 - eventId:
   - 1785509
   - 1882685
+  - 1882874
   start: 2026-12-22T18:54:00Z
   stop: 2026-12-22T18:55:00Z
   title: Vrijeme Europa sutra
@@ -1747,6 +1765,7 @@
 - eventId:
   - 1785527
   - 1882686
+  - 1882875
   start: 2026-12-22T22:20:00Z
   stop: 2026-12-22T22:30:00Z
   title: Vijesti na španjolskom jeziku
@@ -1773,7 +1792,9 @@
   genre:
   - '160'
   description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
-- eventId: 1882687
+- eventId:
+  - 1882687
+  - 1882876
   start: 2026-12-22T22:50:00Z
   stop: 2026-12-22T22:56:00Z
   title: '#REPORTAŽE'
@@ -1790,6 +1811,7 @@
 - eventId:
   - 1785530
   - 1882688
+  - 1882877
   start: 2026-12-22T22:56:00Z
   stop: 2026-12-22T23:00:00Z
   title: Bez komentara
@@ -1822,6 +1844,7 @@
 - eventId:
   - 1785532
   - 1882689
+  - 1882878
   start: 2026-12-22T23:10:00Z
   stop: 2026-12-22T23:17:00Z
   title: Vijesti iz kulture
@@ -1839,6 +1862,7 @@
 - eventId:
   - 1785533
   - 1882690
+  - 1882879
   start: 2026-12-22T23:17:00Z
   stop: 2026-12-22T23:42:00Z
   title: Glas domovine
