@@ -262,8 +262,8 @@
 - eventId: 1875188
   start: 2026-12-22T20:00:00Z
   stop: 2026-12-22T20:10:00Z
-  title: Tagesschau
-  description: Die Nachrichten der ARD
+  title: Tagesschau-Nachrichten
+  description: "Das Wichtigste aus Politik, Wirtschaft, Kultur, Sport und Wissenschaft. Korrespondenten der ARD sorgen für schnelle und präzise News. \n\nDie Tagesschau-Ausgaben zur vollen Stunde werden teilweise mit Videotext-Untertiteln ausgestrahlt."
 - eventId: 1875189
   start: 2026-12-22T20:10:00Z
   stop: 2026-12-22T20:55:00Z
@@ -315,7 +315,7 @@
   audiodesc: true
 - eventId: 1875190
   start: 2026-12-22T20:55:00Z
-  stop: 2026-12-22T21:23:00Z
+  stop: 2026-12-22T21:25:00Z
   title: Das Gipfeltreffen - Best of 2025
   subtitle: Schubert, Sträter und König retten die Welt
   description: Beim Gipfeltreffen versucht das Comedy-Trio Torsten Sträter, Johann König und Olaf Schubert große Fragen des Leben zu beantworten, um die Welt zu retten. Sie teilen in einem witzigen Schlagabtausch ihr Wissen mit der Welt.
@@ -332,6 +332,13 @@
   hd: true
   audiodesc: true
   description: Beim Gipfeltreffen versucht das Comedy-Trio Torsten Sträter, Johann König und Olaf Schubert große Fragen des Leben zu beantworten, um die Welt zu retten. Sie teilen in einem witzigen Schlagabtausch ihr Wissen mit der Welt.
+- eventId: 1875205
+  start: 2026-12-22T21:25:00Z
+  stop: 2026-12-22T21:55:00Z
+  title: Der Stress vor dem Fest - Hamburg im Weihnachtsendspurt
+  subtitle: Film von Isabel Bublitz
+  description: 'Die Weihnachtszeit: Was für die einen die schönste Zeit des Jahres ist, bedeutet für die anderen vor allem Stress. Für den Hamburger Einzelhandel ist das Weihnachtsgeschäft die mit Abstand wichtigste Phase des Jahres, wirtschaftlich wird dann entschieden, ob die Geschäfte am Ende mit Gewinn oder Verlust abschließen. ''Die Nordreportage'' begleitet die Menschen, die für das perfekte Fest schuften, während alle anderen ihre Geschenke besorgen, und sich auf die besinnliche Zeit einstimmen können.'
+  subtitled: true
 - eventId:
   - 1242201
   - 1243650
@@ -364,6 +371,12 @@
   widescreen: true
   hd: true
   audiodesc: true
+- eventId: 1875206
+  start: 2026-12-22T21:55:00Z
+  stop: 2026-12-22T22:10:00Z
+  title: Shift
+  subtitle: Geschichte interaktiv erleben
+  description: 'Digitale Technologien schaffen neue Zugänge zu historischen Fakten: Mit VR, AR und Games wird Geschichte greifbarer. Aber es besteht die Gefahr von Vereinfachung oder Verzerrung - gerade in den sozialen Medien.'
 - eventId:
   - 1242202
   - 1243651
@@ -375,6 +388,11 @@
   audiodesc: true
   subtitle: Geschichte interaktiv erleben
   description: 'Digitale Technologien schaffen neue Zugänge zu historischen Fakten: Mit VR, AR und Games wird Geschichte greifbarer. Aber es besteht die Gefahr von Vereinfachung oder Verzerrung - gerade in den sozialen Medien.'
+- eventId: 1875207
+  start: 2026-12-22T22:10:00Z
+  stop: 2026-12-22T22:15:00Z
+  title: Extra
+  description: Extra wird täglich aktuell im Programm von tagesschau24 eingesetzt. Extra schließt Lücken und informiert den Zuschauer in kurzen aktuellen Filmen aus den Bereichen Politik, Wirtschaft und Gesellschaft. Extra gibt es nur bei tagesschau24.
 - eventId:
   - 1225434
   - 984360
