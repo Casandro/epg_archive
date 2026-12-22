@@ -172,9 +172,10 @@
 - eventId: 1697518
   start: 2026-12-24T06:10:00Z
   stop: 2026-12-24T06:35:00Z
-  title: On the Record
+  title: Unfinished Europe - ep. 1
   genre:
   - '36'
+  ageRating: 12
 - eventId: 1697519
   start: 2026-12-24T06:35:00Z
   stop: 2026-12-24T06:45:00Z
@@ -217,7 +218,7 @@
 - eventId: 1697525
   start: 2026-12-24T07:45:00Z
   stop: 2026-12-24T08:00:00Z
-  title: World Talks
+  title: World Talks - Rozmowa Wybrana
   genre:
   - '34'
 - eventId: 1697526
@@ -249,7 +250,7 @@
 - eventId: 1697530
   start: 2026-12-24T08:45:00Z
   stop: 2026-12-24T08:55:00Z
-  title: World Talks
+  title: World Talks - Rozmowa Wybrana
   genre:
   - '34'
 - eventId: 1697531
@@ -265,10 +266,11 @@
   - '149'
 - eventId: 1697536
   start: 2026-12-24T09:15:00Z
-  stop: 2026-12-24T09:30:00Z
+  stop: 2026-12-24T09:45:00Z
   title: World Talks - Rozmowa Wybrana
   genre:
   - '149'
+  ageRating: 12
 - eventId: 1697537
   start: 2026-12-24T09:30:00Z
   stop: 2026-12-24T09:40:00Z
@@ -288,6 +290,10 @@
   title: World Talks
   genre:
   - '34'
+- eventId: 1874438
+  start: 2026-12-24T09:50:00Z
+  stop: 2026-12-24T10:00:00Z
+  title: Weather
 - eventId: 1697540
   start: 2026-12-24T09:55:00Z
   stop: 2026-12-24T10:00:00Z
@@ -301,11 +307,21 @@
   - '149'
 - eventId: 1697542
   start: 2026-12-24T10:10:00Z
-  stop: 2026-12-24T10:35:00Z
+  stop: 2026-12-24T10:15:00Z
   title: Eastern Express
   ageRating: 12
   genre:
   - '34'
+- eventId: 1874439
+  start: 2026-12-24T10:15:00Z
+  stop: 2026-12-24T10:30:00Z
+  title: World Talks
+  genre:
+  - '34'
+- eventId: 1874440
+  start: 2026-12-24T10:30:00Z
+  stop: 2026-12-24T10:35:00Z
+  title: Weather
 - eventId: 1697543
   start: 2026-12-24T10:35:00Z
   stop: 2026-12-24T10:45:00Z
@@ -327,7 +343,7 @@
 - eventId: 1697546
   start: 2026-12-24T11:00:00Z
   stop: 2026-12-24T11:10:00Z
-  title: World News
+  title: World News Flash
   description: The flagship news programme of TVP World, created for Poles living abroad and for foreigners looking for information about Poland. The show includes information on politics, economy, culture, history, science, new technologies, sport.
   genre:
   - '149'
@@ -388,7 +404,7 @@
 - eventId: 1697561
   start: 2026-12-24T13:00:00Z
   stop: 2026-12-24T13:15:00Z
-  title: World News
+  title: World News Flash
   description: The flagship news programme of TVP World, created for Poles living abroad and for foreigners looking for information about Poland. The show includes information on politics, economy, culture, history, science, new technologies, sport.
   genre:
   - '149'
@@ -429,6 +445,7 @@
   title: World Talks - Rozmowa Wybrana
   genre:
   - '149'
+  ageRating: 12
 - eventId: 1697568
   start: 2026-12-24T14:30:00Z
   stop: 2026-12-24T14:40:00Z
@@ -449,7 +466,7 @@
 - eventId: 1697576
   start: 2026-12-24T15:00:00Z
   stop: 2026-12-24T15:15:00Z
-  title: World News
+  title: World News Flash
   description: The flagship news programme of TVP World, created for Poles living abroad and for foreigners looking for information about Poland. The show includes information on politics, economy, culture, history, science, new technologies, sport.
   genre:
   - '149'
@@ -479,7 +496,7 @@
 - eventId: 1697579
   start: 2026-12-24T16:00:00Z
   stop: 2026-12-24T16:10:00Z
-  title: World News
+  title: World News Flash
   description: The flagship news programme of TVP World, created for Poles living abroad and for foreigners looking for information about Poland. The show includes information on politics, economy, culture, history, science, new technologies, sport.
   genre:
   - '149'
@@ -489,10 +506,20 @@
   title: News in Depth - ep. 344
   genre:
   - '149'
+- eventId: 1874449
+  start: 2026-12-24T16:15:00Z
+  stop: 2026-12-24T16:30:00Z
+  title: Picture Poland - ep. 17
+  ageRating: 12
+  genre:
+  - '149'
 - eventId: 1697581
   start: 2026-12-24T16:30:00Z
-  stop: 2026-12-24T16:35:00Z
-  title: Weather
+  stop: 2026-12-24T16:40:00Z
+  title: World News Flash
+  description: Summary of the most important information. The programme provides the most important information in an accessible way.
+  genre:
+  - '149'
 - eventId: 1697582
   start: 2026-12-24T16:35:00Z
   stop: 2026-12-24T16:45:00Z
@@ -500,16 +527,25 @@
   description: Summary of the most important information. The programme provides the most important information in an accessible way.
   genre:
   - '149'
+- eventId: 1874450
+  start: 2026-12-24T16:40:00Z
+  stop: 2026-12-24T16:45:00Z
+  title: Weather
 - eventId: 1697583
   start: 2026-12-24T16:45:00Z
-  stop: 2026-12-24T17:00:00Z
-  title: Ukraine Brief
+  stop: 2026-12-24T16:55:00Z
+  title: Crossing borders. Run for freedom. - ep. 9
   genre:
   - '149'
+  ageRating: 12
+- eventId: 1874451
+  start: 2026-12-24T16:55:00Z
+  stop: 2026-12-24T17:00:00Z
+  title: Weather
 - eventId: 1697584
   start: 2026-12-24T17:00:00Z
   stop: 2026-12-24T17:10:00Z
-  title: World News
+  title: World News Flash
   description: The flagship news programme of TVP World, created for Poles living abroad and for foreigners looking for information about Poland. The show includes information on politics, economy, culture, history, science, new technologies, sport.
   genre:
   - '149'
@@ -519,13 +555,21 @@
   title: World Talks
   genre:
   - '34'
+- eventId: 1874452
+  start: 2026-12-24T17:15:00Z
+  stop: 2026-12-24T17:20:00Z
+  title: Weather
 - eventId: 1697586
   start: 2026-12-24T17:20:00Z
-  stop: 2026-12-24T17:45:00Z
+  stop: 2026-12-24T17:40:00Z
   title: Eastern Express
   ageRating: 12
   genre:
   - '34'
+- eventId: 1874453
+  start: 2026-12-24T17:40:00Z
+  stop: 2026-12-24T17:45:00Z
+  title: Weather
 - eventId: 1697587
   start: 2026-12-24T17:45:00Z
   stop: 2026-12-24T18:00:00Z
@@ -537,20 +581,27 @@
   start: 2026-12-24T18:00:00Z
   stop: 2026-12-24T18:15:00Z
   title: World News Flash
-  description: Summary of the most important information. The programme provides the most important information in an accessible way.
+  description: The flagship news programme of TVP World, created for Poles living abroad and for foreigners looking for information about Poland. The show includes information on politics, economy, culture, history, science, new technologies, sport.
   genre:
   - '149'
 - eventId: 1697594
   start: 2026-12-24T18:15:00Z
-  stop: 2026-12-24T18:20:00Z
+  stop: 2026-12-24T18:25:00Z
   title: World News Online
   genre:
   - '149'
+  ageRating: 12
 - eventId: 1697595
   start: 2026-12-24T18:20:00Z
   stop: 2026-12-24T18:30:00Z
   title: Break the Fake
   ageRating: 12
+  genre:
+  - '149'
+- eventId: 1874456
+  start: 2026-12-24T18:25:00Z
+  stop: 2026-12-24T18:30:00Z
+  title: World News Online
   genre:
   - '149'
 - eventId: 1697596
@@ -621,11 +672,21 @@
   - '149'
 - eventId: 1697607
   start: 2026-12-24T20:35:00Z
-  stop: 2026-12-24T21:00:00Z
+  stop: 2026-12-24T20:40:00Z
   title: I Choose Poland - ep. 35
   ageRating: 12
   genre:
   - '34'
+- eventId: 1874457
+  start: 2026-12-24T20:40:00Z
+  stop: 2026-12-24T20:55:00Z
+  title: World Talks
+  genre:
+  - '34'
+- eventId: 1874458
+  start: 2026-12-24T20:55:00Z
+  stop: 2026-12-24T21:00:00Z
+  title: Weather
 - eventId: 1697611
   start: 2026-12-24T21:00:00Z
   stop: 2026-12-24T21:15:00Z
@@ -663,10 +724,18 @@
   title: Weather
 - eventId: 1697617
   start: 2026-12-24T22:00:00Z
-  stop: 2026-12-24T22:20:00Z
+  stop: 2026-12-24T22:15:00Z
   title: News in Depth - ep. 344
   genre:
   - '149'
+  description: Summary of the most important information. The programme provides the most important information in an accessible way.
+- eventId: 1874459
+  start: 2026-12-24T22:15:00Z
+  stop: 2026-12-24T22:40:00Z
+  title: I Choose Poland - ep. 35
+  ageRating: 12
+  genre:
+  - '34'
 - eventId: 1697618
   start: 2026-12-24T22:20:00Z
   stop: 2026-12-24T22:25:00Z
@@ -682,13 +751,16 @@
 - eventId: 1697620
   start: 2026-12-24T22:40:00Z
   stop: 2026-12-24T22:45:00Z
-  title: Weather
+  title: World News Online
+  genre:
+  - '149'
 - eventId: 1697621
   start: 2026-12-24T22:45:00Z
   stop: 2026-12-24T23:00:00Z
   title: World Talks - Rozmowa Wybrana
   genre:
   - '149'
+  ageRating: 12
 - eventId: 1697622
   start: 2026-12-24T23:00:00Z
   stop: 2026-12-24T23:30:00Z
