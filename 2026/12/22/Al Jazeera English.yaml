@@ -369,7 +369,9 @@
   episodeUri: crid://onid-70/5002828463484
   genre:
   - '48'
-- eventId: 1880648
+- eventId:
+  - 1880648
+  - 1881228
   start: 2026-12-22T14:00:00Z
   stop: 2026-12-22T14:30:00Z
   title: NEWS LIVE
@@ -386,6 +388,27 @@
     Americas.
     Stay informed with live, breaking, and
     in-depth coverage from across the globe.
+  genre:
+  - '144'
+  widescreen: true
+  subtitled: true
+- eventId: 1881229
+  start: 2026-12-22T14:30:00Z
+  stop: 2026-12-22T15:00:00Z
+  title: THE LISTENING POST
+  subtitle: |-
+    Journal - 2026.
+    Journal.
+    Prsent par : Richard Gizbert.
+  description: |-
+    Journal - 2026.
+    Journal.
+    Prsent par : Richard Gizbert.
+    Israel's new government tries to
+    rehabilitate its image as violence
+    against Palestinians continues.
+    Plus, dismantling South Africa's "white
+    genocide" narrative.
   genre:
   - '144'
   widescreen: true
