@@ -21,20 +21,32 @@
   ageRating: 12
 - eventId: 1846336
   start: 2026-12-25T04:00:00Z
-  stop: 2026-12-25T05:00:00Z
+  stop: 2026-12-25T04:30:00Z
   title: Iubeste viata. Confesiuni.
-- eventId: 1744916
+  subtitle: Teleshoppingové pásmo
+  ageRating: 12
+  genre:
+  - '32'
+- eventId:
+  - 1744916
+  - 1865663
   start: 2026-12-25T04:30:00Z
   stop: 2026-12-25T04:45:00Z
   title: Horoskopy
   ageRating: 12
   genre:
   - '32'
-- eventId: 1744917
+  subtitle: Horoskopy
+- eventId:
+  - 1744917
+  - 1865664
   start: 2026-12-25T04:45:00Z
   stop: 2026-12-25T05:00:00Z
   title: Teleshoppingové pásmo
   ageRating: 12
+  subtitle: Teleshoppingové pásmo
+  genre:
+  - '32'
 - eventId: 1744918
   start: 2026-12-25T05:00:00Z
   stop: 2026-12-25T06:40:00Z
@@ -45,29 +57,46 @@
   - '32'
 - eventId: 1846337
   start: 2026-12-25T05:00:00Z
-  stop: 2026-12-25T06:00:00Z
+  stop: 2026-12-25T06:40:00Z
   title: Stirile TV8 cu Angela Gonta.
+  subtitle: Relácia, v ktorej sa dozviete ako riešiť problémy a nájsť zmysel života.
+  ageRating: 12
+  genre:
+  - '128'
 - eventId: 1846340
   start: 2026-12-25T06:00:00Z
   stop: 2026-12-25T08:00:00Z
   title: Program Artistic Special.
-- eventId: 1744771
+- eventId:
+  - 1744771
+  - 1865665
   start: 2026-12-25T06:40:00Z
   stop: 2026-12-25T07:30:00Z
   title: Teleshoppingové pásmo
   ageRating: 12
-- eventId: 1744772
+  subtitle: Teleshoppingové pásmo
+  genre:
+  - '32'
+- eventId:
+  - 1744772
+  - 1865666
   start: 2026-12-25T07:30:00Z
   stop: 2026-12-25T07:45:00Z
   title: Teleshoppingové pásmo
   ageRating: 12
-- eventId: 1744773
+  subtitle: Teleshoppingové pásmo
+  genre:
+  - '32'
+- eventId:
+  - 1744773
+  - 1865667
   start: 2026-12-25T07:45:00Z
   stop: 2026-12-25T08:00:00Z
   title: Horoskopy
   ageRating: 12
   genre:
   - '32'
+  subtitle: Horoskopy
 - eventId: 1744774
   start: 2026-12-25T08:00:00Z
   stop: 2026-12-25T09:40:00Z
@@ -78,13 +107,22 @@
   - '32'
 - eventId: 1846341
   start: 2026-12-25T08:00:00Z
-  stop: 2026-12-25T10:00:00Z
+  stop: 2026-12-25T09:40:00Z
   title: Program Artistic Special.
-- eventId: 1744919
+  subtitle: Relácia, v ktorej sa dozviete ako riešiť problémy a nájsť zmysel života.
+  ageRating: 12
+  genre:
+  - '128'
+- eventId:
+  - 1744919
+  - 1865668
   start: 2026-12-25T09:40:00Z
   stop: 2026-12-25T10:00:00Z
   title: Teleshoppingové pásmo
   ageRating: 12
+  subtitle: Teleshoppingové pásmo
+  genre:
+  - '32'
 - eventId: 1744920
   start: 2026-12-25T10:00:00Z
   stop: 2026-12-25T11:40:00Z
@@ -94,8 +132,12 @@
   - '147'
 - eventId: 1846345
   start: 2026-12-25T10:00:00Z
-  stop: 2026-12-25T10:45:00Z
+  stop: 2026-12-25T11:40:00Z
   title: News Show.
+  subtitle: O Zdraví
+  ageRating: 12
+  genre:
+  - '164'
 - eventId: 1846346
   start: 2026-12-25T10:45:00Z
   stop: 2026-12-25T11:00:00Z
@@ -104,36 +146,50 @@
   start: 2026-12-25T11:00:00Z
   stop: 2026-12-25T13:00:00Z
   title: Program Artistic Special.
-- eventId: 1744921
+- eventId:
+  - 1744921
+  - 1865669
   start: 2026-12-25T11:40:00Z
   stop: 2026-12-25T12:00:00Z
   title: Teleshoppingové pásmo
   ageRating: 12
-- eventId: 1744923
+  subtitle: Teleshoppingové pásmo
+  genre:
+  - '32'
+- eventId:
+  - 1744923
+  - 1865670
   start: 2026-12-25T12:00:00Z
   stop: 2026-12-25T13:40:00Z
   title: Vianočný program
   ageRating: 12
+  subtitle: Vianočný program
+  genre:
+  - '48'
 - eventId: 1846348
   start: 2026-12-25T13:00:00Z
   stop: 2026-12-25T13:40:00Z
   title: Новости.
-- eventId: 1744924
+- eventId:
+  - 1744924
+  - 1846349
   start: 2026-12-25T13:40:00Z
   stop: 2026-12-25T13:55:00Z
   title: Teleshoppingové pásmo
   ageRating: 12
-- eventId: 1846349
-  start: 2026-12-25T13:40:00Z
-  stop: 2026-12-25T14:00:00Z
-  title: Teleshopping.
-- eventId: 1744925
+  subtitle: Teleshoppingové pásmo
+  genre:
+  - '32'
+- eventId:
+  - 1744925
+  - 1865671
   start: 2026-12-25T13:55:00Z
   stop: 2026-12-25T14:00:00Z
   title: Horoskopy
   ageRating: 12
   genre:
   - '32'
+  subtitle: Horoskopy
 - eventId: 1744926
   start: 2026-12-25T14:00:00Z
   stop: 2026-12-25T15:40:00Z
@@ -144,17 +200,26 @@
   - '32'
 - eventId: 1846350
   start: 2026-12-25T14:00:00Z
-  stop: 2026-12-25T15:00:00Z
+  stop: 2026-12-25T15:40:00Z
   title: Iubeste viata. Confesiuni.
+  subtitle: Relácia, v ktorej sa dozviete ako riešiť problémy a nájsť zmysel života.
+  ageRating: 12
+  genre:
+  - '128'
 - eventId: 1846351
   start: 2026-12-25T15:00:00Z
   stop: 2026-12-25T16:00:00Z
   title: Stiri.
-- eventId: 1744798
+- eventId:
+  - 1744798
+  - 1865672
   start: 2026-12-25T15:40:00Z
   stop: 2026-12-25T16:00:00Z
   title: Teleshoppingové pásmo
   ageRating: 12
+  subtitle: Teleshoppingové pásmo
+  genre:
+  - '32'
 - eventId: 1744799
   start: 2026-12-25T16:00:00Z
   stop: 2026-12-25T17:40:00Z
@@ -165,26 +230,40 @@
   - '32'
 - eventId: 1846352
   start: 2026-12-25T16:00:00Z
-  stop: 2026-12-25T17:00:00Z
+  stop: 2026-12-25T17:40:00Z
   title: Т/с "В чём вина Фатмагюль?".
+  subtitle: Relácia, v ktorej sa dozviete ako riešiť problémy a nájsť zmysel života.
+  ageRating: 12
+  genre:
+  - '128'
 - eventId: 1846353
   start: 2026-12-25T17:00:00Z
   stop: 2026-12-25T18:00:00Z
   title: Stirile TV8 cu Angela Gonta.
-- eventId: 1744800
+- eventId:
+  - 1744800
+  - 1865673
   start: 2026-12-25T17:40:00Z
   stop: 2026-12-25T19:00:00Z
   title: Teleshoppingové pásmo
   ageRating: 12
+  subtitle: Teleshoppingové pásmo
+  genre:
+  - '32'
 - eventId: 1846357
   start: 2026-12-25T18:00:00Z
   stop: 2026-12-25T20:30:00Z
   title: Program Artistic Special.
-- eventId: 1744802
+- eventId:
+  - 1744802
+  - 1865674
   start: 2026-12-25T19:00:00Z
   stop: 2026-12-25T21:00:00Z
   title: Vianočný program
   ageRating: 12
+  subtitle: Vianočný program
+  genre:
+  - '48'
 - eventId: 1846358
   start: 2026-12-25T20:30:00Z
   stop: 2026-12-25T21:00:00Z
@@ -201,17 +280,27 @@
   start: 2026-12-25T21:00:00Z
   stop: 2026-12-25T23:00:00Z
   title: Program Artistic Special.
-- eventId: 1773455
+  subtitle: Relácia, v ktorej sa dozviete ako riešiť problémy a nájsť zmysel života.
+  ageRating: 12
+  genre:
+  - '128'
+- eventId:
+  - 1773455
+  - 1846361
   start: 2026-12-25T23:00:00Z
   stop: 2026-12-25T23:20:00Z
   title: Teleshoppingové pásmo
   ageRating: 12
-- eventId: 1846361
-  start: 2026-12-25T23:00:00Z
-  stop: 2026-12-26T00:00:00Z
-  title: Istorii de acasa.
-- eventId: 1773456
+  subtitle: Teleshoppingové pásmo
+  genre:
+  - '32'
+- eventId:
+  - 1773456
+  - 1865675
   start: 2026-12-25T23:20:00Z
   stop: 2026-12-26T04:00:00Z
   title: Teleshoppingové pásmo
   ageRating: 12
+  subtitle: Teleshoppingové pásmo
+  genre:
+  - '32'

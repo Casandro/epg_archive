@@ -24,7 +24,7 @@
   - '32'
 - eventId: 1785581
   start: 2026-12-22T04:55:00Z
-  stop: 2026-12-22T05:00:00Z
+  stop: 2026-12-22T05:05:00Z
   title: Kultura
   subtitle: Kultura je kratka aktualna informativna oddaja o kulturi in umetnosti, v kateri se praviloma izpostavljajo osrednji dogodki dneva. V njej najdejo prostor tudi mednarodne novice in problemske teme.
   ageRating: 4
@@ -32,6 +32,14 @@
   - '160'
 - eventId: 1785582
   start: 2026-12-22T05:00:00Z
+  stop: 2026-12-22T05:10:00Z
+  title: Šport
+  subtitle: Zadnji pregled športnega dogajanja v dnevu je prelet dneva z vsemi najpomembnejšimi novicami, zlasti popoldanskimi in svežimi večernimi, ter napoved novega tekmovalnega dne.
+  ageRating: 4
+  genre:
+  - '32'
+- eventId: 1865251
+  start: 2026-12-22T05:05:00Z
   stop: 2026-12-22T05:10:00Z
   title: Šport
   subtitle: Zadnji pregled športnega dogajanja v dnevu je prelet dneva z vsemi najpomembnejšimi novicami, zlasti popoldanskimi in svežimi večernimi, ter napoved novega tekmovalnega dne.
@@ -118,10 +126,18 @@
   - '160'
 - eventId: 1785592
   start: 2026-12-22T10:00:00Z
-  stop: 2026-12-22T10:35:00Z
+  stop: 2026-12-22T10:30:00Z
   title: Vem!
   subtitle: V zabavnem kvizu trije tekmovalci odgovarjajo na enostavna vprašanja.
   ageRating: 4
+- eventId: 1865252
+  start: 2026-12-22T10:30:00Z
+  stop: 2026-12-22T10:45:00Z
+  title: Televizijsko prodajno okno
+  subtitle: TV izložba.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1842957
   start: 2026-12-22T10:35:00Z
   stop: 2026-12-22T10:55:00Z
@@ -138,6 +154,14 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1865253
+  start: 2026-12-22T10:45:00Z
+  stop: 2026-12-22T11:00:00Z
+  title: Televizorka
+  subtitle: Decembrskih dni ne zaznamujejo le vonj po cimetu in božične pesmi na radiju, temveč tudi praznična filmska nostalgija.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1842958
   start: 2026-12-22T10:55:00Z
   stop: 2026-12-22T11:50:00Z
@@ -146,7 +170,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1785594
+- eventId:
+  - 1785594
+  - 1865254
   start: 2026-12-22T11:00:00Z
   stop: 2026-12-22T11:55:00Z
   title: Tednik
@@ -162,7 +188,9 @@
   ageRating: 4
   genre:
   - '32'
-- eventId: 1785595
+- eventId:
+  - 1785595
+  - 1865255
   start: 2026-12-22T11:55:00Z
   stop: 2026-12-22T12:00:00Z
   title: Vreme
@@ -180,17 +208,33 @@
   - '32'
 - eventId: 1785597
   start: 2026-12-22T12:20:00Z
-  stop: 2026-12-22T12:35:00Z
+  stop: 2026-12-22T12:30:00Z
   title: Šport
   subtitle: 'Prvi pregled športnega dogajanja v dnevu je namenjen svežim športnim novicam: v oddajo strnemo najpomembnejše rezultate in dogodke prejšnjega večera, noči in jutra.'
   ageRating: 4
   genre:
   - '32'
+- eventId: 1865256
+  start: 2026-12-22T12:30:00Z
+  stop: 2026-12-22T12:45:00Z
+  title: Zrcalo tedna
+  subtitle: Redna tedenska oddaja Zunanjepolitične redakcije, ki gledalcu ponuja pregled dogajanj po svetu v politiki, gospodarstvu in kulturi, ustvarjajo pa jo novinarke in novinarji Zunanjepolitične redakcije.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1785598
   start: 2026-12-22T12:35:00Z
   stop: 2026-12-22T12:50:00Z
   title: Zrcalo tedna
   subtitle: Redna tedenska oddaja Zunanjepolitične redakcije, ki gledalcu ponuja pregled dogajanj po svetu v politiki, gospodarstvu in kulturi, ustvarjajo pa jo novinarke in novinarji Zunanjepolitične redakcije.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId: 1865257
+  start: 2026-12-22T12:45:00Z
+  stop: 2026-12-22T13:15:00Z
+  title: Mestne promenade
+  subtitle: Danes se komajda zavedamo izjemnega pomena Postojne na furmanski poti med celino in obalo skozi t. i. Postojnska vrata.
   ageRating: 4
   genre:
   - '160'
@@ -202,11 +246,27 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1865258
+  start: 2026-12-22T13:15:00Z
+  stop: 2026-12-22T13:40:00Z
+  title: Rojaki
+  subtitle: Oddaja "Rojaki" je most med domovino in Slovenci, ki živijo zunaj njenih meja. Pesem, literatura, folklora in številne druge oblike izražanja ohranjajo živo slovensko besedo in tradicijo.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1785600
   start: 2026-12-22T13:20:00Z
   stop: 2026-12-22T13:50:00Z
   title: Rojaki
   subtitle: Oddaja "Rojaki" je most med domovino in Slovenci, ki živijo zunaj njenih meja. Pesem, literatura, folklora in številne druge oblike izražanja ohranjajo živo slovensko besedo in tradicijo.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId: 1865259
+  start: 2026-12-22T13:40:00Z
+  stop: 2026-12-22T14:00:00Z
+  title: Televizijsko prodajno okno
+  subtitle: TV izložba.
   ageRating: 4
   genre:
   - '160'
@@ -218,6 +278,14 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1865260
+  start: 2026-12-22T14:00:00Z
+  stop: 2026-12-22T14:30:00Z
+  title: Potepanja/Barangolások
+  subtitle: A Barangolások adásban az MTVA munkatársai jóvoltából az Itthon vagy! című sorozatban Siklósra és Szécsénybe kalauzoljuk el önöket.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1785602
   start: 2026-12-22T14:05:00Z
   stop: 2026-12-22T14:35:00Z
@@ -226,9 +294,17 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1865261
+  start: 2026-12-22T14:30:00Z
+  stop: 2026-12-22T14:35:00Z
+  title: Živalski čira čara
+  subtitle: Je ptica? Je medved? Je Živalski čira čara! Ugibanje je zabavno. Vam je velik rilec znan? Kaj pa črno bela dlaka? In kaj menite o malčku, ki se plazi naokrog zelo počasi? Škatlica vam pomaga z namigi.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1785603
   start: 2026-12-22T14:35:00Z
-  stop: 2026-12-22T14:40:00Z
+  stop: 2026-12-22T14:45:00Z
   title: Živalski čira čara
   subtitle: Je ptica? Je medved? Je Živalski čira čara! Ugibanje je zabavno. Vam je velik rilec znan? Kaj pa črno bela dlaka? In kaj menite o malčku, ki se plazi naokrog zelo počasi? Škatlica vam pomaga z namigi.
   ageRating: 4
@@ -236,6 +312,14 @@
   - '160'
 - eventId: 1785604
   start: 2026-12-22T14:40:00Z
+  stop: 2026-12-22T15:00:00Z
+  title: Ernest in Celestinca
+  subtitle: Bliža se božič. Celestinca in Ernest začneta krasiti svojo hišo.
+  ageRating: 4
+  genre:
+  - '128'
+- eventId: 1865262
+  start: 2026-12-22T14:45:00Z
   stop: 2026-12-22T15:00:00Z
   title: Ernest in Celestinca
   subtitle: Bliža se božič. Celestinca in Ernest začneta krasiti svojo hišo.
@@ -300,7 +384,7 @@
   - '96'
 - eventId: 1785612
   start: 2026-12-22T16:50:00Z
-  stop: 2026-12-22T17:15:00Z
+  stop: 2026-12-22T17:20:00Z
   title: Krasni novi um
   subtitle: Umetna inteligenca vse bolj vpliva na naš vsakdan, na način, kako delamo in sprejemamo odločitve. Tehnološki napredek pa ima tudi svojo ceno.
   ageRating: 4
@@ -308,6 +392,12 @@
   - '128'
 - eventId: 1785613
   start: 2026-12-22T17:15:00Z
+  stop: 2026-12-22T17:55:00Z
+  title: Vem!
+  subtitle: V zabavnem kvizu trije tekmovalci odgovarjajo na enostavna vprašanja.
+  ageRating: 4
+- eventId: 1865263
+  start: 2026-12-22T17:20:00Z
   stop: 2026-12-22T17:55:00Z
   title: Vem!
   subtitle: V zabavnem kvizu trije tekmovalci odgovarjajo na enostavna vprašanja.
@@ -408,9 +498,17 @@
   - '32'
 - eventId: 1785626
   start: 2026-12-22T22:05:00Z
-  stop: 2026-12-23T00:00:00Z
+  stop: 2026-12-22T23:55:00Z
   title: Spomini
   subtitle: Slikar, restavrator in konservator prof. mag. Ivan Bogovčič je bil rojen leta 1943 v kmečki družini v današnji Slovenski vasi ob hrvaški meji, ki se je vse do leta 1992 imenovala Bregansko selo.
   ageRating: 4
   genre:
   - '160'
+- eventId: 1865264
+  start: 2026-12-22T23:55:00Z
+  stop: 2026-12-23T00:25:00Z
+  title: Dnevnik Slovencev v Italiji
+  subtitle: Dnevnik Slovencev v Italiji je informativna oddaja, v kateri novinarji poročajo predvsem o dnevnih dogodkih med Slovenci v Italiji.
+  ageRating: 4
+  genre:
+  - '32'
