@@ -288,7 +288,7 @@
   - '32'
 - eventId: 1819356
   start: 2026-12-23T05:56:00Z
-  stop: 2026-12-23T05:58:00Z
+  stop: 2026-12-23T06:00:00Z
   title: Bez komentara
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
@@ -522,7 +522,7 @@
   - '32'
 - eventId: 1819382
   start: 2026-12-23T09:35:00Z
-  stop: 2026-12-23T09:42:00Z
+  stop: 2026-12-23T09:45:00Z
   title: 'Studio 4: Sport'
   subtitle: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
   description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
@@ -549,6 +549,7 @@
   - 1849297
   - 1849779
   - 1852893
+  - 1861275
   start: 2026-12-23T09:45:00Z
   stop: 2026-12-23T09:50:00Z
   title: Poslovne vijesti
@@ -577,6 +578,7 @@
   - 1849298
   - 1849780
   - 1852894
+  - 1861276
   start: 2026-12-23T09:50:00Z
   stop: 2026-12-23T10:00:00Z
   title: 'Studio 4: Znanost'
@@ -952,14 +954,16 @@
   description: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života. Prvi, najbrži i najrelevantniji - Studio 4.
 - eventId: 1819423
   start: 2026-12-23T16:03:00Z
-  stop: 2026-12-23T16:12:00Z
+  stop: 2026-12-23T16:11:00Z
   title: 'Studio 4: Znanost'
   subtitle: Kratki pregled aktualnosti iz svijeta znanosti.
   ageRating: 4
   genre:
   - '160'
   description: Kratki pregled aktualnosti iz svijeta znanosti.
-- eventId: 1819424
+- eventId:
+  - 1819424
+  - 1861277
   start: 2026-12-23T16:11:00Z
   stop: 2026-12-23T16:12:00Z
   title: Vrijeme RH danas
@@ -969,14 +973,16 @@
   - '32'
 - eventId: 1819425
   start: 2026-12-23T16:12:00Z
-  stop: 2026-12-23T16:14:00Z
+  stop: 2026-12-23T16:13:00Z
   title: Vrijeme Europa danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 40 mjesta u Europi - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
   genre:
   - '32'
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
-- eventId: 1819426
+- eventId:
+  - 1819426
+  - 1861278
   start: 2026-12-23T16:13:00Z
   stop: 2026-12-23T16:15:00Z
   title: Vrijeme Svijet danas
@@ -1208,7 +1214,9 @@
   genre:
   - '160'
   description: Kamo za blagdane, što nudi Istra, a što bilogorski kraj? Kakvo je zanimanje za najveće terme u zemlji? Koliko mala mjesta na jugu Hrvatske ovise o avionima? Kako se tradicionalna kuhinja povezuje s novim trendovima? U turizmu.hrt ugostili smo i resornog ministra Tončija Glavinu koji je rezimirao tijek godine na izmaku te otkrio što turističku branšu očekuje sljedeće godine...
-- eventId: 1859220
+- eventId:
+  - 1859220
+  - 1861152
   start: 2026-12-23T21:14:00Z
   stop: 2026-12-23T21:30:00Z
   title: 'Manjinski mozaik: Po mjeri čovjeka'
