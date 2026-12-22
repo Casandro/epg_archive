@@ -738,7 +738,12 @@
   start: 2026-12-22T13:45:00Z
   stop: 2026-12-22T15:05:00Z
   title: Das tapfere Schneiderlein
-  subtitle: Märchenfilm, DDR 1956
+  subtitle: |-
+    Film Jeunesse - 1956 - Allemagne.
+    De : Helmut Spiess.
+    Avec : Kurt Schmidtchen, Christel
+    Bodenstein, Gisela Kretzschmar, Horst
+    Drinda, Fred Kronstrm.
   genre:
   - '16'
   widescreen: true
@@ -787,6 +792,34 @@
     Müllersbursche Peter - Gregory Borlein
     Regie: Andi Niessner
     Buch/Autor: Thomas Teubner
+- eventId: 1880660
+  start: 2026-12-22T15:05:00Z
+  stop: 2026-12-22T16:25:00Z
+  title: LE NAIN TRACASSIN
+  subtitle: |-
+    Tlfilm Fantastique - 2007 - Autriche -
+    Allemagne.
+    De : Andi Niessner.
+    Avec : Katharina Thalbach,
+    Marie-Christine Friedrich, Sebastian
+    Fischer, Erich Schleyer, Fritz Egger.
+  description: |-
+    Tlfilm Fantastique - 2007 - Autriche -
+    Allemagne.
+    De : Andi Niessner.
+    Avec : Katharina Thalbach,
+    Marie-Christine Friedrich, Sebastian
+    Fischer, Erich Schleyer, Fritz Egger.
+    Il tait une fois un pauvre meunier qui
+    avait une fille d'une grande beaut.
+    Lorsqu'un jour, le roi s'arrta chez lui
+    pour discuter, le meunier, pour se
+    rendre intressant, vanta les qualits
+    de sa fille.
+  genre:
+  - '30'
+  widescreen: true
+  subtitled: true
 - eventId: 1871436
   start: 2026-12-22T15:06:00Z
   stop: 2026-12-22T16:28:00Z
@@ -838,7 +871,9 @@
     Regie: Juray Herz
 
     HD-Produktion
-- eventId: 1871437
+- eventId:
+  - 1871437
+  - 1880550
   start: 2026-12-22T16:28:00Z
   stop: 2026-12-22T18:00:00Z
   title: Der Froschkönig
@@ -862,6 +897,8 @@
   - '32'
   widescreen: true
   subtitled: true
+  hd: true
+  audiodesc: true
 - eventId:
   - 1223601
   - 1232221
@@ -891,7 +928,9 @@
   description: |-
     3sat zeigt das Wetter aus den 3sat-Ländern Deutschland, Österreich und der Schweiz.
     HD-Produktion
-- eventId: 1871438
+- eventId:
+  - 1871438
+  - 1880551
   start: 2026-12-22T18:19:00Z
   stop: 2026-12-22T18:21:00Z
   title: 3sat-Wetter
@@ -901,6 +940,8 @@
   genre:
   - '32'
   widescreen: true
+  hd: true
+  audiodesc: true
 - eventId:
   - 1223603
   - 1232223
@@ -918,7 +959,9 @@
 
     Der Schriftsteller Wladimir Kaminer besucht Schloss Neuschwanstein und wandelt auf den Spuren seines Bauherrn, König Ludwig II. von Bayern. Aufgrund der Coronapandemie war das Schloss lang geschlossen - eine einmalige Gelegenheit für Kaminer, es zu erkunden.
     HD-Produktion
-- eventId: 1871439
+- eventId:
+  - 1871439
+  - 1880552
   start: 2026-12-22T18:21:00Z
   stop: 2026-12-22T19:00:00Z
   title: 'Kaminer Inside: Schloss Neuschwanstein'
@@ -931,6 +974,8 @@
   genre:
   - '112'
   widescreen: true
+  hd: true
+  audiodesc: true
 - eventId:
   - 1223604
   - 1232224
@@ -1067,6 +1112,33 @@
   - '16'
   widescreen: true
   subtitled: true
+- eventId: 1880553
+  start: 2026-12-22T21:29:00Z
+  stop: 2026-12-22T22:55:00Z
+  title: Das Weihnachtsschnitzel
+  subtitle: Fernsehfilm, Deutschland 2022
+  description: |-
+    Deutschland 2022
+    Die Freunde Günther Kuballa und Wolfgang Krettek wollen ihre Schnitzelbude schließen, in Rente gehen und in Zukunft auf ihre gemeinsamen, aufreibenden Abenteuer verzichten.
+
+    Doch ausgerechnet an ihrem letzten Arbeitstag kurz vor Heiligabend überfällt sie ein Weihnachtsmann und beraubt sie sämtlicher Erlöse aus dem Verkauf des Schnitzelbuden-Mobiliars. Der Dieb muss gefunden werden!
+    Darsteller:
+    Günther - Armin Rohde
+    Wolfgang - Ludger Pistor
+    Karin - Therese Hämer
+    Jessi - Cristina do Rego
+    Frau Gottschalk - Ramona Kunze-Libnow
+    Schelle - Peter Franke
+    Regie: Wolfgang Murnberger
+    Buch/Autor: Katja Kittendorf, Gabriele Graf
+
+    HD-Produktion
+  genre:
+  - '16'
+  widescreen: true
+  subtitled: true
+  hd: true
+  audiodesc: true
 - eventId:
   - 1225529
   - 1231827
@@ -1099,6 +1171,22 @@
   genre:
   - '144'
   widescreen: true
+- eventId: 1880554
+  start: 2026-12-22T22:57:00Z
+  stop: 2026-12-22T23:30:00Z
+  title: Wir werden Pflegeeltern - Von Hoffnung und Hürden
+  subtitle: Reportage von Viktoria Seger
+  description: |-
+    "Reporter" rückt Menschen sowie deren Schicksale und Abenteuer ins Zentrum, deren Geschichte in der Schweiz und weltweit gesellschaftliche oder politische Trends illustriert.
+
+    Die Inhalte sind weit gefächert. Gezeigt werden neben den großen Abenteuern auch die kleinen Sensationen des Alltags. "Reporter" pflegt die klassische Reportage: Lineare Dramaturgien, subjektives Erzählen, der Reporter als
+    Augenzeuge, authentische Emotionen.
+    HD-Produktion
+  genre:
+  - '144'
+  widescreen: true
+  hd: true
+  audiodesc: true
 - eventId:
   - 1230932
   - 1231828
@@ -1127,6 +1215,20 @@
   genre:
   - '32'
   widescreen: true
+- eventId: 1880555
+  start: 2026-12-22T23:31:00Z
+  stop: 2026-12-22T23:55:00Z
+  title: 10 vor 10
+  description: |-
+    "10 vor 10" ist eine Informationssendung von Schweizer Radio und Fernsehen (SRF).
+
+    Vertiefende Berichte, Reportagen, Porträts und Live-Gespräche informieren über die wichtigsten Themen des Tages aus der Schweiz und der Welt.
+    HD-Produktion
+  genre:
+  - '32'
+  widescreen: true
+  hd: true
+  audiodesc: true
 - eventId:
   - 1230933
   - 1231829
@@ -1181,3 +1283,30 @@
   - '16'
   widescreen: true
   subtitled: true
+- eventId: 1880556
+  start: 2026-12-22T23:57:00Z
+  stop: 2026-12-23T01:25:00Z
+  title: Tief durchatmen, die Familie kommt
+  subtitle: Weihnachtskomödie, Deutschland 2015
+  description: |-
+    Komödie, Deutschland 2015
+    Wie jedes Jahr feiern Gerald und Gundula mit der ganzen Familie Weihnachten. Diesmal soll alles perfekt werden - das hat sich Gundula fest vorgenommen! Doch alles wird schlimmer denn je.
+
+    Dass ihre Mutter und ihre Schwiegermutter die alten Geschichten aufwärmen würden und ihr Mann Gerald nicht mal in der Lage sein würde, den Christbaum aufzustellen, damit war noch zu rechnen. Gerald hatte von Anfang an keine Lust auf Weihnachten mit der Familie.
+    Darsteller:
+    Gundula - Andrea Sawatzki
+    Gerald - Axel Milberg
+    Ilse Schultze - Christine Schorn
+    Edgar Schultze - Günther Maria Halmer
+    Susanne Bundschuh - Judy Winter
+    Hans-Dieter "Hadi" Schultze - Stephan Grossmann
+    Regie: Vivian Naefe
+    Buch/Autor: Mathias Klaschka
+
+    HD-Produktion
+  genre:
+  - '16'
+  widescreen: true
+  subtitled: true
+  hd: true
+  audiodesc: true
