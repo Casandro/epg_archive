@@ -200,7 +200,7 @@
   - '160'
 - eventId: 1738755
   start: 2026-12-24T16:00:00Z
-  stop: 2026-12-24T16:55:00Z
+  stop: 2026-12-24T16:10:00Z
   title: JURNAL SPORT
   subtitle: ' Transmisiune directa  '
   ageRating: 4
@@ -209,6 +209,11 @@
 - eventId: 1738756
   start: 2026-12-24T16:10:00Z
   stop: 2026-12-24T17:00:00Z
+  title: LEGENDELE GIMNASTICII ROMANESTI
+  subtitle: '  '
+- eventId: 1863836
+  start: 2026-12-24T16:10:00Z
+  stop: 2026-12-24T16:55:00Z
   title: LEGENDELE GIMNASTICII ROMANESTI
   subtitle: '  '
 - eventId: 1855724
@@ -237,7 +242,7 @@
   - '32'
 - eventId: 1738759
   start: 2026-12-24T18:00:00Z
-  stop: 2026-12-24T18:30:00Z
+  stop: 2026-12-24T20:00:00Z
   title: GALA FOTBALULUI ROMANESC
   subtitle: '  * Premiera '
   ageRating: 4
@@ -267,7 +272,9 @@
   ageRating: 4
   genre:
   - '128'
-- eventId: 1738760
+- eventId:
+  - 1738760
+  - 1863837
   start: 2026-12-24T20:00:00Z
   stop: 2026-12-24T21:00:00Z
   title: VENUS SI SERENA, THE GAME CHANGERS
@@ -280,7 +287,9 @@
   ageRating: 4
   genre:
   - '16'
-- eventId: 1738761
+- eventId:
+  - 1738761
+  - 1863838
   start: 2026-12-24T21:00:00Z
   stop: 2026-12-24T23:15:00Z
   title: Campionatul European de Natatie Paris, Franta
@@ -317,7 +326,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1738762
+- eventId:
+  - 1738762
+  - 1863839
   start: 2026-12-24T23:15:00Z
   stop: 2026-12-25T01:30:00Z
   title: Campionatul European de Volei
