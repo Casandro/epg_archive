@@ -1390,7 +1390,7 @@
   description: Emisija Deutsche Wellea o europskom načinu života, donosi zanimljivosti iz europskih gradova.
 - eventId: 1785430
   start: 2026-12-22T15:56:00Z
-  stop: 2026-12-22T16:02:00Z
+  stop: 2026-12-22T16:04:00Z
   title: 'Studio 4: Kultura'
   subtitle: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja.
   ageRating: 4
@@ -1412,6 +1412,14 @@
   genre:
   - '160'
   description: Kratki pregled aktualnosti iz svijeta znanosti.
+- eventId: 1882679
+  start: 2026-12-22T16:04:00Z
+  stop: 2026-12-22T16:14:00Z
+  title: 'Studio 4: Znanost'
+  subtitle: Kratki pregled aktualnosti iz svijeta znanosti.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1882364
   start: 2026-12-22T16:14:00Z
   stop: 2026-12-22T16:15:00Z
@@ -1420,14 +1428,16 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
 - eventId: 1785432
   start: 2026-12-22T16:15:00Z
-  stop: 2026-12-22T16:17:00Z
+  stop: 2026-12-22T16:16:00Z
   title: Vrijeme Europa danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
   genre:
   - '32'
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
-- eventId: 1785433
+- eventId:
+  - 1785433
+  - 1882680
   start: 2026-12-22T16:16:00Z
   stop: 2026-12-22T16:18:00Z
   title: Vrijeme Europa danas
@@ -1442,7 +1452,9 @@
   title: Vrijeme svijet danas
   subtitle: ' '
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
-- eventId: 1785434
+- eventId:
+  - 1785434
+  - 1882681
   start: 2026-12-22T16:18:00Z
   stop: 2026-12-22T16:20:00Z
   title: Vrijeme Svijet danas
@@ -1457,7 +1469,9 @@
   title: 'Studio 4: Jutarnji intervju'
   subtitle: ' '
   description: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života. Prvi, najbrži i najrelevantniji - Studio 4.
-- eventId: 1785435
+- eventId:
+  - 1785435
+  - 1882682
   start: 2026-12-22T16:20:00Z
   stop: 2026-12-22T16:40:00Z
   title: 'Studio 4: Jutarnji intervju'
@@ -1466,7 +1480,9 @@
   genre:
   - '160'
   description: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života. Prvi, najbrži i najrelevantniji - Studio 4.
-- eventId: 1785436
+- eventId:
+  - 1785436
+  - 1882683
   start: 2026-12-22T16:40:00Z
   stop: 2026-12-22T16:45:00Z
   title: Poslovne vijesti
@@ -1483,7 +1499,7 @@
   description: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
 - eventId: 1785437
   start: 2026-12-22T16:45:00Z
-  stop: 2026-12-22T16:51:00Z
+  stop: 2026-12-22T16:52:00Z
   title: 'Studio 4: Sport'
   subtitle: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
   ageRating: 4
@@ -1496,7 +1512,9 @@
   title: 'Bez komentara: Južni Sudan - Humanitarna kriza'
   subtitle: ' '
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
-- eventId: 1785438
+- eventId:
+  - 1785438
+  - 1882684
   start: 2026-12-22T16:52:00Z
   stop: 2026-12-22T16:56:00Z
   title: Bez komentara
@@ -1585,14 +1603,16 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
 - eventId: 1785508
   start: 2026-12-22T18:53:00Z
-  stop: 2026-12-22T18:55:00Z
+  stop: 2026-12-22T18:54:00Z
   title: Vrijeme Europa sutra
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
   genre:
   - '32'
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
-- eventId: 1785509
+- eventId:
+  - 1785509
+  - 1882685
   start: 2026-12-22T18:54:00Z
   stop: 2026-12-22T18:55:00Z
   title: Vrijeme Europa sutra
@@ -1711,7 +1731,7 @@
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 1785526
   start: 2026-12-22T22:10:00Z
-  stop: 2026-12-22T22:19:00Z
+  stop: 2026-12-22T22:20:00Z
   title: Vijesti na engleskom jeziku
   subtitle: Vijesti na engleskom jeziku namijenjene turistima u Hrvatskoj.
   ageRating: 4
@@ -1724,7 +1744,9 @@
   title: Vijesti na španjolskom jeziku
   subtitle: ' '
   description: Vijesti na španjolskom jeziku namijenjene turistima u Hrvatskoj.
-- eventId: 1785527
+- eventId:
+  - 1785527
+  - 1882686
   start: 2026-12-22T22:20:00Z
   stop: 2026-12-22T22:30:00Z
   title: Vijesti na španjolskom jeziku
@@ -1751,13 +1773,23 @@
   genre:
   - '160'
   description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+- eventId: 1882687
+  start: 2026-12-22T22:50:00Z
+  stop: 2026-12-22T22:56:00Z
+  title: '#REPORTAŽE'
+  subtitle: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1882371
   start: 2026-12-22T22:52:00Z
   stop: 2026-12-22T22:59:00Z
   title: '#REPORTAŽE: Život u spektru'
   subtitle: ' '
   description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
-- eventId: 1785530
+- eventId:
+  - 1785530
+  - 1882688
   start: 2026-12-22T22:56:00Z
   stop: 2026-12-22T23:00:00Z
   title: Bez komentara
@@ -1774,7 +1806,7 @@
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 1785531
   start: 2026-12-22T23:00:00Z
-  stop: 2026-12-22T23:09:00Z
+  stop: 2026-12-22T23:10:00Z
   title: Vijesti flash
   subtitle: Pregled najnovijih vijesti iz zemlje i svijeta u kratkoj i britkoj formi.
   ageRating: 4
@@ -1787,7 +1819,9 @@
   title: Vijesti iz kulture
   subtitle: ' '
   description: Vijesti iz kulture svakodnevno prate događaje iz različitih područja kulture i umjetnosti.
-- eventId: 1785532
+- eventId:
+  - 1785532
+  - 1882689
   start: 2026-12-22T23:10:00Z
   stop: 2026-12-22T23:17:00Z
   title: Vijesti iz kulture
@@ -1802,7 +1836,9 @@
   title: Glas domovine
   subtitle: ' '
   description: Koliko naših iseljenika u Čileu govori hrvatski jezik, gdje ga mogu naučiti i kako je organizirana hrvatska nastava? Konstanz i Kreuzlingen. Jedan grad, a dva naziva, granica prolazi kroz središnji dio pa neki od Hrvata žive u njemačkom, a drugi u švicarskom dijelu. Hrvatska katolička misija u Kapfenbergu pokraj Graza uredila je dječju igraonicu. Sve veći broj povratnika dolazi u Istru. Koliko im u prilagodbi pomaže pulska podružnica Matice iseljenika?
-- eventId: 1785533
+- eventId:
+  - 1785533
+  - 1882690
   start: 2026-12-22T23:17:00Z
   stop: 2026-12-22T23:42:00Z
   title: Glas domovine
