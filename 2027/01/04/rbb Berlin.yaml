@@ -348,7 +348,7 @@
   - 1681736
   - 1692632
   start: 2027-01-04T19:00:00Z
-  stop: 2027-01-04T20:45:00Z
+  stop: 2027-01-04T19:15:00Z
   title: Tagesschau
   widescreen: true
   subtitled: true
@@ -375,17 +375,27 @@
   subtitled: true
   hd: true
   audiodesc: true
-- eventId: 1883766
+- eventId:
+  - 1883766
+  - 1884766
   start: 2027-01-04T19:15:00Z
   stop: 2027-01-04T19:45:00Z
   title: 'rbb24 Reportage: Blackout Berlin - Ein Jahr danach'
   subtitled: true
-- eventId: 1883855
+  widescreen: true
+  hd: true
+  audiodesc: true
+- eventId:
+  - 1883855
+  - 1884767
   start: 2027-01-04T19:45:00Z
   stop: 2027-01-04T20:45:00Z
   title: rbb24 - Der Talk
   subtitle: Ein Jahr nach dem Blackout - Wie krisenfest ist Berlin?
   subtitled: true
+  widescreen: true
+  hd: true
+  audiodesc: true
 - eventId:
   - 1417458
   - 1619138
