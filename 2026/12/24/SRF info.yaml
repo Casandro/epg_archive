@@ -271,8 +271,20 @@
   hd: true
 - eventId: 1709282
   start: 2026-12-24T04:35:00Z
-  stop: 2026-12-24T04:45:00Z
+  stop: 2026-12-24T04:40:00Z
   title: Newsflash SRF 1
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1886731
+  start: 2026-12-24T04:40:00Z
+  stop: 2026-12-24T04:50:00Z
+  title: Telesguard
+  description: |-
+    Wer und was bewegt den Kanton Graubünden und die rätoromanische Schweiz? Den Überblick bietet die tägliche Informationssendung «Telesguard» mit Beiträgen, Nachrichtenblöcken und Livereportagen von aktuellen Schauplätzen in den Regionen. Lokal und regional zuhause.
+    Schweiz 2026
   genre:
   - '32'
   widescreen: true
@@ -290,6 +302,15 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1886732
+  start: 2026-12-24T04:50:00Z
+  stop: 2026-12-24T05:10:00Z
+  title: Schweiz aktuell
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1709284
   start: 2026-12-24T04:55:00Z
   stop: 2026-12-24T05:15:00Z
@@ -299,9 +320,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1709285
-  start: 2026-12-24T05:15:00Z
-  stop: 2026-12-24T05:25:00Z
+- eventId: 1886733
+  start: 2026-12-24T05:10:00Z
+  stop: 2026-12-24T05:15:00Z
   title: Sportflash
   subtitle: Die Sportnews des Tages
   description: |-
@@ -311,6 +332,19 @@
   - '64'
   widescreen: true
   hd: true
+- eventId: 1709285
+  start: 2026-12-24T05:15:00Z
+  stop: 2026-12-24T05:35:00Z
+  title: Schweiz aktuell
+  subtitle: Die Sportnews des Tages
+  description: |-
+    Aktionen, Reaktionen, Emotionen - der «Sportflash» bringt das Sportgeschehen aus aller Welt in wenigen Minuten auf den Punkt. Immer mit den wichtigsten News und den besten Bildern des Tages.
+    Schweiz 2026
+  genre:
+  - '64'
+  widescreen: true
+  hd: true
+  subtitled: true
 - eventId: 1709286
   start: 2026-12-24T05:25:00Z
   stop: 2026-12-24T05:45:00Z
@@ -320,9 +354,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1709287
-  start: 2026-12-24T05:45:00Z
-  stop: 2026-12-24T05:55:00Z
+- eventId: 1886734
+  start: 2026-12-24T05:35:00Z
+  stop: 2026-12-24T05:45:00Z
   title: Sportflash
   subtitle: Die Sportnews des Tages
   description: |-
@@ -332,6 +366,19 @@
   - '64'
   widescreen: true
   hd: true
+- eventId: 1709287
+  start: 2026-12-24T05:45:00Z
+  stop: 2026-12-24T06:05:00Z
+  title: Schweiz aktuell
+  subtitle: Die Sportnews des Tages
+  description: |-
+    Aktionen, Reaktionen, Emotionen - der «Sportflash» bringt das Sportgeschehen aus aller Welt in wenigen Minuten auf den Punkt. Immer mit den wichtigsten News und den besten Bildern des Tages.
+    Schweiz 2026
+  genre:
+  - '64'
+  widescreen: true
+  hd: true
+  subtitled: true
 - eventId: 1709294
   start: 2026-12-24T05:55:00Z
   stop: 2026-12-24T06:15:00Z
@@ -341,9 +388,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1709312
-  start: 2026-12-24T06:15:00Z
-  stop: 2026-12-24T06:25:00Z
+- eventId: 1886735
+  start: 2026-12-24T06:05:00Z
+  stop: 2026-12-24T06:15:00Z
   title: Sportflash
   subtitle: Die Sportnews des Tages
   description: |-
@@ -353,6 +400,19 @@
   - '64'
   widescreen: true
   hd: true
+- eventId: 1709312
+  start: 2026-12-24T06:15:00Z
+  stop: 2026-12-24T06:35:00Z
+  title: Schweiz aktuell
+  subtitle: Die Sportnews des Tages
+  description: |-
+    Aktionen, Reaktionen, Emotionen - der «Sportflash» bringt das Sportgeschehen aus aller Welt in wenigen Minuten auf den Punkt. Immer mit den wichtigsten News und den besten Bildern des Tages.
+    Schweiz 2026
+  genre:
+  - '64'
+  widescreen: true
+  hd: true
+  subtitled: true
 - eventId: 1709313
   start: 2026-12-24T06:25:00Z
   stop: 2026-12-24T06:45:00Z
@@ -362,9 +422,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1709314
-  start: 2026-12-24T06:45:00Z
-  stop: 2026-12-24T06:55:00Z
+- eventId: 1886736
+  start: 2026-12-24T06:35:00Z
+  stop: 2026-12-24T06:45:00Z
   title: Sportflash
   subtitle: Die Sportnews des Tages
   description: |-
@@ -374,6 +434,19 @@
   - '64'
   widescreen: true
   hd: true
+- eventId: 1709314
+  start: 2026-12-24T06:45:00Z
+  stop: 2026-12-24T07:15:00Z
+  title: Kassensturz
+  subtitle: 'Schwere Vorwürfe gegen Hausärztin: Arztzeugnis gegen Bargeld'
+  description: |-
+    Aktionen, Reaktionen, Emotionen - der «Sportflash» bringt das Sportgeschehen aus aller Welt in wenigen Minuten auf den Punkt. Immer mit den wichtigsten News und den besten Bildern des Tages.
+    Schweiz 2026
+  genre:
+  - '64'
+  widescreen: true
+  hd: true
+  subtitled: true
 - eventId: 1709315
   start: 2026-12-24T06:55:00Z
   stop: 2026-12-24T07:30:00Z
@@ -386,6 +459,27 @@
     Schwere Vorwürfe gegen Hausärztin. Und: Discounter-Schokolade siegt im Test und «Kassensturz» erkämpft Gelder.
 
     Schweiz 2026
+- eventId: 1886737
+  start: 2026-12-24T07:15:00Z
+  stop: 2026-12-24T07:25:00Z
+  title: Sportflash
+  subtitle: Die Sportnews des Tages
+  description: |-
+    Aktionen, Reaktionen, Emotionen - der «Sportflash» bringt das Sportgeschehen aus aller Welt in wenigen Minuten auf den Punkt. Immer mit den wichtigsten News und den besten Bildern des Tages.
+    Schweiz 2026
+  genre:
+  - '64'
+  widescreen: true
+  hd: true
+- eventId: 1886738
+  start: 2026-12-24T07:25:00Z
+  stop: 2026-12-24T07:45:00Z
+  title: Schweiz aktuell
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1709316
   start: 2026-12-24T07:30:00Z
   stop: 2026-12-24T07:40:00Z
@@ -407,6 +501,18 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1886739
+  start: 2026-12-24T07:45:00Z
+  stop: 2026-12-24T08:20:00Z
+  title: Kassensturz
+  subtitle: 'Schwere Vorwürfe gegen Hausärztin: Arztzeugnis gegen Bargeld'
+  description: |-
+    Schwere Vorwürfe gegen Hausärztin. Und: Discounter-Schokolade siegt im Test und «Kassensturz» erkämpft Gelder.
+
+    Schweiz 2026
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1709318
   start: 2026-12-24T08:00:00Z
   stop: 2026-12-24T08:35:00Z
@@ -419,6 +525,19 @@
     Schwere Vorwürfe gegen Hausärztin. Und: Discounter-Schokolade siegt im Test und «Kassensturz» erkämpft Gelder.
 
     Schweiz 2026
+- eventId: 1886740
+  start: 2026-12-24T08:20:00Z
+  stop: 2026-12-24T08:55:00Z
+  title: Einstein in Gebärdensprache
+  subtitle: 'Heute bestellt, morgen da: Der Päckli-Wahnsinn'
+  description: |-
+    Black Friday und Co. ... klick, klick. Immer mehr Päckli in immer kürzerer Zeit zur Kundschaft. Kollabiert bald die letzte Meile? Der Blick hinter die Liefer-Realität.
+    Schweiz 2026
+  genre:
+  - '112'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1709319
   start: 2026-12-24T08:35:00Z
   stop: 2026-12-24T09:10:00Z
@@ -429,6 +548,28 @@
     Schweiz 2026
   genre:
   - '112'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1886741
+  start: 2026-12-24T08:55:00Z
+  stop: 2026-12-24T09:00:00Z
+  title: mitenand in Gebärdensprache
+  subtitle: Thailand - Lesefreude mit der mobilen Bibliothek
+  description: |-
+    In den ländlichen Gebieten im Norden Thailands gibt es für Kinder und Jugendliche nur wenige Möglichkeiten, an Lesestoff zu kommen. Die Schweizer Stiftung kanthari unterstützt ein Projekt, das Bücher und Freude am Lesen in die Dörfer bringt. Ein Bericht von Mitja Rietbrock.
+    Schweiz 2025
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1886807
+  start: 2026-12-24T09:00:00Z
+  stop: 2026-12-24T09:35:00Z
+  title: Reporter in Gebärdensprache
+  subtitle: Durchhalten im Krieg - Ukraine vor dem Winter
+  description: |-
+    Eine Reise durch eine versehrte, aber lebendige Ukraine.
+    Schweiz 2026
   widescreen: true
   subtitled: true
   hd: true
@@ -454,6 +595,17 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1886808
+  start: 2026-12-24T09:35:00Z
+  stop: 2026-12-24T10:05:00Z
+  title: Reporter Spezial - Donat auf Achse in Gebärdensprache
+  subtitle: Von Analfissur, Sucht und Kindheit im Heim (Folge 1)
+  description: |-
+    In Folge 1 trifft Donat auf eine Frau, die über ihre Analfissur spricht, ein Tabuthema, geprägt von Schmerz und Scham. Und er begegnet einem ehemaligen Drogenabhängigen, heute Strassenreiniger, der sagt: Jeder Tag ist für ihn eine 10 von 10 auf der Glücksskala.
+    Schweiz 2026
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1709330
   start: 2026-12-24T09:50:00Z
   stop: 2026-12-24T10:20:00Z
@@ -461,6 +613,17 @@
   subtitle: Von Analfissur, Sucht und Kindheit im Heim (Folge 1)
   description: |-
     In Folge 1 trifft Donat auf eine Frau, die über ihre Analfissur spricht, ein Tabuthema, geprägt von Schmerz und Scham. Und er begegnet einem ehemaligen Drogenabhängigen, heute Strassenreiniger, der sagt: Jeder Tag ist für ihn eine 10 von 10 auf der Glücksskala.
+    Schweiz 2026
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1886809
+  start: 2026-12-24T10:05:00Z
+  stop: 2026-12-24T10:35:00Z
+  title: Reporter Spezial - Donat auf Achse in Gebärdensprache
+  subtitle: Von Asyl, Luxus und einem Leben im Rollstuhl (Folge 2)
+  description: |-
+    In Folge 2 trifft Donat einen jungen Anlageberater, der mehrere Hunderttausend Franken pro Jahr verdient. Und einen Uhrmacher, umgeben von Hunderten von Uhren, für den nicht das Geld zählt, sondern die Zeit, die er seinen Stücken widmet.
     Schweiz 2026
   widescreen: true
   subtitled: true
@@ -476,6 +639,17 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1886810
+  start: 2026-12-24T10:35:00Z
+  stop: 2026-12-24T11:05:00Z
+  title: Reporter Spezial - Donat auf Achse in Gebärdensprache
+  subtitle: Von Landwirtschaft, Impfschäden und Patriarchen (Folge 3)
+  description: |-
+    In Folge 3 landet Donat zufällig auf einem Bauernhof, wo der Alltag von harter Arbeit und Schicksalsschlägen geprägt ist: der Vater im Rollstuhl, der Sohn behindert. Und er trifft eine Frau, die selbst in patriarchalen Strukturen aufgewachsen ist und ihren Kindern heute neue Wege ermöglicht.
+    Schweiz 2026
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1709332
   start: 2026-12-24T10:50:00Z
   stop: 2026-12-24T11:20:00Z
@@ -483,6 +657,17 @@
   subtitle: Von Landwirtschaft, Impfschäden und Patriarchen (Folge 3)
   description: |-
     In Folge 3 landet Donat zufällig auf einem Bauernhof, wo der Alltag von harter Arbeit und Schicksalsschlägen geprägt ist: der Vater im Rollstuhl, der Sohn behindert. Und er trifft eine Frau, die selbst in patriarchalen Strukturen aufgewachsen ist und ihren Kindern heute neue Wege ermöglicht.
+    Schweiz 2026
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1886811
+  start: 2026-12-24T11:05:00Z
+  stop: 2026-12-24T11:35:00Z
+  title: Reporter Spezial - Donat auf Achse in Gebärdensprache
+  subtitle: Von 9/11, Gott und ungewollter Schwangerschaft (Folge 4)
+  description: |-
+    In Folge 4 trifft Donat ein Paar, das 9/11 auf ganz unterschiedliche Weise erlebte: er vor Ort, als die Twin Towers einstürzten, sie in Angst um ihn daheim. Und er begegnet einer jungen Frau, deren Veloabenteuer wegen der Liebe eine unerwartete Wendung nimmt und sie auf einen neuen Weg führt.
     Schweiz 2026
   widescreen: true
   subtitled: true
@@ -498,6 +683,17 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1886812
+  start: 2026-12-24T11:35:00Z
+  stop: 2026-12-24T12:05:00Z
+  title: Reporter Spezial - Donat auf Achse in Gebärdensprache
+  subtitle: Von Kindheitstraumas, ESC-Stars und Raubkunst (Folge 5)
+  description: |-
+    In Folge 5 trifft Donat auf einen Mann, der als Kind häusliche Gewalt erlebte und heute alles daransetzt, in seiner Familie neue Muster zu leben. Und ein ESC_Star öffnet überraschend die Tür und gewährt einen seltenen Einblick in sein Zuhause.
+    Schweiz 2026
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1709334
   start: 2026-12-24T11:50:00Z
   stop: 2026-12-24T12:20:00Z
@@ -505,6 +701,17 @@
   subtitle: Von Kindheitstraumas, ESC-Stars und Raubkunst (Folge 5)
   description: |-
     In Folge 5 trifft Donat auf einen Mann, der als Kind häusliche Gewalt erlebte und heute alles daransetzt, in seiner Familie neue Muster zu leben. Und ein ESC_Star öffnet überraschend die Tür und gewährt einen seltenen Einblick in sein Zuhause.
+    Schweiz 2026
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1886743
+  start: 2026-12-24T12:05:00Z
+  stop: 2026-12-24T12:35:00Z
+  title: Reporter Spezial - Donat auf Achse in Gebärdensprache
+  subtitle: Von Ziegen, Hochzeiten und Organspende (Folge 6)
+  description: |-
+    In Folge 6 begleitet Donat ein junges Paar ins Standesamt, das sich trotz eines Unfalls am Polterabend nicht aus der Bahn werfen lässt und sich das Ja_Wort gibt. Und er trifft eine Frau, die nach Wochen im Koma mit einer Spenderlunge weiterlebt und erzählt, wie sich ein zweiter Anfang anfühlt.
     Schweiz 2026
   widescreen: true
   subtitled: true
@@ -520,6 +727,18 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1886744
+  start: 2026-12-24T12:35:00Z
+  stop: 2026-12-24T13:00:00Z
+  title: Cuntrasts
+  subtitle: Mission erfüllt - die Weihnachtsfiguren von Schwester Anita
+  description: |-
+    Seit über 60 Jahren begeistern die Krippenfiguren von Schwester Anita Generationen. Doch wer steckt hinter den beliebten Weihnachtsfiguren?
+    Schweiz 2026
+  genre:
+  - '130'
+  widescreen: true
+  hd: true
 - eventId: 1710484
   start: 2026-12-24T12:55:00Z
   stop: 2026-12-24T13:20:00Z
@@ -532,6 +751,16 @@
   - '130'
   widescreen: true
   hd: true
+- eventId: 1886745
+  start: 2026-12-24T13:00:00Z
+  stop: 2026-12-24T14:35:00Z
+  title: Gredig direkt - Menschen 2026
+  subtitle: 2026 im Rückspiegel - Menschen, die das Jahr geprägt haben
+  genre:
+  - '48'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1710485
   start: 2026-12-24T13:20:00Z
   stop: 2026-12-24T14:55:00Z
@@ -539,6 +768,17 @@
   subtitle: 2026 im Rückspiegel - Menschen, die das Jahr geprägt haben
   genre:
   - '48'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1886746
+  start: 2026-12-24T14:35:00Z
+  stop: 2026-12-24T15:30:00Z
+  title: Winterwunderland Schweiz per Bahn
+  subtitle: 'Glacier-Express: Der Luxuriöse'
+  description: |-
+    Mit der Bahn durchs Winterwunderland Schweiz. Auf Schienen geht es in die entlegensten Täler, auf die höchsten Berge, durch faszinierende Landschaften, vorbei an Menschen und ihren Geschichten. Dank unzähliger Tunnel und Viadukte ist die Region im Herzen der Alpen ein Paradies für Bahnreisende.
+    Schweiz 2024
   widescreen: true
   subtitled: true
   hd: true
@@ -553,6 +793,17 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1886747
+  start: 2026-12-24T15:30:00Z
+  stop: 2026-12-24T16:25:00Z
+  title: Winterwunderland Schweiz per Bahn
+  subtitle: 'Arosa-Bahn: Die Wandelbare'
+  description: |-
+    Mit der Bahn durchs Winterwunderland Schweiz. Auf Schienen geht es in die entlegensten Täler, auf die höchsten Berge, durch faszinierende Landschaften, vorbei an Menschen und ihren Geschichten. Dank unzähliger Tunnel und Viadukte ist die Region im Herzen der Alpen ein Paradies für Bahnreisende.
+    Schweiz 2024
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1730551
   start: 2026-12-24T15:45:00Z
   stop: 2026-12-24T16:35:00Z
@@ -561,6 +812,17 @@
   description: |-
     Mit der Bahn durchs Winterwunderland Schweiz. Auf Schienen geht es in die entlegensten Täler, auf die höchsten Berge, durch faszinierende Landschaften, vorbei an Menschen und ihren Geschichten. Dank unzähliger Tunnel und Viadukte ist die Region im Herzen der Alpen ein Paradies für Bahnreisende.
     Schweiz 2024
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1886748
+  start: 2026-12-24T16:25:00Z
+  stop: 2026-12-24T17:15:00Z
+  title: Die Schweiz - Der Geschmack der Berge
+  subtitle: Kreative Metzgerkunst und experimentelle Lebensmittelherstellung
+  description: |-
+    Neben Bergen und Schnee sind die Schweizerinnen und Schweizer in der öffentlichen Wahrnehmung untrennbar mit Käse und Wurst verbunden. Traditionelle Betriebe wie der Toggenburger Käsemeister öffnen ihre Türen, lüften Geheimnisse.
+    Deutsche Schweiz 2025
   widescreen: true
   subtitled: true
   hd: true
@@ -587,11 +849,32 @@
   hd: true
 - eventId: 1730554
   start: 2026-12-24T17:20:00Z
-  stop: 2026-12-24T17:35:00Z
+  stop: 2026-12-24T17:25:00Z
+  title: Tagesschau
+  subtitle: Vorabendausgabe
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1886749
+  start: 2026-12-24T17:25:00Z
+  stop: 2026-12-24T17:30:00Z
   title: Meteo
   subtitle: Vorabendausgabe
   genre:
   - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1886750
+  start: 2026-12-24T17:30:00Z
+  stop: 2026-12-24T18:30:00Z
+  title: Die Schweiz - Der Geschmack der Berge
+  subtitle: Handwerkliches Können und Käsekunst
+  description: |-
+    Neben Bergen und Schnee sind die Schweizerinnen und Schweizer in der öffentlichen Wahrnehmung untrennbar mit Käse und Wurst verbunden. Traditionelle Betriebe wie der Toggenburger Käsemeister öffnen ihre Türen, lüften Geheimnisse.
+    Deutsche Schweiz 2025
   widescreen: true
   subtitled: true
   hd: true
@@ -618,11 +901,21 @@
   hd: true
 - eventId: 1730557
   start: 2026-12-24T18:55:00Z
-  stop: 2026-12-24T19:06:00Z
+  stop: 2026-12-24T19:05:00Z
   title: Meteo in Gebärdensprache
   subtitle: Abendausgabe
   genre:
   - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1886751
+  start: 2026-12-24T19:05:00Z
+  stop: 2026-12-24T20:45:00Z
+  title: Heidi Abel - Licht und Schatten einer TV-Pionierin
+  description: 40 Jahre nach ihrem Tod zeigt ein Dokumentarfilm am 23. Dezember TV-Pionierin Heidi Abel anhand privater Aufnahmen von einer ungewohnten, ganz persönlichen Seite. 2018
+  genre:
+  - '112'
   widescreen: true
   subtitled: true
   hd: true
@@ -648,7 +941,17 @@
   hd: true
 - eventId: 1730560
   start: 2026-12-24T20:45:00Z
-  stop: 2026-12-24T22:20:00Z
+  stop: 2026-12-24T20:50:00Z
+  title: Gredig direkt - Menschen 2026
+  subtitle: 2026 im Rückspiegel - Menschen, die das Jahr geprägt haben
+  genre:
+  - '48'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1886752
+  start: 2026-12-24T20:50:00Z
+  stop: 2026-12-24T22:25:00Z
   title: Gredig direkt - Menschen 2026
   subtitle: 2026 im Rückspiegel - Menschen, die das Jahr geprägt haben
   genre:
@@ -659,6 +962,15 @@
 - eventId: 1730564
   start: 2026-12-24T22:20:00Z
   stop: 2026-12-24T22:30:00Z
+  title: Tagesschau
+  subtitle: Spätausgabe
+  genre:
+  - '32'
+  widescreen: true
+  hd: true
+- eventId: 1886753
+  start: 2026-12-24T22:25:00Z
+  stop: 2026-12-24T22:35:00Z
   title: Tagesschau
   subtitle: Spätausgabe
   genre:
@@ -676,7 +988,20 @@
   hd: true
 - eventId: 1730566
   start: 2026-12-24T22:35:00Z
-  stop: 2026-12-24T23:00:00Z
+  stop: 2026-12-24T22:40:00Z
+  title: Die Schweiz - Der Geschmack der Berge
+  subtitle: Kreative Metzgerkunst und experimentelle Lebensmittelherstellung
+  description: |-
+    Neben Bergen und Schnee sind die Schweizerinnen und Schweizer in der öffentlichen Wahrnehmung untrennbar mit Käse und Wurst verbunden. Traditionelle Betriebe wie der Toggenburger Käsemeister öffnen ihre Türen, lüften Geheimnisse.
+    Deutsche Schweiz 2025
+  widescreen: true
+  subtitled: true
+  hd: true
+  genre:
+  - '32'
+- eventId: 1886754
+  start: 2026-12-24T22:40:00Z
+  stop: 2026-12-24T23:30:00Z
   title: Die Schweiz - Der Geschmack der Berge
   subtitle: Kreative Metzgerkunst und experimentelle Lebensmittelherstellung
   description: |-
@@ -712,6 +1037,15 @@
   - '32'
   widescreen: true
   hd: true
+- eventId: 1886755
+  start: 2026-12-24T23:30:00Z
+  stop: 2026-12-24T23:40:00Z
+  title: Tagesschau
+  subtitle: Spätausgabe
+  genre:
+  - '32'
+  widescreen: true
+  hd: true
 - eventId: 1730570
   start: 2026-12-24T23:35:00Z
   stop: 2026-12-24T23:40:00Z
@@ -723,7 +1057,20 @@
   hd: true
 - eventId: 1730571
   start: 2026-12-24T23:40:00Z
-  stop: 2026-12-25T00:45:00Z
+  stop: 2026-12-24T23:45:00Z
+  title: Die Schweiz - Der Geschmack der Berge
+  subtitle: Handwerkliches Können und Käsekunst
+  description: |-
+    Neben Bergen und Schnee sind die Schweizerinnen und Schweizer in der öffentlichen Wahrnehmung untrennbar mit Käse und Wurst verbunden. Traditionelle Betriebe wie der Toggenburger Käsemeister öffnen ihre Türen, lüften Geheimnisse.
+    Deutsche Schweiz 2025
+  widescreen: true
+  subtitled: true
+  hd: true
+  genre:
+  - '32'
+- eventId: 1886756
+  start: 2026-12-24T23:45:00Z
+  stop: 2026-12-25T00:35:00Z
   title: Die Schweiz - Der Geschmack der Berge
   subtitle: Handwerkliches Können und Käsekunst
   description: |-
