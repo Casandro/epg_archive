@@ -77,7 +77,7 @@
   start: 2026-12-24T02:12:00Z
   stop: 2026-12-24T02:30:00Z
   title: Reportaż TVP Info
-  subtitle: W programie zostaną zaprezentowane reportaże zrealizowane przez dziennikarzy TVP Info.
+  subtitle: Opowieść o pierwszej zimowej wyprawie na K2 z przełomu lat 1987 i 1988, kierowanej przez Andrzeja Zawadę. Widzowie poznają losy ekspedycji dzięki unikatowym, odnalezionym po latach nagraniom filmowym.
   description: |
     Tytuł oryginalny: Reportaż TVP Info
     PL, 2026
@@ -479,13 +479,22 @@
   - '34'
 - eventId: 1730898
   start: 2026-12-24T10:00:00Z
-  stop: 2026-12-24T10:27:00Z
+  stop: 2026-12-24T10:26:00Z
   title: Serwis info dzień
   description: |
     Tytuł oryginalny: Serwis info dzień
     PL, 2026
   genre:
   - '34'
+- eventId: 1875648
+  start: 2026-12-24T10:26:00Z
+  stop: 2026-12-24T10:30:00Z
+  title: Prognoza pogody
+  description: |
+    Tytuł oryginalny: Prognoza pogody
+    PL, 2026
+  genre:
+  - '32'
 - eventId: 1730899
   start: 2026-12-24T10:27:00Z
   stop: 2026-12-24T10:30:00Z
@@ -684,7 +693,7 @@
   - '122'
 - eventId: 1730920
   start: 2026-12-24T18:30:00Z
-  stop: 2026-12-24T19:00:00Z
+  stop: 2026-12-24T18:57:00Z
   title: '19.30'
   subtitle: Bieżące wydarzenia w kraju i na świecie. Informacje polityczne, gospodarcze, ważne tematy społeczne i poruszające opinię publiczną.
   description: |
@@ -692,6 +701,16 @@
     PL, 2026
   genre:
   - '32'
+- eventId: 1875649
+  start: 2026-12-24T18:57:00Z
+  stop: 2026-12-24T19:20:00Z
+  title: Pytanie dnia
+  subtitle: Zaproszony do studia gość komentuje wydarzenia dnia. Emisja bezpośrednio po głównym wydaniu programu informacyjnego ma związek z charakterem problematyki poruszanej w każdym odcinku.
+  description: |
+    Tytuł oryginalny: Pytanie dnia
+    PL, 2026
+  genre:
+  - '51'
 - eventId: 1730921
   start: 2026-12-24T19:00:00Z
   stop: 2026-12-24T19:20:00Z
@@ -800,7 +819,7 @@
   - '32'
 - eventId: 1730932
   start: 2026-12-24T22:45:00Z
-  stop: 2026-12-24T23:03:00Z
+  stop: 2026-12-24T23:05:00Z
   title: Panorama dnia
   subtitle: Główny serwis informacyjny TVP Info podsumowujący dzień, wzbogacony o więcej wiadomości ze świata oraz z dziedziny gospodarki i kultury.
   description: |
@@ -818,12 +837,41 @@
     PL, 2026
   genre:
   - '51'
+- eventId: 1875650
+  start: 2026-12-24T23:05:00Z
+  stop: 2026-12-24T23:38:00Z
+  title: 'Rozmowy (nie)wygodne: Hanna Krall'
+  subtitle: Inspirujące rozmowy Mariusza Szczygła z wybitnymi osobowościami świata kultury i sztuki. Prowokujące pytania, wymagające nieszablonowych odpowiedzi i odkrywania swojej osobowości.
+  description: |
+    Tytuł oryginalny: Rozmowy (nie)wygodne
+    PL, 2026
+  genre:
+  - '51'
+- eventId: 1875651
+  start: 2026-12-24T23:38:00Z
+  stop: 2026-12-24T23:45:00Z
+  title: Prognoza pogody
+  description: |
+    Tytuł oryginalny: Prognoza pogody
+    PL, 2026
+  genre:
+  - '32'
 - eventId: 1730934
   start: 2026-12-24T23:40:00Z
   stop: 2026-12-24T23:50:00Z
   title: Prognoza pogody
   description: |
     Tytuł oryginalny: Prognoza pogody
+    PL, 2026
+  genre:
+  - '32'
+- eventId: 1875652
+  start: 2026-12-24T23:45:00Z
+  stop: 2026-12-25T00:13:00Z
+  title: '19.30'
+  subtitle: Bieżące wydarzenia w kraju i na świecie. Informacje polityczne, gospodarcze, ważne tematy społeczne i poruszające opinię publiczną.
+  description: |
+    Tytuł oryginalny: 19.30
     PL, 2026
   genre:
   - '32'

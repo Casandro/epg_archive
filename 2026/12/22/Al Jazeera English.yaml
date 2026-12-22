@@ -314,7 +314,9 @@
   episodeUri: crid://onid-70/5002828463479
   genre:
   - '48'
-- eventId: 1875185
+- eventId:
+  - 1875185
+  - 1878061
   start: 2026-12-22T11:30:00Z
   stop: 2026-12-22T12:00:00Z
   title: Inside Story
@@ -323,3 +325,12 @@
   episodeUri: crid://onid-70/5002828463488
   genre:
   - '48'
+- eventId: 1878060
+  start: 2026-12-22T12:00:00Z
+  stop: 2026-12-22T13:00:00Z
+  title: Witness
+  subtitle: (/s2026) Documentary, 2025.
+  description: The discovery of Aboriginal statues in the archives of the Australian Museum prompts a quest to reclaim dignity.
+  episodeUri: crid://onid-70/5002812538247
+  genre:
+  - '129'
