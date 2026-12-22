@@ -62,6 +62,8 @@
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '144'
 - eventId: 1381585
   start: 2027-01-03T07:20:00Z
   stop: 2027-01-03T08:45:00Z
@@ -78,24 +80,26 @@
   start: 2027-01-03T08:45:00Z
   stop: 2027-01-03T10:15:00Z
   title: Reiterhof Wildenstein - Die Pferdeflüsterin
-  subtitle: Spielfilm Deutschland 2019
+  subtitle: Fernsehfilm Deutschland 2019
   genre:
   - '16'
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 6
 - eventId: 1381605
   start: 2027-01-03T10:15:00Z
   stop: 2027-01-03T11:45:00Z
   title: Reiterhof Wildenstein - Kampf um Jacomo
-  subtitle: Spielfilm Deutschland 2019
+  subtitle: Fernsehfilm Deutschland 2019
   genre:
   - '16'
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 6
 - eventId: 1381606
   start: 2027-01-03T11:45:00Z
   stop: 2027-01-03T12:00:00Z
@@ -123,15 +127,21 @@
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 12
+  genre:
+  - '16'
 - eventId: 1381635
   start: 2027-01-03T13:20:00Z
   stop: 2027-01-03T14:10:00Z
   title: WaPo Bodensee - 51. Die Dahlienkönigin
-  subtitle: Deutschland 2021
+  subtitle: Die Dahlienkönigin
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 6
+  genre:
+  - '16'
 - eventId: 1381636
   start: 2027-01-03T14:10:00Z
   stop: 2027-01-03T15:00:00Z
@@ -141,6 +151,9 @@
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 6
+  genre:
+  - '16'
 - eventId: 1381683
   start: 2027-01-03T15:00:00Z
   stop: 2027-01-03T15:15:00Z
