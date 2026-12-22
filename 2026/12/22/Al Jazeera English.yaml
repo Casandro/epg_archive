@@ -271,7 +271,9 @@
   episodeUri: crid://onid-70/5002828963376
   genre:
   - '128'
-- eventId: 1872433
+- eventId:
+  - 1872433
+  - 1873240
   start: 2026-12-22T09:00:00Z
   stop: 2026-12-22T09:30:00Z
   title: News Live
@@ -280,3 +282,12 @@
   episodeUri: crid://onid-70/5002828463476
   genre:
   - '48'
+- eventId: 1873238
+  start: 2026-12-22T09:30:00Z
+  stop: 2026-12-22T10:00:00Z
+  title: Witness
+  subtitle: (/s2026) Documentary, 2022.
+  description: An Armenian scientist attempts to revive a groundbreaking Soviet-era telescope, amidst personal and political turmoil.
+  episodeUri: crid://onid-70/500284255347
+  genre:
+  - '129'
