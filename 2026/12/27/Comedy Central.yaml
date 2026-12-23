@@ -198,7 +198,7 @@
   ageRating: 12
 - eventId: 1792975
   start: 2026-12-27T05:00:00Z
-  stop: 2026-12-27T05:10:00Z
+  stop: 2026-12-27T05:15:00Z
   title: CC:N - Comedy Central News Mit Ingmar Stadelmann
   subtitle: 'Waffen S01 E08. Ingmar klärt die Frage: Ist Deutschland das Land der Waffennarren oder Schießmuffel? Society-Reporterin Judith präsentiert stylishe Waffen für die Handtasche.'
   description: 'Ingmar klärt die Frage: Ist Deutschland das Land der Waffennarren oder Schießmuffel? Society-Reporterin Judith präsentiert stylishe Waffen für die Handtasche.'
@@ -216,26 +216,29 @@
   genre:
   - '48'
   ageRating: 14
-- eventId: 1897893
+- eventId:
+  - 1897893
+  - 1901603
   start: 2026-12-27T05:15:00Z
   stop: 2026-12-27T05:35:00Z
   title: South Park
-  subtitle: South Park
+  subtitle: Skankhunt S20 E02. Kyles Vater schafft es, seine Identität als Troll geheim zu halten, und weitet seine Online-Schikane auf die ganze Welt aus.
   description: Kyles Vater schafft es, seine Identität als Troll geheim zu halten, und weitet seine Online-Schikane auf die ganze Welt aus.
   genre:
   - '48'
+  ageRating: 14
 - eventId: 1792977
   start: 2026-12-27T05:35:00Z
   stop: 2026-12-27T06:00:00Z
   title: South Park
-  subtitle: Skankhunt S20 E02. Kyles Vater schafft es, seine Identität als Troll geheim zu halten, und weitet seine Online-Schikane auf die ganze Welt aus.
+  subtitle: Die Verdammten S20 E03. Gerald freut sich über die Aufmerksamkeit, die die Medien seinen Hassbotschaften im Internet schenken, und mobbt fleißig weiter.
   description: Gerald freut sich über die Aufmerksamkeit, die die Medien seinen Hassbotschaften im Internet schenken, und mobbt fleißig weiter.
   genre:
   - '48'
   ageRating: 14
 - eventId: 1792987
   start: 2026-12-27T06:00:00Z
-  stop: 2026-12-27T06:25:00Z
+  stop: 2026-12-27T06:30:00Z
   title: South Park
   subtitle: Die Verdammten S20 E03. Gerald freut sich über die Aufmerksamkeit, die die Medien seinen Hassbotschaften im Internet schenken, und mobbt fleißig weiter.
   description: Gerald freut sich über die Aufmerksamkeit, die die Medien seinen Hassbotschaften im Internet schenken, und mobbt fleißig weiter.
@@ -261,6 +264,14 @@
   description: Gerald trifft den Troll-Jäger.
   genre:
   - '48'
+- eventId: 1901460
+  start: 2026-12-27T06:30:00Z
+  stop: 2026-12-27T06:55:00Z
+  title: South Park
+  subtitle: Herrgott! S20 E07. South Park steht für radikalen Zeichentrick-Witz und bitterböse Dialoge abseits aller Normen.
+  ageRating: 14
+  genre:
+  - '16'
 - eventId:
   - 1792989
   - 1900130
@@ -272,14 +283,17 @@
   genre:
   - '48'
   ageRating: 14
-- eventId: 1897901
+- eventId:
+  - 1897901
+  - 1901461
   start: 2026-12-27T06:55:00Z
   stop: 2026-12-27T07:20:00Z
   title: South Park
-  subtitle: South Park
+  subtitle: Nur für Mitglieder S20 E08. South Park steht für radikalen Zeichentrick-Witz und bitterböse Dialoge abseits aller Normen.
   description: Der designierte Präsident besucht seine Heimatstadt.
   genre:
   - '48'
+  ageRating: 14
 - eventId:
   - 1792990
   - 1900131
@@ -291,14 +305,17 @@
   genre:
   - '48'
   ageRating: 14
-- eventId: 1897902
+- eventId:
+  - 1897902
+  - 1901462
   start: 2026-12-27T07:20:00Z
   stop: 2026-12-27T07:45:00Z
   title: Bob's Burgers
-  subtitle: Bob's Burgers
+  subtitle: 'Onkel Teddy S04 E14. Die Animationsserie folgt dem Alltag des Geschäftsmanns Bob und seiner äußerst ulkigen Familie: Gemeinsam betreiben sie das Restaurant Bob''s Burgers.'
   description: Bob und Linda machen eine romantische Reise (zu einer Burger-Convention). Deswegen bitten sie Teddy, auf die Kinder aufzupassen. Während dieser Zeit versucht Teddy sein Bestes, um von den Kindern "Onkel Teddy" genannt zu werden.
   genre:
   - '48'
+  ageRating: 11
 - eventId:
   - 1792991
   - 1900132
@@ -310,14 +327,17 @@
   genre:
   - '48'
   ageRating: 11
-- eventId: 1897903
+- eventId:
+  - 1897903
+  - 1901463
   start: 2026-12-27T07:45:00Z
   stop: 2026-12-27T08:10:00Z
   title: Bob's Burgers
-  subtitle: Bob's Burgers
+  subtitle: Die Zugräuber S04 E15. Die Belchers fahren mit dem Zug, müssen aber in getrennten Wagons sitzen. Die unbändige Louise stiftet ihre Geschwister an, ihr dabei zu helfen, die Schokoladenvorräte im Zug zu plündern.
   description: Die Belchers fahren mit dem Zug, müssen aber in getrennten Wagons sitzen. Die unbändige Louise stiftet ihre Geschwister an, ihr dabei zu helfen, die Schokoladenvorräte im Zug zu plündern.
   genre:
   - '48'
+  ageRating: 11
 - eventId:
   - 1792992
   - 1900133
@@ -329,14 +349,17 @@
   genre:
   - '48'
   ageRating: 11
-- eventId: 1897904
+- eventId:
+  - 1897904
+  - 1901464
   start: 2026-12-27T08:10:00Z
   stop: 2026-12-27T08:35:00Z
   title: Bob's Burgers
-  subtitle: Bob's Burgers
+  subtitle: Die Wahrsagerin S04 E16. Bei einem Unfall verletzt sich Linda am Kopf. Nun meint sie, in die Zukunft schauen zu können. Alle glauben ihr das, nur Bob nicht. Dann versagt Linda als Hellseherin, was ihre Mitmenschen erzürnt.
   description: Als Lindas Vorhersagen tatsächlich eintreten, beginnt sie zu glauben, dass sie übernatürliche Fähigkeiten hat. Doch ihre Vorhersagen verärgern Bob und bringen sie in komische Situationen.
   genre:
   - '48'
+  ageRating: 11
 - eventId:
   - 1792993
   - 1900134
@@ -348,14 +371,17 @@
   genre:
   - '48'
   ageRating: 11
-- eventId: 1897905
+- eventId:
+  - 1897905
+  - 1901465
   start: 2026-12-27T08:35:00Z
   stop: 2026-12-27T09:00:00Z
   title: Bob's Burgers
-  subtitle: Bob's Burgers
+  subtitle: Equestranauts S04 E17. Tina besucht ihre erste Eques-Convention, bei der sich alles um ihre Lieblingserie "Die Equestronauten" dreht. Dort wundert sie sich über die anderen Fans. Denn das sind Männer mittleren Alters.
   description: Tina besucht ihre erste Eques-Convention, in der sich alles um ihre liebste Pferdeserie "Die Equestronauten" dreht. Sie ist überrascht, dass es sich bei den anderen Fans um Männer mittleren Alters handelt, die sich "Equestikel" nennen.
   genre:
   - '48'
+  ageRating: 11
 - eventId:
   - 1792994
   - 1900135
@@ -367,14 +393,17 @@
   genre:
   - '48'
   ageRating: 11
-- eventId: 1897910
+- eventId:
+  - 1897910
+  - 1901466
   start: 2026-12-27T09:00:00Z
   stop: 2026-12-27T09:20:00Z
   title: Bob's Burgers
-  subtitle: Bob's Burgers
+  subtitle: 'Die Ambra S04 E18. Die Animationsserie folgt dem Alltag des Geschäftsmanns Bob und seiner äußerst ulkigen Familie: Gemeinsam betreiben sie das Restaurant Bob''s Burgers.'
   description: Gene, Louise und Tina finden am Strand ein in Algen gehülltes Objekt, das sich als Ambra herausstellt. Es ist eine sehr wertvolle, aber illegale Substanz aus dem Verdauungstrakt von Walen, die in der Parfümherstellung verwendet wird.
   genre:
   - '48'
+  ageRating: 11
 - eventId:
   - 1793003
   - 1900136
@@ -386,14 +415,17 @@
   genre:
   - '48'
   ageRating: 11
-- eventId: 1897911
+- eventId:
+  - 1897911
+  - 1901467
   start: 2026-12-27T09:20:00Z
   stop: 2026-12-27T09:45:00Z
   title: American Dad!
-  subtitle: American Dad!
+  subtitle: Aufbruch in neue Welten S03 E05. Mehr Aufregung, dass ist es, was Francine sich in ihre Ehe wünscht. Stan versteht diesen Wink falsch. Er versucht sich als Rennfahrer um Francine zu beeindrucken. Hayley trennt sich Hayley von Jeff.
   description: Francine wünscht sich mehr Aufregung und Spaß in ihre Ehe. Stan versteht den Vorschlag falsch und versucht sich prompt als kerniger 'Drag Racing'-Star! Hayley trennt sich von ihrem Freund Jeff, der daraufhin mit Steve Online-Spiele spielt.
   genre:
   - '48'
+  ageRating: 11
 - eventId:
   - 1793004
   - 1900137
@@ -405,14 +437,17 @@
   genre:
   - '48'
   ageRating: 11
-- eventId: 1897912
+- eventId:
+  - 1897912
+  - 1901468
   start: 2026-12-27T09:45:00Z
   stop: 2026-12-27T10:10:00Z
   title: American Dad!
-  subtitle: American Dad!
+  subtitle: Iced, Iced Babies S03 E06. Roger und Hayley fahren zum College. Hayley verguckt sich dort in einen Typen, der sich als potenzieller Serienkiller entpuppt. Roger wird durch ein Missverständnis zum neuen Literaturprofessor.
   description: Steve hat endlich eine Freundin, doch Francine findet sich ohne Kinder im Haus plötzlich sehr einsam. Sie will von Stan noch ein Kind! Roger und Hayley versuchen erste College-Eindrücke zu sammeln.
   genre:
   - '48'
+  ageRating: 11
 - eventId:
   - 1793005
   - 1900138
@@ -424,14 +459,17 @@
   genre:
   - '48'
   ageRating: 11
-- eventId: 1897913
+- eventId:
+  - 1897913
+  - 1901469
   start: 2026-12-27T10:10:00Z
   stop: 2026-12-27T10:35:00Z
   title: American Dad!
-  subtitle: American Dad!
+  subtitle: Die Braut für alle Fälle S03 E07. Francine kommt zufällig dahinter, dass Stan eine Passion für Eistanz besitzt. Sie möchte diese Neigung fördern und stellt sich ihrem Mann als Tanzpartnerin zur Verfügung.
   description: Francine entdeckt Stans geheime langjährige Leidenschaft für Eistanz.
   genre:
   - '48'
+  ageRating: 11
 - eventId:
   - 1793006
   - 1900139
@@ -443,14 +481,17 @@
   genre:
   - '48'
   ageRating: 11
-- eventId: 1897914
+- eventId:
+  - 1897914
+  - 1901470
   start: 2026-12-27T10:35:00Z
   stop: 2026-12-27T11:00:00Z
   title: American Dad!
-  subtitle: American Dad!
+  subtitle: In Sachen Steve S03 E08. Steve erkennt, dass sein Vater gar nicht so klug ist, wie er ihn immer gehalten hat. Weil er und Roger nun nicht mehr mit Stan unter einem Dach leben wollen, beschliessen sie, nach New York zu ziehen.
   description: Da sie zu Hause intellektuell gehemmt werden, ziehen Roger und Steve nach New York City.
   genre:
   - '48'
+  ageRating: 11
 - eventId:
   - 1793007
   - 1900140
@@ -462,14 +503,17 @@
   genre:
   - '48'
   ageRating: 11
-- eventId: 1897915
+- eventId:
+  - 1897915
+  - 1901471
   start: 2026-12-27T11:00:00Z
   stop: 2026-12-27T11:25:00Z
   title: Malcolm mittendrin
-  subtitle: Malcolm mittendrin
+  subtitle: Der Babysitter S04 E13. Um noch ein wenig Geld zum Erhalt der Familie dazuzuverdienen, hat Hal einen zweiten Job angenommen. Die Jungs freuen sich über diese Entwicklung, werden jedoch schon bald in ihrer Euphorie gedämpft.
   description: Um noch ein wenig Geld zum Erhalt der wachsenden Familie dazuzuverdienen, hat Hal einen zweiten Job angenommen. Die Jungs freuen sich sehr über diese Entwicklung, werden jedoch schon bald in ihrer Euphorie gedämpft...
   genre:
   - '51'
+  ageRating: 12
 - eventId:
   - 1793008
   - 1900141
@@ -481,14 +525,17 @@
   genre:
   - '51'
   ageRating: 12
-- eventId: 1897916
+- eventId:
+  - 1897916
+  - 1901472
   start: 2026-12-27T11:25:00Z
   stop: 2026-12-27T11:50:00Z
   title: Malcolm mittendrin
-  subtitle: Malcolm mittendrin
+  subtitle: Das Weihnachts-Dilemma S03 E07. Weihnachten steht vor der Tür und Malcolm, Reese und Dewey sind außer Rand und Band. Zur Strafe will Lois das Weihnachtsfest ausfallen lassen. Doch die Brüder wollen sich nicht erpressen lassen.
   description: 'Lois ist ziemlich genervt: Weihnachten steht vor der Tür, doch ihre Jungs wissen sich einfach nicht zu benehmen. Darum beschließt die vierfache Mutter, zu radikalen Methoden zu greifen und das Fest kurzerhand ausfallen zu lassen.'
   genre:
   - '51'
+  ageRating: 12
 - eventId:
   - 1793009
   - 1900142
@@ -500,14 +547,17 @@
   genre:
   - '51'
   ageRating: 12
-- eventId: 1897917
+- eventId:
+  - 1897917
+  - 1901473
   start: 2026-12-27T11:50:00Z
   stop: 2026-12-27T12:15:00Z
   title: Malcolm mittendrin
-  subtitle: Malcolm mittendrin
+  subtitle: 'Weihnachtsbäume S05 E07. Ausgerechnet in der Weihnachtszeit verliert Hal für einige Wochen seinen Job. Doch er hat bereits eine tolle Idee, um Geld für das Weihnachtsfest aufzutreiben: Er wird Weihnachtsbäume verkaufen.'
   description: 'Ausgerechnet in der Weihnachtszeit verliert Hal für einige Wochen seinen Job. Doch er hat bereits eine tolle Idee, um Geld für das Weihnachtsfest aufzutreiben: Er wird Weihnachtsbäume verkaufen.'
   genre:
   - '51'
+  ageRating: 12
 - eventId:
   - 1793024
   - 1900143
@@ -519,14 +569,17 @@
   genre:
   - '51'
   ageRating: 12
-- eventId: 1897934
+- eventId:
+  - 1897934
+  - 1901474
   start: 2026-12-27T12:15:00Z
   stop: 2026-12-27T12:40:00Z
   title: Malcolm mittendrin
-  subtitle: Malcolm mittendrin
+  subtitle: Der Familienausflug S06 E06. Malcolm, ein Wunderkind, muss mit seiner dysfunktionalen Durchschnittsfamilie zurechtkommen.
   description: Weihnachten steht vor der Tür, doch Hal und Lois sind knapp bei Kasse.
   genre:
   - '51'
+  ageRating: 12
 - eventId:
   - 1793025
   - 1900144
@@ -538,14 +591,17 @@
   genre:
   - '51'
   ageRating: 12
-- eventId: 1897935
+- eventId:
+  - 1897935
+  - 1901475
   start: 2026-12-27T12:40:00Z
   stop: 2026-12-27T13:00:00Z
   title: Malcolm mittendrin
-  subtitle: Malcolm mittendrin
+  subtitle: Hals Freund S04 E14. Malcolm, ein Wunderkind, muss mit seiner dysfunktionalen Durchschnittsfamilie zurechtkommen.
   description: 'Malcolm und Stevie sind zur Geburtstagsparty von Dabney eingeladen. Dort angekommen, stellen sie fest, dass sie die einzigen beiden Gäste sind! Doch damit nicht genug: Dabneys Mutter ist eine richtige Glucke...'
   genre:
   - '51'
+  ageRating: 12
 - eventId:
   - 1793026
   - 1900145
@@ -557,14 +613,17 @@
   genre:
   - '51'
   ageRating: 12
-- eventId: 1897936
+- eventId:
+  - 1897936
+  - 1901476
   start: 2026-12-27T13:00:00Z
   stop: 2026-12-27T13:25:00Z
   title: Modern Family
-  subtitle: Modern Family
+  subtitle: Der alte Mann und der Baum S05 E10. Jay will mit Manny einen Weihnachtsbaum fällen. Gloria kommt an ihre Grenzen, als ihre Mutter zu Besuch ist. Doch als sie sie mit Claire sieht, weiß sie ihre Mutter wieder zu schätzen.
   description: Jay will mit Manny einen Weihnachtsbaum fällen. Gloria kommt an ihre Grenzen, als ihre Mutter zu Besuch ist. Doch als sie sie mit Claire sieht, weiß sie ihre Mutter wieder zu schätzen.
   genre:
   - '51'
+  ageRating: 9
 - eventId: 1793027
   start: 2026-12-27T13:10:00Z
   stop: 2026-12-27T13:30:00Z
@@ -582,14 +641,17 @@
   ageRating: 9
   genre:
   - '20'
-- eventId: 1897937
+- eventId:
+  - 1897937
+  - 1901477
   start: 2026-12-27T13:25:00Z
   stop: 2026-12-27T13:50:00Z
   title: Modern Family
-  subtitle: Modern Family
+  subtitle: Ihr Kinderlein kommet, o kloppt euch doch all'! S07 E09. Gloria wünscht sich ein Weihnachtsfest ganz in weiß und hat für die gesamte Familie eine Hütte in den Bergen gemietet.
   description: Gloria wünscht sich perfekte weiße Weihnachten. Deshalb hat sie für die ganze Familie eine Hütte in den Bergen gemietet. Auch Andy fährt mit.
   genre:
   - '51'
+  ageRating: 6
 - eventId: 1793028
   start: 2026-12-27T13:30:00Z
   stop: 2026-12-27T13:55:00Z
@@ -607,14 +669,17 @@
   ageRating: 6
   genre:
   - '20'
-- eventId: 1897938
+- eventId:
+  - 1897938
+  - 1901478
   start: 2026-12-27T13:50:00Z
   stop: 2026-12-27T14:15:00Z
   title: Modern Family
-  subtitle: Modern Family
+  subtitle: Im Kopf S09 E13. Mitch und Cam haben Besuch von Max, einer Bekanntschaft aus Amsterdam. Natürlich war ihr Gast in Europa noch viel witziger. Jay hat Ärger mit seinem Erzfeind Chambers, obwohl der schon verstorben ist.
   description: Als Luke in einer zwielichtigen Gegend ausgeht und danach verschwunden ist, suchen Manny, Phil und Gloria gemeinsam nach ihm.
   genre:
   - '51'
+  ageRating: 10
 - eventId:
   - 1793029
   - 1900148
@@ -635,14 +700,17 @@
   genre:
   - '51'
   ageRating: 10
-- eventId: 1897939
+- eventId:
+  - 1897939
+  - 1901479
   start: 2026-12-27T14:35:00Z
   stop: 2026-12-27T15:00:00Z
   title: Modern Family
-  subtitle: Modern Family
+  subtitle: Versohl mir den Hintern, Schätzchen S09 E15. Durch ein Missverständnis glaubt Jay, seine Frau Gloria würde sich im Bett gerne mal den Hintern versohlen lassen.
   description: Als Jay zufällig mithört, wie Gloria am Telefon von Spanking redet, nimmt er an, sie sei unzufrieden im Bett. Als er versucht, ihr Feuer zu entfachen, indem er ihr genau das gibt, was sie will, merkt er, dass er vielleicht einen Fehler gemacht hat.
   genre:
   - '51'
+  ageRating: 10
 - eventId: 1793031
   start: 2026-12-27T14:40:00Z
   stop: 2026-12-27T15:05:00Z
@@ -660,14 +728,17 @@
   ageRating: 10
   genre:
   - '20'
-- eventId: 1897949
+- eventId:
+  - 1897949
+  - 1901480
   start: 2026-12-27T15:00:00Z
   stop: 2026-12-27T15:25:00Z
   title: American Dad!
-  subtitle: American Dad!
+  subtitle: Mein Freund Bush S03 E10. Stan gewinnt ein Abendessen mit George W. Bush. Hayley hat eine tiefe Abneigung gegen den Präsidenten gibt ihm die Hauptschuld am Irak-Krieg. Steve und Roger behaupten, Bin Laden aufgespürt zu haben.
   description: Dank einem glänzenden Essay darf Stan den Präsidenten George W. Bush zum Essen einladen. Hayley versucht gleich, Bush seine tiefe Schuld in Sachen Irak-Krieg an den Kopf zu werfen. Steve und Roger behaupten, Osama Bin Laden gefunden zu haben.
   genre:
   - '48'
+  ageRating: 11
 - eventId: 1793032
   start: 2026-12-27T15:05:00Z
   stop: 2026-12-27T15:30:00Z
@@ -685,14 +756,17 @@
   ageRating: 11
   genre:
   - '16'
-- eventId: 1897950
+- eventId:
+  - 1897950
+  - 1901481
   start: 2026-12-27T15:25:00Z
   stop: 2026-12-27T15:50:00Z
   title: American Dad!
-  subtitle: American Dad!
+  subtitle: 'Illegale Zauberhaftis S03 E11. Stan kündigt seinen Job, um sein eigener Chef zu sein. Seine Idee: Er will Teddybären für jeden Anlass herstellen. Mithilfe billiger und nicht angemeldeter Arbeitskräfte floriert das Geschäft.'
   description: Stan produziert mithilfe von illegalen Einwanderern Teddies. Als Hayley von der Aktion erfährt, gibt es mächtig Ärger.
   genre:
   - '48'
+  ageRating: 11
 - eventId: 1793033
   start: 2026-12-27T15:30:00Z
   stop: 2026-12-27T15:55:00Z
@@ -710,14 +784,17 @@
   ageRating: 11
   genre:
   - '16'
-- eventId: 1897951
+- eventId:
+  - 1897951
+  - 1901482
   start: 2026-12-27T15:50:00Z
   stop: 2026-12-27T16:10:00Z
   title: American Dad!
-  subtitle: American Dad!
+  subtitle: Roger, mein außerirdischer Freund S03 E12. Steve will nicht mehr mit Roger rumhängen. Roger läuft heulend davon und freundet sich mit dem kleinen Henry an.
   description: Roger bemerkt, dass Steve kein großes Interesse mehr an ihm hat und sucht sich einen neuen menschlichen Freund. Dieser neue Freund nutzt Roger jedoch so sehr aus, dass Hayley und Stan sich gezwungen sehen einzugreifen.
   genre:
   - '48'
+  ageRating: 11
 - eventId: 1793034
   start: 2026-12-27T15:55:00Z
   stop: 2026-12-27T16:15:00Z
@@ -735,14 +812,17 @@
   ageRating: 11
   genre:
   - '16'
-- eventId: 1897952
+- eventId:
+  - 1897952
+  - 1901483
   start: 2026-12-27T16:10:00Z
   stop: 2026-12-27T16:35:00Z
   title: American Dad!
-  subtitle: American Dad!
+  subtitle: Das Vermächtinis der geheimen Erdnussbutter S03 E13. Steve schreibt in der Schule einen Aufsatz über George Washington Carver, dem Erfinder der Erdnussbutter.
   description: Steve entdeckt eine Verschwörung den amerikanischen Bürgerkrieg betreffend, doch als der Museumsleiter ihm die Wahrheit erzählen will, findet er überraschend den Tod. Stan und Steve versuchen das Geheimnis aufzudecken.
   genre:
   - '48'
+  ageRating: 11
 - eventId:
   - 1793035
   - 1900153
@@ -763,14 +843,17 @@
   genre:
   - '48'
   ageRating: 11
-- eventId: 1897953
+- eventId:
+  - 1897953
+  - 1901484
   start: 2026-12-27T16:55:00Z
   stop: 2026-12-27T17:20:00Z
   title: American Dad!
-  subtitle: American Dad!
+  subtitle: When a Stan Loves a Woman S03 E16. Stan kann es kaum fassen, wie viele Geschlechtspartner Francine hatte, bevor sie seine Frau wurde. Über diese Erkenntnis kommt er einfach nicht hinweg. Die beiden beschließen, sich zu trennen.
   description: Stan findet heraus, dass Francine einen geheimen Sex-Garten hat und sieht seine Ehe massiv gefährdet. Francine schlägt eine Scheidung vor, um voreheliche Gefühle wieder zu erwecken. Steve hat unterdessen mit einer Energydrinksucht zu kämpfen.
   genre:
   - '48'
+  ageRating: 11
 - eventId: 1793037
   start: 2026-12-27T17:00:00Z
   stop: 2026-12-27T17:25:00Z
@@ -788,14 +871,17 @@
   ageRating: 11
   genre:
   - '16'
-- eventId: 1897954
+- eventId:
+  - 1897954
+  - 1901485
   start: 2026-12-27T17:20:00Z
   stop: 2026-12-27T17:50:00Z
   title: American Dad!
-  subtitle: American Dad!
+  subtitle: Lass die Leute reden S03 E17. Stan will mittels einer Abhöranlage erfahren, was seine Nachbarn über ihn denken. Das Ergebnis seines Lauschangriffs ist vernichtend. Die ganze Nachbarschaft hält ihn für geizig und langweilig.
   description: Mit spezieller CIA-Abhörausrüstung findet Stan zu seiner großen Verwunderung heraus, dass seine Nachbarn nicht allzu viel von ihm halten.
   genre:
   - '48'
+  ageRating: 11
 - eventId:
   - 1793038
   - 1900155
@@ -818,7 +904,7 @@
   ageRating: 11
 - eventId: 1793040
   start: 2026-12-27T18:15:00Z
-  stop: 2026-12-27T18:35:00Z
+  stop: 2026-12-27T18:40:00Z
   title: Bob's Burgers
   subtitle: 'Die Kinder hauen ab S04 E19. Die Animationsserie folgt dem Alltag des Geschäftsmanns Bob und seiner äußerst ulkigen Familie: Gemeinsam betreiben sie das Restaurant Bob''s Burgers.'
   description: Als Louise erfährt, dass sie ein Loch im Zahn hat, rennt sie aus der Zahnarztpraxis und sucht Zuflucht bei ihrer Tante Gayle. Da Louise sich weigert, nach Hause zurückzukehren, schickt Linda Tina und Gene zu ihr, um sie zurückzuholen.
@@ -836,14 +922,17 @@
   genre:
   - '48'
   ageRating: 11
-- eventId: 1897965
+- eventId:
+  - 1897965
+  - 1901486
   start: 2026-12-27T18:40:00Z
   stop: 2026-12-27T19:00:00Z
   title: Bob's Burgers
-  subtitle: Bob's Burgers
+  subtitle: 'Der Jubel-König S04 E20. Die Animationsserie folgt dem Alltag des Geschäftsmanns Bob und seiner äußerst ulkigen Familie: Gemeinsam betreiben sie das Restaurant Bob''s Burgers.'
   description: Tina will bei den Cheerleadern vortanzen, doch stattdessen werden diese auf Gene aufmerksam, der die Menge gekonnt anfeuert. Während ihrer Darbietung fällt Tina hin und beißt sich auf die Zunge, weswegen sie nicht mehr sprechen kann.
   genre:
   - '48'
+  ageRating: 11
 - eventId: 1793042
   start: 2026-12-27T19:00:00Z
   stop: 2026-12-27T19:30:00Z
@@ -853,14 +942,17 @@
   ageRating: 16
   genre:
   - '20'
-- eventId: 1897966
+- eventId:
+  - 1897966
+  - 1901487
   start: 2026-12-27T19:30:00Z
   stop: 2026-12-27T20:00:00Z
   title: 'Star Trek: Lower Decks'
-  subtitle: 'Star Trek: Lower Decks'
+  subtitle: Kayshon, seine Augen offen S02 E02. Staffel-Premiere. Ungefähr drei Monate nach den Ereignissen von Staffel Eins wird die USS Cerritos auf eine Mission entsandt, die zu einer Begegnung mit "seltsamen Energien" führt.
   description: 'Unsere Unterdeckler werden nicht warm mit Ensign Jet Manhaver, der Boimlers Kojen- und Schichtnachfolger wird. Währenddessen erhaschen wir einen Einblick in Boimlers Leben auf der USS Titan, das aufregender ausfällt als erwartet. '
   genre:
   - '51'
+  ageRating: 12
 - eventId:
   - 1793043
   - 1900157
