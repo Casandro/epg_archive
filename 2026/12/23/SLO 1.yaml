@@ -174,7 +174,7 @@
   start: 2026-12-23T11:20:00Z
   stop: 2026-12-23T11:55:00Z
   title: Marcel
-  subtitle: Vsak ponedeljek zvečer vas na prvem programu Televizije Slovenija znova vabimo v družbo dolgoletnega voditelja Studia City, Marcela Štefančiča.
+  subtitle: Bi bilo treba Slovenijo osvoboditi, kot pravi premier Janša? Je to mogoče z napadi na ustavno sodišče, znanost, sindikate, šolstvo, nevladne organizacije, civilno družbo in medije?
   ageRating: 4
   genre:
   - '160'
@@ -376,7 +376,7 @@
   - '32'
 - eventId: 1819230
   start: 2026-12-23T18:55:00Z
-  stop: 2026-12-23T20:05:00Z
+  stop: 2026-12-23T20:10:00Z
   title: Državna proslava ob dnevu samostojnosti in.
   subtitle: Državna proslava ob dnevu samostojnosti in enotnosti bo 23. decembra 2026 ob 20. uri v Cankarjevem domu. Slavnostni govornik bo predsednik Demosove vlade Lojze Peterle.
   ageRating: 4
@@ -390,17 +390,11 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1819231
+- eventId:
+  - 1819231
+  - 1898794
   start: 2026-12-23T20:10:00Z
   stop: 2026-12-23T20:55:00Z
-  title: Pogovor s predsednico države
-  subtitle: Predsednica države Nataša Pirc Musar bo prihodnje leto končala svoj petletni mandat - se bo potegovala za novega? Kako ocenjuje leto, ki se izteka?
-  ageRating: 4
-  genre:
-  - '160'
-- eventId: 1898794
-  start: 2026-12-23T20:10:00Z
-  stop: 2026-12-23T20:50:00Z
   title: Pogovor s predsednico države
   subtitle: Predsednica države Nataša Pirc Musar bo prihodnje leto končala svoj petletni mandat - se bo potegovala za novega? Kako ocenjuje leto, ki se izteka?
   ageRating: 4
@@ -432,7 +426,9 @@
   ageRating: 4
   genre:
   - '32'
-- eventId: 1819233
+- eventId:
+  - 1819233
+  - 1898817
   start: 2026-12-23T21:05:00Z
   stop: 2026-12-23T21:10:00Z
   title: Vreme
@@ -482,9 +478,17 @@
   - '32'
 - eventId: 1819239
   start: 2026-12-23T23:15:00Z
-  stop: 2026-12-23T23:35:00Z
+  stop: 2026-12-23T23:30:00Z
   title: Takšno je življenje na kavču
   subtitle: Igralca Maks Dakskobler in Ivan Vastl, spregovorita o moči in položaju mladih v sodobni družbi ter o tem, kako se s temi vprašanji spopadata tudi njuna lika v novi sezoni.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId: 1898818
+  start: 2026-12-23T23:30:00Z
+  stop: 2026-12-24T04:20:00Z
+  title: Napovedujemo
+  subtitle: Napovednik programa.
   ageRating: 4
   genre:
   - '160'
