@@ -398,6 +398,14 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1898794
+  start: 2026-12-23T20:10:00Z
+  stop: 2026-12-23T20:50:00Z
+  title: Pogovor s predsednico države
+  subtitle: Predsednica države Nataša Pirc Musar bo prihodnje leto končala svoj petletni mandat - se bo potegovala za novega? Kako ocenjuje leto, ki se izteka?
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1865271
   start: 2026-12-23T20:50:00Z
   stop: 2026-12-23T21:00:00Z
@@ -406,7 +414,9 @@
   ageRating: 4
   genre:
   - '32'
-- eventId: 1819232
+- eventId:
+  - 1819232
+  - 1898795
   start: 2026-12-23T20:55:00Z
   stop: 2026-12-23T21:05:00Z
   title: Vreme in podnebje
