@@ -1897,14 +1897,16 @@
   description: Pregled najnovijih vijesti iz zemlje i svijeta u kratkoj i britkoj formi.
 - eventId: 1819479
   start: 2026-12-23T23:10:00Z
-  stop: 2026-12-23T23:19:00Z
+  stop: 2026-12-23T23:17:00Z
   title: Vijesti iz kulture
   subtitle: Vijesti iz kulture svakodnevno prate događaje iz različitih područja kulture i umjetnosti.
   ageRating: 4
   genre:
   - '160'
   description: Vijesti iz kulture svakodnevno prate događaje iz različitih područja kulture i umjetnosti.
-- eventId: 1819480
+- eventId:
+  - 1819480
+  - 1922352
   start: 2026-12-23T23:17:00Z
   stop: 2026-12-23T23:42:00Z
   title: Druga strana
@@ -1919,7 +1921,9 @@
   title: Druga strana
   subtitle: ' '
   description: Tjedna emisija o gospodarstvu koja govori o onome što drugi prešućuju. Je li sve onakvo kakvim se na prvi pogled čini?
-- eventId: 1819481
+- eventId:
+  - 1819481
+  - 1922353
   start: 2026-12-23T23:42:00Z
   stop: 2026-12-24T00:05:00Z
   title: Regionalni dnevnik
