@@ -351,7 +351,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1911598
+- eventId:
+  - 1911598
+  - 1921228
   start: 2026-12-24T09:34:00Z
   stop: 2026-12-24T10:59:00Z
   title: 15 godina klape sv.
@@ -368,7 +370,9 @@
   ageRating: 4
   genre:
   - '96'
-- eventId: 1911599
+- eventId:
+  - 1911599
+  - 1921229
   start: 2026-12-24T10:59:00Z
   stop: 2026-12-24T11:02:00Z
   title: Anđeo Gospodnji
@@ -384,7 +388,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1747387
+- eventId:
+  - 1747387
+  - 1921230
   start: 2026-12-24T11:02:00Z
   stop: 2026-12-24T12:49:00Z
   title: Otvori spomenar
@@ -401,7 +407,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1911600
+- eventId:
+  - 1911600
+  - 1921231
   start: 2026-12-24T12:49:00Z
   stop: 2026-12-24T13:16:00Z
   title: Najveći dar
@@ -417,7 +425,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1911601
+- eventId:
+  - 1911601
+  - 1921232
   start: 2026-12-24T13:16:00Z
   stop: 2026-12-24T14:00:00Z
   title: Izdvojeno
@@ -434,7 +444,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1747349
+- eventId:
+  - 1747349
+  - 1921233
   start: 2026-12-24T14:14:00Z
   stop: 2026-12-24T15:31:00Z
   title: Papa s nama
@@ -492,12 +504,13 @@
   - '160'
 - eventId: 1854854
   start: 2026-12-24T19:05:00Z
-  stop: 2026-12-24T19:10:00Z
-  title: Vijesti iz Vatikana
+  stop: 2026-12-24T19:09:00Z
+  title: Klapa Cesarice feat. Dino Antonić - Na badnju veče
   subtitle: Donosimo najnovije vijesti iz Vatikana, koji predstavlja sjedište Rimokatoličke Crkve. Saznajte sve najvažnije novosti i informirajte se o najbitnijim događajima vezanim uz Crkvu.
   ageRating: 4
   genre:
   - '32'
+  description: Klapa Cesarice feat. Dino Antonić - Na badnju veče
 - eventId: 1854855
   start: 2026-12-24T19:10:00Z
   stop: 2026-12-24T20:00:00Z
@@ -506,6 +519,19 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1921236
+  start: 2026-12-24T19:10:00Z
+  stop: 2026-12-24T19:58:00Z
+  title: Izdvojeno
+  subtitle: Emisija "Izdvojeno" pet dana u tjednu donosi aktualne teme iz života Crkve, priča neispričane priče o ljudima, zajednicama i brojnim drugim primjerima koji potiču na dobro i u čovjeku bude nadu.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId: 1920948
+  start: 2026-12-24T19:58:00Z
+  stop: 2026-12-24T20:00:00Z
+  title: Tomislav Bralić i Antonio Sekula - Badnja noć
+  description: Tomislav Bralić i Antonio Sekula - Badnja noć
 - eventId: 1854856
   start: 2026-12-24T20:00:00Z
   stop: 2026-12-24T20:20:00Z
@@ -522,10 +548,26 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1921237
+  start: 2026-12-24T20:20:00Z
+  stop: 2026-12-24T20:30:00Z
+  title: Božićna poruka
+  subtitle: Božićna poruka služitelja Božjeg milosrđa.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1854858
   start: 2026-12-24T20:30:00Z
   stop: 2026-12-24T20:40:00Z
   title: Božićna poruka direktorice Laudato televizije Ksenije Abramović...
+  subtitle: Božićna poruka služitelja Božjeg milosrđa.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId: 1921238
+  start: 2026-12-24T20:30:00Z
+  stop: 2026-12-24T20:40:00Z
+  title: Božićna poruka
   subtitle: Božićna poruka služitelja Božjeg milosrđa.
   ageRating: 4
   genre:
@@ -538,12 +580,33 @@
   ageRating: 4
   genre:
   - '96'
+- eventId: 1921239
+  start: 2026-12-24T20:40:00Z
+  stop: 2026-12-24T20:56:00Z
+  title: Duhovna glazba
+  subtitle: Duhovna glazba promiče duhovne i moralne vrijednosti. Poslušajte koju poruku spasenja donose!
+  ageRating: 4
+  genre:
+  - '96'
+- eventId: 1920955
+  start: 2026-12-24T20:56:00Z
+  stop: 2026-12-24T20:59:00Z
+  title: Vanessa Mioč - Tiha noć, Vanessa Mioč - Tiha noć
+  subtitle: Glazbeni
 - eventId: 1747371
   start: 2026-12-24T21:00:00Z
   stop: 2026-12-24T23:10:00Z
   title: 'Sveta Misa Polnoćka: Vatikan, Sveta Misa: Vatikan'
   subtitle: Na svetkovinu Rođenja Gospodinova, u noći kada se Nebo približava zemlji, budimo zajedno uz izravan prijenos svete mise polnoćke iz bazilike svetoga Petra u Vatikanu.
   description: Na svetkovinu Rođenja Gospodinova, u noći kada se Nebo približava zemlji, budimo zajedno uz izravan prijenos svete mise polnoćke iz bazilike svetoga Petra u Vatikanu. U zajedništvu cijele Crkve, svečano euharistijsko slavlje predslavi papa Lav XIV.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId: 1921240
+  start: 2026-12-24T21:00:00Z
+  stop: 2026-12-24T23:10:00Z
+  title: 'Sveta Misa Polnoćka: Vatikan'
+  subtitle: Na svetkovinu Rođenja Gospodinova, u noći kada se Nebo približava zemlji, budimo zajedno uz izravan prijenos svete mise polnoćke iz bazilike svetoga Petra u Vatikanu.
   ageRating: 4
   genre:
   - '160'
@@ -561,6 +624,14 @@
   description: |-
     Koncert 'Ditiću malom hodite' - Klapa Cesarice
     Božićni koncert 'Ditiću malom hodite' u izvedbi ponajbolje ženske klape Cesarice održan je tijekom 7. festivala adventskih i božićnih pjesama u Zagrebu u Grkokatoličkoj konkatedrali sv. Ćirila i Metoda u Zagrebu.
+  subtitle: Božićni koncert "Ditiću malom hodite" u izvedbi ponajbolje ženske klape Cesarice održan je tijekom 7. festivala adventskih i božićnih pjesama u Zagrebu u Grkokatoličkoj konkatedrali sv.
+  ageRating: 4
+  genre:
+  - '112'
+- eventId: 1921241
+  start: 2026-12-24T23:10:00Z
+  stop: 2026-12-25T00:07:00Z
+  title: Ditiću malom hodite - Klapa Cesarice
   subtitle: Božićni koncert "Ditiću malom hodite" u izvedbi ponajbolje ženske klape Cesarice održan je tijekom 7. festivala adventskih i božićnih pjesama u Zagrebu u Grkokatoličkoj konkatedrali sv.
   ageRating: 4
   genre:
