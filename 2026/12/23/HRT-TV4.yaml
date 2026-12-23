@@ -899,7 +899,9 @@
   ageRating: 4
   genre:
   - '32'
-- eventId: 1819379
+- eventId:
+  - 1819379
+  - 1905422
   start: 2026-12-23T09:30:00Z
   stop: 2026-12-23T09:31:00Z
   title: Vrijeme RH danas
@@ -908,7 +910,9 @@
   ageRating: 4
   genre:
   - '32'
-- eventId: 1819380
+- eventId:
+  - 1819380
+  - 1905423
   start: 2026-12-23T09:31:00Z
   stop: 2026-12-23T09:33:00Z
   title: Vrijeme Europa danas
@@ -926,7 +930,17 @@
   ageRating: 4
   genre:
   - '32'
-- eventId: 1819382
+- eventId: 1905424
+  start: 2026-12-23T09:33:00Z
+  stop: 2026-12-23T09:35:00Z
+  title: Vrijeme Svijet danas
+  subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
+  ageRating: 4
+  genre:
+  - '32'
+- eventId:
+  - 1819382
+  - 1905425
   start: 2026-12-23T09:35:00Z
   stop: 2026-12-23T09:42:00Z
   title: 'Studio 4: Sport'
@@ -944,6 +958,7 @@
   - 1859216
   - 1860664
   - 1865162
+  - 1905426
   start: 2026-12-23T09:42:00Z
   stop: 2026-12-23T09:47:00Z
   title: Poslovne vijesti
@@ -977,6 +992,7 @@
   - 1859217
   - 1860665
   - 1865163
+  - 1905427
   start: 2026-12-23T09:47:00Z
   stop: 2026-12-23T09:56:00Z
   title: 'Studio 4: Znanost'
