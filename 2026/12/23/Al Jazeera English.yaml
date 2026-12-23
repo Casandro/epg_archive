@@ -101,7 +101,9 @@
   episodeUri: crid://onid-70/5002828463500
   genre:
   - '48'
-- eventId: 1903699
+- eventId:
+  - 1903699
+  - 1904075
   start: 2026-12-23T04:30:00Z
   stop: 2026-12-23T05:00:00Z
   title: Al Jazeera Explains
@@ -112,6 +114,10 @@
   - '128'
 - eventId: 1869225
   start: 2026-12-23T05:00:00Z
-  stop: 2026-12-24T05:00:00Z
+  stop: 2026-12-23T05:30:00Z
   title: AL JAZEERA ENGLISH
   description: 'Canal 24 horas de noticias en inglØs realizado en Oriente Medio. Versiðn internacional de Al Jazeera. '
+  subtitle: (/s2026) News, 2026.
+  episodeUri: crid://onid-70/5002828463511
+  genre:
+  - '48'
