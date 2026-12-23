@@ -892,14 +892,16 @@
   - '160'
 - eventId: 1819378
   start: 2026-12-23T09:00:00Z
-  stop: 2026-12-23T09:30:00Z
+  stop: 2026-12-23T09:15:00Z
   title: Vijesti
   subtitle: Kratki pregled vijesti iz Hrvatske i svijeta.
   description: Kratki pregled vijesti iz Hrvatske i svijeta.
   ageRating: 4
   genre:
   - '32'
-- eventId: 1906199
+- eventId:
+  - 1906199
+  - 1906552
   start: 2026-12-23T09:15:00Z
   stop: 2026-12-23T09:56:00Z
   title: Prijenos sjednice Vlade
@@ -1478,14 +1480,16 @@
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 1819430
   start: 2026-12-23T16:43:00Z
-  stop: 2026-12-23T16:48:00Z
+  stop: 2026-12-23T16:47:00Z
   title: Poslovne vijesti
   subtitle: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
   ageRating: 4
   genre:
   - '32'
   description: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
-- eventId: 1906200
+- eventId:
+  - 1906200
+  - 1906553
   start: 2026-12-23T16:47:00Z
   stop: 2026-12-23T16:55:00Z
   title: 'Studio 4: Sport'
