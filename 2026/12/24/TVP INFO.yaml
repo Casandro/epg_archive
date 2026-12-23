@@ -524,13 +524,22 @@
   - '32'
 - eventId: 1730902
   start: 2026-12-24T12:00:00Z
-  stop: 2026-12-24T12:27:00Z
+  stop: 2026-12-24T12:26:00Z
   title: Serwis info dzień
   description: |
     Tytuł oryginalny: Serwis info dzień
     PL, 2026
   genre:
   - '34'
+- eventId: 1906990
+  start: 2026-12-24T12:26:00Z
+  stop: 2026-12-24T12:30:00Z
+  title: Prognoza pogody
+  description: |
+    Tytuł oryginalny: Prognoza pogody
+    PL, 2026
+  genre:
+  - '32'
 - eventId: 1730903
   start: 2026-12-24T12:27:00Z
   stop: 2026-12-24T12:30:00Z
@@ -675,9 +684,9 @@
 - eventId: 1730918
   start: 2026-12-24T17:30:00Z
   stop: 2026-12-24T18:10:00Z
-  title: Wigilia w TVP INFO
+  title: Wigilia z TVP Info - żeby nie być samemu na święta
   description: |
-    Tytuł oryginalny: Wigilia w TVP INFO
+    Tytuł oryginalny: Wigilia z TVP Info - żeby nie być samemu na święta
     PL, 2026
   genre:
   - '34'
@@ -740,6 +749,15 @@
     PL, 2026
   genre:
   - '34'
+- eventId: 1906991
+  start: 2026-12-24T19:50:00Z
+  stop: 2026-12-24T20:00:00Z
+  title: Reportaż TVP Info
+  description: |
+    Tytuł oryginalny: Reportaż TVP Info
+    PL, 2026
+  genre:
+  - '35'
 - eventId: 1730924
   start: 2026-12-24T20:00:00Z
   stop: 2026-12-24T20:45:00Z
@@ -750,8 +768,28 @@
     PL, 2026
   genre:
   - '34'
+- eventId: 1906992
+  start: 2026-12-24T20:02:00Z
+  stop: 2026-12-24T20:45:00Z
+  title: Kwiatki polskie
+  subtitle: Prowadzący wraz z innymi dziennikarzami komentują poruszające opinię publiczną tematy, zachowując zdrowy rozsądek i trzeźwość oceny wobec wszystkich stron życia społecznego w Polsce.
+  description: |
+    Tytuł oryginalny: Kwiatki polskie
+    PL, 2026
+  genre:
+  - '34'
 - eventId: 1730925
   start: 2026-12-24T20:45:00Z
+  stop: 2026-12-24T21:10:00Z
+  title: Serwis info wieczór
+  subtitle: Wieczorny serwis informacyjny, prezentujący najważniejsze wydarzenia mijającego dnia.
+  description: |
+    Tytuł oryginalny: Serwis info wieczór
+    PL, 2026
+  genre:
+  - '34'
+- eventId: 1906993
+  start: 2026-12-24T20:47:00Z
   stop: 2026-12-24T21:10:00Z
   title: Serwis info wieczór
   subtitle: Wieczorny serwis informacyjny, prezentujący najważniejsze wydarzenia mijającego dnia.
@@ -867,7 +905,7 @@
   - '32'
 - eventId: 1875652
   start: 2026-12-24T23:45:00Z
-  stop: 2026-12-25T00:13:00Z
+  stop: 2026-12-25T00:12:00Z
   title: '19.30'
   subtitle: Bieżące wydarzenia w kraju i na świecie. Informacje polityczne, gospodarcze, ważne tematy społeczne i poruszające opinię publiczną.
   description: |
