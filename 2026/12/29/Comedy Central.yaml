@@ -25,6 +25,7 @@
   ageRating: 12
   genre:
   - '83'
+  description: 'Malcolm und Stevie sind zur Geburtstagsparty von Dabney eingeladen. Dort angekommen, stellen sie fest, dass sie die einzigen beiden Gäste sind! Doch damit nicht genug: Dabneys Mutter ist eine richtige Glucke...'
 - eventId:
   - 1860301
   - 1900205
@@ -200,6 +201,7 @@
   ageRating: 14
   genre:
   - '16'
+  description: Cartman spielt mit seinem Hund ein Spiel, das im weitesten Sinne etwas mit 'melken' zu tun und dem Hund viel Spaß macht. Als seine Eltern merken, was es mit dem Spiel auf sich hat, verlangen sie, dass im Kindergarten Sexualkunde eingeführt wird.
 - eventId:
   - 1860309
   - 1900212
@@ -227,6 +229,7 @@
   ageRating: 11
   genre:
   - '16'
+  description: Amerika im Afghanistan-Krieg. Die afghanischen Kinder sollen jedoch unterstützt werden, also ordnet Bush an, dass jeder Schüler einen Dollar zu spenden hat. Auch in South Park wird gesammelt und das Geld wird weggeschickt.
 - eventId:
   - 1860310
   - 1900213
@@ -282,22 +285,17 @@
   genre:
   - '16'
   description: Wooldoors neue Kindershow geht endlich auf Sendung - sehr zum Missfallen von Clara. Sie ist überzeugt, dass die Serie, in der Wooldoor die Botschaft von Toleranz und Liebe verkündet, die kleinen Zuschauer unweigerlich schwul machen wird.
-- eventId: 1898073
+- eventId:
+  - 1898073
+  - 1901591
   start: 2026-12-29T04:35:00Z
   stop: 2026-12-29T04:59:00Z
   title: Drawn Together
-  subtitle: Drawn Together
+  subtitle: Ein ganz besonderes Special S02 E13. Xandir beschließt, endlich seinen Eltern zu erzählen, dass er schwul ist. Seine Mitbewohner sind der Meinung, dass er das in Form eines kleinen Rollenspieles vorher üben sollte.
   description: Xandir beschließt, endlich seinen Eltern zu erzählen, dass er schwul ist. Seine Mitbewohner sind der Meinung, dass er das in Form eines kleinen Rollenspieles vorher üben sollte. Toot übernimmt dabei den Part von Xandirs Mutter.
   genre:
   - '48'
-- eventId: 1901591
-  start: 2026-12-29T04:35:00Z
-  stop: 2026-12-29T05:00:00Z
-  title: Drawn Together
-  subtitle: Ein ganz besonderes Special S02 E13. Xandir beschließt, endlich seinen Eltern zu erzählen, dass er schwul ist. Seine Mitbewohner sind der Meinung, dass er das in Form eines kleinen Rollenspieles vorher üben sollte.
   ageRating: 16
-  genre:
-  - '16'
 - eventId:
   - 1860313
   - 1900216
@@ -309,13 +307,21 @@
   - 1867886
   - 1881920
   start: 2026-12-29T05:00:00Z
-  stop: 2026-12-29T05:25:00Z
+  stop: 2026-12-29T05:20:00Z
   title: The Cleveland Show
   subtitle: Die Ehre der Pfadfinder S04 E18. "The Cleveland Show" ist eine amerikanische Animationsserie. Der Spin-Off der beliebten Serie "Family Guy" wurde von den Autoren von "American Dad" entwickelt.
   ageRating: 6
   genre:
   - '16'
-  description: Donna zwingt Rallo, sich den Pfadfindern von Stoolbend anzuschließen, und der merkt schnell, wie er dort Geld verdienen kann. Außerdem gewinnen Cleveland und Donna bei einer Tombola einen Urlaub in einem Romantikhotel.
+  description: Cleveland hat Mitleid mit Dr. Fist, der keine Freunde hat. Er nimmt ihn in seine Clique auf, doch der neue Freund könnte gefährlich werden. Junior und Rallo eröffnen einen Imbisswagen, aber die Konkurrenz lässt nicht lange auf sich warten.
+- eventId: 1916374
+  start: 2026-12-29T05:20:00Z
+  stop: 2026-12-29T05:45:00Z
+  title: South Park
+  subtitle: South Park
+  description: Gerald freut sich über die Aufmerksamkeit, die die Medien seinen Hassbotschaften im Internet schenken, und mobbt fleißig weiter.
+  genre:
+  - '48'
 - eventId: 1866059
   start: 2026-12-29T05:25:00Z
   stop: 2026-12-29T05:45:00Z
@@ -334,6 +340,14 @@
   genre:
   - '48'
   ageRating: 14
+- eventId: 1916375
+  start: 2026-12-29T05:50:00Z
+  stop: 2026-12-29T06:10:00Z
+  title: South Park
+  subtitle: South Park
+  description: Cartman glaubt, dass Butters ihm seine Freundin ausspannen will.
+  genre:
+  - '48'
 - eventId: 1866079
   start: 2026-12-29T06:10:00Z
   stop: 2026-12-29T06:35:00Z
@@ -343,6 +357,14 @@
   genre:
   - '48'
   ageRating: 14
+- eventId: 1916384
+  start: 2026-12-29T06:15:00Z
+  stop: 2026-12-29T06:35:00Z
+  title: South Park
+  subtitle: South Park
+  description: Cartman versteht endlich, warum Heidi mit ihm zum Mars will.
+  genre:
+  - '48'
 - eventId: 1866080
   start: 2026-12-29T06:35:00Z
   stop: 2026-12-29T07:00:00Z
@@ -352,6 +374,14 @@
   genre:
   - '48'
   ageRating: 7
+- eventId: 1916385
+  start: 2026-12-29T06:40:00Z
+  stop: 2026-12-29T07:00:00Z
+  title: Bob's Burgers
+  subtitle: Bob's Burgers
+  description: Tina, Gene und Louise treten einer Gokart-Liga bei und geben dabei Vollgas. Im Restaurant schließen sich währenddessen Bob und Teddy zusammen, um Teddys selbstgebrautes Bier unter die Leute zu bringen.
+  genre:
+  - '48'
 - eventId: 1866081
   start: 2026-12-29T07:00:00Z
   stop: 2026-12-29T07:20:00Z
@@ -361,6 +391,14 @@
   genre:
   - '48'
   ageRating: 6
+- eventId: 1916386
+  start: 2026-12-29T07:05:00Z
+  stop: 2026-12-29T07:30:00Z
+  title: Bob's Burgers
+  subtitle: Bob's Burgers
+  description: Damit Bob einen Platz im Gemeinschaftsgarten bekommt, verspricht er Louises Erzfeind einen Job im Restaurant. Das führt zum Streit zwischen Vater und Tochter. Eine Entscheidung muss getroffen werden.
+  genre:
+  - '48'
 - eventId: 1866082
   start: 2026-12-29T07:20:00Z
   stop: 2026-12-29T07:45:00Z
@@ -370,6 +408,14 @@
   genre:
   - '48'
   ageRating: 6
+- eventId: 1916387
+  start: 2026-12-29T07:30:00Z
+  stop: 2026-12-29T07:55:00Z
+  title: Bob's Burgers
+  subtitle: Bob's Burgers
+  description: Tina und Darryl schließen sich zusammen, um den Cupid's-Couple-Wettbewerb beim Schulball zu gewinnen. Linda hat eine ganze Reihe Valentinstags-Unternehmungen für sich und Bob geplant.
+  genre:
+  - '48'
 - eventId: 1866083
   start: 2026-12-29T07:45:00Z
   stop: 2026-12-29T08:05:00Z
@@ -379,6 +425,14 @@
   genre:
   - '48'
   ageRating: 6
+- eventId: 1916388
+  start: 2026-12-29T07:55:00Z
+  stop: 2026-12-29T08:20:00Z
+  title: American Dad!
+  subtitle: American Dad!
+  description: Der neue Nachbar ist der Ex-KGB-Agent Sergei, den Stan sucht. Aus Steve hat Sergei bereits einen echten Kommunisten gemacht. Der absolute Worse-Case für einen CIA-Agenten!
+  genre:
+  - '48'
 - eventId: 1866084
   start: 2026-12-29T08:05:00Z
   stop: 2026-12-29T08:30:00Z
@@ -388,6 +442,14 @@
   genre:
   - '48'
   ageRating: 11
+- eventId: 1916389
+  start: 2026-12-29T08:20:00Z
+  stop: 2026-12-29T08:45:00Z
+  title: American Dad!
+  subtitle: American Dad!
+  description: Roger versetzt die CIA in helle Aufruhr, als er Fotos von sich an lokale Medien verschickt. Als Reaktion wird die Alien Task Force gegründet und Roger wird zufällig zum führenden Mitarbeiter ernannt. Dadurch wird er Stans Vorgesetzter.
+  genre:
+  - '48'
 - eventId: 1866085
   start: 2026-12-29T08:30:00Z
   stop: 2026-12-29T08:55:00Z
@@ -397,6 +459,14 @@
   genre:
   - '48'
   ageRating: 11
+- eventId: 1916390
+  start: 2026-12-29T08:45:00Z
+  stop: 2026-12-29T09:10:00Z
+  title: American Dad!
+  subtitle: American Dad!
+  description: Nach dem Stan die neue Freundin von Steve als "zu dick" bezeichnet hat, bemerkt er, dass er selbst über Gewichtsprobleme zu klagen hat! Also versucht er, krampfhaft abzunehmen - und das teils sogar mit unlauteren Mitteln.
+  genre:
+  - '48'
 - eventId: 1866086
   start: 2026-12-29T08:55:00Z
   stop: 2026-12-29T09:15:00Z
@@ -406,6 +476,12 @@
   ageRating: 6
   genre:
   - '16'
+- eventId: 1916404
+  start: 2026-12-29T09:10:00Z
+  stop: 2026-12-29T09:35:00Z
+  title: Alle Hassen Chris
+  subtitle: Alle Hassen Chris
+  description: 'Weihnachten steht vor der Tür und da Julius dieses Jahr kein Weihnachtsgeld bekommen hat, lässt er sich etwas anderes einfallen: Kwanzaa!'
 - eventId: 1866093
   start: 2026-12-29T09:15:00Z
   stop: 2026-12-29T09:40:00Z
@@ -415,6 +491,12 @@
   ageRating: 11
   genre:
   - '83'
+- eventId: 1916405
+  start: 2026-12-29T09:35:00Z
+  stop: 2026-12-29T10:00:00Z
+  title: Alle Hassen Chris
+  subtitle: Alle Hassen Chris
+  description: Chris und seine Familie machen sich auf den Weg zum Busbahnhof - müssen sie doch mit dem Greyhound-Bus in den Süden, da Julius' Onkel Morris verstorben ist.
 - eventId: 1866094
   start: 2026-12-29T09:40:00Z
   stop: 2026-12-29T10:05:00Z
@@ -424,6 +506,14 @@
   ageRating: 11
   genre:
   - '83'
+- eventId: 1916406
+  start: 2026-12-29T10:00:00Z
+  stop: 2026-12-29T10:25:00Z
+  title: Last Man Standing
+  subtitle: Last Man Standing
+  description: Mike versucht, Mandy zu helfen, ihr Geschäft in Fahrt zu bringen.
+  genre:
+  - '51'
 - eventId: 1866095
   start: 2026-12-29T10:05:00Z
   stop: 2026-12-29T10:30:00Z
@@ -433,6 +523,14 @@
   genre:
   - '51'
   ageRating: 6
+- eventId: 1916407
+  start: 2026-12-29T10:25:00Z
+  stop: 2026-12-29T10:50:00Z
+  title: Last Man Standing
+  subtitle: Last Man Standing
+  description: Kristin und Mandy werden eifersüchtig wegen eines Gedichts, das Vanessa für Jen geschrieben hat.
+  genre:
+  - '51'
 - eventId: 1866096
   start: 2026-12-29T10:30:00Z
   stop: 2026-12-29T10:50:00Z
@@ -444,13 +542,21 @@
   ageRating: 6
 - eventId: 1866097
   start: 2026-12-29T10:50:00Z
-  stop: 2026-12-29T11:15:00Z
+  stop: 2026-12-29T11:10:00Z
   title: Malcolm mittendrin
   subtitle: Schlechte Eltern S04 E17. Nachdem schon unzählige Bemühungen, das eigene Testament niederzuschreiben, gescheitert sind, starten Lois und Hal mitten in der Nacht einen erneuten Versuch.
   description: Nachdem schon unzählige Bemühungen, das eigene Testament niederzuschreiben, gescheitert sind, starten Lois und Hal mitten in der Nacht einen erneuten Versuch.
   genre:
   - '51'
   ageRating: 12
+- eventId: 1916408
+  start: 2026-12-29T11:10:00Z
+  stop: 2026-12-29T11:35:00Z
+  title: Malcolm mittendrin
+  subtitle: Malcolm mittendrin
+  description: Um vor der Geburt ihres Babys noch ein letztes ruhiges Wochenende in trauter Zweisamkeit verbringen zu können, fahren Hal und Lois zusammen in den Urlaub. Die Jungs haben die beiden in vermeintlich sicheren Gewahrsam gegeben.
+  genre:
+  - '51'
 - eventId: 1866098
   start: 2026-12-29T11:15:00Z
   stop: 2026-12-29T11:40:00Z
@@ -460,6 +566,14 @@
   genre:
   - '51'
   ageRating: 12
+- eventId: 1916409
+  start: 2026-12-29T11:35:00Z
+  stop: 2026-12-29T12:00:00Z
+  title: American Dad!
+  subtitle: American Dad!
+  description: Stan gehört nach einem Unfall mit einem Truck zur Gruppe der Totgeglaubten und nutzt die Chance, sich auf eine ungewöhnliche Suche durch völlig unbekanntes Terrain zu begeben.
+  genre:
+  - '48'
 - eventId: 1866099
   start: 2026-12-29T11:40:00Z
   stop: 2026-12-29T12:00:00Z
@@ -480,13 +594,21 @@
   ageRating: 11
 - eventId: 1866109
   start: 2026-12-29T12:25:00Z
-  stop: 2026-12-29T12:50:00Z
+  stop: 2026-12-29T12:45:00Z
   title: American Dad!
   subtitle: Das darf man nur als Teenager S05 E01. Steve entdeckt sein erstes Schamhaar und ist mächtig stolz. Francine ist frustriert, dass ihr Junge langsam groß wird. Sie möchte den Wachstumsprozess am liebsten aufhalten, aber wie?
   description: Steve ist wahnsinnig stolz auf sein erstes und einziges Schamhaar. Francine hat jedoch Angst ihren Jüngsten zu verlieren und möchte den Prozess des Erwachsenwerdens aufhalten. Von der CIA bekommt sie ein Mittel, dass den Alterungsprozess umkehrt.
   genre:
   - '48'
   ageRating: 11
+- eventId: 1916413
+  start: 2026-12-29T12:45:00Z
+  stop: 2026-12-29T13:10:00Z
+  title: American Dad!
+  subtitle: American Dad!
+  description: Rogers Kreditkarte wird wegen einem Sydney Huffman gesperrt wird. Roger spürt ihn auf, stellt aber fest, dass Sydney ein Alter Ego von ihm ist. Sydney setzt schließlich einen Killer auf Roger an und das Verwirrspiel ist komplett.
+  genre:
+  - '48'
 - eventId: 1866110
   start: 2026-12-29T12:50:00Z
   stop: 2026-12-29T13:10:00Z
@@ -514,9 +636,17 @@
   genre:
   - '48'
   ageRating: 11
+- eventId: 1916414
+  start: 2026-12-29T13:35:00Z
+  stop: 2026-12-29T13:55:00Z
+  title: Futurama
+  subtitle: Futurama
+  description: Mit der Erfindung des neuen Robotertyp 1-X sollen alle Roboter ein Upgrade erfahren. Da sich die Blechkollegen dabei sehr verändern, ergreift Bender kurzerhand die Flucht und findet sich   auf einer Insel mit drei anderen flüchtigen Robotern wieder.
+  genre:
+  - '48'
 - eventId: 1866113
   start: 2026-12-29T13:55:00Z
-  stop: 2026-12-29T14:15:00Z
+  stop: 2026-12-29T14:25:00Z
   title: Bob's Burgers
   subtitle: Der Millie-Churian Kandidat S05 E12. Tina und Louise unbedingt verhindern, dass Millie die Wahl zur Klassensprecherin gewinnt und unterstützen Jimmy Junior bei dessen Wahlvorbereitung. Unterdessen kauft Bob ein Messer für 300 Dollar.
   description: Tina und Louise unterstützen Jimmy Junior freiwillig dabei, Klassensprecher zu werden, damit Millie nicht gewinnt und die Schule zerstört. Bob ist von einem Messer besessen, das er sich für 300 Dollar gekauft hat.
@@ -532,6 +662,14 @@
   genre:
   - '48'
   ageRating: 6
+- eventId: 1916415
+  start: 2026-12-29T14:25:00Z
+  stop: 2026-12-29T14:50:00Z
+  title: Bob's Burgers
+  subtitle: Bob's Burgers
+  description: Bob freut sich über seinen ferngesteuerten Hubschrauber. Als der ohne Grund auseinanderfällt, will er ihn erstattet bekommen und gerät mit dem Hersteller aneinander. Gene unterstützt Bob, aber die Sache gerät schnell außer Kontrolle.
+  genre:
+  - '48'
 - eventId: 1866115
   start: 2026-12-29T14:40:00Z
   stop: 2026-12-29T15:05:00Z
@@ -541,6 +679,14 @@
   genre:
   - '48'
   ageRating: 11
+- eventId: 1916416
+  start: 2026-12-29T14:50:00Z
+  stop: 2026-12-29T15:20:00Z
+  title: South Park
+  subtitle: South Park
+  description: Randy begreift, was es heißt, in der heutigen Gesellschaft weiß zu sein.
+  genre:
+  - '48'
 - eventId: 1866123
   start: 2026-12-29T15:05:00Z
   stop: 2026-12-29T15:30:00Z
@@ -550,6 +696,14 @@
   genre:
   - '48'
   ageRating: 11
+- eventId: 1916439
+  start: 2026-12-29T15:20:00Z
+  stop: 2026-12-29T15:45:00Z
+  title: South Park
+  subtitle: South Park
+  description: Eine unbestreitbare Verbindung entsteht zwischen einem weißen Mann und einem amerikanischen Ureinwohner.
+  genre:
+  - '48'
 - eventId: 1866124
   start: 2026-12-29T15:30:00Z
   stop: 2026-12-29T15:55:00Z
@@ -559,6 +713,14 @@
   genre:
   - '48'
   ageRating: 14
+- eventId: 1916440
+  start: 2026-12-29T15:45:00Z
+  stop: 2026-12-29T16:05:00Z
+  title: American Dad!
+  subtitle: American Dad!
+  description: Stan ist seinem Chef so hörig, dass er am Valentinswochenende Francine mit Bullocks Adoptivkind und Geliebter sitzen lässt, während Stan mit ihm auf Brautschau geht. Die Ehefrau Bullocks wird im Irak als Geisel gehalten und Stan geht sie befreien.
+  genre:
+  - '48'
 - eventId: 1866125
   start: 2026-12-29T15:55:00Z
   stop: 2026-12-29T16:15:00Z
@@ -568,6 +730,14 @@
   genre:
   - '48'
   ageRating: 11
+- eventId: 1916441
+  start: 2026-12-29T16:05:00Z
+  stop: 2026-12-29T16:35:00Z
+  title: American Dad!
+  subtitle: American Dad!
+  description: Stan erfährt, dass Francine zum Zeitpunkt ihres Kennenlernens mit einem Mann verlobt war, der damals seit zwei Monaten als verschollen galt. Daraufhin möchte er herausfinden, ob er denn wirklich Francines erste Wahl war oder nur eine Art Notnagel...
+  genre:
+  - '48'
 - eventId: 1866126
   start: 2026-12-29T16:15:00Z
   stop: 2026-12-29T16:35:00Z
@@ -579,13 +749,21 @@
   ageRating: 11
 - eventId: 1866127
   start: 2026-12-29T16:35:00Z
-  stop: 2026-12-29T17:00:00Z
+  stop: 2026-12-29T16:55:00Z
   title: American Dad!
   subtitle: Steve, die Klapperschlange S05 E05. Debbie, die Freundin von Steve, wird in der Schule gemobbt und muss eine Hetz-Website ertragen. Um seiner Freundin beizustehen, entscheidet sich Steve gegen ihren Willen, sie zu rächen.
   description: Steves etwas dickliche Freundin Debbie wird öffentlich von den hübschen Mädchen in der Schule veralbert. Gegen den Willen seiner Freundin beschließt Steve sie zu rächen.
   genre:
   - '48'
   ageRating: 11
+- eventId: 1916442
+  start: 2026-12-29T16:55:00Z
+  stop: 2026-12-29T17:25:00Z
+  title: American Dad!
+  subtitle: American Dad!
+  description: Hayley begegnet einem Doppelgänger von Stan, der ebenfalls bei CIA arbeitet. Zunächst sieht es so aus, als wäre Bill der perfekte Freund für Hayley, doch als Bill nicht nur Hayley, sondern auch Francine an die Wäsche will, hört für Stan der Spaß auf.
+  genre:
+  - '48'
 - eventId: 1866128
   start: 2026-12-29T17:00:00Z
   stop: 2026-12-29T17:25:00Z
@@ -631,6 +809,14 @@
   genre:
   - '48'
   ageRating: 6
+- eventId: 1916453
+  start: 2026-12-29T18:40:00Z
+  stop: 2026-12-29T19:00:00Z
+  title: Bob's Burgers
+  subtitle: Bob's Burgers
+  description: Gene gründet mit Tina, Louise, Rudy, Peter und Darryl eine Band, aus der sie ihn wieder rauswerfen. Nachdem Gene verkündet, nie wieder Keyboard zu spielen, helfen Tina und Louise ihm, seine Liebe zur Musik wiederzuentdecken.
+  genre:
+  - '48'
 - eventId: 1866133
   start: 2026-12-29T19:00:00Z
   stop: 2026-12-29T19:25:00Z
@@ -640,6 +826,14 @@
   genre:
   - '48'
   ageRating: 11
+- eventId: 1916454
+  start: 2026-12-29T19:05:00Z
+  stop: 2026-12-29T19:25:00Z
+  title: Futurama
+  subtitle: Futurama
+  description: Schon seit langem ist es den Menschen verboten, "Star Trek" anzusehen. Alle Videobänder der Serie werden auf dem verbotenen Planeten Omega III gelagert.
+  genre:
+  - '48'
 - eventId: 1866134
   start: 2026-12-29T19:25:00Z
   stop: 2026-12-29T19:50:00Z
@@ -658,6 +852,14 @@
   genre:
   - '48'
   ageRating: 14
+- eventId: 1916455
+  start: 2026-12-29T19:55:00Z
+  stop: 2026-12-29T20:15:00Z
+  title: South Park
+  subtitle: South Park
+  description: Die Jungs bereiten sich auf einen Kampf gegen die Menschenmenge vor, die bereits Schlange steht, um am ersten offiziellen Tag des Weihnachtsgeschäftes als Erstes in das Einkaufszentrum zu gelangen.
+  genre:
+  - '48'
 - eventId: 1866136
   start: 2026-12-29T20:15:00Z
   stop: 2026-12-29T20:40:00Z
@@ -667,6 +869,14 @@
   genre:
   - '48'
   ageRating: 14
+- eventId: 1916456
+  start: 2026-12-29T20:20:00Z
+  stop: 2026-12-29T20:40:00Z
+  title: South Park
+  subtitle: South Park
+  description: Der Black Friday steht vor der Tür, und der Kampf um die neuen Spielkonsolen heizt sich weiter an. Nach Prinzessin Kennys Verrat schwört Cartman Rache.
+  genre:
+  - '48'
 - eventId: 1866137
   start: 2026-12-29T20:40:00Z
   stop: 2026-12-29T21:05:00Z
@@ -694,6 +904,20 @@
   genre:
   - '48'
   ageRating: 15
+- eventId: 1916460
+  start: 2026-12-29T21:35:00Z
+  stop: 2026-12-29T21:55:00Z
+  title: Rick and Morty
+  subtitle: Rick and Morty
+  description: Viel Weltraumschrott, Broh. Schlangen und scharfe Sachen.
+  genre:
+  - '48'
+- eventId: 1916461
+  start: 2026-12-29T21:55:00Z
+  stop: 2026-12-29T22:25:00Z
+  title: Krapopolis
+  subtitle: Krapopolis
+  description: Tyrannis beauftragt Stupendous damit, einen Dieb aufzuspüren. Deliria und Hippocampus tun sich zusammen, um Hermes beim "Alle erschaffen eine Kreatur"-Wettkampf zu besiegen.
 - eventId: 1866140
   start: 2026-12-29T22:00:00Z
   stop: 2026-12-29T22:30:00Z
@@ -703,6 +927,12 @@
   ageRating: 15
   genre:
   - '16'
+- eventId: 1916462
+  start: 2026-12-29T22:25:00Z
+  stop: 2026-12-29T22:50:00Z
+  title: Krapopolis
+  subtitle: Krapopolis
+  description: Die Nymphe Daphne und Tyrannis vereinbaren ein Treffen, um über den Frieden zwischen der Stadt und dem Wald zu verhandeln. Hippocampus und die Nymphe Daphne verstecken sich in Hippocampus' Bunker.
 - eventId: 1866141
   start: 2026-12-29T22:30:00Z
   stop: 2026-12-29T22:50:00Z
