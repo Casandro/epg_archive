@@ -1781,7 +1781,7 @@
   - 1654719
   - 1658312
   start: 2026-12-23T22:00:00Z
-  stop: 2026-12-23T22:32:00Z
+  stop: 2026-12-23T22:31:35Z
   title: Zprávy ve 23
   subtitle: Nejdůležitější události dne v ČR i ve světě.
   description: |-
@@ -1792,6 +1792,17 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1919472
+  start: 2026-12-23T22:31:35Z
+  stop: 2026-12-23T23:00:00Z
+  title: Interview ČT24
+  subtitle: 'Host: Daniela Kolářová, herečka. Moderuje: Tereza Willoughby.'
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '35'
+  widescreen: true
 - eventId:
   - 1654720
   - 1658313
@@ -1866,7 +1877,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1919305
+- eventId:
+  - 1919305
+  - 1919473
   start: 2026-12-23T23:35:07Z
   stop: 2026-12-24T00:00:00Z
   title: Události v regionech
