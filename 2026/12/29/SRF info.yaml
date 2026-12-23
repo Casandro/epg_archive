@@ -280,8 +280,20 @@
   hd: true
 - eventId: 1869100
   start: 2026-12-29T04:40:00Z
-  stop: 2026-12-29T04:55:00Z
+  stop: 2026-12-29T04:45:00Z
   title: Newsflash SRF 1
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1914772
+  start: 2026-12-29T04:45:00Z
+  stop: 2026-12-29T04:55:00Z
+  title: Telesguard
+  description: |-
+    Wer und was bewegt den Kanton Graubünden und die rätoromanische Schweiz? Den Überblick bietet die tägliche Informationssendung «Telesguard» mit Beiträgen, Nachrichtenblöcken und Livereportagen von aktuellen Schauplätzen in den Regionen. Lokal und regional zuhause.
+    Schweiz 2026
   genre:
   - '32'
   widescreen: true
@@ -289,11 +301,21 @@
   hd: true
 - eventId: 1872557
   start: 2026-12-29T04:55:00Z
-  stop: 2026-12-29T05:05:00Z
+  stop: 2026-12-29T05:00:00Z
   title: Telesguard
   description: |-
     Wer und was bewegt den Kanton Graubünden und die rätoromanische Schweiz? Den Überblick bietet die tägliche Informationssendung «Telesguard» mit Beiträgen, Nachrichtenblöcken und Livereportagen von aktuellen Schauplätzen in den Regionen. Lokal und regional zuhause.
     Schweiz 2026
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+  subtitle: Die Sportnews des Tages
+- eventId: 1914773
+  start: 2026-12-29T05:00:00Z
+  stop: 2026-12-29T05:25:00Z
+  title: Schweiz aktuell
   genre:
   - '32'
   widescreen: true
@@ -320,9 +342,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1872560
-  start: 2026-12-29T05:30:00Z
-  stop: 2026-12-29T05:35:00Z
+- eventId: 1914774
+  start: 2026-12-29T05:25:00Z
+  stop: 2026-12-29T05:30:00Z
   title: Sportflash
   subtitle: Die Sportnews des Tages
   description: |-
@@ -332,6 +354,19 @@
   - '64'
   widescreen: true
   hd: true
+- eventId: 1872560
+  start: 2026-12-29T05:30:00Z
+  stop: 2026-12-29T05:50:00Z
+  title: Schweiz aktuell
+  subtitle: Die Sportnews des Tages
+  description: |-
+    Aktionen, Reaktionen, Emotionen - der «Sportflash» bringt das Sportgeschehen aus aller Welt in wenigen Minuten auf den Punkt. Immer mit den wichtigsten News und den besten Bildern des Tages.
+    Schweiz 2026
+  genre:
+  - '64'
+  widescreen: true
+  hd: true
+  subtitled: true
 - eventId: 1872561
   start: 2026-12-29T05:35:00Z
   stop: 2026-12-29T05:55:00Z
@@ -341,9 +376,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1872590
-  start: 2026-12-29T05:55:00Z
-  stop: 2026-12-29T06:00:00Z
+- eventId: 1914776
+  start: 2026-12-29T05:50:00Z
+  stop: 2026-12-29T05:55:00Z
   title: Sportflash
   subtitle: Die Sportnews des Tages
   description: |-
@@ -353,6 +388,19 @@
   - '64'
   widescreen: true
   hd: true
+- eventId: 1872590
+  start: 2026-12-29T05:55:00Z
+  stop: 2026-12-29T06:15:00Z
+  title: Schweiz aktuell
+  subtitle: Die Sportnews des Tages
+  description: |-
+    Aktionen, Reaktionen, Emotionen - der «Sportflash» bringt das Sportgeschehen aus aller Welt in wenigen Minuten auf den Punkt. Immer mit den wichtigsten News und den besten Bildern des Tages.
+    Schweiz 2026
+  genre:
+  - '64'
+  widescreen: true
+  hd: true
+  subtitled: true
 - eventId: 1872567
   start: 2026-12-29T06:00:00Z
   stop: 2026-12-29T06:20:00Z
@@ -362,9 +410,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1872568
-  start: 2026-12-29T06:20:00Z
-  stop: 2026-12-29T06:25:00Z
+- eventId: 1914777
+  start: 2026-12-29T06:15:00Z
+  stop: 2026-12-29T06:20:00Z
   title: Sportflash
   subtitle: Die Sportnews des Tages
   description: |-
@@ -374,6 +422,19 @@
   - '64'
   widescreen: true
   hd: true
+- eventId: 1872568
+  start: 2026-12-29T06:20:00Z
+  stop: 2026-12-29T06:40:00Z
+  title: Schweiz aktuell
+  subtitle: Die Sportnews des Tages
+  description: |-
+    Aktionen, Reaktionen, Emotionen - der «Sportflash» bringt das Sportgeschehen aus aller Welt in wenigen Minuten auf den Punkt. Immer mit den wichtigsten News und den besten Bildern des Tages.
+    Schweiz 2026
+  genre:
+  - '64'
+  widescreen: true
+  hd: true
+  subtitled: true
 - eventId: 1872569
   start: 2026-12-29T06:25:00Z
   stop: 2026-12-29T06:45:00Z
@@ -383,9 +444,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1872570
-  start: 2026-12-29T06:45:00Z
-  stop: 2026-12-29T06:50:00Z
+- eventId: 1914778
+  start: 2026-12-29T06:40:00Z
+  stop: 2026-12-29T06:45:00Z
   title: Sportflash
   subtitle: Die Sportnews des Tages
   description: |-
@@ -395,6 +456,19 @@
   - '64'
   widescreen: true
   hd: true
+- eventId: 1872570
+  start: 2026-12-29T06:45:00Z
+  stop: 2026-12-29T07:10:00Z
+  title: Schweiz aktuell
+  subtitle: Die Sportnews des Tages
+  description: |-
+    Aktionen, Reaktionen, Emotionen - der «Sportflash» bringt das Sportgeschehen aus aller Welt in wenigen Minuten auf den Punkt. Immer mit den wichtigsten News und den besten Bildern des Tages.
+    Schweiz 2026
+  genre:
+  - '64'
+  widescreen: true
+  hd: true
+  subtitled: true
 - eventId: 1872571
   start: 2026-12-29T06:50:00Z
   stop: 2026-12-29T07:10:00Z
@@ -570,7 +644,7 @@
   hd: true
 - eventId: 1880959
   start: 2026-12-29T13:15:00Z
-  stop: 2026-12-29T14:05:00Z
+  stop: 2026-12-29T14:00:00Z
   title: Traumhafte Bahnstrecken der Schweiz
   subtitle: Im Glacier Express von Zermatt nach St. Moritz
   description: |-
@@ -579,10 +653,20 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 1914779
+  start: 2026-12-29T14:00:00Z
+  stop: 2026-12-29T14:05:00Z
+  title: Meteo
+  subtitle: Mittagsausgabe
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1881079
   start: 2026-12-29T14:05:00Z
   stop: 2026-12-29T14:10:00Z
-  title: Meteo
+  title: Tagesschau kompakt
   subtitle: Mittagsausgabe
   genre:
   - '32'
@@ -601,14 +685,17 @@
   hd: true
 - eventId: 1881385
   start: 2026-12-29T14:15:00Z
-  stop: 2026-12-29T14:20:00Z
-  title: Meteo
-  subtitle: Mittagsausgabe
+  stop: 2026-12-29T15:05:00Z
+  title: Traumhafte Bahnstrecken der Schweiz
+  subtitle: Im Gotthard Panorama Express vom Vierwaldstättersee ins Tessin
   genre:
   - '32'
   widescreen: true
   subtitled: true
   hd: true
+  description: |-
+    Täglich fahren Schweizer Züge ihre Gäste bis in die entlegensten Winkel nördlich und südlich der Alpen. Der legendäre Gotthard Panorama Express verbindet die deutsche und italienische Schweiz.
+    Deutsche Schweiz 2020
 - eventId: 1881719
   start: 2026-12-29T14:20:00Z
   stop: 2026-12-29T15:10:00Z
@@ -617,6 +704,16 @@
   description: |-
     Täglich fahren Schweizer Züge ihre Gäste bis in die entlegensten Winkel nördlich und südlich der Alpen. Der legendäre Gotthard Panorama Express verbindet die deutsche und italienische Schweiz.
     Deutsche Schweiz 2020
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1914780
+  start: 2026-12-29T15:05:00Z
+  stop: 2026-12-29T15:10:00Z
+  title: Tagesschau kompakt
+  subtitle: Mittagsausgabe
+  genre:
+  - '32'
   widescreen: true
   subtitled: true
   hd: true
@@ -632,6 +729,16 @@
   hd: true
 - eventId: 1886779
   start: 2026-12-29T15:15:00Z
+  stop: 2026-12-29T15:20:00Z
+  title: Tagesschau kompakt
+  subtitle: Mittagsausgabe
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 1914781
+  start: 2026-12-29T15:20:00Z
   stop: 2026-12-29T15:25:00Z
   title: Meteo
   subtitle: Mittagsausgabe

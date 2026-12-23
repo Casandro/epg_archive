@@ -1109,10 +1109,22 @@
   genre:
   - '32'
   widescreen: true
+- eventId: 1914859
+  start: 2026-12-23T15:29:00Z
+  stop: 2026-12-23T15:32:00Z
+  title: Zprávy
+  description: |-
+    HDTV
+    Znakový jazyk
+    Skryté titulky
+  genre:
+  - '32'
+  widescreen: true
 - eventId:
   - 1654700
   - 1658293
   - 1911962
+  - 1914519
   start: 2026-12-23T15:30:00Z
   stop: 2026-12-23T15:33:00Z
   title: Zprávy
@@ -1138,10 +1150,22 @@
   genre:
   - '32'
   widescreen: true
+- eventId: 1914860
+  start: 2026-12-23T15:32:00Z
+  stop: 2026-12-23T16:00:00Z
+  title: Studio ČT24
+  subtitle: 'Témata: Francie před prezidentskými volbami; Záchranka: nevolejte o svátcích zbytečně.'
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '35'
+  widescreen: true
 - eventId:
   - 1654701
   - 1658294
   - 1911963
+  - 1914535
   start: 2026-12-23T15:33:00Z
   stop: 2026-12-23T16:00:00Z
   title: Studio ČT24
@@ -1187,8 +1211,9 @@
 - eventId:
   - 1654703
   - 1658296
+  - 1913920
   start: 2026-12-23T16:03:00Z
-  stop: 2026-12-23T16:30:00Z
+  stop: 2026-12-23T16:29:50Z
   title: Studio ČT24
   subtitle: Aktuální rozhovory na aktuální témata v ČR i ve světě. Možnost přerušení vysílání v důsledku přímých přenosů z významných akcí.
   description: |-
@@ -1199,17 +1224,6 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1913920
-  start: 2026-12-23T16:03:00Z
-  stop: 2026-12-23T16:29:50Z
-  title: Studio ČT24
-  subtitle: 'Témata: Financování veřejnoprávních médií; Vláda odvolala šéfy NÚKIB a Úřadu práce (shrnující komentář).'
-  description: |-
-    HDTV
-    Skryté titulky
-  genre:
-  - '35'
-  widescreen: true
 - eventId: 1911964
   start: 2026-12-23T16:04:55Z
   stop: 2026-12-23T16:30:55Z
@@ -1221,7 +1235,9 @@
   genre:
   - '35'
   widescreen: true
-- eventId: 1913921
+- eventId:
+  - 1913921
+  - 1914536
   start: 2026-12-23T16:29:50Z
   stop: 2026-12-23T16:32:50Z
   title: Zprávy
@@ -1262,7 +1278,9 @@
   genre:
   - '32'
   widescreen: true
-- eventId: 1913922
+- eventId:
+  - 1913922
+  - 1914537
   start: 2026-12-23T16:32:50Z
   stop: 2026-12-23T16:55:00Z
   title: Studio ČT24
@@ -1302,6 +1320,7 @@
 - eventId:
   - 1654706
   - 1658299
+  - 1914497
   start: 2026-12-23T16:55:00Z
   stop: 2026-12-23T17:00:00Z
   title: Předpověď počasí
@@ -1363,7 +1382,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1914148
+- eventId:
+  - 1914148
+  - 1914538
   start: 2026-12-23T17:28:00Z
   stop: 2026-12-23T17:55:00Z
   title: Interview ČT24

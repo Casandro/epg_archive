@@ -252,7 +252,7 @@
   start: 2027-01-05T14:10:00Z
   stop: 2027-01-05T15:00:00Z
   title: Quizduell-Olymp
-  subtitle: DE
+  subtitle: 'Moderation: Esther Sedlaczek'
   widescreen: true
   subtitled: true
   hd: true
@@ -283,13 +283,19 @@
   - 1438990
   - 1653308
   start: 2027-01-05T16:30:00Z
-  stop: 2027-01-05T17:05:00Z
+  stop: 2027-01-05T17:00:00Z
   title: Abendschau - Der Süden
   subtitle: Das Wichtigste aus Südbayern
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
+- eventId: 1914610
+  start: 2027-01-05T17:00:00Z
+  stop: 2027-01-05T17:30:00Z
+  title: Abendschau
+  subtitle: Alles was Bayern bewegt
+  subtitled: true
 - eventId:
   - 1438991
   - 1653309
@@ -323,6 +329,8 @@
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '144'
 - eventId:
   - 1439019
   - 1653680
@@ -349,14 +357,15 @@
   - 1653682
   start: 2027-01-05T19:15:00Z
   stop: 2027-01-05T20:45:00Z
-  title: 'Tatort: Unvergänglich 1'
-  subtitle: Spielfilm DE
+  title: 'Tatort: Unvergänglich (1/2)'
+  subtitle: Spielfilm Deutschland/Kroatien 2025
   genre:
   - '16'
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 12
 - eventId:
   - 1439022
   - 1653683
@@ -373,14 +382,15 @@
   - 1653879
   start: 2027-01-05T21:00:00Z
   stop: 2027-01-05T22:30:00Z
-  title: 'Tatort: Unvergänglich 2'
-  subtitle: Spielfilm DE
+  title: 'Tatort: Unvergänglich (2/2)'
+  subtitle: Spielfilm Deutschland/Kroatien 2025
   genre:
   - '16'
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 12
 - eventId:
   - 1439035
   - 1653880
