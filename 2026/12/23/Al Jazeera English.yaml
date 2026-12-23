@@ -90,7 +90,9 @@
   episodeUri: crid://onid-70/500284255347
   genre:
   - '129'
-- eventId: 1901259
+- eventId:
+  - 1901259
+  - 1903695
   start: 2026-12-23T04:00:00Z
   stop: 2026-12-23T04:30:00Z
   title: News Live
@@ -99,6 +101,15 @@
   episodeUri: crid://onid-70/5002828463500
   genre:
   - '48'
+- eventId: 1903699
+  start: 2026-12-23T04:30:00Z
+  stop: 2026-12-23T05:00:00Z
+  title: Al Jazeera Explains
+  subtitle: (Ep 12/s2026) Politics, 2026.
+  description: 'Two leaders. Two promises: Sovereignty and security. Why do Ibrahim Traore and Nayib Bukele inspire such loyalty, and what is the price of power?'
+  episodeUri: crid://onid-70/5002828963376
+  genre:
+  - '128'
 - eventId: 1869225
   start: 2026-12-23T05:00:00Z
   stop: 2026-12-24T05:00:00Z
