@@ -2161,7 +2161,7 @@
   description: Vijesti na španjolskom jeziku namijenjene turistima u Hrvatskoj.
 - eventId: 1855641
   start: 2026-12-24T22:30:00Z
-  stop: 2026-12-24T22:50:00Z
+  stop: 2026-12-24T22:52:00Z
   title: 'Studio 4: Jutarnji intervju'
   subtitle: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja.
   ageRating: 4
@@ -2200,6 +2200,7 @@
   - 1949549
   - 1950317
   - 1950726
+  - 1951052
   start: 2026-12-24T22:52:00Z
   stop: 2026-12-24T22:58:00Z
   title: '#REPORTAŽE: Druženja nekad i sad'
@@ -2244,6 +2245,7 @@
   - 1949550
   - 1950318
   - 1950727
+  - 1951053
   start: 2026-12-24T22:58:00Z
   stop: 2026-12-24T23:00:00Z
   title: 'Bez komentara: Kalifornija, SAD - Supermjesec - spektakularni prizor'
@@ -2251,13 +2253,19 @@
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 1855644
   start: 2026-12-24T23:00:00Z
-  stop: 2026-12-24T23:10:00Z
+  stop: 2026-12-24T23:09:00Z
   title: Vijesti flash
   subtitle: Pregled najnovijih vijesti iz zemlje i svijeta u kratkoj i britkoj formi.
   ageRating: 4
   genre:
   - '32'
   description: Pregled najnovijih vijesti iz zemlje i svijeta u kratkoj i britkoj formi.
+- eventId: 1951054
+  start: 2026-12-24T23:09:00Z
+  stop: 2026-12-24T23:35:00Z
+  title: 'DW: Sutrašnjica danas'
+  subtitle: ' '
+  description: Emisija Deutsche Wellea o europskom načinu života, donosi zanimljivosti iz europskih gradova.
 - eventId: 1855645
   start: 2026-12-24T23:10:00Z
   stop: 2026-12-24T23:36:00Z
@@ -2267,7 +2275,9 @@
   genre:
   - '128'
   description: Emisija Deutsche Wellea o europskom načinu života, donosi zanimljivosti iz europskih gradova.
-- eventId: 1855646
+- eventId:
+  - 1855646
+  - 1951055
   start: 2026-12-24T23:35:00Z
   stop: 2026-12-24T23:58:00Z
   title: Regionalni dnevnik
@@ -2275,6 +2285,7 @@
   ageRating: 4
   genre:
   - '32'
+  description: Ekipe HTV-a iz svih hrvatskih županija donose najzanimljivije aktualne događaje i priče iz cijele zemlje, a tu je i detaljna regionalna vremenska prognoza.
 - eventId: 1865193
   start: 2026-12-24T23:36:00Z
   stop: 2026-12-24T23:59:00Z
@@ -2292,6 +2303,12 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1951056
+  start: 2026-12-24T23:58:00Z
+  stop: 2026-12-25T00:05:00Z
+  title: 'Bez komentara: Mieza, Grčka - Otkriven veliki mozaik Aleksandra Velikog; Kalifornija- supermjesec'
+  subtitle: ' '
+  description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 1865194
   start: 2026-12-24T23:59:00Z
   stop: 2026-12-25T00:05:00Z
