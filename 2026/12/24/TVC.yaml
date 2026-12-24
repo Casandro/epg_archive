@@ -523,7 +523,7 @@
   - '122'
 - eventId: 1907103
   start: 2026-12-24T19:05:00Z
-  stop: 2026-12-24T20:05:00Z
+  stop: 2026-12-24T20:00:00Z
   title: 77 TV 6 (odc. 5)
   subtitle: Program prezentuje ranking wyselekcjonowanych przez zespół researcherów MWE Networks filmów pokazujących prawdziwe i niewiarygodne historie dotyczące różnych zagadnień.
   description: |-
@@ -534,7 +534,9 @@
   ageRating: 12
   genre:
   - '122'
-- eventId: 1729997
+- eventId:
+  - 1729997
+  - 1948255
   start: 2026-12-24T20:00:00Z
   stop: 2026-12-24T21:00:00Z
   title: 77 TV 6 (odc. 9)
@@ -563,6 +565,20 @@
 - eventId: 1878421
   start: 2026-12-24T21:00:00Z
   stop: 2026-12-24T23:00:00Z
+  title: Historia świata w dwie godziny
+  subtitle: Dokument przedstawia historię świata - od Wielkiego Wybuchu, aż do czasów współczesnych.
+  description: |-
+    Tytuł oryginalny: History of the World in 2 Hours
+    US, 2011
+    Reżyseria: Douglas Cohen
+    Występują: Alex Filippenko, Peter Ward, Clifford V. Johnson, Jonathan Markley, Russell Shapiro, Glen MacDonald
+    Program zabiera w podróż przez 14 miliardów lat historii planety, odkrywając kluczowe momenty, które łączą przeszłość z teraźniejszością. Z perspektywy naukowej ukazuje narodziny życia, rozwój cywilizacji oraz powiązania między różnymi dziedzinami wiedzy, tworząc spójną narrację o niezatartej historii Ziemi i ludzkości.
+  ageRating: 12
+  genre:
+  - '35'
+- eventId: 1948256
+  start: 2026-12-24T21:00:00Z
+  stop: 2026-12-24T22:50:00Z
   title: Historia świata w dwie godziny
   subtitle: Dokument przedstawia historię świata - od Wielkiego Wybuchu, aż do czasów współczesnych.
   description: |-
@@ -630,7 +646,7 @@
   - '35'
 - eventId: 1907107
   start: 2026-12-24T23:45:00Z
-  stop: 2026-12-25T00:40:00Z
+  stop: 2026-12-25T00:35:00Z
   title: Porzucone konstrukcje 3 (odc. 11)
   subtitle: Wycieczka po opuszczonych miastach, reliktach zimnej wojny i nie tylko.
   description: |-
