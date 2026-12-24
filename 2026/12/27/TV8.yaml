@@ -19,13 +19,20 @@
   start: 2026-12-27T03:30:00Z
   stop: 2026-12-27T05:00:00Z
   title: Alo, TV8.
-- eventId: 1796014
+- eventId:
+  - 1796014
+  - 1932622
   start: 2026-12-27T04:00:00Z
   stop: 2026-12-27T04:30:00Z
   title: Teleshoppingové pásmo
   ageRating: 12
   description: ' (2026)'
-- eventId: 1796015
+  subtitle: Teleshoppingové pásmo
+  genre:
+  - '32'
+- eventId:
+  - 1796015
+  - 1932623
   start: 2026-12-27T04:30:00Z
   stop: 2026-12-27T04:45:00Z
   title: Horoskopy
@@ -33,12 +40,18 @@
   genre:
   - '32'
   description: ' (2026)'
-- eventId: 1796016
+  subtitle: Horoskopy
+- eventId:
+  - 1796016
+  - 1932624
   start: 2026-12-27T04:45:00Z
   stop: 2026-12-27T05:00:00Z
   title: Teleshoppingové pásmo
   ageRating: 12
   description: ' (2026)'
+  subtitle: Teleshoppingové pásmo
+  genre:
+  - '32'
 - eventId: 1796017
   start: 2026-12-27T05:00:00Z
   stop: 2026-12-27T06:40:00Z
@@ -50,8 +63,12 @@
   description: Relácia, v ktorej sa dozviete ako riešiť problémy a nájsť zmysel života. (2026)
 - eventId: 1846296
   start: 2026-12-27T05:00:00Z
-  stop: 2026-12-27T05:30:00Z
+  stop: 2026-12-27T06:40:00Z
   title: Stiri de week-end.
+  subtitle: Relácia, v ktorej sa dozviete ako riešiť problémy a nájsť zmysel života.
+  ageRating: 12
+  genre:
+  - '128'
 - eventId: 1846297
   start: 2026-12-27T05:30:00Z
   stop: 2026-12-27T06:00:00Z
@@ -60,12 +77,17 @@
   start: 2026-12-27T06:00:00Z
   stop: 2026-12-27T07:00:00Z
   title: Amprente.
-- eventId: 1796098
+- eventId:
+  - 1796098
+  - 1932625
   start: 2026-12-27T06:40:00Z
   stop: 2026-12-27T07:30:00Z
   title: Teleshoppingové pásmo
   ageRating: 12
   description: ' (2026)'
+  subtitle: Teleshoppingové pásmo
+  genre:
+  - '32'
 - eventId: 1846300
   start: 2026-12-27T07:00:00Z
   stop: 2026-12-27T07:30:00Z
@@ -78,9 +100,15 @@
   description: ' (2026)'
 - eventId: 1846301
   start: 2026-12-27T07:30:00Z
-  stop: 2026-12-27T09:00:00Z
+  stop: 2026-12-27T07:45:00Z
   title: Program Artistic Special.
-- eventId: 1796100
+  subtitle: Teleshoppingové pásmo
+  ageRating: 12
+  genre:
+  - '32'
+- eventId:
+  - 1796100
+  - 1932626
   start: 2026-12-27T07:45:00Z
   stop: 2026-12-27T08:00:00Z
   title: Horoskopy
@@ -88,7 +116,10 @@
   genre:
   - '32'
   description: ' (2026)'
-- eventId: 1796101
+  subtitle: Horoskopy
+- eventId:
+  - 1796101
+  - 1932627
   start: 2026-12-27T08:00:00Z
   stop: 2026-12-27T09:40:00Z
   title: Televeštiareň
@@ -101,13 +132,20 @@
   start: 2026-12-27T09:00:00Z
   stop: 2026-12-27T13:00:00Z
   title: Х/ф "Девочки мои".
-- eventId: 1796019
+- eventId:
+  - 1796019
+  - 1932628
   start: 2026-12-27T09:40:00Z
   stop: 2026-12-27T10:00:00Z
   title: Teleshoppingové pásmo
   ageRating: 12
   description: ' (2026)'
-- eventId: 1796020
+  subtitle: Teleshoppingové pásmo
+  genre:
+  - '32'
+- eventId:
+  - 1796020
+  - 1932629
   start: 2026-12-27T10:00:00Z
   stop: 2026-12-27T12:00:00Z
   title: Televeštiareň
@@ -116,7 +154,9 @@
   genre:
   - '32'
   description: Rýchle riešenie vašich problémov prostredníctvom telefonického veštenia v priamom prenose. (2026)
-- eventId: 1796022
+- eventId:
+  - 1796022
+  - 1932630
   start: 2026-12-27T12:00:00Z
   stop: 2026-12-27T13:00:00Z
   title: Televeštiareň
@@ -136,10 +176,16 @@
   description: Relácia zameraná na spojenie sa s iným svetom. Médium je spojovník medzi týmto svetom a svetom za jeho hranicami. Médium má schopnosť napojiť sa do duchovného sveta a prijímať a odovzdávať správy.  (2026)
 - eventId: 1846323
   start: 2026-12-27T13:00:00Z
-  stop: 2026-12-27T17:00:00Z
+  stop: 2026-12-27T14:45:00Z
   title: Т/с "Запретная любовь".
   description: 'Мелодрама. Катя ждёт появления первенца, но отец ребёнка не хочет брать на себя ответственность и разрывает отношения. На пешеходном переходе её сбивает дорогостоящий джип. За рулём сидела Кристина - любимая девушка состоятельного предпринимателя Виктора, которая также находится в положении. Катя приходит в себя уже на больничной койке. Заведующий отделением Аркадий с презрением относится к девушке, потому что у неё нет средств на "добровольное пожертвование" для эскулапа. После родов Кате сообщают ужасную новость - ребёнок появился на свет уже мёртвым. Однако она не верит словам врачей. Кристина, родившая малыша в тот же день, не может кормить отпрыска грудью. Аркадий предлагает Кате временно заняться этим за солидное вознаграждение. Как только младенец оказывается в её руках, она принимает его за родного. Девушка испытывает материнские чувства к маленькому человечку, но не может доказать свою правоту юридически. Виктор узнаёт о том, что Кристина изменила ему с заведующим отделением. Он забирает младенца из больницы вместе с Катей, которой предлагает стать няней для своего сына. Она соглашается, чтобы быть рядом с ребёнком. Катя попадает в огромный особняк. Вместе с Виктором в нём живёт его сестра Маргарита с двумя взрослыми сыновьями Виталием и Германом. Племянники бизнесмена начинают проявлять интерес к няне. Но если Виталий смотрит на девушку исключительно в качестве объекта плотских утех, то Герман по-настоящему влюбляется в неё. Впрочем, и сам Виктор с симпатией поглядывает на Катю, ведь из неё может получиться хорошая мать для наследника. Маргарита же видит в молодой няне конкурентку в борьбе за богатство её брата. Виктор и Герман начинают добиваться благосклонности Кати. Маргарита вступает в заговор с главным конкурентом своего брата, чтобы взять под контроль его бизнес... Украина, 2016. Режиcсер: Игорь Забара. В ролях: Ольга Гришина, Алика Смехова, Дмитрий Мухин.'
-- eventId: 1796024
+  subtitle: 'Relácia zameraná na spojenie sa s iným svetom. Médium je spojovník medzi týmto svetom a svetom za jeho hranicami. Médium má schopnosť napojiť sa do duchovného sveta a prijímať a odovzdávať správy. '
+  ageRating: 12
+  genre:
+  - '128'
+- eventId:
+  - 1796024
+  - 1932631
   start: 2026-12-27T14:45:00Z
   stop: 2026-12-27T15:00:00Z
   title: Horoskopy
@@ -147,11 +193,14 @@
   genre:
   - '32'
   description: ' (2026)'
-- eventId: 1796028
+  subtitle: Horoskopy
+- eventId:
+  - 1796028
+  - 1932632
   start: 2026-12-27T15:00:00Z
   stop: 2026-12-27T18:45:00Z
   title: Médium
-  subtitle: Relácia zameraná na spojenie sa s iným svetom. Médium je spojovník medzi týmto svetom a svetom za jeho hranicami. Médium má schopnosť napojiť sa do duchovného sveta a prijímať a odovzdávať správy.
+  subtitle: 'Relácia zameraná na spojenie sa s iným svetom. Médium je spojovník medzi týmto svetom a svetom za jeho hranicami. Médium má schopnosť napojiť sa do duchovného sveta a prijímať a odovzdávať správy. '
   ageRating: 12
   genre:
   - '32'
@@ -164,12 +213,17 @@
   start: 2026-12-27T17:45:00Z
   stop: 2026-12-27T19:00:00Z
   title: Cutia Neagra Plus.
-- eventId: 1796030
+- eventId:
+  - 1796030
+  - 1932633
   start: 2026-12-27T18:45:00Z
   stop: 2026-12-27T19:00:00Z
   title: Teleshoppingové pásmo
   ageRating: 12
   description: ' (2026)'
+  subtitle: Teleshoppingové pásmo
+  genre:
+  - '32'
 - eventId: 1796031
   start: 2026-12-27T19:00:00Z
   stop: 2026-12-27T20:45:00Z
@@ -181,13 +235,19 @@
   description: Relácia, v ktorej sa dozviete ako riešiť problémy a nájsť zmysel života. (2026)
 - eventId: 1846311
   start: 2026-12-27T19:00:00Z
-  stop: 2026-12-27T20:00:00Z
+  stop: 2026-12-27T20:45:00Z
   title: Iubeste viata. Confesiuni.
+  subtitle: Relácia, v ktorej sa dozviete ako riešiť problémy a nájsť zmysel života.
+  ageRating: 12
+  genre:
+  - '128'
 - eventId: 1846312
   start: 2026-12-27T20:00:00Z
   stop: 2026-12-27T21:00:00Z
   title: Итоги с Ириной Стряпко.
-- eventId: 1796032
+- eventId:
+  - 1796032
+  - 1932634
   start: 2026-12-27T20:45:00Z
   stop: 2026-12-27T21:00:00Z
   title: Horoskopy
@@ -195,7 +255,10 @@
   genre:
   - '32'
   description: ' (2026)'
-- eventId: 1796082
+  subtitle: Horoskopy
+- eventId:
+  - 1796082
+  - 1846315
   start: 2026-12-27T21:00:00Z
   stop: 2026-12-27T23:00:00Z
   title: Ezoterická poradňa
@@ -204,10 +267,6 @@
   genre:
   - '32'
   description: Relácia, v ktorej sa dozviete ako riešiť problémy a nájsť zmysel života. (2026)
-- eventId: 1846315
-  start: 2026-12-27T21:00:00Z
-  stop: 2026-12-27T23:00:00Z
-  title: Х/ф "Курица".
 - eventId: 1845749
   start: 2026-12-27T23:00:00Z
   stop: 2026-12-27T23:20:00Z
@@ -218,14 +277,22 @@
   start: 2026-12-27T23:00:00Z
   stop: 2026-12-27T23:15:00Z
   title: ZDG Reporter de Garda.
+  subtitle: Teleshoppingové pásmo
+  ageRating: 12
+  genre:
+  - '32'
 - eventId: 1846317
   start: 2026-12-27T23:15:00Z
   stop: 2026-12-28T00:00:00Z
   title: Sinteza cu Natalia Ghetu.
-- eventId: 1845750
+- eventId:
+  - 1845750
+  - 1932635
   start: 2026-12-27T23:20:00Z
   stop: 2026-12-28T04:00:00Z
   title: Nočné vysielanie pre pánov
   subtitle: Šteklivé videá nielen pre pánov.
   ageRating: 18
   description: Šteklivé videá nielen pre pánov. (2024)
+  genre:
+  - '24'
