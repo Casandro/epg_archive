@@ -306,6 +306,7 @@
   subtitled: true
   hd: true
   audiodesc: true
+  description: ARTE Journal, das europäische Nachrichtenmagazin, wirft einen aktuellen, weltoffenen und europäischen Blick auf Politik und Kultur.
 - eventId: 1302887
   start: 2026-12-31T19:15:00Z
   stop: 2026-12-31T21:10:00Z
@@ -318,6 +319,9 @@
   hd: true
   audiodesc: true
   ageRating: 12
+  description: |-
+    Während des amerikanischen Bürgerkriegs erhält ein Colonel den Befehl, mit seiner Kavallerie weit ins Gebiet der Konföderierten vorzustoßen. Bei dem gefährlichen Einsatz kommt es zu wachsenden Spannungen zwischen ihm und dem Arzt der Truppe.
+    Klassischer Kavallerie-Western von John Ford mit John Wayne und William Holden.
 - eventId: 1302905
   start: 2026-12-31T21:10:00Z
   stop: 2026-12-31T22:05:00Z
@@ -351,7 +355,9 @@
   subtitled: true
   hd: true
   audiodesc: true
-- eventId: 1895453
+- eventId:
+  - 1895453
+  - 1950408
   start: 2026-12-31T23:50:00Z
   stop: 2027-01-01T01:20:00Z
   title: Die Schöne und die Bestie

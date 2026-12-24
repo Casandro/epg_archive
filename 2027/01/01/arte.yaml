@@ -6,7 +6,9 @@
   title: Rilke - Du musst Dein Leben ändern
   subtitle: Deutschland 2025
   subtitled: true
-- eventId: 1885751
+- eventId:
+  - 1885751
+  - 1950510
   start: 2027-01-01T01:25:00Z
   stop: 2027-01-01T02:20:00Z
   title: Rilke - Du musst Dein Leben ändern
@@ -24,11 +26,22 @@
   stop: 2027-01-01T02:40:00Z
   title: Die neuen Kaffeerouten
   subtitle: La Réunion
+- eventId: 1950511
+  start: 2027-01-01T02:20:00Z
+  stop: 2027-01-01T02:45:00Z
+  title: Die neuen Kaffeerouten
+  subtitle: La Réunion
 - eventId: 1528210
   start: 2027-01-01T02:40:00Z
   stop: 2027-01-01T03:25:00Z
   title: Metamorphosen - Die Wildnis kehrt zurück
   subtitle: 'USA: Neues Leben am Eriesee'
+  subtitled: true
+- eventId: 1950512
+  start: 2027-01-01T02:45:00Z
+  stop: 2027-01-01T03:25:00Z
+  title: Metamorphosen - Die Wildnis kehrt zurück
+  subtitle: 'USA: neues Leben am Eriesee'
   subtitled: true
 - eventId: 1528217
   start: 2027-01-01T03:25:00Z
@@ -47,6 +60,8 @@
   stop: 2027-01-01T04:00:00Z
   title: 50 Shades of Greek
   subtitle: Chinas synchrone Kung-Fu-Roboter
+  genre:
+  - '16'
 - eventId: 1885753
   start: 2027-01-01T03:35:00Z
   stop: 2027-01-01T04:00:00Z

@@ -9,7 +9,9 @@
   subtitled: true
   hd: true
   audiodesc: true
-- eventId: 1895454
+- eventId:
+  - 1895454
+  - 1950463
   start: 2027-01-01T01:25:00Z
   stop: 2027-01-01T02:15:00Z
   title: Rilke - Du musst Dein Leben ändern
@@ -29,7 +31,9 @@
   subtitled: true
   hd: true
   audiodesc: true
-- eventId: 1895455
+- eventId:
+  - 1895455
+  - 1950464
   start: 2027-01-01T02:20:00Z
   stop: 2027-01-01T02:40:00Z
   title: Die neuen Kaffeerouten
@@ -43,6 +47,15 @@
   stop: 2027-01-01T03:25:00Z
   title: Metamorphosen - Die Wildnis kehrt zurück
   subtitle: 'USA: Neues Leben am Eriesee'
+  widescreen: true
+  subtitled: true
+  hd: true
+  audiodesc: true
+- eventId: 1950465
+  start: 2027-01-01T02:45:00Z
+  stop: 2027-01-01T03:25:00Z
+  title: Metamorphosen - Die Wildnis kehrt zurück
+  subtitle: 'USA: neues Leben am Eriesee'
   widescreen: true
   subtitled: true
   hd: true
@@ -63,12 +76,14 @@
   - 1908233
   start: 2027-01-01T03:30:00Z
   stop: 2027-01-01T04:00:00Z
-  title: Mit offenen Augen
+  title: 50 Shades of Greek
   subtitle: Chinas synchrone Kung-Fu-Roboter
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '16'
 - eventId: 1895456
   start: 2027-01-01T03:35:00Z
   stop: 2027-01-01T04:00:00Z
