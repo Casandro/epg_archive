@@ -36,7 +36,7 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
 - eventId: 1890955
   start: 2026-12-25T01:02:00Z
-  stop: 2026-12-25T01:06:00Z
+  stop: 2026-12-25T01:07:00Z
   title: Bez komentara
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   ageRating: 4
@@ -60,6 +60,7 @@
   - 1947074
   - 1948227
   - 1948526
+  - 1949246
   start: 2026-12-25T01:07:00Z
   stop: 2026-12-25T01:27:00Z
   title: 'Studio 4: Intervju'
@@ -82,6 +83,7 @@
   - 1947075
   - 1948228
   - 1948527
+  - 1949247
   start: 2026-12-25T01:27:00Z
   stop: 2026-12-25T01:30:00Z
   title: '#REPORTAŽE'
@@ -106,6 +108,7 @@
   - 1947076
   - 1948229
   - 1948528
+  - 1949248
   start: 2026-12-25T01:30:00Z
   stop: 2026-12-25T01:53:00Z
   title: Regionalni dnevnik
@@ -334,7 +337,7 @@
   description: Ekipe HTV-a iz svih hrvatskih županija donose najzanimljivije aktualne događaje i priče iz cijele zemlje, a tu je i detaljna regionalna vremenska prognoza.
 - eventId: 1889616
   start: 2026-12-25T05:55:00Z
-  stop: 2026-12-25T05:58:00Z
+  stop: 2026-12-25T06:00:00Z
   title: Bez komentara
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   ageRating: 4
@@ -890,7 +893,7 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
 - eventId: 1889848
   start: 2026-12-25T14:35:00Z
-  stop: 2026-12-25T14:53:00Z
+  stop: 2026-12-25T15:00:00Z
   title: 'Studio 4: Sportske minute'
   subtitle: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
   ageRating: 4
@@ -975,7 +978,7 @@
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 1898703
   start: 2026-12-25T16:16:00Z
-  stop: 2026-12-25T16:29:00Z
+  stop: 2026-12-25T16:28:00Z
   title: 'DW: Shift'
   subtitle: Emisija Deutsche Wellea donosi odgovore na pitanje kako živjeti u digitalno doba.
   ageRating: 4
@@ -990,7 +993,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1898704
+- eventId:
+  - 1898704
+  - 1949249
   start: 2026-12-25T16:28:00Z
   stop: 2026-12-25T16:35:00Z
   title: 'Studio 4: Znanost'
@@ -1075,7 +1080,7 @@
   - '160'
 - eventId: 1898708
   start: 2026-12-25T17:06:00Z
-  stop: 2026-12-25T17:12:00Z
+  stop: 2026-12-25T17:10:00Z
   title: Bez komentara
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   ageRating: 4
@@ -1099,6 +1104,14 @@
   genre:
   - '160'
   description: U povodu najradosnije kršćanske svetkovine, rođenja Kristova, božićnu čestitku tradicionalno će uputiti zagrebački nadbiskup Dražen Kutleša.
+- eventId: 1949250
+  start: 2026-12-25T17:10:00Z
+  stop: 2026-12-25T17:17:00Z
+  title: Božićna čestitka zagrebačkog nadbiskupa Dražena.
+  subtitle: U povodu najradosnije kršćanske svetkovine, rođenja Kristova, božićnu čestitku tradicionalno će uputiti zagrebački nadbiskup Dražen Kutleša.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1948593
   start: 2026-12-25T17:12:00Z
   stop: 2026-12-25T17:19:00Z
@@ -1114,6 +1127,14 @@
   genre:
   - '160'
   description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
+- eventId: 1949251
+  start: 2026-12-25T17:17:00Z
+  stop: 2026-12-25T17:37:00Z
+  title: Sportske minute
+  subtitle: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1889862
   start: 2026-12-25T17:19:00Z
   stop: 2026-12-25T17:39:00Z
