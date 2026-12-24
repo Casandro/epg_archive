@@ -5,6 +5,9 @@
   description: 'Es war ein historisches Abenteuer: 36 Menschen reisten 2005 auf einem historischen Dreimaster von Bremerhaven nach New York City. Während der Überfahrt herrschten Bedingungen wie im Jahre 1855: ungewohnte Mahlzeiten, kein Strom, kein fließendes Wasser.'
   ageRating: 12
   widescreen: true
+  subtitle: Windstärke 8 - Das unvergessene Abenteuer
+  genre:
+  - '23'
 - eventId: 1792895
   start: 2026-12-27T00:25:00Z
   stop: 2026-12-27T01:35:00Z
@@ -22,6 +25,9 @@
   description: 'Von der idyllischen Insel Arranmore zu steilen Brandungspfeilern vor der Küste im Atlantik, über weitläufige Sandstrände bis hin zu Moor- und Grasland: Irlands Norden bietet eine besonders abwechslungsreiche Naturkulisse. Aufgrund der kühlen Wetterlange häufig vom Tourismus ausgespart. Während der Nordwesten der Insel Teil der Republik Irlands ist, gehört der Nordosten zu Großbritannien. Besiedelt ist Irlands geteilter Norden überwiegend an der Küste.'
   ageRating: 6
   widescreen: true
+  subtitle: Irischer Kompass - E01 Einsamer Norden
+  genre:
+  - '129'
 - eventId: 1792896
   start: 2026-12-27T01:35:00Z
   stop: 2026-12-27T02:40:00Z
@@ -39,6 +45,9 @@
   description: 'Irlands rauer Westen wurde vom Rückgang der letzten Eiszeit-Gletscher geprägt. Die "Burren"-Region war einst ein Korallenriff und ist heute ein einzigartiger Naturraum. Dort wird mit nachhaltiger Viehzucht die natürliche Artenvielfalt erhalten. Ebenso zu Wasser: In der Region Connemara gewinnen Forscher Wissen über das maritime Leben und stellen zerstörte Unterwasserkulturen wieder her.'
   ageRating: 6
   widescreen: true
+  subtitle: Irischer Kompass - E02 Rauer Westen
+  genre:
+  - '161'
 - eventId: 1801493
   start: 2026-12-27T02:40:00Z
   stop: 2026-12-27T03:35:00Z
@@ -56,6 +65,9 @@
   description: 'Der östliche Teil der Insel ist ein Zentrum der Kultur, aber auch der Geschichte. Hier trifft das alte und neue Irland zusammen: zum einen die moderne Hauptstadt Dublin, eine IT- und Wirtschaftsmetropole. Daneben Newgrage und Knowth, riesigen keltischen Hügelgräbern aus prähistorischen Zeiten. Die uralte Geschichte mit ihren verschiedenen Einflüssen ist im Ostern der irischen Insel allgegenwärtig. Dort, wo das alte und das moderne Irland aufeinanderprallen, entsteht ein neuer Zeitgeist.'
   ageRating: 6
   widescreen: true
+  subtitle: Irischer Kompass - E04 Blühender Osten
+  genre:
+  - '161'
 - eventId: 1801502
   start: 2026-12-27T03:45:00Z
   stop: 2026-12-27T05:00:00Z
@@ -72,6 +84,9 @@
   title: Tiere vor der Kamera - Eiderenten auf Island
   description: Arendt und Schweiger erkunden die Herkunft von Eiderdaunen auf Island, wo Eiderenten ihre Brustdaunen für Nester verwenden. Isländische Bauern schützen und pflegen die Enten, um nach der Brutzeit die kostbaren Daunen zu sammeln. Der Film bietet eindrucksvolle Einblicke in Islands Natur und das Leben der Eiderenten, sowie die Arbeit von Arendt/Schweiger.
   widescreen: true
+  subtitle: Tiere vor der Kamera - Eiderenten auf Island
+  genre:
+  - '129'
 - eventId: 1801503
   start: 2026-12-27T05:00:00Z
   stop: 2026-12-27T15:15:00Z
@@ -82,9 +97,18 @@
   widescreen: true
 - eventId: 1815400
   start: 2026-12-27T15:15:00Z
-  stop: 2026-12-27T16:20:00Z
+  stop: 2026-12-27T16:15:00Z
   title: Zwei im Wilden Westen 1 - Im Sattel nach New Mexico
   subtitle: Zwei im Wilden Westen 1 - Im Sattel nach New Mexico
+  description: Mit dem Langstreckenreiter und Überlebensexperten "Hawk" und der Schauspielerin Marie Bäumer durchqueren wir Amerika auf unberührten Pfaden, von der mexikanischen bis zur kanadischen Grenze, von den Canyons im Südwesten über das gewaltige Gebirgsmassiv der Rocky Mountains bis hinauf zu den Great Plains im Norden. Marie und Hawk durchqueren acht Bundesstaaten und legen 6400 Kilometer zu Pferd zurück, auf der Suche nach dem "Geist des Wilden Westens".
+  genre:
+  - '129'
+  widescreen: true
+- eventId: 1946139
+  start: 2026-12-27T16:15:00Z
+  stop: 2026-12-27T17:15:00Z
+  title: Zwei im Wilden Westen 2 - Im Sattel durch das Monument Valley
+  subtitle: Zwei im Wilden Westen 2 - Im Sattel durch das Monument Valley
   description: Mit dem Langstreckenreiter und Überlebensexperten "Hawk" und der Schauspielerin Marie Bäumer durchqueren wir Amerika auf unberührten Pfaden, von der mexikanischen bis zur kanadischen Grenze, von den Canyons im Südwesten über das gewaltige Gebirgsmassiv der Rocky Mountains bis hinauf zu den Great Plains im Norden. Marie und Hawk durchqueren acht Bundesstaaten und legen 6400 Kilometer zu Pferd zurück, auf der Suche nach dem "Geist des Wilden Westens".
   genre:
   - '129'
@@ -98,6 +122,23 @@
   genre:
   - '129'
   widescreen: true
+- eventId: 1946140
+  start: 2026-12-27T17:15:00Z
+  stop: 2026-12-27T17:25:00Z
+  title: Tiere vor der Kamera - Land der Indianer-Büffel
+  subtitle: Tiere vor der Kamera - Land der Indianer-Büffel
+  description: Ernst Arendt und Hans Schweiger begleiteten die Bisons fünf Monate lang durch die Prärie und dokumentierten ihr Leben mit einzigartigen Bildern. Von der Nahrungssuche im Winter bis zur Geburt eines jungen Bisons und seinen ersten Stunden, vom Spiel der Kälber bis zu ziehenden Herden in grandioser Landschaft - der Film zeigt die Vielfalt des Bisonlebens. Besonders beeindruckend ist die Brunft, inklusive Werbung um die Weiblichkeit und dem Showdown zweier Bullen.
+  genre:
+  - '129'
+  widescreen: true
+- eventId: 1946141
+  start: 2026-12-27T17:25:00Z
+  stop: 2026-12-27T17:55:00Z
+  title: Münzengalerie Reppa
+  subtitle: Münzengalerie Reppa
+  genre:
+  - '166'
+  widescreen: true
 - eventId: 1815402
   start: 2026-12-27T17:30:00Z
   stop: 2026-12-27T18:00:00Z
@@ -105,6 +146,15 @@
   subtitle: Münzengalerie Reppa
   genre:
   - '166'
+  widescreen: true
+- eventId: 1946142
+  start: 2026-12-27T17:55:00Z
+  stop: 2026-12-27T18:40:00Z
+  title: Zwei im Wilden Westen 3 - Im Sattel nach Nebraska
+  subtitle: Zwei im Wilden Westen 3 - Im Sattel nach Nebraska
+  description: Mit dem Langstreckenreiter und Überlebensexperten "Hawk" und der Schauspielerin Marie Bäumer durchqueren wir Amerika auf unberührten Pfaden, von der mexikanischen bis zur kanadischen Grenze, von den Canyons im Südwesten über das gewaltige Gebirgsmassiv der Rocky Mountains bis hinauf zu den Great Plains im Norden. Marie und Hawk durchqueren acht Bundesstaaten und legen 6400 Kilometer zu Pferd zurück, auf der Suche nach dem "Geist des Wilden Westens".
+  genre:
+  - '129'
   widescreen: true
 - eventId: 1815422
   start: 2026-12-27T18:00:00Z
@@ -133,7 +183,7 @@
   widescreen: true
 - eventId: 1815425
   start: 2026-12-27T19:45:00Z
-  stop: 2026-12-27T20:30:00Z
+  stop: 2026-12-27T20:35:00Z
   title: Zwei im Wilden Westen 4 - Im Sattel nach Wyoming
   subtitle: Zwei im Wilden Westen 4 - Im Sattel nach Wyoming
   description: Mit dem Langstreckenreiter und Überlebensexperten "Hawk" und der Schauspielerin Marie Bäumer durchqueren wir Amerika auf unberührten Pfaden, von der mexikanischen bis zur kanadischen Grenze, von den Canyons im Südwesten über das gewaltige Gebirgsmassiv der Rocky Mountains bis hinauf zu den Great Plains im Norden. Marie und Hawk durchqueren acht Bundesstaaten und legen 6400 Kilometer zu Pferd zurück, auf der Suche nach dem "Geist des Wilden Westens".
@@ -148,9 +198,25 @@
   genre:
   - '166'
   widescreen: true
+- eventId: 1946206
+  start: 2026-12-27T20:35:00Z
+  stop: 2026-12-27T21:10:00Z
+  title: Münzengalerie Reppa
+  subtitle: Münzengalerie Reppa
+  genre:
+  - '166'
+  widescreen: true
 - eventId: 1815446
   start: 2026-12-27T21:05:00Z
   stop: 2026-12-27T22:15:00Z
+  title: Teleshopping
+  subtitle: Teleshopping
+  genre:
+  - '166'
+  widescreen: true
+- eventId: 1946243
+  start: 2026-12-27T21:10:00Z
+  stop: 2026-12-27T22:20:00Z
   title: Teleshopping
   subtitle: Teleshopping
   genre:
@@ -165,9 +231,27 @@
   genre:
   - '129'
   widescreen: true
+- eventId: 1946244
+  start: 2026-12-27T22:20:00Z
+  stop: 2026-12-27T23:20:00Z
+  title: Zwei im Wilden Westen 5 - Im Sattel durch Montana
+  subtitle: Zwei im Wilden Westen 5 - Im Sattel durch Montana
+  description: Mit dem Langstreckenreiter und Überlebensexperten "Hawk" und der Schauspielerin Marie Bäumer durchqueren wir Amerika auf unberührten Pfaden, von der mexikanischen bis zur kanadischen Grenze, von den Canyons im Südwesten über das gewaltige Gebirgsmassiv der Rocky Mountains bis hinauf zu den Great Plains im Norden. Marie und Hawk durchqueren acht Bundesstaaten und legen 6400 Kilometer zu Pferd zurück, auf der Suche nach dem "Geist des Wilden Westens".
+  genre:
+  - '129'
+  widescreen: true
 - eventId: 1825011
   start: 2026-12-27T23:20:00Z
-  stop: 2026-12-28T00:25:00Z
+  stop: 2026-12-27T23:30:00Z
+  title: Tiere vor der Kamera - Land der Indianer-Büffel
+  subtitle: Tiere vor der Kamera - Land der Indianer-Büffel
+  description: Teil 1 beginnt an der Küste Kubas, im Golf von Mexiko, wo der Golfstrom entsteht. Der Film taucht mit einem U-Boot ein in die Geschichte der Golfstromforschung und erforscht mit Ingenieuren eine Technik, Strom aus der Strömung zu gewinnen. Mit Wracktauchern geht der Film im "Schiffsfriedhof des Atlantik" unter Wasser und er geht mit der internationalen Eispatrouille in die Luft. Der Golfstrom wird wärmer, fließt zunehmend weiter nach Norden, mit Folgen für das Klima in Europa.
+  genre:
+  - '129'
+  widescreen: true
+- eventId: 1946245
+  start: 2026-12-27T23:30:00Z
+  stop: 2026-12-28T00:30:00Z
   title: Golfstrom - Der große Fluss im Meer
   subtitle: Golfstrom - Der große Fluss im Meer
   description: Teil 1 beginnt an der Küste Kubas, im Golf von Mexiko, wo der Golfstrom entsteht. Der Film taucht mit einem U-Boot ein in die Geschichte der Golfstromforschung und erforscht mit Ingenieuren eine Technik, Strom aus der Strömung zu gewinnen. Mit Wracktauchern geht der Film im "Schiffsfriedhof des Atlantik" unter Wasser und er geht mit der internationalen Eispatrouille in die Luft. Der Golfstrom wird wärmer, fließt zunehmend weiter nach Norden, mit Folgen für das Klima in Europa.
