@@ -36,7 +36,7 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
 - eventId: 1890955
   start: 2026-12-25T01:02:00Z
-  stop: 2026-12-25T01:06:00Z
+  stop: 2026-12-25T01:07:00Z
   title: Bez komentara
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   ageRating: 4
@@ -51,7 +51,9 @@
   title: 'Studio 4: Intervju'
   subtitle: ' '
   description: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života. Prvi, najbrži i najrelevantniji - Studio 4.
-- eventId: 1890956
+- eventId:
+  - 1890956
+  - 1946674
   start: 2026-12-25T01:07:00Z
   stop: 2026-12-25T01:27:00Z
   title: 'Studio 4: Intervju'
@@ -69,6 +71,14 @@
   genre:
   - '160'
   description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+- eventId: 1946675
+  start: 2026-12-25T01:27:00Z
+  stop: 2026-12-25T01:30:00Z
+  title: '#REPORTAŽE'
+  subtitle: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 1945843
   - 1946105
@@ -77,7 +87,9 @@
   title: '#REPORTAŽE: Mia vintage'
   subtitle: ' '
   description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
-- eventId: 1890958
+- eventId:
+  - 1890958
+  - 1946676
   start: 2026-12-25T01:30:00Z
   stop: 2026-12-25T01:53:00Z
   title: Regionalni dnevnik
@@ -303,7 +315,7 @@
   description: Ekipe HTV-a iz svih hrvatskih županija donose najzanimljivije aktualne događaje i priče iz cijele zemlje, a tu je i detaljna regionalna vremenska prognoza.
 - eventId: 1889616
   start: 2026-12-25T05:55:00Z
-  stop: 2026-12-25T05:58:00Z
+  stop: 2026-12-25T06:00:00Z
   title: Bez komentara
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   ageRating: 4

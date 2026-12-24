@@ -1564,7 +1564,7 @@
   description: Tjedna emisija o gospodarstvu koja govori o onome što drugi prešućuju. Je li sve onakvo kakvim se na prvi pogled čini?
 - eventId: 1855608
   start: 2026-12-24T15:55:00Z
-  stop: 2026-12-24T16:02:00Z
+  stop: 2026-12-24T16:05:00Z
   title: 'Studio 4: Kultura'
   subtitle: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja.
   ageRating: 4
@@ -1590,7 +1590,7 @@
   description: Kratki pregled aktualnosti iz svijeta znanosti.
 - eventId: 1865178
   start: 2026-12-24T16:11:00Z
-  stop: 2026-12-24T16:12:00Z
+  stop: 2026-12-24T16:13:00Z
   title: Vrijeme RH danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
@@ -1649,6 +1649,7 @@
   - 1941714
   - 1942593
   - 1943464
+  - 1946668
   start: 2026-12-24T16:13:00Z
   stop: 2026-12-24T16:14:00Z
   title: Vrijeme Europa danas
@@ -1692,7 +1693,9 @@
   genre:
   - '160'
   description: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života. Prvi, najbrži i najrelevantniji - Studio 4.
-- eventId: 1855614
+- eventId:
+  - 1855614
+  - 1946669
   start: 2026-12-24T16:40:00Z
   stop: 2026-12-24T16:44:00Z
   title: Poslovne vijesti
@@ -1725,6 +1728,7 @@
   - 1941715
   - 1942594
   - 1943465
+  - 1946670
   start: 2026-12-24T16:44:00Z
   stop: 2026-12-24T16:49:00Z
   title: 'Studio 4: Sport'
@@ -1783,6 +1787,7 @@
   - 1941716
   - 1942595
   - 1943466
+  - 1946671
   start: 2026-12-24T16:49:00Z
   stop: 2026-12-24T16:57:00Z
   title: Bez komentara
@@ -2138,7 +2143,7 @@
   description: Vijesti na španjolskom jeziku namijenjene turistima u Hrvatskoj.
 - eventId: 1855641
   start: 2026-12-24T22:30:00Z
-  stop: 2026-12-24T22:52:00Z
+  stop: 2026-12-24T22:50:00Z
   title: 'Studio 4: Jutarnji intervju'
   subtitle: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja.
   ageRating: 4
@@ -2154,13 +2159,23 @@
   genre:
   - '160'
   description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+- eventId: 1946672
+  start: 2026-12-24T22:50:00Z
+  stop: 2026-12-24T22:55:00Z
+  title: '#REPORTAŽE'
+  subtitle: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1945840
   start: 2026-12-24T22:52:00Z
   stop: 2026-12-24T22:58:00Z
   title: '#REPORTAŽE: Druženja nekad i sad'
   subtitle: ' '
   description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
-- eventId: 1865192
+- eventId:
+  - 1865192
+  - 1946673
   start: 2026-12-24T22:55:00Z
   stop: 2026-12-24T23:00:00Z
   title: Bez komentara
