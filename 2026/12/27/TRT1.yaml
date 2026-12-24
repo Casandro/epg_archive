@@ -99,7 +99,7 @@
   subtitled: true
 - eventId: 1931131
   start: 2026-12-27T10:00:00Z
-  stop: 2026-12-27T11:05:00Z
+  stop: 2026-12-27T11:30:00Z
   title: Lingo Türkiye / 515
   subtitle: Lingo Türkiye'de yarışmacılar, ilk harfleri verilen kelimeleri doğru tahmin ederek ödül kazanıyor. En az kazanan çift elenirken, en çok kazanan çift final etabında büyük ödül için yarışıyor.
   description: Lingo Türkiye'de yarışmacılar, dört harften oluşan kelimeleri bularak ödül kazanmaya başlıyor. Beş harfli kelimelerden oluşan ikinci etapta yarışan üç çift arasında en az ödülü kazanan yarışmacılar eleniyor.
@@ -115,7 +115,9 @@
   start: 2026-12-27T11:30:00Z
   stop: 2026-12-27T14:30:00Z
   title: Yerli Dizi
-- eventId: 1948334
+- eventId:
+  - 1948334
+  - 1949443
   start: 2026-12-27T11:30:00Z
   stop: 2026-12-27T16:00:00Z
   title: Dizi
@@ -132,12 +134,16 @@
   start: 2026-12-27T16:00:00Z
   stop: 2026-12-27T17:00:00Z
   title: Ana Haber
-  subtitle: Türkiye ve Dünya gündemi, günün önemli ve sıcak başlıkları ana haber bülteninde ekrana geliyor.
-  description: Türkiye ve Dünya gündemi, günün önemli ve sıcak başlıkları ana haber bülteninde ekrana geliyor.
+  subtitle: Türkiye ve dünyanın politika, ekonomi, kültür sanat gündeminden sıcak gelişmelere yer veriliyor.
+  description: Gün içinde yaşanan gelişmeler, gündemde yer alan konular izleyicilere aktarılıyor. Siyasetten ekonomiye, kültürden sanata Türkiye ve dünya gündemine ilişkin önemli gelişmeler canlı bağlantılarla ekrana geliyor. Program konuklarıyla gündemdeki olayların analizi yapılıyor.
+  widescreen: true
+  subtitled: true
 - eventId: 1931204
   start: 2026-12-27T17:00:00Z
   stop: 2026-12-27T21:15:00Z
   title: Yerli Dizi
+  widescreen: true
+  subtitled: true
 - eventId: 1931268
   start: 2026-12-27T21:15:00Z
   stop: 2026-12-27T22:35:00Z
