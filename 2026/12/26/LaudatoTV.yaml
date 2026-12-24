@@ -11,6 +11,14 @@
   stop: 2026-12-26T03:38:00Z
   title: Babičini blagdanski kolači s Igorom Jadanom
   subtitle: Kulinarski
+- eventId: 1931838
+  start: 2026-12-26T03:12:00Z
+  stop: 2026-12-26T03:39:00Z
+  title: Babičini blagdanski kolači
+  subtitle: Mirisi blagdana i domaće slastice u središtu su emisije posvećene tradicionalnim kolačima pripremljenima prema provjerenim obiteljskim receptima.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1926105
   start: 2026-12-26T03:33:00Z
   stop: 2026-12-26T04:34:00Z
@@ -24,6 +32,14 @@
   stop: 2026-12-26T04:40:00Z
   title: Adventsko-božićni koncert, Varaždin
   description: Adventsko-božićni koncert, Varaždin
+- eventId: 1931839
+  start: 2026-12-26T03:39:00Z
+  stop: 2026-12-26T04:40:00Z
+  title: Adventsko-božićni koncert, Varaždin
+  subtitle: Uživajte u adventsko-božićnom koncertu hrvatskih pučkih pjesama u izvedbi Zbora mladih Varaždinske biskupije u varaždinskoj katedrali Uznesenja BDM.
+  ageRating: 4
+  genre:
+  - '112'
 - eventId: 1926106
   start: 2026-12-26T04:34:00Z
   stop: 2026-12-26T05:04:00Z
@@ -37,6 +53,14 @@
   stop: 2026-12-26T05:10:00Z
   title: Božić je tu - Klapa HRM, Božić je tu
   description: Tanja Maleš razgovarala je s Markom Bralićem, voditeljem Klape sv. Juraj HRM. Klapa je otpjevala nekoliko božićnih pjesama i stvorila posebno ozračje za blagdanske dane.
+- eventId: 1931840
+  start: 2026-12-26T04:40:00Z
+  stop: 2026-12-26T05:11:00Z
+  title: Božić je tu
+  subtitle: Tanja Maleš razgovarala je s Markom Bralićem, voditeljem Klape sv. Juraj HRM. Klapa je otpjevala nekoliko božićnih pjesama i stvorila posebno ozračje za blagdanske dane.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1926107
   start: 2026-12-26T05:04:00Z
   stop: 2026-12-26T05:25:00Z
@@ -50,6 +74,14 @@
   stop: 2026-12-26T05:27:00Z
   title: Izdvojeno
   subtitle: Religijski
+- eventId: 1931841
+  start: 2026-12-26T05:11:00Z
+  stop: 2026-12-26T05:27:00Z
+  title: Izdvojeno
+  subtitle: Emisija "Izdvojeno" pet dana u tjednu donosi aktualne teme iz života Crkve, priča neispričane priče o ljudima, zajednicama i brojnim drugim primjerima koji potiču na dobro i u čovjeku bude nadu.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1926108
   start: 2026-12-26T05:25:00Z
   stop: 2026-12-26T05:33:00Z
@@ -58,11 +90,16 @@
   ageRating: 4
   genre:
   - '32'
-- eventId: 1920637
+- eventId:
+  - 1920637
+  - 1931842
   start: 2026-12-26T05:27:00Z
   stop: 2026-12-26T05:35:00Z
   title: Vijesti iz Vatikana
-  subtitle: Informativni
+  subtitle: Donosimo najnovije vijesti iz Vatikana, koji predstavlja sjedište Rimokatoličke Crkve. Saznajte sve najvažnije novosti i informirajte se o najbitnijim događajima vezanim uz Crkvu.
+  ageRating: 4
+  genre:
+  - '32'
 - eventId: 1926109
   start: 2026-12-26T05:33:00Z
   stop: 2026-12-26T05:34:00Z
@@ -79,18 +116,31 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1920638
+- eventId:
+  - 1920638
+  - 1931843
   start: 2026-12-26T05:35:00Z
   stop: 2026-12-26T05:36:00Z
   title: Osobna posveta Bezgrješnom Srcu Marijinu
-  subtitle: Religijski
+  subtitle: Moliti znači razgovarati s Bogom. Zajedno uz program Laudato TV dodatno osnažite vezu sa svojim Ocem.
   description: Osobna posveta Bezgrješnom Srcu Marijinu
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1920639
   start: 2026-12-26T05:36:00Z
   stop: 2026-12-26T06:00:00Z
   title: Krunica, Krunica Blažene Djevice Marije
   subtitle: Religijski
   description: Molimo zajedno molitvu Krunice Blažene Djevice Marije.
+- eventId: 1931844
+  start: 2026-12-26T05:36:00Z
+  stop: 2026-12-26T06:00:00Z
+  title: Krunica
+  subtitle: Molimo zajedno molitvu krunice Blažene Djevice Marije.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1921121
   start: 2026-12-26T06:00:00Z
   stop: 2026-12-26T06:45:00Z
@@ -112,7 +162,7 @@
   - '160'
 - eventId: 1921123
   start: 2026-12-26T06:50:00Z
-  stop: 2026-12-26T06:55:00Z
+  stop: 2026-12-26T06:56:00Z
   title: Katolički kalendar
   subtitle: '"Katolički kalendar" emisija je informativno-edukativnog karaktera, kojoj je cilj gledateljima kroz riječ i sliku približiti svetice, svetce, blaženice i blaženike Katoličke Crkve, te određene...'
   description: Katolički kalendar' emisija je informativno-edukativnog karaktera, kojoj je cilj gledateljima kroz riječ i sliku približiti svetice, svetce, blaženice i blaženike Katoličke Crkve, te određene blagdane i liturgijsko vrijeme.
@@ -133,6 +183,14 @@
   title: Mali katekizam, Mali katekizam
   subtitle: Religijski
   description: Znate li pojasniti što znači da je Bog Ljubav? Mali katekizam nam pomaže u tome.
+- eventId: 1931845
+  start: 2026-12-26T06:56:00Z
+  stop: 2026-12-26T07:00:00Z
+  title: Mali katekizam
+  subtitle: Znate li pojasniti što znači da je Bog Ljubav? Mali katekizam nam pomaže u tome.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1921125
   start: 2026-12-26T07:00:00Z
   stop: 2026-12-26T07:25:00Z
@@ -152,7 +210,7 @@
   - '128'
 - eventId: 1921127
   start: 2026-12-26T08:00:00Z
-  stop: 2026-12-26T08:10:00Z
+  stop: 2026-12-26T08:11:00Z
   title: Živa riječ
   subtitle: Dnevna emisija, kratkog formata, koju vodi i uređuje duhovnik Laudato TV-a, p. Ivan Raljušić, CPPS, pratit će svakoga dana ohrabrujućim mislima odabrani citat nedjeljnog Evanđelja. Emisija će se...
   ageRating: 4
@@ -172,6 +230,14 @@
   title: Betlehem - proročki grad, Bethlehem - The Prophetic City
   subtitle: Dokumentarni
   description: Isus se rađa u skromnoj štalici, u siromašnoj obitelji; jednostavni pastiri prvi su svjedoci događaja. U ovom siromaštvu očituje se slava neba. Kad pomislimo na Božić, kad pomislimo na Isusovo rođenje, odmah nam na pamet padne Betlehem, mali grad nekoliko kilometara od Jeruzalema. Ovo je priča o njemu kroz oči franjevaca Kustodije Svete Zemlje.
+- eventId: 1931846
+  start: 2026-12-26T08:11:00Z
+  stop: 2026-12-26T09:32:00Z
+  title: Betlehem - proročki grad
+  subtitle: Isus se rađa u skromnoj štalici, u siromašnoj obitelji; jednostavni pastiri prvi su svjedoci događaja. U ovom siromaštvu očituje se slava neba.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1926113
   start: 2026-12-26T09:30:00Z
   stop: 2026-12-26T10:00:00Z
@@ -184,6 +250,14 @@
   start: 2026-12-26T09:32:00Z
   stop: 2026-12-26T10:00:00Z
   title: Božićna glazba, Božićna glazba
+- eventId: 1931847
+  start: 2026-12-26T09:32:00Z
+  stop: 2026-12-26T10:00:00Z
+  title: Božićna glazba
+  subtitle: Prepustite se zvucima božićnih pjesama koje slave rođenje Isusa Krista i podsjećaju na istinsko značenje Božića. Uz poznate melodije i duhovne napjeve, provedite blagdanske trenutke u znaku vjere,...
+  ageRating: 4
+  genre:
+  - '96'
 - eventId: 1920229
   start: 2026-12-26T10:00:00Z
   stop: 2026-12-26T11:00:00Z
@@ -204,7 +278,7 @@
   start: 2026-12-26T11:25:00Z
   stop: 2026-12-26T12:40:00Z
   title: Božićni koncert Tamburaške filharmonije i velikog zbora Glazbene škole Požega
-  subtitle: Glazbeni
+  subtitle: Svečani božićni koncert Tamburaške filharmonije i Mješovitog zbora Glazbene škole Požega uz nastupe mladih solista.
   description: Božićni koncert Tamburaške filharmonije i velikog zbora Glazbene škole Požega
   ageRating: 4
   genre:
@@ -219,18 +293,23 @@
   - '160'
 - eventId: 1920250
   start: 2026-12-26T13:10:00Z
-  stop: 2026-12-26T13:52:00Z
+  stop: 2026-12-26T13:51:00Z
   title: Božićni koncert Ženske vokalne grupe Kajda
   subtitle: Božićni koncert Ženske vokalne grupe Kajda.
   description: Božićni koncert Ženske vokalne grupe Kajda
   ageRating: 4
   genre:
   - '96'
-- eventId: 1920251
+- eventId:
+  - 1920251
+  - 1931848
   start: 2026-12-26T13:51:00Z
   stop: 2026-12-26T13:59:00Z
   title: Vijesti iz Vatikana
-  subtitle: Informativni
+  subtitle: Donosimo najnovije vijesti iz Vatikana, koji predstavlja sjedište Rimokatoličke Crkve. Saznajte sve najvažnije novosti i informirajte se o najbitnijim događajima vezanim uz Crkvu.
+  ageRating: 4
+  genre:
+  - '32'
 - eventId: 1926114
   start: 2026-12-26T13:52:00Z
   stop: 2026-12-26T14:00:00Z
@@ -239,12 +318,17 @@
   ageRating: 4
   genre:
   - '32'
-- eventId: 1920252
+- eventId:
+  - 1920252
+  - 1931849
   start: 2026-12-26T13:59:00Z
   stop: 2026-12-26T14:15:00Z
   title: Krunica Božjeg milosrđa
-  subtitle: Religijski
+  subtitle: Molimo zajedno molitvu Krunice Božjega Milosrđa.
   description: Molimo zajedno molitvu Krunice Božjega Milosrđa.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1926115
   start: 2026-12-26T14:00:00Z
   stop: 2026-12-26T14:15:00Z
@@ -264,7 +348,7 @@
   - '160'
 - eventId: 1920254
   start: 2026-12-26T14:55:00Z
-  stop: 2026-12-26T15:45:00Z
+  stop: 2026-12-26T15:51:00Z
   title: Generacija plus
   subtitle: Dinamičan koncept emisije u kojoj petero mladih raspravlja, ali se i međusobno nadopunjuje, poučava, pojašnjava i poštuje drugačije mišljenje o probranim i mladima važnim temama. Emisija će nastojati...
   ageRating: 4
@@ -283,6 +367,14 @@
   stop: 2026-12-26T16:00:00Z
   title: Božićna poruka direktorice Laudato televizije Ksenije Abramović...
   subtitle: Religijski
+- eventId: 1931851
+  start: 2026-12-26T15:51:00Z
+  stop: 2026-12-26T16:00:00Z
+  title: Božićna poruka
+  subtitle: Božićna poruka služitelja Božjeg milosrđa.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1920260
   start: 2026-12-26T16:00:00Z
   stop: 2026-12-26T18:00:00Z
@@ -318,7 +410,7 @@
   - '160'
 - eventId: 1920684
   start: 2026-12-26T19:30:00Z
-  stop: 2026-12-26T20:20:00Z
+  stop: 2026-12-26T20:30:00Z
   title: Čovjek prije svega
   subtitle: Na drugi dan Božića Crkva slavi svetoga Stjepana prvomučenika.
   description: Na drugi dan Božića Crkva slavi svetoga Stjepana prvomučenika. Upravo toga dana upoznajemo patera Stjepana Fridla, isusovca čija se odluka o redovničkom pozivu oblikovala tijekom vojnog roka u Karlovcu. Čije ga je svjedočanstvo potaknulo da pristupi Družbi Isusovoj? Kako je više od četvrt stoljeća živio svoje svećeništvo kroz službu glavnog urednika Radio Marije? I kako danas, otkad je odstupio s tog mjesta, izgleda njegova svakodnevica? U blagdanskoj epizodi serijala ,,Čovjek prije svega s paterom Stjepanom Fridlom razgovaramo o imenu koje nosi, putu do svećeništva, susretima s ljudima i vjeri koja ga prati kroz život.
@@ -338,6 +430,14 @@
   stop: 2026-12-26T22:39:00Z
   title: Na dobro nam došla Badnja večer! Na dobro nam došla Badnja večer!
   description: U večeri u kojoj iščekujemo rođenje našega Spasitelja, Laudato televizija donosi vam posebne blagdanske minute. Govorit ćemo o vjeri, obitelji, običajima, ali i ljudima koji Božić dočekuju u nešto drukčijim okolnostima. Prisjetit ćemo se nekih lijepih tradicija, provjeriti svoje znanje o Božiću, a sve to uz pjesmu i dobro društvo.
+- eventId: 1931852
+  start: 2026-12-26T20:30:00Z
+  stop: 2026-12-26T22:39:00Z
+  title: Na dobro nam došla Badnja večer!
+  subtitle: U večeri u kojoj iščekujemo rođenje našega Spasitelja, Laudato televizija donosi vam posebne blagdanske minute.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1926118
   start: 2026-12-26T22:30:00Z
   stop: 2026-12-26T22:50:00Z
@@ -346,11 +446,16 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1920692
+- eventId:
+  - 1920692
+  - 1931853
   start: 2026-12-26T22:39:00Z
   stop: 2026-12-26T22:58:00Z
   title: Egzamen - ispit svjesnosti
-  subtitle: Religijski
+  subtitle: Donosimo emisiju "Egzamen- ispit svjesnosti" posvećenu vjeri i religioznosti.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1926119
   start: 2026-12-26T22:50:00Z
   stop: 2026-12-26T22:51:00Z
@@ -367,15 +472,28 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1920693
+- eventId:
+  - 1920693
+  - 1931854
   start: 2026-12-26T22:58:00Z
   stop: 2026-12-26T22:59:00Z
   title: Osobna posveta Bezgrješnom Srcu Marijinu
-  subtitle: Religijski
+  subtitle: Moliti znači razgovarati s Bogom. Zajedno uz program Laudato TV dodatno osnažite vezu sa svojim Ocem.
   description: Osobna posveta Bezgrješnom Srcu Marijinu
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1920694
   start: 2026-12-26T22:59:00Z
   stop: 2026-12-27T00:11:00Z
   title: Krunica, Krunica Blažene Djevice Marije
   subtitle: Religijski
   description: Molimo zajedno molitvu Krunice Blažene Djevice Marije.
+- eventId: 1931855
+  start: 2026-12-26T22:59:00Z
+  stop: 2026-12-27T00:11:00Z
+  title: Krunica
+  subtitle: Molimo zajedno molitvu krunice Blažene Djevice Marije.
+  ageRating: 4
+  genre:
+  - '160'
