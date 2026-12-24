@@ -36,7 +36,7 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
 - eventId: 1890955
   start: 2026-12-25T01:02:00Z
-  stop: 2026-12-25T01:07:00Z
+  stop: 2026-12-25T01:06:00Z
   title: Bez komentara
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   ageRating: 4
@@ -48,6 +48,7 @@
   - 1946104
   - 1947777
   - 1948368
+  - 1948586
   start: 2026-12-25T01:06:00Z
   stop: 2026-12-25T01:27:00Z
   title: 'Studio 4: Intervju'
@@ -93,6 +94,7 @@
   - 1946105
   - 1947778
   - 1948369
+  - 1948587
   start: 2026-12-25T01:29:00Z
   stop: 2026-12-25T01:32:00Z
   title: '#REPORTAŽE: Mia vintage'
@@ -117,6 +119,7 @@
   - 1946106
   - 1947779
   - 1948370
+  - 1948588
   start: 2026-12-25T01:32:00Z
   stop: 2026-12-25T01:53:00Z
   title: Regionalni dnevnik
@@ -331,7 +334,7 @@
   description: Ekipe HTV-a iz svih hrvatskih županija donose najzanimljivije aktualne događaje i priče iz cijele zemlje, a tu je i detaljna regionalna vremenska prognoza.
 - eventId: 1889616
   start: 2026-12-25T05:55:00Z
-  stop: 2026-12-25T06:00:00Z
+  stop: 2026-12-25T05:58:00Z
   title: Bez komentara
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   ageRating: 4
@@ -887,13 +890,19 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
 - eventId: 1889848
   start: 2026-12-25T14:35:00Z
-  stop: 2026-12-25T15:00:00Z
+  stop: 2026-12-25T14:53:00Z
   title: 'Studio 4: Sportske minute'
   subtitle: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
   ageRating: 4
   genre:
   - '160'
   description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
+- eventId: 1948591
+  start: 2026-12-25T14:53:00Z
+  stop: 2026-12-25T15:00:00Z
+  title: Bez komentara
+  subtitle: ' '
+  description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 1889849
   start: 2026-12-25T15:00:00Z
   stop: 2026-12-25T15:15:00Z
@@ -990,6 +999,12 @@
   genre:
   - '160'
   description: Kratki pregled aktualnosti iz svijeta znanosti.
+- eventId: 1948592
+  start: 2026-12-25T16:29:00Z
+  stop: 2026-12-25T16:35:00Z
+  title: 'Studio 4: Znanost'
+  subtitle: ' '
+  description: Kratki pregled aktualnosti iz svijeta znanosti.
 - eventId: 1889856
   start: 2026-12-25T16:32:00Z
   stop: 2026-12-25T16:33:00Z
@@ -1060,7 +1075,7 @@
   - '160'
 - eventId: 1898708
   start: 2026-12-25T17:06:00Z
-  stop: 2026-12-25T17:10:00Z
+  stop: 2026-12-25T17:12:00Z
   title: Bez komentara
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   ageRating: 4
@@ -1084,6 +1099,12 @@
   genre:
   - '160'
   description: U povodu najradosnije kršćanske svetkovine, rođenja Kristova, božićnu čestitku tradicionalno će uputiti zagrebački nadbiskup Dražen Kutleša.
+- eventId: 1948593
+  start: 2026-12-25T17:12:00Z
+  stop: 2026-12-25T17:19:00Z
+  title: Božićna čestitka zagrebačkog nadbiskupa mons. Dražena Kutleše
+  subtitle: ' '
+  description: U povodu najradosnije kršćanske svetkovine, rođenja Kristova, božićnu čestitku tradicionalno će uputiti zagrebački nadbiskup Dražen Kutleša.
 - eventId: 1898710
   start: 2026-12-25T17:17:00Z
   stop: 2026-12-25T17:37:00Z
@@ -1101,6 +1122,12 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 1948594
+  start: 2026-12-25T17:19:00Z
+  stop: 2026-12-25T17:37:00Z
+  title: 'Studio 4: Sportske minute'
+  subtitle: ' '
+  description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
 - eventId: 1898711
   start: 2026-12-25T17:37:00Z
   stop: 2026-12-25T17:52:00Z
@@ -1262,13 +1289,19 @@
   description: 'Dokumentarni film prikazuje život i djelovanje sv. Jeronima, crkvenog naučitelja, prevoditelja Biblije i znanstvenika koji je prema povijesnim zapisima rođen na granici Dalmacije i Panonije. U filmu stručnjaci iznose postojeće znanstvene dokaze te neke još dosad javnosti neotkrivene koji ukazuju da je njegovo podrijetlo najvjerojatnije vezano uz prostor današnje Hrvatske. Film odgovara na pitanja koja se pojavljuju kroz povijest: je li sv. Jeronim Dalmatinac te zašto je Štrigova mjesto njegova štovanja. No, važnije od njegova mjesta rođenja je njegovo djelovanje posebice na prevođenju i uređivanju Biblije Vulgate na latinski, kao i njegov monaški i isposnički život koji ga iz Rima preko Antiohije, Triera i Akvileje vodi u Betlehem gdje će na koncu i umrijeti. Film prikazuje i neke kontroverze iz njegova života, poput njegovog osebujnog odnosa prema ženama za čija se prava posebice borio. Otkrivamo i zašto je upravo žene izabrao za najbliže suradnice te što ga je navelo da život posveti pustinjaštvu. Čut ćemo i o percepciji sv. Jeronima u književnosti, posebice kroz prizmu Tina Ujević i Marka Marulića, koji su mnogo o njemu pisali. Otkrit ćemo i je li ga opravdano smatrati začetnikom glagoljice te na koja je područja znanosti ostavio najviše traga. Svetog Jeronima na različite načine prikazuju i brojna umjetnička djela velikana poput Vittorea Carpaccia, Vaska Lipovca i Ivana Meštrovića koja su izložena u crkvama i muzejskim prostorima diljem Hrvatske, ali i svijeta.  Film je sniman na različitim lokalitetima, od Rima, Akvileje, Jeruzalema, Betlehema, Splita, Solina, Zagreba, Štrigove, pa do Brača i Visa.'
 - eventId: 1889887
   start: 2026-12-25T21:44:00Z
-  stop: 2026-12-25T22:04:00Z
+  stop: 2026-12-25T22:02:00Z
   title: 'Studio 4: Sportske minute'
   subtitle: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
   ageRating: 4
   genre:
   - '160'
   description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
+- eventId: 1948595
+  start: 2026-12-25T22:02:00Z
+  stop: 2026-12-25T22:04:00Z
+  title: Bez komentara
+  subtitle: ' '
+  description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 1889888
   start: 2026-12-25T22:04:00Z
   stop: 2026-12-25T22:08:00Z
