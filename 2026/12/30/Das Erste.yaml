@@ -1,9 +1,17 @@
-- eventId: 1914387
+- eventId:
+  - 1914387
+  - 1929592
   start: 2026-12-30T01:18:00Z
   stop: 2026-12-30T01:20:00Z
   title: Tagesschau
   description: Die Nachrichten der ARD
-- eventId: 1914388
+  widescreen: true
+  subtitled: true
+  hd: true
+  audiodesc: true
+- eventId:
+  - 1914388
+  - 1929593
   start: 2026-12-30T01:20:00Z
   stop: 2026-12-30T02:40:00Z
   title: Der Nachname
@@ -13,6 +21,9 @@
   genre:
   - '16'
   subtitled: true
+  widescreen: true
+  hd: true
+  audiodesc: true
 - eventId:
   - 1263087
   - 1463057
@@ -39,12 +50,17 @@
   audiodesc: true
   ageRating: 6
   description: Die lebensfrohe Patriarchin Dorothea versammelt ihre Großfamilie auf Lanzarote, um eine wichtige Mitteilung zu machen. Ihre Kinder Elisabeth und Thomas, die mit ihren Partner:innen Stephan und Anna anreisen, verbinden mit der Finca nostalgische Erinnerungen. Bei ihrer Ankunft merken die Böttcher-Geschwister jedoch, dass sich nicht nur baulich einiges verändert hat.
-- eventId: 1914389
+- eventId:
+  - 1914389
+  - 1929594
   start: 2026-12-30T02:40:00Z
   stop: 2026-12-30T03:10:00Z
   title: Meister des Alltags (228)
   subtitle: mit Florian Weber
   subtitled: true
+  widescreen: true
+  hd: true
+  audiodesc: true
 - eventId:
   - 1263089
   - 1463059
@@ -56,11 +72,17 @@
   subtitled: true
   hd: true
   audiodesc: true
-- eventId: 1914390
+- eventId:
+  - 1914390
+  - 1929597
   start: 2026-12-30T03:10:00Z
   stop: 2026-12-30T03:38:00Z
   title: Brisant
   description: 'BRISANT ist das Infotainment-Magazin der ARD und erzählt die Geschichten des Lebens aus aller Welt: Nachrichten, Hintergründe, Reportagen über den Klimawandel, Service, Trends, Lifestyle und Neuigkeiten von Prominenten.'
+  widescreen: true
+  subtitled: true
+  hd: true
+  audiodesc: true
 - eventId:
   - 1263137
   - 1463171
