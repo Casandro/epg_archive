@@ -316,7 +316,7 @@
   description: Pregled sadržaja iz zemlje i svijeta prikazanih u emisiji Studio 4. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života.
 - eventId: 1889604
   start: 2026-12-25T03:43:00Z
-  stop: 2026-12-25T03:52:00Z
+  stop: 2026-12-25T03:53:00Z
   title: Vijesti flash
   subtitle: Pregled najnovijih vijesti iz zemlje i svijeta u kratkoj i britkoj formi.
   ageRating: 4
@@ -340,6 +340,7 @@
   - 1951773
   - 1954569
   - 1956444
+  - 1960405
   start: 2026-12-25T03:53:00Z
   stop: 2026-12-25T04:05:00Z
   title: 'DW: Shift'
@@ -350,7 +351,7 @@
   description: Emisija Deutsche Wellea donosi odgovore na pitanje kako živjeti u digitalno doba.
 - eventId: 1889606
   start: 2026-12-25T04:05:00Z
-  stop: 2026-12-25T04:56:00Z
+  stop: 2026-12-25T04:57:00Z
   title: Dnevnik 2
   subtitle: Najvažnije vijesti iz zemlje i svijeta, brojne reportaže, gostovanja istaknutih stručnjaka i komentatora u Dnevniku 2, u najgledanijoj informativnoj emisiji HTV-a.
   ageRating: 4
@@ -363,15 +364,20 @@
   title: Vrijeme RH danas
   subtitle: ' '
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
-- eventId: 1949556
+- eventId:
+  - 1949556
+  - 1960406
   start: 2026-12-25T04:57:00Z
   stop: 2026-12-25T04:58:00Z
   title: Vrijeme RH danas
-  subtitle: ' '
+  subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
+  ageRating: 4
+  genre:
+  - '32'
 - eventId: 1889607
   start: 2026-12-25T04:58:00Z
-  stop: 2026-12-25T04:59:00Z
+  stop: 2026-12-25T05:00:00Z
   title: Vrijeme Europa danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
@@ -398,6 +404,14 @@
   title: Vrijeme svijet danas
   subtitle: ' '
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
+- eventId: 1960407
+  start: 2026-12-25T05:00:00Z
+  stop: 2026-12-25T05:02:00Z
+  title: Vrijeme Svijet danas
+  subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
+  ageRating: 4
+  genre:
+  - '32'
 - eventId:
   - 1889609
   - 1950106
@@ -418,6 +432,14 @@
   title: 'Bez komentara: Kalifornija, SAD - Supermjesec - spektakularni prizor'
   subtitle: ' '
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
+- eventId: 1960408
+  start: 2026-12-25T05:02:00Z
+  stop: 2026-12-25T05:03:00Z
+  title: Bez komentara
+  subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1889610
   start: 2026-12-25T05:03:00Z
   stop: 2026-12-25T05:11:00Z
@@ -429,7 +451,7 @@
   description: Vijesti na španjolskom jeziku namijenjene turistima u Hrvatskoj.
 - eventId: 1889611
   start: 2026-12-25T05:11:00Z
-  stop: 2026-12-25T05:20:00Z
+  stop: 2026-12-25T05:19:00Z
   title: Vijesti na engleskom jeziku
   subtitle: Vijesti na engleskom jeziku namijenjene turistima u Hrvatskoj.
   ageRating: 4
@@ -443,6 +465,7 @@
   - 1951774
   - 1954570
   - 1956445
+  - 1960409
   start: 2026-12-25T05:19:00Z
   stop: 2026-12-25T05:25:00Z
   title: 'Studio 4: Znanost'
@@ -476,6 +499,7 @@
   - 1951775
   - 1954571
   - 1956446
+  - 1960410
   start: 2026-12-25T05:25:00Z
   stop: 2026-12-25T05:28:00Z
   title: Bez komentara
@@ -508,6 +532,7 @@
   - 1951776
   - 1954572
   - 1956447
+  - 1960411
   start: 2026-12-25T05:28:00Z
   stop: 2026-12-25T05:32:00Z
   title: '#REPORTAŽE'
@@ -532,6 +557,7 @@
   - 1951777
   - 1954573
   - 1956448
+  - 1960412
   start: 2026-12-25T05:32:00Z
   stop: 2026-12-25T05:55:00Z
   title: Regionalni dnevnik
@@ -565,6 +591,7 @@
   - 1951778
   - 1954574
   - 1956449
+  - 1960413
   start: 2026-12-25T05:55:00Z
   stop: 2026-12-25T06:00:00Z
   title: Bez komentara
@@ -1149,8 +1176,11 @@
   start: 2026-12-25T14:53:00Z
   stop: 2026-12-25T15:00:00Z
   title: Bez komentara
-  subtitle: ' '
+  subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1889849
   start: 2026-12-25T15:00:00Z
   stop: 2026-12-25T15:15:00Z
@@ -1267,8 +1297,11 @@
   start: 2026-12-25T16:29:00Z
   stop: 2026-12-25T16:35:00Z
   title: 'Studio 4: Znanost'
-  subtitle: ' '
+  subtitle: Kratki pregled aktualnosti iz svijeta znanosti.
   description: Kratki pregled aktualnosti iz svijeta znanosti.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1889856
   start: 2026-12-25T16:32:00Z
   stop: 2026-12-25T16:33:00Z
@@ -1390,8 +1423,11 @@
   start: 2026-12-25T17:12:00Z
   stop: 2026-12-25T17:19:00Z
   title: Božićna čestitka zagrebačkog nadbiskupa mons. Dražena Kutleše
-  subtitle: ' '
+  subtitle: U povodu najradosnije kršćanske svetkovine, rođenja Kristova, božićnu čestitku tradicionalno će uputiti zagrebački nadbiskup Dražen Kutleša.
   description: U povodu najradosnije kršćanske svetkovine, rođenja Kristova, božićnu čestitku tradicionalno će uputiti zagrebački nadbiskup Dražen Kutleša.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1898710
   start: 2026-12-25T17:17:00Z
   stop: 2026-12-25T17:37:00Z
@@ -1436,8 +1472,11 @@
   start: 2026-12-25T17:19:00Z
   stop: 2026-12-25T17:37:00Z
   title: 'Studio 4: Sportske minute'
-  subtitle: ' '
+  subtitle: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
   description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1898711
   start: 2026-12-25T17:37:00Z
   stop: 2026-12-25T17:52:00Z
@@ -1610,8 +1649,11 @@
   start: 2026-12-25T22:02:00Z
   stop: 2026-12-25T22:04:00Z
   title: Bez komentara
-  subtitle: ' '
+  subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1889888
   start: 2026-12-25T22:04:00Z
   stop: 2026-12-25T22:08:00Z
