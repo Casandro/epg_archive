@@ -316,7 +316,7 @@
   description: Pregled sadržaja iz zemlje i svijeta prikazanih u emisiji Studio 4. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života.
 - eventId: 1889604
   start: 2026-12-25T03:43:00Z
-  stop: 2026-12-25T03:53:00Z
+  stop: 2026-12-25T03:52:00Z
   title: Vijesti flash
   subtitle: Pregled najnovijih vijesti iz zemlje i svijeta u kratkoj i britkoj formi.
   ageRating: 4
@@ -328,6 +328,7 @@
   - 1951488
   - 1951927
   - 1957445
+  - 1960622
   start: 2026-12-25T03:52:00Z
   stop: 2026-12-25T04:05:00Z
   title: 'DW: Shift'
@@ -351,14 +352,16 @@
   description: Emisija Deutsche Wellea donosi odgovore na pitanje kako živjeti u digitalno doba.
 - eventId: 1889606
   start: 2026-12-25T04:05:00Z
-  stop: 2026-12-25T04:57:00Z
+  stop: 2026-12-25T04:56:00Z
   title: Dnevnik 2
   subtitle: Najvažnije vijesti iz zemlje i svijeta, brojne reportaže, gostovanja istaknutih stručnjaka i komentatora u Dnevniku 2, u najgledanijoj informativnoj emisiji HTV-a.
   ageRating: 4
   genre:
   - '32'
   description: Najvažnije vijesti iz zemlje i svijeta, brojne reportaže, gostovanja istaknutih stručnjaka i komentatora u Dnevniku 2, u najgledanijoj informativnoj emisiji HTV-a. Uz sportske aktualnosti pogledajte i detaljnu vremensku prognozu za sljedeće dane.
-- eventId: 1951063
+- eventId:
+  - 1951063
+  - 1960623
   start: 2026-12-25T04:56:00Z
   stop: 2026-12-25T04:58:00Z
   title: Vrijeme RH danas
@@ -377,7 +380,7 @@
   - '32'
 - eventId: 1889607
   start: 2026-12-25T04:58:00Z
-  stop: 2026-12-25T05:00:00Z
+  stop: 2026-12-25T04:59:00Z
   title: Vrijeme Europa danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
@@ -396,6 +399,12 @@
   genre:
   - '32'
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 40 mjesta u Europi - do 18 sati za taj dan, poslije za idući.
+- eventId: 1960624
+  start: 2026-12-25T04:59:00Z
+  stop: 2026-12-25T05:01:00Z
+  title: Vrijeme svijet danas
+  subtitle: ' '
+  description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
 - eventId:
   - 1949557
   - 1950323
@@ -416,6 +425,7 @@
   - 1889609
   - 1950106
   - 1950929
+  - 1960625
   start: 2026-12-25T05:01:00Z
   stop: 2026-12-25T05:03:00Z
   title: 'Bez komentara: Kalifornija, SAD - Supermjesec - spektakularni prizor'
@@ -451,7 +461,7 @@
   description: Vijesti na španjolskom jeziku namijenjene turistima u Hrvatskoj.
 - eventId: 1889611
   start: 2026-12-25T05:11:00Z
-  stop: 2026-12-25T05:19:00Z
+  stop: 2026-12-25T05:20:00Z
   title: Vijesti na engleskom jeziku
   subtitle: Vijesti na engleskom jeziku namijenjene turistima u Hrvatskoj.
   ageRating: 4
@@ -479,6 +489,7 @@
   - 1951489
   - 1951928
   - 1957446
+  - 1960626
   start: 2026-12-25T05:20:00Z
   stop: 2026-12-25T05:27:00Z
   title: 'Studio 4: Znanost'
@@ -512,6 +523,7 @@
   - 1951490
   - 1951929
   - 1957447
+  - 1960627
   start: 2026-12-25T05:27:00Z
   stop: 2026-12-25T05:30:00Z
   title: 'Bez komentara: Stonhenge - Izlazak sunca na zimski solsticij'
@@ -545,6 +557,7 @@
   - 1951491
   - 1951930
   - 1957448
+  - 1960628
   start: 2026-12-25T05:30:00Z
   stop: 2026-12-25T05:33:00Z
   title: '#REPORTAŽE: Druženja nekad i sad'
@@ -576,6 +589,12 @@
   title: Regionalni dnevnik
   subtitle: ' '
   description: Ekipe HTV-a iz svih hrvatskih županija donose najzanimljivije aktualne događaje i priče iz cijele zemlje, a tu je i detaljna regionalna vremenska prognoza.
+- eventId: 1960629
+  start: 2026-12-25T05:33:00Z
+  stop: 2026-12-25T05:55:00Z
+  title: Regionalni dnevnik
+  subtitle: ' '
+  description: Ekipe HTV-a iz svih hrvatskih županija donose najzanimljivije aktualne događaje i priče iz cijele zemlje, a tu je i detaljna regionalna vremenska prognoza.
 - eventId: 1889616
   start: 2026-12-25T05:55:00Z
   stop: 2026-12-25T06:00:00Z
@@ -604,6 +623,7 @@
   - 1951493
   - 1951932
   - 1957450
+  - 1960630
   start: 2026-12-25T05:56:00Z
   stop: 2026-12-25T05:58:00Z
   title: 'Bez komentara: Rim, Italija - Stoljetni podzemni tuneli otvaraju vrata posjetiteljima'
