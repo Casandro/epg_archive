@@ -260,7 +260,18 @@
   widescreen: true
   subtitled: true
   episodeUri: crid://onid-70/5002828463572
-- eventId: 1992610
+- eventId: 1992704
+  start: 2026-12-26T08:00:00Z
+  stop: 2026-12-26T08:30:00Z
+  title: News Live
+  subtitle: (/s2026) News, 2026.
+  description: Up-to-date news and analysis from around the world.
+  episodeUri: crid://onid-70/5002828463572
+  genre:
+  - '48'
+- eventId:
+  - 1992610
+  - 1992705
   start: 2026-12-26T08:30:00Z
   stop: 2026-12-26T09:00:00Z
   title: Counting the Cost
