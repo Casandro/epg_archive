@@ -1280,7 +1280,9 @@
   genre:
   - '160'
   description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
-- eventId: 1923265
+- eventId:
+  - 1923265
+  - 2002582
   start: 2026-12-26T22:07:00Z
   stop: 2026-12-26T22:10:00Z
   title: Bez komentara
@@ -1325,7 +1327,17 @@
   genre:
   - '160'
   description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
-- eventId: 1923270
+- eventId: 2002583
+  start: 2026-12-26T22:50:00Z
+  stop: 2026-12-26T22:55:00Z
+  title: '#REPORTAŽE'
+  subtitle: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId:
+  - 1923270
+  - 2002584
   start: 2026-12-26T22:55:00Z
   stop: 2026-12-26T23:00:00Z
   title: Bez komentara
@@ -1354,14 +1366,16 @@
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 1923273
   start: 2026-12-26T23:12:00Z
-  stop: 2026-12-26T23:42:00Z
+  stop: 2026-12-26T23:41:00Z
   title: Auto Market Magazin
   subtitle: U emisiji za ljubitelje automobila svaki tjedan predstavljaju se novi modeli automobila, tehnološke inovacije, testiraju nova vozila, donose savjeti o održavanju.
   ageRating: 4
   genre:
   - '160'
   description: U emisiji za ljubitelje automobila svaki tjedan predstavljaju se novi modeli automobila, tehnološke inovacije, testiraju nova vozila, donose savjeti o održavanju.
-- eventId: 1923274
+- eventId:
+  - 1923274
+  - 2002585
   start: 2026-12-26T23:42:00Z
   stop: 2026-12-27T00:00:00Z
   title: Regionalni dnevnik

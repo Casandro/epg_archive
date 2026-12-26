@@ -1788,7 +1788,7 @@
   - 1764098
   - 2001320
   start: 2026-12-26T21:00:00Z
-  stop: 2026-12-26T21:05:00Z
+  stop: 2026-12-26T21:07:00Z
   title: Zprávy
   description: |-
     HDTV
@@ -1825,7 +1825,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 2001596
+- eventId:
+  - 2001596
+  - 2002518
   start: 2026-12-26T21:07:00Z
   stop: 2026-12-26T22:00:00Z
   title: 'Historie.cs: O muži zchytralém'
@@ -1853,7 +1855,7 @@
   - 1754702
   - 1764100
   start: 2026-12-26T22:00:00Z
-  stop: 2026-12-26T22:05:00Z
+  stop: 2026-12-26T22:06:00Z
   title: Zprávy ve 23
   subtitle: Nejdůležitější události dne v ČR i ve světě.
   description: |-
@@ -1881,7 +1883,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 2001597
+- eventId:
+  - 2001597
+  - 2002519
   start: 2026-12-26T22:06:00Z
   stop: 2026-12-26T23:00:00Z
   title: Interview Speciál
@@ -1896,18 +1900,7 @@
 - eventId:
   - 1754704
   - 1764102
-  start: 2026-12-26T23:00:00Z
-  stop: 2026-12-26T23:08:00Z
-  title: Zprávy
-  description: |-
-    HDTV
-    Skryté titulky
-  genre:
-  - '32'
-  widescreen: true
-  subtitled: true
-  hd: true
-- eventId: 2001454
+  - 2001454
   start: 2026-12-26T23:00:00Z
   stop: 2026-12-26T23:07:30Z
   title: Zprávy
@@ -1917,7 +1910,11 @@
   genre:
   - '32'
   widescreen: true
-- eventId: 2001598
+  subtitled: true
+  hd: true
+- eventId:
+  - 2001598
+  - 2002520
   start: 2026-12-26T23:07:30Z
   stop: 2026-12-26T23:33:44Z
   title: 'Pátečníci: Čapek a pátečníci'
@@ -1957,7 +1954,9 @@
   genre:
   - '112'
   widescreen: true
-- eventId: 2001599
+- eventId:
+  - 2001599
+  - 2002521
   start: 2026-12-26T23:33:44Z
   stop: 2026-12-27T00:00:00Z
   title: 'Neznámí hrdinové: Tři odboje Jaroslava Kvapila'
