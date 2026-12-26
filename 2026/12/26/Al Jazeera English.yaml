@@ -389,7 +389,9 @@
   episodeUri: crid://onid-70/5002828463573
   genre:
   - '48'
-- eventId: 1993931
+- eventId:
+  - 1993931
+  - 1994012
   start: 2026-12-26T11:30:00Z
   stop: 2026-12-26T12:00:00Z
   title: INSIDE STORY
@@ -405,5 +407,26 @@
     the best global minds.
   genre:
   - '144'
+  widescreen: true
+  subtitled: true
+- eventId: 1994017
+  start: 2026-12-26T12:00:00Z
+  stop: 2026-12-26T13:00:00Z
+  title: AL JAZEERA WORLD
+  subtitle: |-
+    Doc.
+    Culture - 2025 - Qatar.
+    Rebel Writers - Algerian Voices.
+  description: |-
+    Doc.
+    Culture - 2025 - Qatar.
+    Rebel Writers - Algerian Voices.
+    Two major Algerian writers - a novelist
+    who championed independence but moved to
+    France; and a playwright whose
+    innovative, outspoken work cost him his
+    life.
+  genre:
+  - '67'
   widescreen: true
   subtitled: true
