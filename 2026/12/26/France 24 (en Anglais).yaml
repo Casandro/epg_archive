@@ -316,7 +316,9 @@
   - '64'
   widescreen: true
   subtitled: true
-- eventId: 1991307
+- eventId:
+  - 1991307
+  - 1991635
   start: 2026-12-26T06:30:00Z
   stop: 2026-12-26T06:46:00Z
   title: LE JOURNAL FRANCE 24 (EN)
@@ -332,6 +334,28 @@
     sant.
   genre:
   - '144'
+  widescreen: true
+  subtitled: true
+- eventId: 1991636
+  start: 2026-12-26T06:46:00Z
+  stop: 2026-12-26T07:00:00Z
+  title: REPORTERS FRANCE 24 ENGLISH
+  subtitle: |-
+    Mag.
+    Actualits - 2026.
+    Mag.
+    Actualits.
+  description: |-
+    Mag.
+    Actualits - 2026.
+    Mag.
+    Actualits.
+    Divers reportages raliss par une
+    quipe de correspondants rpartis dans
+    le monde entier sur des sujets
+    d'actualit brlants.
+  genre:
+  - '111'
   widescreen: true
   subtitled: true
 - eventId: 1991447

@@ -191,7 +191,9 @@
   - '33'
   widescreen: true
   subtitled: true
-- eventId: 1991310
+- eventId:
+  - 1991310
+  - 1991631
   start: 2026-12-26T06:30:00Z
   stop: 2026-12-26T07:00:00Z
   title: AL JAZEERA UNTANGLES
@@ -210,5 +212,26 @@
     misinformation.
   genre:
   - '64'
+  widescreen: true
+  subtitled: true
+- eventId: 1991632
+  start: 2026-12-26T07:00:00Z
+  stop: 2026-12-26T08:00:00Z
+  title: NEWSHOUR
+  subtitle: |-
+    Journal - 2026.
+    News.
+  description: |-
+    Journal - 2026.
+    News.
+    ''Newshour'' is an extensive 60-minute
+    television programme that shows all the
+    latest in global news and sport.
+    Find out everything you need to know
+    about current events from around the
+    globe with the help from various notable
+    presenters from Doha and London.
+  genre:
+  - '144'
   widescreen: true
   subtitled: true
