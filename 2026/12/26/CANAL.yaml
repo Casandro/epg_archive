@@ -567,7 +567,7 @@
   subtitled: true
 - eventId: 2000484
   start: 2026-12-26T17:26:00Z
-  stop: 2026-12-26T19:33:00Z
+  stop: 2026-12-26T19:37:00Z
   title: HULL CITY / LIVERPOOL
   subtitle: |-
     Cette affiche du traditionnel Boxing Day
@@ -644,7 +644,9 @@
   - '45'
   widescreen: true
   subtitled: true
-- eventId: 2000954
+- eventId:
+  - 2000954
+  - 2001591
   start: 2026-12-26T19:39:00Z
   stop: 2026-12-26T19:55:00Z
   title: MATCH OF ZE BOXING DAY
