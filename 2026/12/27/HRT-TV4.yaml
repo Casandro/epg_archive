@@ -1174,6 +1174,7 @@
   - 1954657
   - 2021998
   - 2022334
+  - 2024641
   start: 2026-12-27T15:50:00Z
   stop: 2026-12-27T16:36:00Z
   title: Prizma - multinacionalni magazin
@@ -1269,7 +1270,7 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
 - eventId: 1954669
   start: 2026-12-27T18:54:00Z
-  stop: 2026-12-27T18:58:00Z
+  stop: 2026-12-27T18:55:00Z
   title: Vrijeme Europa sutra
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 40 mjesta u Europi - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
@@ -1279,6 +1280,7 @@
 - eventId:
   - 1954670
   - 2021999
+  - 2024642
   start: 2026-12-27T18:55:00Z
   stop: 2026-12-27T18:59:00Z
   title: Vrijeme Svijet sutra
@@ -1299,7 +1301,7 @@
   description: Aktualne informacije o cestovnom i trajektnom prometu, uz javljanja iz Hrvatskog autokluba.
 - eventId: 1954671
   start: 2026-12-27T18:59:00Z
-  stop: 2026-12-27T20:00:00Z
+  stop: 2026-12-27T19:00:00Z
   title: HAK - promet info
   subtitle: Aktualne informacije o cestovnom i trajektnom prometu, uz javljanja iz Hrvatskog autokluba.
   ageRating: 4
@@ -1309,6 +1311,7 @@
 - eventId:
   - 1954672
   - 2022000
+  - 2024643
   start: 2026-12-27T19:00:00Z
   stop: 2026-12-27T20:00:00Z
   title: Nedjeljom u 2
@@ -1362,6 +1365,14 @@
   ageRating: 4
   genre:
   - '128'
+- eventId: 2024644
+  start: 2026-12-27T21:12:00Z
+  stop: 2026-12-27T21:28:00Z
+  title: Manjinski mozaik
+  subtitle: U novogodišnjem ozračju put nas vodi u Rovinj. Alessio Giuricin prije je propjevao nego što je prohodao. Ne čudi, jer svi su njegovi u glazbi.
+  ageRating: 4
+  genre:
+  - '128'
 - eventId:
   - 2021394
   - 2021747
@@ -1383,6 +1394,14 @@
   genre:
   - '160'
   description: Emisija Deutsche Wellea donosi odgovore na pitanje kako živjeti u digitalno doba.
+- eventId: 2024645
+  start: 2026-12-27T21:29:00Z
+  stop: 2026-12-27T21:43:00Z
+  title: 'DW: Shift'
+  subtitle: Emisija Deutsche Wellea donosi odgovore na pitanje kako živjeti u digitalno doba.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 2021395
   - 2021748
@@ -1396,6 +1415,7 @@
 - eventId:
   - 1954678
   - 2022003
+  - 2024646
   start: 2026-12-27T21:44:00Z
   stop: 2026-12-27T22:04:00Z
   title: 'Studio 4: U fokusu'
@@ -1449,7 +1469,9 @@
   genre:
   - '160'
   description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
-- eventId: 2022004
+- eventId:
+  - 2022004
+  - 2024647
   start: 2026-12-27T22:50:00Z
   stop: 2026-12-27T22:55:00Z
   title: '#REPORTAŽE'
@@ -1470,6 +1492,7 @@
 - eventId:
   - 1954684
   - 2022005
+  - 2024648
   start: 2026-12-27T22:55:00Z
   stop: 2026-12-27T23:00:00Z
   title: Bez komentara
