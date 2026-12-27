@@ -917,6 +917,18 @@
   subtitled: true
   hd: true
   audiodesc: true
+- eventId: 2019584
+  start: 2026-12-27T08:30:01Z
+  stop: 2026-12-27T09:02:19Z
+  title: Nobelovy ceny 2026
+  subtitle: Nobelova cena za chemii.
+  description: |-
+    HDTV
+    Zvukový popis
+    Skryté titulky
+  genre:
+  - '35'
+  widescreen: true
 - eventId: 2019438
   start: 2026-12-27T08:32:21Z
   stop: 2026-12-27T09:02:19Z
@@ -943,7 +955,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 2019462
+- eventId:
+  - 2019462
+  - 2019585
   start: 2026-12-27T09:02:19Z
   stop: 2026-12-27T09:05:19Z
   title: Zprávy v 10
@@ -995,7 +1009,7 @@
   widescreen: true
 - eventId: 2019463
   start: 2026-12-27T09:05:19Z
-  stop: 2026-12-27T09:31:13Z
+  stop: 2026-12-27T09:31:32Z
   title: Do posledního snu
   subtitle: Na cestě se sanitkou, která plní sny v závěru života. Půlhodinový dokument přibližuje zdravotnické záchranáře, kteří se rozhodli svoji službu posunout dál. Na pozadí konkrétních příběhů zároveň ukazuje,
   description: |-
