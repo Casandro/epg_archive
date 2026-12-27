@@ -1,4 +1,6 @@
-- eventId: 1979795
+- eventId:
+  - 1979795
+  - 2034131
   start: 2026-12-28T00:09:00Z
   stop: 2026-12-28T01:02:00Z
   title: Dnevnik 2
@@ -22,7 +24,9 @@
   genre:
   - '32'
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
-- eventId: 1979797
+- eventId:
+  - 1979797
+  - 2034132
   start: 2026-12-28T01:03:00Z
   stop: 2026-12-28T01:05:00Z
   title: Vrijeme Europa danas
@@ -37,7 +41,9 @@
   title: Vrijeme RH danas
   subtitle: ' '
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
-- eventId: 1979798
+- eventId:
+  - 1979798
+  - 2034133
   start: 2026-12-28T01:05:00Z
   stop: 2026-12-28T01:07:00Z
   title: Vrijeme Svijet danas
@@ -61,6 +67,14 @@
   genre:
   - '160'
   description: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života. Prvi, najbrži i najrelevantniji - Studio 4.
+- eventId: 2034134
+  start: 2026-12-28T01:07:00Z
+  stop: 2026-12-28T01:25:00Z
+  title: 'Studio 4: Intervju'
+  subtitle: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 2034008
   start: 2026-12-28T01:25:00Z
   stop: 2026-12-28T01:56:00Z
@@ -109,6 +123,14 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 2034135
+  start: 2026-12-28T01:27:00Z
+  stop: 2026-12-28T01:56:00Z
+  title: Fino i vino
+  subtitle: Putujemo Hrvatskom u potrazi za pričama o posvećenosti i ljubavi prema poslu, kao i tradiciji u suvremenom ruhu. Usto pratimo uspjehe obiteljskih gospodarstava.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 2034009
   start: 2026-12-28T01:56:00Z
   stop: 2026-12-28T02:00:00Z
@@ -149,6 +171,7 @@
   - 2032924
   - 2033235
   - 2033647
+  - 2034136
   start: 2026-12-28T01:58:00Z
   stop: 2026-12-28T02:02:00Z
   title: '#REPORTAŽE'
@@ -183,6 +206,7 @@
   - 2032925
   - 2033236
   - 2033648
+  - 2034137
   start: 2026-12-28T02:02:00Z
   stop: 2026-12-28T02:12:00Z
   title: Vijesti flash
@@ -223,6 +247,7 @@
   - 2032926
   - 2033237
   - 2033649
+  - 2034138
   start: 2026-12-28T02:12:00Z
   stop: 2026-12-28T02:20:00Z
   title: Vijesti na engleskom jeziku
@@ -263,6 +288,7 @@
   - 2032927
   - 2033238
   - 2033650
+  - 2034139
   start: 2026-12-28T02:20:00Z
   stop: 2026-12-28T02:28:00Z
   title: Vijesti na španjolskom jeziku
@@ -309,6 +335,7 @@
   - 2032928
   - 2033239
   - 2033651
+  - 2034140
   start: 2026-12-28T02:28:00Z
   stop: 2026-12-28T02:30:00Z
   title: Bez komentara
@@ -351,6 +378,14 @@
   genre:
   - '160'
   description: U fokusu razgovaramo o temama koje zaokupljaju život. Od društvenih zbivanja do kulturnih događaja, naši sugovornici progovorit će i odgovoriti na sva ponekad osjetljiva pitanja o kojima se inače možda tek šapuće na kavi s prijateljima.
+- eventId: 2034141
+  start: 2026-12-28T02:30:00Z
+  stop: 2026-12-28T02:47:00Z
+  title: 'Studio 4: U fokusu'
+  subtitle: U fokusu razgovaramo o temama koje zaokupljaju život.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 2034015
   start: 2026-12-28T02:47:00Z
   stop: 2026-12-28T02:51:00Z
@@ -366,13 +401,23 @@
   genre:
   - '160'
   description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+- eventId: 2034142
+  start: 2026-12-28T02:50:00Z
+  stop: 2026-12-28T02:53:00Z
+  title: '#REPORTAŽE'
+  subtitle: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 2034016
   start: 2026-12-28T02:51:00Z
   stop: 2026-12-28T02:54:00Z
   title: Bez komentara
   subtitle: ' '
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
-- eventId: 1979808
+- eventId:
+  - 1979808
+  - 2034143
   start: 2026-12-28T02:53:00Z
   stop: 2026-12-28T02:57:00Z
   title: Bez komentara
@@ -398,6 +443,7 @@
   - 2032930
   - 2033241
   - 2033653
+  - 2034144
   start: 2026-12-28T02:57:00Z
   stop: 2026-12-28T03:42:00Z
   title: Pregled dana
@@ -443,6 +489,7 @@
   - 2032931
   - 2033242
   - 2033654
+  - 2034103
   start: 2026-12-28T03:42:00Z
   stop: 2026-12-28T03:52:00Z
   title: Vijesti flash
@@ -482,6 +529,7 @@
   - 2032932
   - 2033243
   - 2033655
+  - 2034104
   start: 2026-12-28T03:52:00Z
   stop: 2026-12-28T03:59:00Z
   title: Vijesti iz kulture
@@ -515,6 +563,7 @@
   - 2032933
   - 2033244
   - 2033656
+  - 2034105
   start: 2026-12-28T03:59:00Z
   stop: 2026-12-28T04:52:00Z
   title: Dnevnik 2
@@ -540,14 +589,16 @@
   description: Najvažnije vijesti iz zemlje i svijeta, brojne reportaže, gostovanja istaknutih stručnjaka i komentatora u Dnevniku 2, u najgledanijoj informativnoj emisiji HTV-a. Uz sportske aktualnosti pogledajte i detaljnu vremensku prognozu za sljedeće dane.
 - eventId: 1979813
   start: 2026-12-28T04:52:00Z
-  stop: 2026-12-28T04:54:00Z
+  stop: 2026-12-28T04:53:00Z
   title: Vrijeme RH danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
   genre:
   - '32'
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
-- eventId: 1979814
+- eventId:
+  - 1979814
+  - 2034106
   start: 2026-12-28T04:53:00Z
   stop: 2026-12-28T04:54:00Z
   title: Vrijeme Europa danas
@@ -558,7 +609,7 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
 - eventId: 1979815
   start: 2026-12-28T04:54:00Z
-  stop: 2026-12-28T04:55:00Z
+  stop: 2026-12-28T04:56:00Z
   title: Vrijeme Svijet danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
@@ -591,6 +642,7 @@
   - 2032934
   - 2033245
   - 2033657
+  - 2034107
   start: 2026-12-28T04:56:00Z
   stop: 2026-12-28T05:00:00Z
   title: Bez komentara
@@ -639,7 +691,7 @@
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 1979819
   start: 2026-12-28T05:10:00Z
-  stop: 2026-12-28T05:16:00Z
+  stop: 2026-12-28T05:18:00Z
   title: Vijesti na engleskom jeziku
   subtitle: Vijesti na engleskom jeziku namijenjene turistima u Hrvatskoj.
   ageRating: 4
@@ -652,7 +704,9 @@
   title: Bez komentara
   subtitle: ' '
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
-- eventId: 1979820
+- eventId:
+  - 1979820
+  - 2034108
   start: 2026-12-28T05:18:00Z
   stop: 2026-12-28T05:20:00Z
   title: Bez komentara
@@ -672,7 +726,7 @@
   description: Kratki pregled aktualnosti iz svijeta znanosti.
 - eventId: 1979822
   start: 2026-12-28T05:26:00Z
-  stop: 2026-12-28T05:29:00Z
+  stop: 2026-12-28T05:28:00Z
   title: 'Bez komentara: Paragvaj - poplave'
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   ageRating: 4
@@ -698,6 +752,7 @@
   - 2032935
   - 2033246
   - 2033658
+  - 2034109
   start: 2026-12-28T05:28:00Z
   stop: 2026-12-28T06:00:00Z
   title: 'Split: More'
@@ -722,7 +777,7 @@
   description: Mozaična informativna emisija posvećena bogatstvu našeg Jadranskog mora, obale i priobalja. Donosi zanimljive reportaže o temama vezanim za život na moru i uz njega. Emitira se iz HRT-ovih studija Split, Rijeka, Zadar i Pula.
 - eventId: 1979824
   start: 2026-12-28T06:00:00Z
-  stop: 2026-12-28T06:09:00Z
+  stop: 2026-12-28T06:10:00Z
   title: Vijesti flash
   subtitle: Pregled najnovijih vijesti iz zemlje i svijeta u kratkoj i britkoj formi.
   ageRating: 4
@@ -735,7 +790,9 @@
   title: Poslovne vijesti
   subtitle: ' '
   description: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
-- eventId: 1979825
+- eventId:
+  - 1979825
+  - 2034145
   start: 2026-12-28T06:10:00Z
   stop: 2026-12-28T06:15:00Z
   title: Poslovne vijesti
@@ -750,7 +807,9 @@
   title: Vijesti iz kulture
   subtitle: ' '
   description: Vijesti iz kulture svakodnevno prate događaje iz različitih područja kulture i umjetnosti.
-- eventId: 1979826
+- eventId:
+  - 1979826
+  - 2034146
   start: 2026-12-28T06:15:00Z
   stop: 2026-12-28T06:22:00Z
   title: Vijesti iz kulture
@@ -759,7 +818,9 @@
   genre:
   - '160'
   description: Vijesti iz kulture svakodnevno prate događaje iz različitih područja kulture i umjetnosti.
-- eventId: 1979827
+- eventId:
+  - 1979827
+  - 2034147
   start: 2026-12-28T06:22:00Z
   stop: 2026-12-28T06:23:00Z
   title: Vrijeme RH danas
@@ -768,7 +829,9 @@
   genre:
   - '32'
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
-- eventId: 1979828
+- eventId:
+  - 1979828
+  - 2034148
   start: 2026-12-28T06:23:00Z
   stop: 2026-12-28T06:24:00Z
   title: Vrijeme Europa danas
@@ -779,7 +842,7 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 40 mjesta u Europi - do 18 sati za taj dan, poslije za idući.
 - eventId: 1979829
   start: 2026-12-28T06:24:00Z
-  stop: 2026-12-28T06:26:00Z
+  stop: 2026-12-28T06:30:00Z
   title: Vrijeme Svijet danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
@@ -971,7 +1034,7 @@
   description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
 - eventId: 1979849
   start: 2026-12-28T09:45:00Z
-  stop: 2026-12-28T09:49:00Z
+  stop: 2026-12-28T09:50:00Z
   title: Poslovne vijesti
   subtitle: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
   ageRating: 4
@@ -984,7 +1047,9 @@
   title: 'Studio 4: Znanost'
   subtitle: ' '
   description: Kratki pregled aktualnosti iz svijeta znanosti.
-- eventId: 1979850
+- eventId:
+  - 1979850
+  - 2034149
   start: 2026-12-28T09:50:00Z
   stop: 2026-12-28T10:00:00Z
   title: 'Studio 4: Znanost'
@@ -1316,7 +1381,7 @@
   description: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života. Prvi, najbrži i najrelevantniji - Studio 4.
 - eventId: 1979869
   start: 2026-12-28T16:03:00Z
-  stop: 2026-12-28T16:10:00Z
+  stop: 2026-12-28T16:11:00Z
   title: 'Studio 4: Znanost'
   subtitle: Kratki pregled aktualnosti iz svijeta znanosti.
   ageRating: 4
@@ -1329,7 +1394,9 @@
   title: Vrijeme RH danas
   subtitle: ' '
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
-- eventId: 1979870
+- eventId:
+  - 1979870
+  - 2034110
   start: 2026-12-28T16:11:00Z
   stop: 2026-12-28T16:12:00Z
   title: Vrijeme RH danas
@@ -1385,7 +1452,7 @@
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 1979876
   start: 2026-12-28T16:43:00Z
-  stop: 2026-12-28T16:47:00Z
+  stop: 2026-12-28T16:48:00Z
   title: Poslovne vijesti
   subtitle: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
   ageRating: 4
@@ -1398,7 +1465,9 @@
   title: 'Studio 4: Sport'
   subtitle: ' '
   description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
-- eventId: 1979877
+- eventId:
+  - 1979877
+  - 2034111
   start: 2026-12-28T16:48:00Z
   stop: 2026-12-28T16:57:00Z
   title: 'Studio 4: Sport'
@@ -1413,7 +1482,9 @@
   title: Bez komentara
   subtitle: ' '
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
-- eventId: 1979878
+- eventId:
+  - 1979878
+  - 2034112
   start: 2026-12-28T16:57:00Z
   stop: 2026-12-28T17:00:00Z
   title: Bez komentara

@@ -1505,7 +1505,7 @@
   description: Vijesti na španjolskom jeziku namijenjene turistima u Hrvatskoj.
 - eventId: 1954682
   start: 2026-12-27T22:30:00Z
-  stop: 2026-12-27T22:52:00Z
+  stop: 2026-12-27T22:50:00Z
   title: 'Studio 4: Jutarnji intervju'
   subtitle: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja.
   ageRating: 4
@@ -1531,6 +1531,7 @@
   - 2032921
   - 2033232
   - 2033644
+  - 2034127
   start: 2026-12-27T22:50:00Z
   stop: 2026-12-27T22:55:00Z
   title: '#REPORTAŽE'
@@ -1565,6 +1566,7 @@
   - 2032922
   - 2033233
   - 2033645
+  - 2034128
   start: 2026-12-27T22:55:00Z
   stop: 2026-12-27T23:00:00Z
   title: Bez komentara
@@ -1597,7 +1599,9 @@
   genre:
   - '32'
   description: Pregled najnovijih vijesti iz zemlje i svijeta u kratkoj i britkoj formi.
-- eventId: 1954686
+- eventId:
+  - 1954686
+  - 2034129
   start: 2026-12-27T23:10:00Z
   stop: 2026-12-27T23:17:00Z
   title: Vijesti iz kulture
@@ -1606,7 +1610,9 @@
   genre:
   - '160'
   description: Vijesti iz kulture svakodnevno prate događaje iz različitih područja kulture i umjetnosti.
-- eventId: 1954687
+- eventId:
+  - 1954687
+  - 2034130
   start: 2026-12-27T23:17:00Z
   stop: 2026-12-28T00:09:00Z
   title: Plodovi zemlje
