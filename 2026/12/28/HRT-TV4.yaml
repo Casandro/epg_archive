@@ -36,7 +36,7 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
 - eventId: 1979799
   start: 2026-12-28T01:07:00Z
-  stop: 2026-12-28T01:27:00Z
+  stop: 2026-12-28T01:26:00Z
   title: 'Studio 4: Intervju'
   subtitle: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja.
   ageRating: 4
@@ -46,6 +46,7 @@
 - eventId:
   - 2021398
   - 2021751
+  - 2022701
   start: 2026-12-28T01:26:00Z
   stop: 2026-12-28T01:57:00Z
   title: Fino i vino
@@ -65,6 +66,7 @@
 - eventId:
   - 2021399
   - 2021752
+  - 2022702
   start: 2026-12-28T01:57:00Z
   stop: 2026-12-28T02:00:00Z
   title: '#REPORTAŽE: Demencija'
@@ -90,6 +92,7 @@
 - eventId:
   - 2021400
   - 2021753
+  - 2022703
   start: 2026-12-28T02:00:00Z
   stop: 2026-12-28T02:10:00Z
   title: Vijesti flash
@@ -109,6 +112,7 @@
 - eventId:
   - 2021401
   - 2021754
+  - 2022704
   start: 2026-12-28T02:10:00Z
   stop: 2026-12-28T02:18:00Z
   title: Vijesti na engleskom jeziku
@@ -128,6 +132,7 @@
 - eventId:
   - 2021402
   - 2021755
+  - 2022705
   start: 2026-12-28T02:18:00Z
   stop: 2026-12-28T02:26:00Z
   title: Vijesti na španjolskom jeziku
@@ -147,6 +152,7 @@
 - eventId:
   - 2021403
   - 2021756
+  - 2022706
   start: 2026-12-28T02:26:00Z
   stop: 2026-12-28T02:29:00Z
   title: Bez komentara
@@ -166,6 +172,7 @@
 - eventId:
   - 2021404
   - 2021757
+  - 2022707
   start: 2026-12-28T02:29:00Z
   stop: 2026-12-28T02:50:00Z
   title: 'Studio 4: U fokusu'
@@ -193,7 +200,7 @@
   description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
 - eventId: 1979808
   start: 2026-12-28T02:53:00Z
-  stop: 2026-12-28T02:57:00Z
+  stop: 2026-12-28T02:58:00Z
   title: Bez komentara
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   ageRating: 4
@@ -211,7 +218,9 @@
   genre:
   - '160'
   description: Pregled sadržaja iz zemlje i svijeta prikazanih u emisiji Studio 4. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života.
-- eventId: 2021405
+- eventId:
+  - 2021405
+  - 2022708
   start: 2026-12-28T02:58:00Z
   stop: 2026-12-28T03:42:00Z
   title: Pregled dana
@@ -234,7 +243,9 @@
   genre:
   - '32'
   description: Pregled najnovijih vijesti iz zemlje i svijeta u kratkoj i britkoj formi.
-- eventId: 2021406
+- eventId:
+  - 2021406
+  - 2022709
   start: 2026-12-28T03:43:00Z
   stop: 2026-12-28T03:53:00Z
   title: Vijesti flash
@@ -251,7 +262,9 @@
   genre:
   - '160'
   description: Vijesti iz kulture svakodnevno prate događaje iz različitih područja kulture i umjetnosti.
-- eventId: 2021407
+- eventId:
+  - 2021407
+  - 2022710
   start: 2026-12-28T03:53:00Z
   stop: 2026-12-28T04:00:00Z
   title: Vijesti iz kulture
@@ -268,7 +281,9 @@
   genre:
   - '32'
   description: Najvažnije vijesti iz zemlje i svijeta, brojne reportaže, gostovanja istaknutih stručnjaka i komentatora u Dnevniku 2, u najgledanijoj informativnoj emisiji HTV-a. Uz sportske aktualnosti pogledajte i detaljnu vremensku prognozu za sljedeće dane.
-- eventId: 2021408
+- eventId:
+  - 2021408
+  - 2022711
   start: 2026-12-28T04:00:00Z
   stop: 2026-12-28T04:52:00Z
   title: Dnevnik 2
@@ -294,14 +309,16 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
 - eventId: 1979815
   start: 2026-12-28T04:54:00Z
-  stop: 2026-12-28T04:56:00Z
+  stop: 2026-12-28T04:55:00Z
   title: Vrijeme Svijet danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
   genre:
   - '32'
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
-- eventId: 2021409
+- eventId:
+  - 2021409
+  - 2022712
   start: 2026-12-28T04:55:00Z
   stop: 2026-12-28T04:57:00Z
   title: Vrijeme svijet danas
@@ -318,7 +335,9 @@
   genre:
   - '160'
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
-- eventId: 2021410
+- eventId:
+  - 2021410
+  - 2022713
   start: 2026-12-28T04:57:00Z
   stop: 2026-12-28T05:00:00Z
   title: Bez komentara
@@ -371,7 +390,7 @@
   description: Kratki pregled aktualnosti iz svijeta znanosti.
 - eventId: 1979822
   start: 2026-12-28T05:26:00Z
-  stop: 2026-12-28T05:28:00Z
+  stop: 2026-12-28T05:29:00Z
   title: Bez komentara
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   ageRating: 4
@@ -395,7 +414,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 2021411
+- eventId:
+  - 2021411
+  - 2022714
   start: 2026-12-28T05:29:00Z
   stop: 2026-12-28T05:58:00Z
   title: 'Split: More'
