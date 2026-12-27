@@ -429,7 +429,9 @@
   subtitled: true
   hd: true
   audiodesc: true
-- eventId: 2010882
+- eventId:
+  - 2010882
+  - 2011539
   start: 2027-01-16T23:25:00Z
   stop: 2027-01-16T23:30:00Z
   title: ZDFheute
@@ -437,7 +439,11 @@
   - '32'
   widescreen: true
   subtitled: true
-- eventId: 2010883
+  hd: true
+  audiodesc: true
+- eventId:
+  - 2010883
+  - 2011540
   start: 2027-01-16T23:30:00Z
   stop: 2027-01-17T00:00:00Z
   title: heute-show spezial - Next Stop Köster
@@ -446,3 +452,5 @@
   - '48'
   widescreen: true
   subtitled: true
+  hd: true
+  audiodesc: true
