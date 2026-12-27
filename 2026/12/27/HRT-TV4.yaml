@@ -24,7 +24,7 @@
   - '32'
 - eventId: 1953817
   start: 2026-12-27T00:54:00Z
-  stop: 2026-12-27T00:56:00Z
+  stop: 2026-12-27T00:55:00Z
   title: Vrijeme Europa danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 40 mjesta u Europi - do 18 sati za taj dan, poslije za idući.
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 40 mjesta u Europi - do 18 sati za taj dan, poslije za idući.
@@ -44,6 +44,7 @@
   - 2003218
   - 2003338
   - 2005023
+  - 2007238
   start: 2026-12-27T00:55:00Z
   stop: 2026-12-27T00:57:00Z
   title: Vrijeme Svijet danas
@@ -65,6 +66,7 @@
   - 2003219
   - 2003339
   - 2005024
+  - 2007239
   start: 2026-12-27T00:57:00Z
   stop: 2026-12-27T01:00:00Z
   title: Bez komentara
@@ -87,6 +89,7 @@
   - 2003220
   - 2003340
   - 2005025
+  - 2007240
   start: 2026-12-27T01:00:00Z
   stop: 2026-12-27T01:20:00Z
   title: 'Studio 4: Intervju'
@@ -142,7 +145,7 @@
   - '160'
 - eventId: 1953826
   start: 2026-12-27T02:03:00Z
-  stop: 2026-12-27T02:12:00Z
+  stop: 2026-12-27T02:11:00Z
   title: Vijesti na španjolskom jeziku
   subtitle: Vijesti na španjolskom jeziku namijenjene turistima u Hrvatskoj.
   description: Vijesti na španjolskom jeziku namijenjene turistima u Hrvatskoj.
@@ -158,7 +161,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 2005026
+- eventId:
+  - 2005026
+  - 2007241
   start: 2026-12-27T02:11:00Z
   stop: 2026-12-27T02:13:00Z
   title: Bez komentara
@@ -189,7 +194,10 @@
   title: '#REPORTAŽE: Jasminin rođendanski izlog'
   subtitle: ' '
   description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
-- eventId: 1953829
+- eventId:
+  - 1953829
+  - 2003221
+  - 2003341
   start: 2026-12-27T02:33:00Z
   stop: 2026-12-27T02:36:00Z
   title: '#REPORTAŽE: Jasminin rođendanski izlog'
@@ -198,17 +206,6 @@
   ageRating: 4
   genre:
   - '160'
-- eventId:
-  - 2003221
-  - 2003341
-  start: 2026-12-27T02:33:00Z
-  stop: 2026-12-27T02:37:00Z
-  title: '#REPORTAŽE: Jasminin rođendanski izlog'
-  subtitle: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
-  ageRating: 4
-  genre:
-  - '160'
-  description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
 - eventId: 1953830
   start: 2026-12-27T02:36:00Z
   stop: 2026-12-27T02:40:00Z
@@ -218,7 +215,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 2005027
+- eventId:
+  - 2005027
+  - 2007242
   start: 2026-12-27T02:36:00Z
   stop: 2026-12-27T02:40:00Z
   title: Bez komentara
@@ -251,6 +250,7 @@
   - 2003222
   - 2003342
   - 2005028
+  - 2007243
   start: 2026-12-27T02:40:00Z
   stop: 2026-12-27T03:25:00Z
   title: Pregled dana
