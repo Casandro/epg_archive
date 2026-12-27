@@ -1295,7 +1295,9 @@
   - '151'
   widescreen: true
   subtitled: true
-- eventId: 2022583
+- eventId:
+  - 2022583
+  - 2023293
   start: 2026-12-27T13:32:00Z
   stop: 2026-12-27T14:00:00Z
   title: Náš Karel IV.
@@ -1495,14 +1497,26 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 2023332
+  start: 2026-12-27T16:45:17Z
+  stop: 2026-12-27T16:59:40Z
+  title: 'Černobyl: Stín atomového věku: Zóna dnes'
+  subtitle: Krajina kolem Černobylu se proměnila v jedno z nejzvláštnějších míst Evropy. Lidé odešli z měst a příroda dostala volnou ruku. Vědci tu tak mají unikátní laboratoř pod širým nebem.
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '35'
+  widescreen: true
 - eventId:
   - 1786062
   - 1792044
   start: 2026-12-27T16:55:00Z
   stop: 2026-12-27T17:00:00Z
   title: Předpověď počasí
-  subtitle: Souhrn meteorologických informací uplynulých 24 hodin a prognóza vývoje počasí na příští dny.
+  subtitle: V pondělí bude zataženo až oblačno a od západu občas déšť nebo přeháňky. Ráno a dopoledne budou v polohách nad 600 m, na severu a severovýchodě přechodně i nad 400 m srážky smíšené nebo sněhové. Během
   description: |-
+    dne se bude postupně hranice sněžení zvyšovat a později odpoledne začne srážek a částečně i oblačnosti ubývat. Nejnižší teploty +3 až -2 °C. Nejvyšší teploty 4 až 9 °C, na východě území místy kolem 3 °C, v 1000 m na horách kolem 1 °C. Mírný, přechodně až čerstvý západní až severozápadní vítr, místy s nárazy kolem 55 km/h.
     HDTV
     Zvukový popis
     Skryté titulky
@@ -1512,6 +1526,19 @@
   subtitled: true
   hd: true
   audiodesc: true
+- eventId: 2023333
+  start: 2026-12-27T16:59:40Z
+  stop: 2026-12-27T17:07:21Z
+  title: Předpověď počasí
+  subtitle: V pondělí bude zataženo až oblačno a od západu občas déšť nebo přeháňky. Ráno a dopoledne budou v polohách nad 600 m, na severu a severovýchodě přechodně i nad 400 m srážky smíšené nebo sněhové. Během
+  description: |-
+    dne se bude postupně hranice sněžení zvyšovat a později odpoledne začne srážek a částečně i oblačnosti ubývat. Nejnižší teploty +3 až -2 °C. Nejvyšší teploty 4 až 9 °C, na východě území místy kolem 3 °C, v 1000 m na horách kolem 1 °C. Mírný, přechodně až čerstvý západní až severozápadní vítr, místy s nárazy kolem 55 km/h.
+    HDTV
+    Zvukový popis
+    Skryté titulky
+  genre:
+  - '33'
+  widescreen: true
 - eventId:
   - 1786063
   - 1792045
