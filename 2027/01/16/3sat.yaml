@@ -307,7 +307,9 @@
   widescreen: true
   hd: true
   audiodesc: true
-- eventId: 2007094
+- eventId:
+  - 2007094
+  - 2016310
   start: 2027-01-16T15:00:00Z
   stop: 2027-01-16T16:30:00Z
   title: Marie fängt Feuer - Für immer und ewig
@@ -316,7 +318,11 @@
   - '16'
   widescreen: true
   subtitled: true
-- eventId: 2007095
+  hd: true
+  audiodesc: true
+- eventId:
+  - 2007095
+  - 2016311
   start: 2027-01-16T16:30:00Z
   stop: 2027-01-16T18:00:00Z
   title: Marie fängt Feuer - Vater sein dagegen sehr
@@ -325,7 +331,11 @@
   - '16'
   widescreen: true
   subtitled: true
-- eventId: 2007100
+  hd: true
+  audiodesc: true
+- eventId:
+  - 2007100
+  - 2016329
   start: 2027-01-16T18:00:00Z
   stop: 2027-01-16T18:18:00Z
   title: heute
@@ -333,14 +343,22 @@
   - '32'
   widescreen: true
   subtitled: true
-- eventId: 2007101
+  hd: true
+  audiodesc: true
+- eventId:
+  - 2007101
+  - 2016330
   start: 2027-01-16T18:18:00Z
   stop: 2027-01-16T18:20:00Z
   title: 3sat-Wetter
   genre:
   - '32'
   widescreen: true
-- eventId: 2007102
+  hd: true
+  audiodesc: true
+- eventId:
+  - 2007102
+  - 2016331
   start: 2027-01-16T18:20:00Z
   stop: 2027-01-16T19:00:00Z
   title: BÖSE - Der Joker (1/3)
@@ -348,7 +366,11 @@
   genre:
   - '112'
   widescreen: true
-- eventId: 2007103
+  hd: true
+  audiodesc: true
+- eventId:
+  - 2007103
+  - 2016332
   start: 2027-01-16T19:00:00Z
   stop: 2027-01-16T19:15:00Z
   title: Tagesschau
@@ -356,7 +378,11 @@
   - '32'
   widescreen: true
   subtitled: true
-- eventId: 2007104
+  hd: true
+  audiodesc: true
+- eventId:
+  - 2007104
+  - 2016333
   start: 2027-01-16T19:15:00Z
   stop: 2027-01-16T21:35:00Z
   title: 'Giuseppe Verdi: Nabucco - Aus der Arena von Verona'
@@ -364,7 +390,11 @@
   genre:
   - '112'
   widescreen: true
-- eventId: 2007111
+  hd: true
+  audiodesc: true
+- eventId:
+  - 2007111
+  - 2016334
   start: 2027-01-16T21:35:00Z
   stop: 2027-01-16T22:20:00Z
   title: Arena.Verona.Gänsehaut.
@@ -372,7 +402,11 @@
   genre:
   - '112'
   widescreen: true
-- eventId: 2007112
+  hd: true
+  audiodesc: true
+- eventId:
+  - 2007112
+  - 2016335
   start: 2027-01-16T22:20:00Z
   stop: 2027-01-17T00:00:00Z
   title: Und morgen die ganze Welt
@@ -381,3 +415,5 @@
   - '16'
   widescreen: true
   subtitled: true
+  hd: true
+  audiodesc: true
