@@ -1757,7 +1757,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 2030021
+- eventId:
+  - 2030021
+  - 2031623
   start: 2026-12-27T19:05:03Z
   stop: 2026-12-27T20:30:00Z
   title: Na dosah
@@ -1784,6 +1786,7 @@
 - eventId:
   - 1786070
   - 1792060
+  - 2031624
   start: 2026-12-27T20:30:00Z
   stop: 2026-12-27T21:00:00Z
   title: Objektiv
@@ -1799,6 +1802,7 @@
 - eventId:
   - 1786071
   - 1792065
+  - 2031565
   start: 2026-12-27T21:00:00Z
   stop: 2026-12-27T21:05:00Z
   title: Zprávy
@@ -1823,6 +1827,7 @@
 - eventId:
   - 1786072
   - 1792066
+  - 2031566
   start: 2026-12-27T21:05:00Z
   stop: 2026-12-27T22:00:00Z
   title: 'Historie.cs: Noemovy archy současnosti'
@@ -1851,6 +1856,7 @@
 - eventId:
   - 1786073
   - 1792067
+  - 2031663
   start: 2026-12-27T22:00:00Z
   stop: 2026-12-27T22:32:00Z
   title: Zprávy ve 23
@@ -1866,6 +1872,7 @@
 - eventId:
   - 1786074
   - 1792068
+  - 2031664
   start: 2026-12-27T22:32:00Z
   stop: 2026-12-27T23:00:00Z
   title: Interview ČT24
@@ -1881,6 +1888,7 @@
 - eventId:
   - 1786075
   - 1792069
+  - 2031638
   start: 2026-12-27T23:00:00Z
   stop: 2026-12-27T23:10:00Z
   title: Zprávy
@@ -1907,6 +1915,28 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 2031693
+  start: 2026-12-27T23:10:00Z
+  stop: 2026-12-27T23:34:59Z
+  title: Zajímavosti z regionů
+  subtitle: Události a informace z kraje, v němž žijete.
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '35'
+  widescreen: true
+- eventId: 2031694
+  start: 2026-12-27T23:34:59Z
+  stop: 2026-12-28T00:00:00Z
+  title: Zajímavosti z regionů
+  subtitle: Události a informace z kraje, v němž žijete.
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '35'
+  widescreen: true
 - eventId:
   - 1786077
   - 1792071
