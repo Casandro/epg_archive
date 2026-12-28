@@ -1458,7 +1458,7 @@
   - 2054740
   - 2055880
   start: 2026-12-28T16:00:00Z
-  stop: 2026-12-28T16:05:00Z
+  stop: 2026-12-28T16:03:00Z
   title: Zprávy
   description: |-
     HDTV
@@ -1475,6 +1475,7 @@
   - 1818352
   - 1822708
   - 2056255
+  - 2060383
   start: 2026-12-28T16:03:00Z
   stop: 2026-12-28T16:30:00Z
   title: Studio ČT24
@@ -1517,6 +1518,7 @@
   - 1822709
   - 2055443
   - 2056256
+  - 2060384
   start: 2026-12-28T16:30:00Z
   stop: 2026-12-28T16:33:00Z
   title: Zprávy
@@ -1561,7 +1563,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 2056388
+- eventId:
+  - 2056388
+  - 2060385
   start: 2026-12-28T16:33:00Z
   stop: 2026-12-28T16:54:50Z
   title: Studio ČT24
@@ -1602,7 +1606,9 @@
   genre:
   - '33'
   widescreen: true
-- eventId: 2056403
+- eventId:
+  - 2056403
+  - 2060386
   start: 2026-12-28T16:54:50Z
   stop: 2026-12-28T16:59:50Z
   title: Předpověď počasí
@@ -1671,7 +1677,9 @@
   genre:
   - '35'
   widescreen: true
-- eventId: 2056404
+- eventId:
+  - 2056404
+  - 2060387
   start: 2026-12-28T16:59:50Z
   stop: 2026-12-28T17:55:00Z
   title: 'Speciál ČT24: Americký útok na Kubu'
