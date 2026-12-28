@@ -27,13 +27,13 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 40 mjesta u Europi - do 18 sati za taj dan, poslije za idući.
 - eventId: 2007259
   start: 2026-12-29T01:06:00Z
-  stop: 2026-12-29T01:08:00Z
+  stop: 2026-12-29T01:28:00Z
   title: Vrijeme Svijet danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
   genre:
   - '32'
-  description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
+  description: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života. Prvi, najbrži i najrelevantniji - Studio 4.
 - eventId:
   - 2007260
   - 2054330
@@ -284,7 +284,7 @@
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 2008836
   start: 2026-12-29T05:28:00Z
-  stop: 2026-12-29T06:00:00Z
+  stop: 2026-12-29T05:58:00Z
   title: Otvoreno
   subtitle: Središnji politički talk show HTV-a u kojem se svake večeri od ponedjeljka do četvrtka uz relevantne goste suprotstavljenih stajališta analizira politička tema dana.
   ageRating: 4
@@ -536,13 +536,19 @@
   description: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
 - eventId: 2008843
   start: 2026-12-29T09:47:00Z
-  stop: 2026-12-29T09:57:00Z
+  stop: 2026-12-29T09:55:00Z
   title: 'Studio 4: Znanost'
   subtitle: Kratki pregled aktualnosti iz svijeta znanosti.
   ageRating: 4
   genre:
   - '160'
   description: Kratki pregled aktualnosti iz svijeta znanosti.
+- eventId: 2055979
+  start: 2026-12-29T09:55:00Z
+  stop: 2026-12-29T10:00:00Z
+  title: Bez komentara
+  subtitle: ' '
+  description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId:
   - 2008844
   - 2054532
@@ -1143,13 +1149,19 @@
   description: Pregled sadržaja iz zemlje i svijeta prikazanih u emisiji Studio 4. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života.
 - eventId: 2007327
   start: 2026-12-29T20:45:00Z
-  stop: 2026-12-29T21:13:00Z
+  stop: 2026-12-29T21:11:00Z
   title: 'DW: U dobroj formi'
   subtitle: Emisija Deutsche Wellea o tome kako izbjeći zdravstvene zamke, ostati u dobroj formi neovisno o godinama.
   ageRating: 4
   genre:
   - '160'
   description: Emisija Deutsche Wellea o tome kako izbjeći zdravstvene zamke, ostati u dobroj formi neovisno o godinama.
+- eventId: 2055980
+  start: 2026-12-29T21:11:00Z
+  stop: 2026-12-29T21:15:00Z
+  title: Bez komentara
+  subtitle: ' '
+  description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId:
   - 2007328
   - 2054556
@@ -1163,6 +1175,12 @@
   genre:
   - '160'
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
+- eventId: 2055981
+  start: 2026-12-29T21:15:00Z
+  stop: 2026-12-29T21:45:00Z
+  title: 'Split: More'
+  subtitle: ' '
+  description: Mozaična informativna emisija posvećena bogatstvu našeg Jadranskog mora, obale i priobalja. Donosi zanimljive reportaže o temama vezanim za život na moru i uz njega. Emitira se iz HRT-ovih studija Split, Rijeka, Zadar i Pula.
 - eventId:
   - 2007329
   - 2055373
@@ -1183,6 +1201,12 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 2055982
+  start: 2026-12-29T21:45:00Z
+  stop: 2026-12-29T22:05:00Z
+  title: 'Studio 4: Sportske minute'
+  subtitle: ' '
+  description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
 - eventId: 2007330
   start: 2026-12-29T21:46:00Z
   stop: 2026-12-29T22:06:00Z
@@ -1210,6 +1234,12 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 2055983
+  start: 2026-12-29T22:05:00Z
+  stop: 2026-12-29T22:07:00Z
+  title: '#REPORTAŽE: Tik tok profesor'
+  subtitle: ' '
+  description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
 - eventId: 2007331
   start: 2026-12-29T22:06:00Z
   stop: 2026-12-29T22:08:00Z
@@ -1230,6 +1260,12 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 2055984
+  start: 2026-12-29T22:07:00Z
+  stop: 2026-12-29T22:10:00Z
+  title: Bez komentara
+  subtitle: ' '
+  description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId:
   - 2007332
   - 2054560
