@@ -37,6 +37,7 @@
 - eventId:
   - 2007260
   - 2054330
+  - 2054531
   start: 2026-12-29T01:08:00Z
   stop: 2026-12-29T01:28:00Z
   title: 'Studio 4: Intervju'
@@ -540,7 +541,9 @@
   genre:
   - '160'
   description: Kratki pregled aktualnosti iz svijeta znanosti.
-- eventId: 2008844
+- eventId:
+  - 2008844
+  - 2054532
   start: 2026-12-29T09:57:00Z
   stop: 2026-12-29T10:00:00Z
   title: Bez komentara
@@ -1136,14 +1139,16 @@
   description: Pregled sadržaja iz zemlje i svijeta prikazanih u emisiji Studio 4. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života.
 - eventId: 2007327
   start: 2026-12-29T20:45:00Z
-  stop: 2026-12-29T21:13:00Z
+  stop: 2026-12-29T21:11:00Z
   title: 'DW: U dobroj formi'
   subtitle: Emisija Deutsche Wellea o tome kako izbjeći zdravstvene zamke, ostati u dobroj formi neovisno o godinama.
   ageRating: 4
   genre:
   - '160'
   description: Emisija Deutsche Wellea o tome kako izbjeći zdravstvene zamke, ostati u dobroj formi neovisno o godinama.
-- eventId: 2007328
+- eventId:
+  - 2007328
+  - 2054556
   start: 2026-12-29T21:13:00Z
   stop: 2026-12-29T21:16:00Z
   title: Bez komentara
@@ -1161,6 +1166,14 @@
   genre:
   - '160'
   description: Mozaična informativna emisija posvećena bogatstvu našeg Jadranskog mora, obale i priobalja. Donosi zanimljive reportaže o temama vezanim za život na moru i uz njega. Emitira se iz HRT-ovih studija Split, Rijeka, Zadar i Pula.
+- eventId: 2054557
+  start: 2026-12-29T21:16:00Z
+  stop: 2026-12-29T21:45:00Z
+  title: 'Split: More'
+  subtitle: Mozaična informativna emisija posvećena bogatstvu našeg Jadranskog mora, obale i priobalja. Donosi zanimljive reportaže o temama vezanim za život na moru i uz njega.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 2007330
   start: 2026-12-29T21:46:00Z
   stop: 2026-12-29T22:06:00Z
@@ -1170,6 +1183,14 @@
   genre:
   - '160'
   description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
+- eventId: 2054558
+  start: 2026-12-29T21:46:00Z
+  stop: 2026-12-29T22:05:00Z
+  title: Sportske minute
+  subtitle: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 2007331
   start: 2026-12-29T22:06:00Z
   stop: 2026-12-29T22:08:00Z
@@ -1179,7 +1200,17 @@
   genre:
   - '160'
   description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
-- eventId: 2007332
+- eventId: 2054559
+  start: 2026-12-29T22:06:00Z
+  stop: 2026-12-29T22:08:00Z
+  title: '#REPORTAŽE'
+  subtitle: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId:
+  - 2007332
+  - 2054560
   start: 2026-12-29T22:08:00Z
   stop: 2026-12-29T22:10:00Z
   title: Bez komentara

@@ -1157,20 +1157,11 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 2053031
+- eventId:
+  - 2053031
+  - 2053853
   start: 2026-12-28T14:05:00Z
   stop: 2026-12-28T14:31:00Z
-  title: Studio ČT24
-  subtitle: Aktuální rozhovory na aktuální témata v ČR i ve světě. Možnost přerušení vysílání v důsledku přímých přenosů z významných akcí.
-  description: |-
-    HDTV
-    Skryté titulky
-  genre:
-  - '35'
-  widescreen: true
-- eventId: 2053853
-  start: 2026-12-28T14:05:00Z
-  stop: 2026-12-28T14:30:00Z
   title: Studio ČT24
   subtitle: Aktuální rozhovory na aktuální témata v ČR i ve světě. Možnost přerušení vysílání v důsledku přímých přenosů z významných akcí.
   description: |-
@@ -1250,6 +1241,20 @@
   subtitled: true
   hd: true
 - eventId:
+  - 2054575
+  - 2054596
+  start: 2026-12-28T15:03:00Z
+  stop: 2026-12-28T15:30:00Z
+  title: Zprávy v 16
+  subtitle: Nejdůležitější události dne v ČR i ve světě.
+  description: |-
+    HDTV
+    Znakový jazyk
+    Skryté titulky
+  genre:
+  - '32'
+  widescreen: true
+- eventId:
   - 1818349
   - 1822705
   start: 2026-12-28T15:30:00Z
@@ -1280,8 +1285,36 @@
   subtitled: true
   hd: true
 - eventId:
+  - 2054576
+  - 2054597
+  start: 2026-12-28T15:34:05Z
+  stop: 2026-12-28T15:41:10Z
+  title: Zprávy
+  description: |-
+    HDTV
+    Znakový jazyk
+    Skryté titulky
+  genre:
+  - '32'
+  widescreen: true
+- eventId:
+  - 2054577
+  - 2054598
+  start: 2026-12-28T15:41:10Z
+  stop: 2026-12-28T16:00:00Z
+  title: Studio ČT24
+  subtitle: Aktuální rozhovory na aktuální témata v ČR i ve světě. Možnost přerušení vysílání v důsledku přímých přenosů z významných akcí.
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '35'
+  widescreen: true
+- eventId:
   - 1818351
   - 1822707
+  - 2054578
+  - 2054740
   start: 2026-12-28T16:00:00Z
   stop: 2026-12-28T16:03:00Z
   title: Zprávy
@@ -1349,8 +1382,13 @@
   start: 2026-12-28T16:55:00Z
   stop: 2026-12-28T17:00:00Z
   title: Předpověď počasí
-  subtitle: Souhrn meteorologických informací uplynulých 24 hodin a prognóza vývoje počasí na příští dny.
+  subtitle: |-
+    Proměnlivá, převážně velká oblačnost, hlavně na horách místy sněhové přeháňky.
+    V polohách přibližně pod 700 m, na jihu pod 900 m přeháňky dešťové.
+    Nejvyšší teploty 3 až 8 °C, v 1000 m na horách
   description: |-
+    kolem 0 °C.
+    Mírný, místy přechodně až čerstvý západní vítr s nárazy kolem 55 km/h.
     HDTV
     Zvukový popis
     Skryté titulky
@@ -1371,6 +1409,21 @@
     Skryté titulky
   genre:
   - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId:
+  - 2054579
+  - 2054600
+  start: 2026-12-28T17:00:00Z
+  stop: 2026-12-28T17:55:00Z
+  title: 'Speciál ČT24: Americký útok na Kubu'
+  subtitle: 'Spojené státy zaútočily na vojenská zařízení Kuby. Proč se Donald Trump rozhodl k útoku, bude konflikt eskalovat a může vést ke změně režimu na Kubě? Moderuje: J. Musil.'
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '35'
   widescreen: true
   subtitled: true
   hd: true
@@ -1524,6 +1577,21 @@
   subtitled: true
   hd: true
 - eventId:
+  - 2054580
+  - 2054601
+  start: 2026-12-28T19:15:00Z
+  stop: 2026-12-28T21:00:00Z
+  title: 'Speciál ČT24: Americký útok na Kubu'
+  subtitle: 'Spojené státy zaútočily na vojenská zařízení Kuby. Proč se Donald Trump rozhodl k útoku, bude konflikt eskalovat a může vést ke změně režimu na Kubě? Moderuje: J. Musil.'
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '35'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId:
   - 1818368
   - 1825807
   - 2052756
@@ -1553,6 +1621,20 @@
   - 1825810
   start: 2026-12-28T21:00:00Z
   stop: 2026-12-28T21:05:00Z
+  title: Zprávy
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId:
+  - 2054583
+  - 2054604
+  start: 2026-12-28T21:00:00Z
+  stop: 2026-12-28T21:32:00Z
   title: Zprávy
   description: |-
     HDTV
