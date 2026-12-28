@@ -115,6 +115,7 @@
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 12
 - eventId: 1533172
   start: 2027-01-08T08:45:00Z
   stop: 2027-01-08T09:30:00Z
@@ -124,6 +125,7 @@
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 12
 - eventId: 1533196
   start: 2027-01-08T09:30:00Z
   stop: 2027-01-08T10:15:00Z
@@ -133,10 +135,11 @@
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 6
 - eventId: 1533197
   start: 2027-01-08T10:15:00Z
   stop: 2027-01-08T11:05:00Z
-  title: Giraffe, Erdmännchen & Co. (294)
+  title: Giraffe, Erdmännchen & Co. (294/6)
   subtitle: Ein Fossa am Hochseil - Zoogeschichten aus Frankfurt und Kronberg
   widescreen: true
   subtitled: true
@@ -152,6 +155,8 @@
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '16'
 - eventId: 1533199
   start: 2027-01-08T11:55:00Z
   stop: 2027-01-08T12:10:00Z
@@ -186,13 +191,14 @@
   start: 2027-01-08T13:30:00Z
   stop: 2027-01-08T15:00:00Z
   title: Einmal Bauernhof und zurück
-  subtitle: Spielfilm Deutschland 2014
+  subtitle: Fernsehfilm Deutschland 2014
   genre:
   - '16'
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 6
 - eventId: 1533249
   start: 2027-01-08T15:00:00Z
   stop: 2027-01-08T15:15:00Z

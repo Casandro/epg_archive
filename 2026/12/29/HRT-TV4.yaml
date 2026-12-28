@@ -38,6 +38,7 @@
   - 2007260
   - 2054330
   - 2054531
+  - 2055359
   start: 2026-12-29T01:08:00Z
   stop: 2026-12-29T01:28:00Z
   title: 'Studio 4: Intervju'
@@ -544,6 +545,7 @@
 - eventId:
   - 2008844
   - 2054532
+  - 2055405
   start: 2026-12-29T09:57:00Z
   stop: 2026-12-29T10:00:00Z
   title: Bez komentara
@@ -1139,7 +1141,7 @@
   description: Pregled sadržaja iz zemlje i svijeta prikazanih u emisiji Studio 4. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života.
 - eventId: 2007327
   start: 2026-12-29T20:45:00Z
-  stop: 2026-12-29T21:11:00Z
+  stop: 2026-12-29T21:13:00Z
   title: 'DW: U dobroj formi'
   subtitle: Emisija Deutsche Wellea o tome kako izbjeći zdravstvene zamke, ostati u dobroj formi neovisno o godinama.
   ageRating: 4
@@ -1149,6 +1151,7 @@
 - eventId:
   - 2007328
   - 2054556
+  - 2055372
   start: 2026-12-29T21:13:00Z
   stop: 2026-12-29T21:16:00Z
   title: Bez komentara
@@ -1157,7 +1160,9 @@
   genre:
   - '160'
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
-- eventId: 2007329
+- eventId:
+  - 2007329
+  - 2055373
   start: 2026-12-29T21:16:00Z
   stop: 2026-12-29T21:46:00Z
   title: 'Split: More'
@@ -1191,6 +1196,14 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 2055374
+  start: 2026-12-29T21:46:00Z
+  stop: 2026-12-29T22:06:00Z
+  title: Sportske minute
+  subtitle: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 2007331
   start: 2026-12-29T22:06:00Z
   stop: 2026-12-29T22:08:00Z
@@ -1200,7 +1213,9 @@
   genre:
   - '160'
   description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
-- eventId: 2054559
+- eventId:
+  - 2054559
+  - 2055375
   start: 2026-12-29T22:06:00Z
   stop: 2026-12-29T22:08:00Z
   title: '#REPORTAŽE'
@@ -1211,6 +1226,7 @@
 - eventId:
   - 2007332
   - 2054560
+  - 2055376
   start: 2026-12-29T22:08:00Z
   stop: 2026-12-29T22:10:00Z
   title: Bez komentara

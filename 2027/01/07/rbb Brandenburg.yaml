@@ -83,6 +83,7 @@
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 6
 - eventId: 1498424
   start: 2027-01-07T08:45:00Z
   stop: 2027-01-07T09:30:00Z
@@ -92,6 +93,7 @@
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 12
 - eventId: 1498459
   start: 2027-01-07T09:30:00Z
   stop: 2027-01-07T10:15:00Z
@@ -126,7 +128,7 @@
 - eventId: 1498462
   start: 2027-01-07T11:55:00Z
   stop: 2027-01-07T12:40:00Z
-  title: Grenzenlos köstlich
+  title: Grenzenlos köstlich mit Björn Freitag und Tamina Kallert
   subtitle: Sevilla - eine Stadt voller Geschichte und Genuss
   widescreen: true
   subtitled: true
@@ -142,17 +144,20 @@
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '16'
 - eventId: 1498041
   start: 2027-01-07T13:30:00Z
   stop: 2027-01-07T15:00:00Z
   title: Harry nervt
-  subtitle: Spielfilm Deutschland 2013
+  subtitle: Fernsehfilm Deutschland 2013
   genre:
   - '16'
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 6
 - eventId: 1498091
   start: 2027-01-07T15:00:00Z
   stop: 2027-01-07T15:15:00Z
@@ -170,6 +175,7 @@
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 6
 - eventId: 1498093
   start: 2027-01-07T16:05:00Z
   stop: 2027-01-07T16:53:00Z
@@ -284,6 +290,7 @@
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 6
 - eventId: 1498159
   start: 2027-01-07T20:50:00Z
   stop: 2027-01-07T21:20:00Z
@@ -301,6 +308,8 @@
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '16'
 - eventId: 1498217
   start: 2027-01-07T22:10:00Z
   stop: 2027-01-07T23:00:00Z
@@ -310,11 +319,14 @@
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 12
+  genre:
+  - '16'
 - eventId: 1498218
   start: 2027-01-07T23:00:00Z
   stop: 2027-01-08T00:24:00Z
   title: Mankells Wallander - Vor dem Frost
-  subtitle: Spielfilm Schweden/Deutschland 2005 (Innan Frosten)
+  subtitle: Fernsehfilm Schweden/Deutschland 2005 (Innan Frosten)
   ageRating: 12
   genre:
   - '16'
