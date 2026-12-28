@@ -137,6 +137,7 @@
   - 2049166
   - 2051501
   - 2055908
+  - 2056580
   start: 2026-12-29T01:45:00Z
   stop: 2026-12-29T02:00:00Z
   title: Fillere
@@ -173,6 +174,7 @@
   - 2049167
   - 2051502
   - 2055909
+  - 2056581
   start: 2026-12-29T02:00:00Z
   stop: 2026-12-29T02:55:00Z
   title: CANOTAJ
@@ -208,6 +210,7 @@
   - 2049168
   - 2051503
   - 2055910
+  - 2056582
   start: 2026-12-29T02:55:00Z
   stop: 2026-12-29T03:25:00Z
   title: SPORTS REPLAY
@@ -299,6 +302,7 @@
   - 2049169
   - 2051504
   - 2055911
+  - 2056583
   start: 2026-12-29T03:25:00Z
   stop: 2026-12-29T03:55:00Z
   title: GENERATIA FIT
@@ -382,6 +386,7 @@
   - 2049170
   - 2051505
   - 2055912
+  - 2056584
   start: 2026-12-29T03:55:00Z
   stop: 2026-12-29T04:00:00Z
   title: Imnul României
@@ -417,6 +422,7 @@
   - 2049171
   - 2051506
   - 2055913
+  - 2056585
   start: 2026-12-29T04:00:00Z
   stop: 2026-12-29T05:00:00Z
   title: STADION
@@ -500,6 +506,7 @@
   - 2049172
   - 2051507
   - 2055914
+  - 2056586
   start: 2026-12-29T05:00:00Z
   stop: 2026-12-29T06:30:00Z
   title: CANOTAJ
@@ -678,6 +685,7 @@
   - 2049173
   - 2051508
   - 2055915
+  - 2056587
   start: 2026-12-29T06:30:00Z
   stop: 2026-12-29T07:00:00Z
   title: SPORTS REPLAY
@@ -712,6 +720,7 @@
   - 2049174
   - 2051509
   - 2055916
+  - 2056588
   start: 2026-12-29T07:00:00Z
   stop: 2026-12-29T10:00:00Z
   title: Campionatul European de Volei
@@ -765,7 +774,7 @@
   - '160'
 - eventId: 1906038
   start: 2026-12-29T10:00:00Z
-  stop: 2026-12-29T11:10:00Z
+  stop: 2026-12-29T11:00:00Z
   title: CAMPION LA MICROFON
   subtitle: '  '
   ageRating: 4
@@ -802,6 +811,7 @@
   - 2049175
   - 2051510
   - 2055917
+  - 2056589
   start: 2026-12-29T11:00:00Z
   stop: 2026-12-29T11:10:00Z
   title: JURNAL SPORT
@@ -841,6 +851,7 @@
   - 2049176
   - 2051511
   - 2055918
+  - 2056590
   start: 2026-12-29T11:10:00Z
   stop: 2026-12-29T13:55:00Z
   title: CALARIE
@@ -1047,7 +1058,7 @@
   - '160'
 - eventId: 1906041
   start: 2026-12-29T14:00:00Z
-  stop: 2026-12-29T14:20:00Z
+  stop: 2026-12-29T14:10:00Z
   title: JURNAL SPORT
   subtitle: ' Transmisiune directa  '
   ageRating: 4
@@ -1085,6 +1096,7 @@
   - 2049177
   - 2051512
   - 2055919
+  - 2056591
   start: 2026-12-29T14:10:00Z
   stop: 2026-12-29T15:00:00Z
   title: Arena
@@ -1197,7 +1209,7 @@
   - '160'
 - eventId: 1906044
   start: 2026-12-29T16:00:00Z
-  stop: 2026-12-29T16:55:00Z
+  stop: 2026-12-29T16:10:00Z
   title: JURNAL SPORT
   subtitle: ' Transmisiune directa '
   ageRating: 4
@@ -1241,7 +1253,9 @@
   stop: 2026-12-29T16:55:00Z
   title: In prelungiri
   subtitle: ' *Preluare TVR Timisoara   (Reluare)'
-- eventId: 2055920
+- eventId:
+  - 2055920
+  - 2056592
   start: 2026-12-29T16:10:00Z
   stop: 2026-12-29T16:55:00Z
   title: STADION
@@ -1258,7 +1272,7 @@
   - 1906046
   - 2011495
   start: 2026-12-29T17:00:00Z
-  stop: 2026-12-29T17:30:00Z
+  stop: 2026-12-29T18:30:00Z
   title: Reportazhe
   subtitle: ' * Meci testROMANIA-TURCIAComentator: Alexandru RomanProducator: Mihai DioniseTransmisiune directa '
   ageRating: 4
@@ -1470,7 +1484,7 @@
   - 2041979
   - 2046847
   start: 2026-12-29T19:00:00Z
-  stop: 2026-12-29T19:45:00Z
+  stop: 2026-12-29T22:45:00Z
   title: Farewell Letter
   subtitle: 'Actor: System.Linq.Enumerable+WhereSelectEnumerableIterator''2[MediaPress.Exporter.Common.V2.Model.ExportPerson,System.String]'
   ageRating: 4
@@ -1739,6 +1753,7 @@
   - 2051514
   - 2052216
   - 2055921
+  - 2056593
   start: 2026-12-29T22:45:00Z
   stop: 2026-12-30T01:35:00Z
   title: CALARIE
