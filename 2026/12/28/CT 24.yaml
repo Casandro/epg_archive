@@ -1168,6 +1168,8 @@
 - eventId:
   - 1818345
   - 1822391
+  - 2055870
+  - 2056031
   start: 2026-12-28T14:03:00Z
   stop: 2026-12-28T14:30:00Z
   title: Studio ČT24
@@ -1180,17 +1182,6 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 2055870
-  start: 2026-12-28T14:03:00Z
-  stop: 2026-12-28T14:29:55Z
-  title: Studio ČT24
-  subtitle: 'Témata: Americký útok na Kubu (komentář bezpečnostního experta); Vánoční projev premiéra Babiše (reakce Pirátů).'
-  description: |-
-    HDTV
-    Skryté titulky
-  genre:
-  - '35'
-  widescreen: true
 - eventId:
   - 2053031
   - 2053853
@@ -1240,6 +1231,18 @@
   subtitled: true
   hd: true
 - eventId:
+  - 2056024
+  - 2056032
+  start: 2026-12-28T14:30:00Z
+  stop: 2026-12-28T14:33:03Z
+  title: Zprávy
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '32'
+  widescreen: true
+- eventId:
   - 2053881
   - 2054238
   start: 2026-12-28T14:31:00Z
@@ -1288,6 +1291,19 @@
   subtitled: true
   hd: true
 - eventId:
+  - 2056027
+  - 2056064
+  start: 2026-12-28T14:33:03Z
+  stop: 2026-12-28T15:00:00Z
+  title: Studio ČT24
+  subtitle: 'Témata: Americký útok na Kubu; Ceny pohonných hmot v příštím roce.'
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '35'
+  widescreen: true
+- eventId:
   - 2053882
   - 2054239
   start: 2026-12-28T14:37:00Z
@@ -1315,6 +1331,7 @@
   - 1818348
   - 1822704
   - 2055878
+  - 2056065
   start: 2026-12-28T15:00:00Z
   stop: 2026-12-28T15:30:00Z
   title: Zprávy v 16
@@ -1373,6 +1390,7 @@
   - 1818350
   - 1822706
   - 2055879
+  - 2056066
   start: 2026-12-28T15:33:00Z
   stop: 2026-12-28T16:00:00Z
   title: Studio ČT24
@@ -1438,8 +1456,9 @@
   - 1822707
   - 2054578
   - 2054740
+  - 2055880
   start: 2026-12-28T16:00:00Z
-  stop: 2026-12-28T16:03:00Z
+  stop: 2026-12-28T16:05:00Z
   title: Zprávy
   description: |-
     HDTV
@@ -1452,18 +1471,6 @@
   subtitled: true
   hd: true
   audiodesc: true
-- eventId: 2055880
-  start: 2026-12-28T16:00:00Z
-  stop: 2026-12-28T16:05:00Z
-  title: Zprávy
-  description: |-
-    HDTV
-    Znakový jazyk
-    Zvukový popis
-    Skryté titulky
-  genre:
-  - '32'
-  widescreen: true
 - eventId:
   - 1818352
   - 1822708
@@ -1479,7 +1486,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 2055881
+- eventId:
+  - 2055881
+  - 2056067
   start: 2026-12-28T16:05:00Z
   stop: 2026-12-28T16:31:00Z
   title: Studio ČT24
@@ -1520,7 +1529,9 @@
   subtitled: true
   hd: true
   audiodesc: true
-- eventId: 2055882
+- eventId:
+  - 2055882
+  - 2056068
   start: 2026-12-28T16:31:00Z
   stop: 2026-12-28T16:37:05Z
   title: Zprávy
@@ -1548,7 +1559,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 2055883
+- eventId:
+  - 2055883
+  - 2056069
   start: 2026-12-28T16:37:05Z
   stop: 2026-12-28T16:57:05Z
   title: Studio ČT24
@@ -1581,7 +1594,9 @@
   subtitled: true
   hd: true
   audiodesc: true
-- eventId: 2055999
+- eventId:
+  - 2055999
+  - 2056070
   start: 2026-12-28T16:57:05Z
   stop: 2026-12-28T17:05:40Z
   title: Předpověď počasí
