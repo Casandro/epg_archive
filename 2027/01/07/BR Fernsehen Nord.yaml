@@ -10,6 +10,8 @@
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '16'
 - eventId:
   - 1502985
   - 1720552
@@ -22,6 +24,8 @@
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '16'
 - eventId:
   - 1503010
   - 1720420
@@ -78,6 +82,8 @@
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '144'
 - eventId:
   - 1503044
   - 1720444
@@ -157,6 +163,8 @@
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '144'
 - eventId:
   - 1502821
   - 1720480
@@ -168,6 +176,8 @@
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '144'
 - eventId:
   - 1502822
   - 1720481
@@ -190,6 +200,9 @@
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 6
+  genre:
+  - '16'
 - eventId:
   - 1502844
   - 1720501
@@ -238,18 +251,24 @@
   - 1502877
   - 1721699
   start: 2027-01-07T16:30:00Z
-  stop: 2027-01-07T17:05:00Z
+  stop: 2027-01-07T17:00:00Z
   title: Frankenschau aktuell
   subtitle: 'Moderation: Karin Schubert'
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
-- eventId: 2051623
+- eventId:
+  - 2051623
+  - 2058460
   start: 2027-01-07T17:00:00Z
   stop: 2027-01-07T17:30:00Z
   title: Abendschau
   subtitle: Alles was Bayern bewegt
+  widescreen: true
+  subtitled: true
+  hd: true
+  audiodesc: true
 - eventId:
   - 1502878
   - 1721700
