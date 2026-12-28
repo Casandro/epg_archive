@@ -857,7 +857,7 @@
   - 1818338
   - 1822384
   start: 2026-12-28T12:30:00Z
-  stop: 2026-12-28T12:33:00Z
+  stop: 2026-12-28T12:34:50Z
   title: Zprávy
   description: |-
     HDTV
@@ -884,6 +884,17 @@
   hd: true
 - eventId: 2051907
   start: 2026-12-28T12:34:50Z
+  stop: 2026-12-28T13:00:50Z
+  title: Studio ČT24
+  subtitle: Aktuální rozhovory na aktuální témata v ČR i ve světě. Možnost přerušení vysílání v důsledku přímých přenosů z významných akcí.
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '35'
+  widescreen: true
+- eventId: 2052146
+  start: 2026-12-28T12:34:50Z
   stop: 2026-12-28T13:00:00Z
   title: Studio ČT24
   subtitle: Aktuální rozhovory na aktuální témata v ČR i ve světě. Možnost přerušení vysílání v důsledku přímých přenosů z významných akcí.
@@ -908,6 +919,18 @@
   subtitled: true
   hd: true
 - eventId:
+  - 2052105
+  - 2052147
+  start: 2026-12-28T13:00:50Z
+  stop: 2026-12-28T13:06:50Z
+  title: Zprávy
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '32'
+  widescreen: true
+- eventId:
   - 1818341
   - 1822387
   start: 2026-12-28T13:03:00Z
@@ -922,6 +945,19 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId:
+  - 2052106
+  - 2052148
+  start: 2026-12-28T13:06:50Z
+  stop: 2026-12-28T13:30:00Z
+  title: Studio ČT24
+  subtitle: Aktuální rozhovory na aktuální témata v ČR i ve světě. Možnost přerušení vysílání v důsledku přímých přenosů z významných akcí.
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '35'
+  widescreen: true
 - eventId:
   - 1818342
   - 1822388
@@ -1153,6 +1189,7 @@
 - eventId:
   - 1818357
   - 1822713
+  - 2052421
   start: 2026-12-28T17:03:00Z
   stop: 2026-12-28T17:26:00Z
   title: Studio ČT24
@@ -1168,6 +1205,7 @@
 - eventId:
   - 1818358
   - 1822714
+  - 2052422
   start: 2026-12-28T17:26:00Z
   stop: 2026-12-28T17:55:00Z
   title: Interview ČT24
@@ -1290,6 +1328,7 @@
 - eventId:
   - 1818382
   - 1825811
+  - 2052430
   start: 2026-12-28T21:05:00Z
   stop: 2026-12-28T21:34:37Z
   title: 'Reportéři +: Utahování smyčky'
