@@ -393,7 +393,7 @@
   - 1406110
   - 1418105
   start: 2026-12-28T18:00:00Z
-  stop: 2026-12-28T18:20:00Z
+  stop: 2026-12-28T18:19:00Z
   title: heute
   genre:
   - '32'
@@ -410,7 +410,9 @@
 
     Moderation: Jana Pareigis
     HD-Produktion
-- eventId: 2056707
+- eventId:
+  - 2056707
+  - 2063320
   start: 2026-12-28T18:19:00Z
   stop: 2026-12-28T18:20:00Z
   title: Wetter
@@ -422,11 +424,13 @@
   - '32'
   widescreen: true
   subtitled: true
+  hd: true
+  audiodesc: true
 - eventId:
   - 1406111
   - 1418106
   start: 2026-12-28T18:20:00Z
-  stop: 2026-12-28T18:25:00Z
+  stop: 2026-12-28T18:35:00Z
   title: ZDF spezial
   genre:
   - '32'
@@ -463,7 +467,9 @@
     Kamera: Ludwig Schwittag, Mathias Windrath
 
     HD-Produktion
-- eventId: 2056708
+- eventId:
+  - 2056708
+  - 2063331
   start: 2026-12-28T18:35:00Z
   stop: 2026-12-28T19:25:00Z
   title: Megacitys - Wenn es Nacht wird in Nairobi
@@ -480,6 +486,8 @@
   - '128'
   widescreen: true
   subtitled: true
+  hd: true
+  audiodesc: true
 - eventId:
   - 1406113
   - 1418108
@@ -511,7 +519,9 @@
     Schnitt: Ueli Christen, Mona Bräuer
     Musik: Christoph M. Kaiser, Julian Maas
     HD-Produktion
-- eventId: 2056709
+- eventId:
+  - 2056709
+  - 2063332
   start: 2026-12-28T19:25:00Z
   stop: 2026-12-28T20:00:00Z
   title: Die falsche Tochter
@@ -538,6 +548,8 @@
   - '21'
   widescreen: true
   subtitled: true
+  hd: true
+  audiodesc: true
 - eventId:
   - 1406114
   - 1418109
@@ -569,7 +581,9 @@
     Schnitt: Ueli Christen, Mona Bräuer
     Musik: Christoph M. Kaiser, Julian Maas
     HD-Produktion
-- eventId: 2056710
+- eventId:
+  - 2056710
+  - 2063334
   start: 2026-12-28T20:00:00Z
   stop: 2026-12-28T20:50:00Z
   title: Die falsche Tochter
@@ -596,6 +610,8 @@
   - '21'
   widescreen: true
   subtitled: true
+  hd: true
+  audiodesc: true
 - eventId:
   - 1406115
   - 1418110
@@ -627,7 +643,9 @@
     Schnitt: Ueli Christen, Mona Bräuer
     Musik: Christoph M. Kaiser, Julian Maas
     HD-Produktion
-- eventId: 2056711
+- eventId:
+  - 2056711
+  - 2063335
   start: 2026-12-28T20:50:00Z
   stop: 2026-12-28T21:35:00Z
   title: Die falsche Tochter
@@ -654,6 +672,8 @@
   - '21'
   widescreen: true
   subtitled: true
+  hd: true
+  audiodesc: true
 - eventId:
   - 1408586
   - 1418000
@@ -672,7 +692,9 @@
 
     Moderation: Dunja Hayali
     HD-Produktion
-- eventId: 2056687
+- eventId:
+  - 2056687
+  - 2063338
   start: 2026-12-28T21:35:00Z
   stop: 2026-12-28T22:05:00Z
   title: heute journal
@@ -690,6 +712,8 @@
   - '32'
   widescreen: true
   subtitled: true
+  hd: true
+  audiodesc: true
 - eventId:
   - 1408587
   - 1418001
@@ -719,7 +743,9 @@
     Schnitt: Rickard Krantz
     Musik: Steffen Thum
     HD-Produktion
-- eventId: 2056688
+- eventId:
+  - 2056688
+  - 2063339
   start: 2026-12-28T22:05:00Z
   stop: 2026-12-29T00:25:00Z
   title: Stockholm Bloodbath
@@ -745,3 +771,4 @@
   - '16'
   widescreen: true
   subtitled: true
+  hd: true
