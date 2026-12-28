@@ -135,6 +135,7 @@
   - 2034547
   - 2038486
   - 2039920
+  - 2041441
   start: 2026-12-28T01:27:00Z
   stop: 2026-12-28T01:58:00Z
   title: Fino i vino
@@ -201,6 +202,7 @@
   - 2034548
   - 2038487
   - 2039921
+  - 2041442
   start: 2026-12-28T01:58:00Z
   stop: 2026-12-28T02:02:00Z
   title: '#REPORTAŽE'
@@ -241,6 +243,7 @@
   - 2034549
   - 2038488
   - 2039922
+  - 2041443
   start: 2026-12-28T02:02:00Z
   stop: 2026-12-28T02:12:00Z
   title: Vijesti flash
@@ -288,6 +291,7 @@
   - 2034550
   - 2038489
   - 2039923
+  - 2041444
   start: 2026-12-28T02:12:00Z
   stop: 2026-12-28T02:20:00Z
   title: Vijesti na engleskom jeziku
@@ -335,6 +339,7 @@
   - 2034551
   - 2038490
   - 2039924
+  - 2041445
   start: 2026-12-28T02:20:00Z
   stop: 2026-12-28T02:28:00Z
   title: Vijesti na španjolskom jeziku
@@ -391,6 +396,7 @@
   - 2034552
   - 2038491
   - 2039925
+  - 2041446
   start: 2026-12-28T02:28:00Z
   stop: 2026-12-28T02:30:00Z
   title: Bez komentara
@@ -429,6 +435,7 @@
   - 2034553
   - 2038492
   - 2039926
+  - 2041447
   start: 2026-12-28T02:30:00Z
   stop: 2026-12-28T02:50:00Z
   title: 'Studio 4: U fokusu'
@@ -460,6 +467,7 @@
   - 2034554
   - 2038493
   - 2039927
+  - 2041448
   start: 2026-12-28T02:50:00Z
   stop: 2026-12-28T02:53:00Z
   title: '#REPORTAŽE'
@@ -482,6 +490,7 @@
   - 2034555
   - 2038494
   - 2039928
+  - 2041449
   start: 2026-12-28T02:53:00Z
   stop: 2026-12-28T02:57:00Z
   title: Bez komentara
@@ -514,6 +523,7 @@
   - 2034556
   - 2038495
   - 2039929
+  - 2041450
   start: 2026-12-28T02:57:00Z
   stop: 2026-12-28T03:42:00Z
   title: Pregled dana
@@ -566,6 +576,7 @@
   - 2034557
   - 2038496
   - 2039930
+  - 2041721
   start: 2026-12-28T03:42:00Z
   stop: 2026-12-28T03:52:00Z
   title: Vijesti flash
@@ -617,6 +628,7 @@
   - 2034558
   - 2038497
   - 2039931
+  - 2041722
   start: 2026-12-28T03:52:00Z
   stop: 2026-12-28T03:59:00Z
   title: Vijesti iz kulture
@@ -654,6 +666,7 @@
   - 2034559
   - 2038498
   - 2039932
+  - 2041723
   start: 2026-12-28T03:59:00Z
   stop: 2026-12-28T04:52:00Z
   title: Dnevnik 2
@@ -683,7 +696,7 @@
   start: 2026-12-28T04:52:00Z
   stop: 2026-12-28T04:53:00Z
   title: Vrijeme RH danas
-  subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
+  subtitle: Najvažnije vijesti iz zemlje i svijeta, brojne reportaže, gostovanja istaknutih stručnjaka i komentatora u Dnevniku 2, u najgledanijoj informativnoj emisiji HTV-a.
   ageRating: 4
   genre:
   - '32'
@@ -702,9 +715,17 @@
   genre:
   - '32'
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
+- eventId: 2041724
+  start: 2026-12-28T04:53:00Z
+  stop: 2026-12-28T04:54:00Z
+  title: Vrijeme RH danas
+  subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
+  ageRating: 4
+  genre:
+  - '32'
 - eventId: 1979815
   start: 2026-12-28T04:54:00Z
-  stop: 2026-12-28T04:56:00Z
+  stop: 2026-12-28T04:55:00Z
   title: Vrijeme Svijet danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
@@ -728,6 +749,14 @@
   title: Vrijeme svijet danas
   subtitle: ' '
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
+- eventId: 2042233
+  start: 2026-12-28T04:55:00Z
+  stop: 2026-12-28T04:57:00Z
+  title: Vrijeme Svijet danas
+  subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
+  ageRating: 4
+  genre:
+  - '32'
 - eventId:
   - 1979816
   - 2022017
@@ -760,11 +789,15 @@
   - 2032813
   - 2032988
   - 2033634
+  - 2042234
   start: 2026-12-28T04:57:00Z
   stop: 2026-12-28T05:00:00Z
   title: Bez komentara
-  subtitle: ' '
+  subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 2034022
   - 2034284
@@ -816,6 +849,7 @@
   - 2034562
   - 2038501
   - 2039935
+  - 2041726
   start: 2026-12-28T05:18:00Z
   stop: 2026-12-28T05:20:00Z
   title: Bez komentara
@@ -835,7 +869,7 @@
   description: Kratki pregled aktualnosti iz svijeta znanosti.
 - eventId: 1979822
   start: 2026-12-28T05:26:00Z
-  stop: 2026-12-28T05:28:00Z
+  stop: 2026-12-28T05:29:00Z
   title: 'Bez komentara: Paragvaj - poplave'
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   ageRating: 4
@@ -889,6 +923,14 @@
   title: 'Split: More'
   subtitle: ' '
   description: Mozaična informativna emisija posvećena bogatstvu našeg Jadranskog mora, obale i priobalja. Donosi zanimljive reportaže o temama vezanim za život na moru i uz njega. Emitira se iz HRT-ovih studija Split, Rijeka, Zadar i Pula.
+- eventId: 2042235
+  start: 2026-12-28T05:29:00Z
+  stop: 2026-12-28T06:00:00Z
+  title: 'Split: More'
+  subtitle: Mozaična informativna emisija posvećena bogatstvu našeg Jadranskog mora, obale i priobalja. Donosi zanimljive reportaže o temama vezanim za život na moru i uz njega.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1979824
   start: 2026-12-28T06:00:00Z
   stop: 2026-12-28T06:10:00Z
@@ -913,6 +955,7 @@
   - 2034564
   - 2038503
   - 2039937
+  - 2041474
   start: 2026-12-28T06:10:00Z
   stop: 2026-12-28T06:15:00Z
   title: Poslovne vijesti
@@ -936,6 +979,7 @@
   - 2034565
   - 2038504
   - 2039938
+  - 2041475
   start: 2026-12-28T06:15:00Z
   stop: 2026-12-28T06:22:00Z
   title: Vijesti iz kulture
@@ -950,6 +994,7 @@
   - 2034566
   - 2038505
   - 2039939
+  - 2041476
   start: 2026-12-28T06:22:00Z
   stop: 2026-12-28T06:23:00Z
   title: Vrijeme RH danas
@@ -964,6 +1009,7 @@
   - 2034567
   - 2038506
   - 2039940
+  - 2041477
   start: 2026-12-28T06:23:00Z
   stop: 2026-12-28T06:24:00Z
   title: Vrijeme Europa danas
@@ -1194,6 +1240,7 @@
   - 2034568
   - 2038507
   - 2039941
+  - 2041478
   start: 2026-12-28T09:50:00Z
   stop: 2026-12-28T10:00:00Z
   title: 'Studio 4: Znanost'
@@ -1550,6 +1597,7 @@
   - 2034569
   - 2038508
   - 2039942
+  - 2041451
   start: 2026-12-28T16:11:00Z
   stop: 2026-12-28T16:12:00Z
   title: Vrijeme RH danas
@@ -1627,6 +1675,7 @@
   - 2034570
   - 2038509
   - 2039943
+  - 2041452
   start: 2026-12-28T16:48:00Z
   stop: 2026-12-28T16:57:00Z
   title: 'Studio 4: Sport'
@@ -1650,6 +1699,7 @@
   - 2034571
   - 2038510
   - 2039944
+  - 2041453
   start: 2026-12-28T16:57:00Z
   stop: 2026-12-28T17:00:00Z
   title: Bez komentara
