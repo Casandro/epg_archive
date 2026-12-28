@@ -2420,7 +2420,7 @@
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 1979905
   start: 2026-12-28T23:00:00Z
-  stop: 2026-12-28T23:10:00Z
+  stop: 2026-12-28T23:11:00Z
   title: Vijesti flash
   subtitle: Pregled najnovijih vijesti iz zemlje i svijeta u kratkoj i britkoj formi.
   ageRating: 4
@@ -2439,7 +2439,9 @@
   genre:
   - '160'
   description: Vijesti iz kulture svakodnevno prate događaje iz različitih područja kulture i umjetnosti.
-- eventId: 2066190
+- eventId:
+  - 2066190
+  - 2066657
   start: 2026-12-28T23:11:00Z
   stop: 2026-12-28T23:20:00Z
   title: Vijesti iz kulture
@@ -2457,7 +2459,9 @@
   genre:
   - '160'
   description: Mozaična informativna emisija posvećena bogatstvu našeg Jadranskog mora, obale i priobalja. Donosi zanimljive reportaže o temama vezanim za život na moru i uz njega. Emitira se iz HRT-ovih studija Split, Rijeka, Zadar i Pula.
-- eventId: 2066191
+- eventId:
+  - 2066191
+  - 2066658
   start: 2026-12-28T23:20:00Z
   stop: 2026-12-28T23:47:00Z
   title: 'Split: More'
@@ -2475,7 +2479,9 @@
   genre:
   - '32'
   description: Ekipe HTV-a iz svih hrvatskih županija donose najzanimljivije aktualne događaje i priče iz cijele zemlje, a tu je i detaljna regionalna vremenska prognoza.
-- eventId: 2066192
+- eventId:
+  - 2066192
+  - 2066659
   start: 2026-12-28T23:50:00Z
   stop: 2026-12-29T00:10:00Z
   title: Regionalni dnevnik
