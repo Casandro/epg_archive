@@ -197,17 +197,11 @@
   description: In dieser Stunde erwarten Sie diverse Highlights.
   genre:
   - '166'
-- eventId: 1972009
+- eventId:
+  - 1972009
+  - 2054869
   start: 2026-12-28T13:00:00Z
   stop: 2026-12-28T16:25:00Z
-  title: Börsen Boutique
-  subtitle: 1-2-3.tv Programmvorschau 28.12.2026, 14-15 Uhr
-  description: In dieser Stunde erwarten Sie diverse Highlights.
-  genre:
-  - '166'
-- eventId: 2054869
-  start: 2026-12-28T13:00:00Z
-  stop: 2026-12-28T14:00:00Z
   title: Börsen Boutique
   subtitle: 1-2-3.tv Programmvorschau 28.12.2026, 14-15 Uhr
   description: In dieser Stunde erwarten Sie diverse Highlights.
@@ -247,6 +241,7 @@
   - 1972037
   - 2027360
   - 2042417
+  - 2059548
   start: 2026-12-28T16:25:00Z
   stop: 2026-12-28T17:35:00Z
   title: Schlager Total
@@ -270,6 +265,11 @@
   stop: 2026-12-28T18:05:00Z
   title: Teleshopping
   subtitle: Teleshopping
+- eventId: 2059656
+  start: 2026-12-28T17:35:00Z
+  stop: 2026-12-28T18:00:00Z
+  title: Teleshopping
+  subtitle: Teleshopping
 - eventId:
   - 2017390
   - 2055036
@@ -284,6 +284,7 @@
   - 1972062
   - 2027381
   - 2042419
+  - 2059657
   start: 2026-12-28T18:05:00Z
   stop: 2026-12-28T18:40:00Z
   title: Unvergessene Legenden - Bianca
@@ -293,6 +294,7 @@
   - 1972063
   - 2027382
   - 2042420
+  - 2059658
   start: 2026-12-28T18:40:00Z
   stop: 2026-12-28T19:15:00Z
   title: Teleshopping
@@ -311,6 +313,7 @@
   - 1972064
   - 2027383
   - 2042421
+  - 2059659
   start: 2026-12-28T19:15:00Z
   stop: 2026-12-28T21:10:00Z
   title: Zärtliche Chaoten
@@ -340,6 +343,7 @@
   - 1972084
   - 2027396
   - 2042422
+  - 2059661
   start: 2026-12-28T21:10:00Z
   stop: 2026-12-28T21:45:00Z
   title: Teleshopping
@@ -348,6 +352,7 @@
   - 1972085
   - 2027397
   - 2042423
+  - 2059662
   start: 2026-12-28T21:45:00Z
   stop: 2026-12-28T22:20:00Z
   title: Schlager Gold - Daniela Alfinito
@@ -367,6 +372,7 @@
   - 1972086
   - 2027398
   - 2042424
+  - 2059663
   start: 2026-12-28T22:20:00Z
   stop: 2026-12-28T23:15:00Z
   title: Teleshopping
@@ -379,7 +385,9 @@
   description: In dieser Stunde erwarten Sie diverse Highlights.
   genre:
   - '166'
-- eventId: 1972087
+- eventId:
+  - 1972087
+  - 2059664
   start: 2026-12-28T23:15:00Z
   stop: 2026-12-29T01:00:00Z
   title: Das verrückte Strandhotel
