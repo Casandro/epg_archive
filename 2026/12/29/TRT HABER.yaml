@@ -171,12 +171,14 @@
   widescreen: true
 - eventId: 1980989
   start: 2026-12-29T17:00:00Z
-  stop: 2026-12-29T18:00:00Z
+  stop: 2026-12-29T17:45:00Z
   title: Ana Haber 20
   subtitle: Türkiye ve dünya gündeminde öne çıkan haberler... TRT Haber'in deneyimli ekiplerinin hazırladığı Ana Haber Bülteni ile ekranlara geliyor...
   description: Ana Haber'de Türkiye'den ve dünyadan günün öne çıkan gelişmeleri, önemli olaylar ve son dakika haberleri ekrana taşınıyor. Siyasetten ekonomiye, toplumsal yaşamdan uluslararası gelişmelere kadar gündemin nabzı tutuluyor.
   widescreen: true
-- eventId: 1980990
+- eventId:
+  - 1980990
+  - 2060396
   start: 2026-12-29T17:45:00Z
   stop: 2026-12-29T20:00:00Z
   title: Birinci Sayfa
@@ -193,7 +195,9 @@
   title: Birinci Sayfa
   subtitle: Gündeme dair önemli başlıklar, muhabir bağlantıları, alanında uzman konuklarla mercek altına alınıyor...
   description: Gündeme dair önemli başlıklar, muhabir bağlantıları, alanında uzman konuklarla mercek altına alınıyor...
-- eventId: 1981021
+- eventId:
+  - 1981021
+  - 2060397
   start: 2026-12-29T20:00:00Z
   stop: 2026-12-29T21:50:00Z
   title: Gece Bakışı
@@ -210,6 +214,13 @@
   start: 2026-12-29T21:50:00Z
   stop: 2026-12-29T21:55:00Z
   title: Almanak 2026
+- eventId: 2060398
+  start: 2026-12-29T21:50:00Z
+  stop: 2026-12-29T22:00:00Z
+  title: Almanak 2026
+  subtitle: Yıl boyunca Türkiye ve dünyada yaşanan önemli gelişmeler..
+  description: Siyasetten sanata, ekonomiden spora Türkiye ve dünyada yaşananlar.. Sevinçler, hüzünler, yıla damga vuranlar..
+  widescreen: true
 - eventId:
   - 1981049
   - 2044350
@@ -218,12 +229,15 @@
   title: Hava Durumu
   subtitle: Türkiye ile dünya merkezlerine dair hava tahmin raporu...
   description: Türkiye ile dünya merkezlerine dair hava tahmin raporu...
-- eventId: 1981050
+- eventId:
+  - 1981050
+  - 2060399
   start: 2026-12-29T22:00:00Z
   stop: 2026-12-30T00:55:00Z
   title: Gün Sonu
   subtitle: Günün sonunda dünün ve yarının gündemine dair haberler, canlı bağlantılar, dosya haberlerle ve alanında uzman konukların değerlendirmeleriyle izleyiciye aktarılıyor...
   description: Günün sonunda dünün ve yarının gündemine dair haberler, canlı bağlantılar, dosya haberlerle ve alanında uzman konukların değerlendirmeleriyle izleyiciye aktarılıyor...
+  widescreen: true
 - eventId: 2056648
   start: 2026-12-29T22:55:00Z
   stop: 2026-12-29T23:00:00Z
