@@ -151,7 +151,7 @@
   hd: true
 - eventId: 1960738
   start: 2026-12-30T05:25:00Z
-  stop: 2026-12-30T05:40:00Z
+  stop: 2026-12-30T06:00:00Z
   title: Couleurs locales
   description: (Rediffusion) 2026 (3/11) (Suisse Romande-2026)
   genre:
@@ -170,7 +170,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1905273
+- eventId:
+  - 1905273
+  - 2056325
   start: 2026-12-30T06:00:00Z
   stop: 2026-12-30T08:45:00Z
   title: RTS Info
@@ -228,8 +230,17 @@
   hd: true
 - eventId: 1909644
   start: 2026-12-30T12:10:00Z
-  stop: 2026-12-30T12:24:00Z
+  stop: 2026-12-30T12:23:00Z
   title: 12h45
+  genre:
+  - '33'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2056327
+  start: 2026-12-30T12:23:00Z
+  stop: 2026-12-30T12:25:00Z
+  title: Météo
   genre:
   - '33'
   widescreen: true
@@ -315,12 +326,21 @@
   hd: true
 - eventId: 1935048
   start: 2026-12-30T21:46:00Z
-  stop: 2026-12-30T21:48:00Z
+  stop: 2026-12-30T21:49:00Z
   title: Swiss Loto
   widescreen: true
   hd: true
 - eventId: 1935049
   start: 2026-12-30T21:48:00Z
+  stop: 2026-12-30T21:50:00Z
+  title: Zap RTS Sport
+  genre:
+  - '64'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2056328
+  start: 2026-12-30T21:49:00Z
   stop: 2026-12-30T21:50:00Z
   title: Zap RTS Sport
   genre:
