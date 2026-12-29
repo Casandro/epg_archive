@@ -13,7 +13,7 @@
   description: ' (2027)'
 - eventId: 2064021
   start: 2027-01-01T04:00:00Z
-  stop: 2027-01-01T05:00:00Z
+  stop: 2027-01-01T04:30:00Z
   title: Program Artistic Special.
   subtitle: Teleshoppingové pásmo
   ageRating: 12
@@ -23,6 +23,7 @@
   - 1962933
   - 2077156
   - 2081094
+  - 2091400
   start: 2027-01-01T04:30:00Z
   stop: 2027-01-01T04:45:00Z
   title: Horoskopy
@@ -35,6 +36,7 @@
   - 1962934
   - 2077157
   - 2081095
+  - 2091401
   start: 2027-01-01T04:45:00Z
   stop: 2027-01-01T05:00:00Z
   title: Teleshoppingové pásmo
@@ -52,7 +54,9 @@
   genre:
   - '32'
   description: Relácia, v ktorej sa dozviete ako riešiť problémy a nájsť zmysel života. (2027)
-- eventId: 2064022
+- eventId:
+  - 2064022
+  - 2085142
   start: 2027-01-01T05:00:00Z
   stop: 2027-01-01T06:40:00Z
   title: Stirile TV8 cu Angela Gonta.
@@ -60,10 +64,6 @@
   ageRating: 12
   genre:
   - '128'
-- eventId: 2085142
-  start: 2027-01-01T05:00:00Z
-  stop: 2027-01-01T06:00:00Z
-  title: Stirile TV8 cu Angela Gonta.
 - eventId:
   - 2064024
   - 2078747
@@ -75,6 +75,7 @@
   - 1962986
   - 2077158
   - 2081096
+  - 2091402
   start: 2027-01-01T06:40:00Z
   stop: 2027-01-01T07:30:00Z
   title: Teleshoppingové pásmo
@@ -87,6 +88,7 @@
   - 1962987
   - 2077159
   - 2081097
+  - 2091403
   start: 2027-01-01T07:30:00Z
   stop: 2027-01-01T07:45:00Z
   title: Teleshoppingové pásmo
@@ -99,6 +101,7 @@
   - 1962988
   - 2077160
   - 2081098
+  - 2091404
   start: 2027-01-01T07:45:00Z
   stop: 2027-01-01T08:00:00Z
   title: Horoskopy
@@ -114,7 +117,7 @@
   ageRating: 12
 - eventId: 2064025
   start: 2027-01-01T08:00:00Z
-  stop: 2027-01-01T10:30:00Z
+  stop: 2027-01-01T09:40:00Z
   title: Program Artistic Special.
   subtitle: Klenot TV
   ageRating: 12
@@ -124,6 +127,7 @@
   - 1963012
   - 2077161
   - 2081099
+  - 2091405
   start: 2027-01-01T09:40:00Z
   stop: 2027-01-01T10:00:00Z
   title: Teleshoppingové pásmo
@@ -136,6 +140,7 @@
   - 1963013
   - 2077162
   - 2081100
+  - 2091406
   start: 2027-01-01T10:00:00Z
   stop: 2027-01-01T11:40:00Z
   title: O Zdraví
@@ -155,6 +160,7 @@
   - 1963014
   - 2077163
   - 2081101
+  - 2091407
   start: 2027-01-01T11:40:00Z
   stop: 2027-01-01T12:00:00Z
   title: Teleshoppingové pásmo
@@ -171,7 +177,7 @@
   description: ' (2026)'
 - eventId: 2063935
   start: 2027-01-01T12:00:00Z
-  stop: 2027-01-01T13:55:00Z
+  stop: 2027-01-01T13:40:00Z
   title: A fost odata ca-n povesti... Revelion 2027.
   subtitle: Vianočný program
   ageRating: 12
@@ -181,6 +187,7 @@
   - 1962991
   - 2077164
   - 2081102
+  - 2091408
   start: 2027-01-01T13:40:00Z
   stop: 2027-01-01T13:55:00Z
   title: Teleshoppingové pásmo
@@ -211,7 +218,7 @@
   description: Relácia, v ktorej sa dozviete ako riešiť problémy a nájsť zmysel života. (2027)
 - eventId: 2063936
   start: 2027-01-01T14:00:00Z
-  stop: 2027-01-01T16:00:00Z
+  stop: 2027-01-01T15:40:00Z
   title: Program Artistic Special.
   subtitle: Relácia, v ktorej sa dozviete ako riešiť problémy a nájsť zmysel života.
   ageRating: 12
@@ -221,6 +228,7 @@
   - 1962994
   - 2077166
   - 2081103
+  - 2091409
   start: 2027-01-01T15:40:00Z
   stop: 2027-01-01T16:00:00Z
   title: Teleshoppingové pásmo
@@ -240,7 +248,7 @@
   description: Relácia, v ktorej sa dozviete ako riešiť problémy a nájsť zmysel života. (2027)
 - eventId: 2063941
   start: 2027-01-01T16:00:00Z
-  stop: 2027-01-01T17:00:00Z
+  stop: 2027-01-01T17:30:00Z
   title: Т/с "В чём вина Фатмагюль?".
   subtitle: Relácia, v ktorej sa dozviete ako riešiť problémy a nájsť zmysel života.
   ageRating: 12
@@ -257,6 +265,7 @@
   - 1962996
   - 2077167
   - 2081104
+  - 2091410
   start: 2027-01-01T17:30:00Z
   stop: 2027-01-01T19:00:00Z
   title: Klenot TV
@@ -275,6 +284,7 @@
   - 1962936
   - 2077168
   - 2081105
+  - 2091411
   start: 2027-01-01T19:00:00Z
   stop: 2027-01-01T21:00:00Z
   title: Vianočný program
@@ -294,6 +304,7 @@
   - 1963135
   - 2077169
   - 2081106
+  - 2091412
   start: 2027-01-01T21:00:00Z
   stop: 2027-01-01T23:00:00Z
   title: Ezoterická poradňa
@@ -313,6 +324,7 @@
   - 1989855
   - 2077170
   - 2081107
+  - 2091413
   start: 2027-01-01T23:00:00Z
   stop: 2027-01-01T23:20:00Z
   title: Teleshoppingové pásmo
@@ -325,6 +337,7 @@
   - 1989856
   - 2077171
   - 2081108
+  - 2091414
   start: 2027-01-01T23:20:00Z
   stop: 2027-01-02T04:00:00Z
   title: Nočné vysielanie pre pánov
