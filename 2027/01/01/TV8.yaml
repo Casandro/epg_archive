@@ -9,20 +9,32 @@
   ageRating: 12
 - eventId: 2064021
   start: 2027-01-01T04:00:00Z
-  stop: 2027-01-01T05:00:00Z
+  stop: 2027-01-01T04:30:00Z
   title: Program Artistic Special.
-- eventId: 1962933
+  subtitle: Teleshoppingové pásmo
+  ageRating: 12
+  genre:
+  - '32'
+- eventId:
+  - 1962933
+  - 2077156
   start: 2027-01-01T04:30:00Z
   stop: 2027-01-01T04:45:00Z
   title: Horoskopy
   ageRating: 12
   genre:
   - '32'
-- eventId: 1962934
+  subtitle: Horoskopy
+- eventId:
+  - 1962934
+  - 2077157
   start: 2027-01-01T04:45:00Z
   stop: 2027-01-01T05:00:00Z
   title: Teleshoppingové pásmo
   ageRating: 12
+  subtitle: Teleshoppingové pásmo
+  genre:
+  - '32'
 - eventId: 1962935
   start: 2027-01-01T05:00:00Z
   stop: 2027-01-01T06:40:00Z
@@ -33,29 +45,46 @@
   - '32'
 - eventId: 2064022
   start: 2027-01-01T05:00:00Z
-  stop: 2027-01-01T06:00:00Z
+  stop: 2027-01-01T06:40:00Z
   title: Stirile TV8 cu Angela Gonta.
+  subtitle: Relácia, v ktorej sa dozviete ako riešiť problémy a nájsť zmysel života.
+  ageRating: 12
+  genre:
+  - '128'
 - eventId: 2064024
   start: 2027-01-01T06:00:00Z
   stop: 2027-01-01T08:00:00Z
   title: Program Artistic Special.
-- eventId: 1962986
+- eventId:
+  - 1962986
+  - 2077158
   start: 2027-01-01T06:40:00Z
   stop: 2027-01-01T07:30:00Z
   title: Teleshoppingové pásmo
   ageRating: 12
-- eventId: 1962987
+  subtitle: Teleshoppingové pásmo
+  genre:
+  - '32'
+- eventId:
+  - 1962987
+  - 2077159
   start: 2027-01-01T07:30:00Z
   stop: 2027-01-01T07:45:00Z
   title: Teleshoppingové pásmo
   ageRating: 12
-- eventId: 1962988
+  subtitle: Teleshoppingové pásmo
+  genre:
+  - '32'
+- eventId:
+  - 1962988
+  - 2077160
   start: 2027-01-01T07:45:00Z
   stop: 2027-01-01T08:00:00Z
   title: Horoskopy
   ageRating: 12
   genre:
   - '32'
+  subtitle: Horoskopy
 - eventId: 1962989
   start: 2027-01-01T08:00:00Z
   stop: 2027-01-01T09:40:00Z
@@ -63,29 +92,46 @@
   ageRating: 12
 - eventId: 2064025
   start: 2027-01-01T08:00:00Z
-  stop: 2027-01-01T10:30:00Z
+  stop: 2027-01-01T09:40:00Z
   title: Program Artistic Special.
-- eventId: 1963012
+  subtitle: Klenot TV
+  ageRating: 12
+  genre:
+  - '32'
+- eventId:
+  - 1963012
+  - 2077161
   start: 2027-01-01T09:40:00Z
   stop: 2027-01-01T10:00:00Z
   title: Teleshoppingové pásmo
   ageRating: 12
-- eventId: 1963013
+  subtitle: Teleshoppingové pásmo
+  genre:
+  - '32'
+- eventId:
+  - 1963013
+  - 2077162
   start: 2027-01-01T10:00:00Z
   stop: 2027-01-01T11:40:00Z
   title: O Zdraví
   ageRating: 12
   genre:
   - '147'
+  subtitle: O Zdraví
 - eventId: 2064028
   start: 2027-01-01T10:30:00Z
   stop: 2027-01-01T12:00:00Z
   title: Program Artistic Special.
-- eventId: 1963014
+- eventId:
+  - 1963014
+  - 2077163
   start: 2027-01-01T11:40:00Z
   stop: 2027-01-01T12:00:00Z
   title: Teleshoppingové pásmo
   ageRating: 12
+  subtitle: Teleshoppingové pásmo
+  genre:
+  - '32'
 - eventId: 1962990
   start: 2027-01-01T12:00:00Z
   stop: 2027-01-01T13:40:00Z
@@ -93,20 +139,32 @@
   ageRating: 12
 - eventId: 2063935
   start: 2027-01-01T12:00:00Z
-  stop: 2027-01-01T14:00:00Z
+  stop: 2027-01-01T13:40:00Z
   title: A fost odata ca-n povesti... Revelion 2027.
-- eventId: 1962991
+  subtitle: Vianočný program
+  ageRating: 12
+  genre:
+  - '48'
+- eventId:
+  - 1962991
+  - 2077164
   start: 2027-01-01T13:40:00Z
   stop: 2027-01-01T13:55:00Z
   title: Teleshoppingové pásmo
   ageRating: 12
-- eventId: 1962992
+  subtitle: Teleshoppingové pásmo
+  genre:
+  - '32'
+- eventId:
+  - 1962992
+  - 2077165
   start: 2027-01-01T13:55:00Z
   stop: 2027-01-01T14:00:00Z
   title: Horoskopy
   ageRating: 12
   genre:
   - '32'
+  subtitle: Horoskopy
 - eventId: 1962993
   start: 2027-01-01T14:00:00Z
   stop: 2027-01-01T15:40:00Z
@@ -117,13 +175,22 @@
   - '32'
 - eventId: 2063936
   start: 2027-01-01T14:00:00Z
-  stop: 2027-01-01T16:00:00Z
+  stop: 2027-01-01T15:40:00Z
   title: Program Artistic Special.
-- eventId: 1962994
+  subtitle: Relácia, v ktorej sa dozviete ako riešiť problémy a nájsť zmysel života.
+  ageRating: 12
+  genre:
+  - '128'
+- eventId:
+  - 1962994
+  - 2077166
   start: 2027-01-01T15:40:00Z
   stop: 2027-01-01T16:00:00Z
   title: Teleshoppingové pásmo
   ageRating: 12
+  subtitle: Teleshoppingové pásmo
+  genre:
+  - '32'
 - eventId: 1962995
   start: 2027-01-01T16:00:00Z
   stop: 2027-01-01T17:30:00Z
@@ -134,31 +201,47 @@
   - '32'
 - eventId: 2063941
   start: 2027-01-01T16:00:00Z
-  stop: 2027-01-01T17:00:00Z
+  stop: 2027-01-01T17:30:00Z
   title: Т/с "В чём вина Фатмагюль?".
+  subtitle: Relácia, v ktorej sa dozviete ako riešiť problémy a nájsť zmysel života.
+  ageRating: 12
+  genre:
+  - '128'
 - eventId: 2063942
   start: 2027-01-01T17:00:00Z
   stop: 2027-01-01T18:00:00Z
   title: Stirile TV8 cu Angela Gonta.
-- eventId: 1962996
+- eventId:
+  - 1962996
+  - 2077167
   start: 2027-01-01T17:30:00Z
   stop: 2027-01-01T19:00:00Z
   title: Klenot TV
   ageRating: 12
+  subtitle: Klenot TV
+  genre:
+  - '32'
 - eventId: 2063946
   start: 2027-01-01T18:00:00Z
   stop: 2027-01-01T20:00:00Z
   title: Program Artistic Special.
-- eventId: 1962936
+- eventId:
+  - 1962936
+  - 2077168
   start: 2027-01-01T19:00:00Z
   stop: 2027-01-01T21:00:00Z
   title: Vianočný program
   ageRating: 12
+  subtitle: Vianočný program
+  genre:
+  - '48'
 - eventId: 2063947
   start: 2027-01-01T20:00:00Z
   stop: 2027-01-01T22:00:00Z
   title: Revelion de vis. Filmul Revelion 2026.
-- eventId: 1963135
+- eventId:
+  - 1963135
+  - 2077169
   start: 2027-01-01T21:00:00Z
   stop: 2027-01-01T23:00:00Z
   title: Ezoterická poradňa
@@ -170,14 +253,23 @@
   start: 2027-01-01T22:00:00Z
   stop: 2027-01-02T02:15:00Z
   title: Program Artistic Special.
-- eventId: 1989855
+- eventId:
+  - 1989855
+  - 2077170
   start: 2027-01-01T23:00:00Z
   stop: 2027-01-01T23:20:00Z
   title: Teleshoppingové pásmo
   ageRating: 12
-- eventId: 1989856
+  subtitle: Teleshoppingové pásmo
+  genre:
+  - '32'
+- eventId:
+  - 1989856
+  - 2077171
   start: 2027-01-01T23:20:00Z
   stop: 2027-01-02T04:00:00Z
   title: Nočné vysielanie pre pánov
   subtitle: Šteklivé videá nielen pre pánov.
   ageRating: 18
+  genre:
+  - '24'
