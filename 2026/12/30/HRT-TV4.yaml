@@ -261,7 +261,7 @@
   - '32'
 - eventId: 2038215
   start: 2026-12-30T05:18:00Z
-  stop: 2026-12-30T05:24:00Z
+  stop: 2026-12-30T05:26:00Z
   title: 'Studio 4: Znanost'
   subtitle: Kratki pregled aktualnosti iz svijeta znanosti.
   description: Kratki pregled aktualnosti iz svijeta znanosti.
@@ -304,6 +304,7 @@
   - 2086101
   - 2087165
   - 2088156
+  - 2089779
   start: 2026-12-30T05:26:00Z
   stop: 2026-12-30T05:54:00Z
   title: Otvoreno
@@ -368,6 +369,7 @@
   - 2086102
   - 2087166
   - 2088157
+  - 2089780
   start: 2026-12-30T05:56:00Z
   stop: 2026-12-30T06:00:00Z
   title: Bez komentara
@@ -1056,7 +1058,7 @@
   description: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
 - eventId: 2038275
   start: 2026-12-30T16:50:00Z
-  stop: 2026-12-30T16:57:00Z
+  stop: 2026-12-30T16:59:00Z
   title: 'Studio 4: Sport'
   subtitle: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
   ageRating: 4
@@ -1069,7 +1071,9 @@
   title: Bez komentara
   subtitle: ' '
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
-- eventId: 2038276
+- eventId:
+  - 2038276
+  - 2089781
   start: 2026-12-30T16:59:00Z
   stop: 2026-12-30T17:01:00Z
   title: Bez komentara
@@ -1240,7 +1244,9 @@
   genre:
   - '160'
   description: Gošća emisije ministrica je kulture i medija Nina Obuljen Koržinek. Godinu na izmaku u hrvatskoj kulturi obilježili su veliki projekti obnove kulturne baštine, ponovno otvaranje važnih kulturnih ustanova, među kojima su Muzej Mimara i palača Hrvatske akademije znanosti i umjetnosti, te novi programi kojima se kultura nastoji učiniti dostupnijom građanima. Gotovo 16.000 mladih aktiviralo je Kulturnu iskaznicu, a u nacionalnoj kampanji poticanja čitanja sudjelovalo je gotovo 120.000 djece. Što je ostvareno u 2026. i što nas u hrvatskoj kulturi očekuje u 2027. godini? Kada će svoja vrata ponovno otvoriti Umjetnički paviljon, Hrvatski glazbeni zavod i druge važne kulturne ustanove? Kako razvijati kulturne navike novih naraštaja, osnažiti suvremeno umjetničko stvaralaštvo i afirmirati hrvatsku kulturu u međunarodnom prostoru? Razgovarat ćemo o postignućima, izazovima i strateškim prioritetima hrvatske kulturne i medijske politike.
-- eventId: 2036412
+- eventId:
+  - 2036412
+  - 2089782
   start: 2026-12-30T21:35:00Z
   stop: 2026-12-30T21:47:00Z
   title: 'DW: Shift'
@@ -1255,7 +1261,9 @@
   title: 'DW: Shift'
   subtitle: ' '
   description: Emisija Deutsche Wellea donosi odgovore na pitanje kako živjeti u digitalno doba.
-- eventId: 2036413
+- eventId:
+  - 2036413
+  - 2089783
   start: 2026-12-30T21:47:00Z
   stop: 2026-12-30T22:10:00Z
   title: 'Studio 4: U fokusu'
@@ -1270,7 +1278,9 @@
   title: 'Studio 4: U fokusu'
   subtitle: ' '
   description: U fokusu razgovaramo o temama koje zaokupljaju život. Od društvenih zbivanja do kulturnih događaja, naši sugovornici progovorit će i odgovoriti na sva ponekad osjetljiva pitanja o kojima se inače možda tek šapuće na kavi s prijateljima.
-- eventId: 2036414
+- eventId:
+  - 2036414
+  - 2089784
   start: 2026-12-30T22:10:00Z
   stop: 2026-12-30T22:20:00Z
   title: Vijesti na engleskom jeziku
