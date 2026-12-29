@@ -1755,7 +1755,9 @@
   genre:
   - '160'
   description: Pregled sadržaja iz zemlje i svijeta prikazanih u emisiji Studio 4. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života.
-- eventId: 2007327
+- eventId:
+  - 2007327
+  - 2100280
   start: 2026-12-29T20:45:00Z
   stop: 2026-12-29T21:11:00Z
   title: 'DW: U dobroj formi'
@@ -1888,6 +1890,14 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 2100281
+  start: 2026-12-29T21:44:00Z
+  stop: 2026-12-29T22:04:00Z
+  title: Sportske minute
+  subtitle: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 2055982
   - 2060533
@@ -1988,6 +1998,14 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 2100282
+  start: 2026-12-29T22:04:00Z
+  stop: 2026-12-29T22:07:00Z
+  title: '#REPORTAŽE'
+  subtitle: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 2055983
   - 2060534
@@ -2076,6 +2094,7 @@
   - 2067221
   - 2073013
   - 2074422
+  - 2100283
   start: 2026-12-29T22:07:00Z
   stop: 2026-12-29T22:10:00Z
   title: Bez komentara
@@ -2126,7 +2145,9 @@
   title: Vijesti na engleskom jeziku
   subtitle: ' '
   description: Vijesti na engleskom jeziku namijenjene turistima u Hrvatskoj.
-- eventId: 2007333
+- eventId:
+  - 2007333
+  - 2100284
   start: 2026-12-29T22:10:00Z
   stop: 2026-12-29T22:20:00Z
   title: Vijesti na engleskom jeziku
@@ -2162,13 +2183,23 @@
   genre:
   - '160'
   description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+- eventId: 2100285
+  start: 2026-12-29T22:50:00Z
+  stop: 2026-12-29T22:55:00Z
+  title: '#REPORTAŽE'
+  subtitle: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 2100155
   start: 2026-12-29T22:52:00Z
   stop: 2026-12-29T22:57:00Z
   title: '#REPORTAŽE: Inline rolanje'
   subtitle: ' '
   description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
-- eventId: 2007337
+- eventId:
+  - 2007337
+  - 2100286
   start: 2026-12-29T22:55:00Z
   stop: 2026-12-29T23:00:00Z
   title: Bez komentara
