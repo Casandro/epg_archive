@@ -74,7 +74,7 @@
   subtitled: true
   hd: true
   audiodesc: true
-  subtitle: 'Moderation: Ilka Petersen'
+  subtitle: 'Gast: Schauspielerin Monika Baumgartner'
 - eventId: 1463503
   start: 2027-01-06T05:00:00Z
   stop: 2027-01-06T05:25:00Z
@@ -83,6 +83,7 @@
   subtitled: true
   hd: true
   audiodesc: true
+  subtitle: Tobi und das Sonnensegel
 - eventId: 1463504
   start: 2027-01-06T05:25:00Z
   stop: 2027-01-06T06:10:00Z
@@ -189,6 +190,8 @@
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '112'
 - eventId: 1463536
   start: 2027-01-06T11:25:00Z
   stop: 2027-01-06T12:10:00Z
@@ -198,6 +201,7 @@
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 12
 - eventId: 1463546
   start: 2027-01-06T12:10:00Z
   stop: 2027-01-06T13:00:00Z
@@ -207,6 +211,7 @@
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 12
 - eventId: 1463547
   start: 2027-01-06T13:00:00Z
   stop: 2027-01-06T14:00:00Z
@@ -301,7 +306,7 @@
   subtitled: true
   hd: true
   audiodesc: true
-  subtitle: 'Moderation: Ilka Petersen'
+  subtitle: 'Zu Gast: Koch und Autor Holger Stromberg'
 - eventId: 1463573
   start: 2027-01-06T18:30:00Z
   stop: 2027-01-06T18:58:00Z
@@ -355,27 +360,33 @@
 - eventId: 1463585
   start: 2027-01-06T22:30:00Z
   stop: 2027-01-06T23:05:00Z
-  title: Neonstaub
+  title: Neonstaub (1/5)
   subtitle: Große Freiheit
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '112'
 - eventId: 1503080
   start: 2027-01-06T23:05:00Z
   stop: 2027-01-06T23:45:00Z
-  title: Neonstaub
+  title: Neonstaub (2/5)
   subtitle: Reeperbahn
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '112'
 - eventId: 1503081
   start: 2027-01-06T23:45:00Z
   stop: 2027-01-07T00:25:00Z
-  title: Neonstaub
+  title: Neonstaub (4/5)
   subtitle: Hafenstraße
   widescreen: true
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '112'

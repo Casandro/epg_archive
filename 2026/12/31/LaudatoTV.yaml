@@ -1,6 +1,6 @@
 - eventId: 2031833
   start: 2026-12-31T00:12:00Z
-  stop: 2026-12-31T01:19:00Z
+  stop: 2026-12-31T01:20:00Z
   title: Koncert Božićna priča, Rudolf Matz - SKUD Ivan Goran Kovačić
   subtitle: 'Božićna priča", glazbena je igra uglednog hrvatskog skladatelja Rudolfa Matza iz 1931., a zaživjela je ponovno na sceni kako bi donijela priču o vjeri, nadi, dobročinstvu, običajima, tradiciji, ali '
   description: Koncert Božićna priča, Rudolf Matz - SKUD Ivan Goran Kovačić
@@ -22,12 +22,17 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 2002266
+- eventId:
+  - 2002266
+  - 2090975
   start: 2026-12-31T01:20:00Z
   stop: 2026-12-31T01:48:00Z
   title: Nadbiskup Fulton J. Sheen
-  subtitle: Religijski
+  subtitle: Na Laudato TV predstavljamo jednu od najpoznatijih medijskih osoba katoličanstva - nadbiskupa Fultona J. Sheena!
   description: Na Laudato TV predstavljamo jednu od najpoznatijih medijskih osoba katoličanstva - nadbiskupa Fultona J. Sheena! Video zapisi ovog priznatog intelektualca, filozofa i teologa su iz 1950-tih i 1960-tih godina, ali tehnička zastarjelost ne zasjenjuje njihovu dubinu, jasnoću, živost i aktualnost.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 2002267
   start: 2026-12-31T01:48:00Z
   stop: 2026-12-31T02:49:00Z
@@ -97,10 +102,24 @@
   - '160'
 - eventId: 2002288
   start: 2026-12-31T05:32:00Z
-  stop: 2026-12-31T06:00:00Z
+  stop: 2026-12-31T05:56:00Z
   title: Krunica, Krunica Blažene Djevice Marije
   subtitle: Molimo zajedno molitvu krunice Blažene Djevice Marije.
   description: Molimo zajedno molitvu Krunice Blažene Djevice Marije.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId: 2090688
+  start: 2026-12-31T05:56:00Z
+  stop: 2026-12-31T05:59:00Z
+  title: SKUD Ivan Goran Kovačić - Zdravo vječna diko nebi
+  subtitle: SKUD Ivan Goran Kovačić - Zdravo vječna diko nebi.
+  ageRating: 4
+- eventId: 2090689
+  start: 2026-12-31T05:59:00Z
+  stop: 2026-12-31T06:45:00Z
+  title: 'Sveta Misa: Svetište Majke Božje Remetske, Zagreb'
+  subtitle: Sveta Misa iz Svetišta Majke Božje Remetske u Zagrebu.
   ageRating: 4
   genre:
   - '160'
