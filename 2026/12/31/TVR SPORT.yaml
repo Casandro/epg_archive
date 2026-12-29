@@ -669,7 +669,7 @@
   - '32'
 - eventId: 1906095
   start: 2026-12-31T18:00:00Z
-  stop: 2026-12-31T18:51:00Z
+  stop: 2026-12-31T18:30:00Z
   title: Anul Nadia
   subtitle: '  Ep2   (Reluare)'
   ageRating: 4
@@ -687,6 +687,7 @@
   - 2086093
   - 2087218
   - 2089016
+  - 2089846
   start: 2026-12-31T18:30:00Z
   stop: 2026-12-31T19:00:00Z
   title: Live News MK
@@ -731,7 +732,9 @@
   ageRating: 4
   genre:
   - '128'
-- eventId: 2089017
+- eventId:
+  - 2089017
+  - 2089847
   start: 2026-12-31T19:00:00Z
   stop: 2026-12-31T19:42:00Z
   title: Farewell Letter
@@ -754,7 +757,9 @@
   ageRating: 4
   genre:
   - '128'
-- eventId: 2089018
+- eventId:
+  - 2089018
+  - 2089848
   start: 2026-12-31T19:45:00Z
   stop: 2026-12-31T20:30:00Z
   title: Firefly
@@ -773,6 +778,7 @@
   - 2085465
   - 2086095
   - 2089019
+  - 2089849
   start: 2026-12-31T20:30:00Z
   stop: 2026-12-31T21:55:00Z
   title: Film artistik
@@ -833,6 +839,7 @@
   - 2086096
   - 2087221
   - 2089020
+  - 2089837
   start: 2026-12-31T21:55:00Z
   stop: 2026-12-31T22:00:00Z
   title: Promo
@@ -852,6 +859,7 @@
   - 2086097
   - 2087222
   - 2089021
+  - 2089838
   start: 2026-12-31T22:00:00Z
   stop: 2026-12-31T22:20:00Z
   title: Live News MK
@@ -898,6 +906,7 @@
 - eventId:
   - 2087223
   - 2089022
+  - 2089839
   start: 2026-12-31T22:20:00Z
   stop: 2026-12-31T23:00:00Z
   title: Farewell Letter
@@ -936,6 +945,7 @@
   - 2086099
   - 2087224
   - 2089023
+  - 2089840
   start: 2026-12-31T23:05:00Z
   stop: 2027-01-01T00:25:00Z
   title: Click Plus

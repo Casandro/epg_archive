@@ -261,7 +261,7 @@
   - '32'
 - eventId: 2038215
   start: 2026-12-30T05:18:00Z
-  stop: 2026-12-30T05:26:00Z
+  stop: 2026-12-30T05:24:00Z
   title: 'Studio 4: Znanost'
   subtitle: Kratki pregled aktualnosti iz svijeta znanosti.
   description: Kratki pregled aktualnosti iz svijeta znanosti.
@@ -276,6 +276,7 @@
   - 2086211
   - 2087379
   - 2088234
+  - 2089930
   start: 2026-12-30T05:24:00Z
   stop: 2026-12-30T05:54:00Z
   title: Otvoreno
@@ -357,6 +358,7 @@
   - 2086212
   - 2087380
   - 2088235
+  - 2089931
   start: 2026-12-30T05:54:00Z
   stop: 2026-12-30T05:58:00Z
   title: Bez komentara
@@ -738,7 +740,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 2088236
+- eventId:
+  - 2088236
+  - 2089932
   start: 2026-12-30T11:28:00Z
   stop: 2026-12-30T11:30:00Z
   title: Bez komentara
@@ -1058,14 +1062,16 @@
   description: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
 - eventId: 2038275
   start: 2026-12-30T16:50:00Z
-  stop: 2026-12-30T16:59:00Z
+  stop: 2026-12-30T16:57:00Z
   title: 'Studio 4: Sport'
   subtitle: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
   ageRating: 4
   genre:
   - '160'
   description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
-- eventId: 2088238
+- eventId:
+  - 2088238
+  - 2089933
   start: 2026-12-30T16:57:00Z
   stop: 2026-12-30T17:01:00Z
   title: Bez komentara
@@ -1255,7 +1261,9 @@
   genre:
   - '160'
   description: Emisija Deutsche Wellea donosi odgovore na pitanje kako živjeti u digitalno doba.
-- eventId: 2088239
+- eventId:
+  - 2088239
+  - 2089934
   start: 2026-12-30T21:38:00Z
   stop: 2026-12-30T21:47:00Z
   title: 'DW: Shift'
@@ -1272,7 +1280,9 @@
   genre:
   - '160'
   description: U fokusu razgovaramo o temama koje zaokupljaju život. Od društvenih zbivanja do kulturnih događaja, naši sugovornici progovorit će i odgovoriti na sva ponekad osjetljiva pitanja o kojima se inače možda tek šapuće na kavi s prijateljima.
-- eventId: 2088240
+- eventId:
+  - 2088240
+  - 2089935
   start: 2026-12-30T21:51:00Z
   stop: 2026-12-30T22:10:00Z
   title: 'Studio 4: U fokusu'
@@ -1289,7 +1299,9 @@
   genre:
   - '32'
   description: Vijesti na engleskom jeziku namijenjene turistima u Hrvatskoj.
-- eventId: 2088241
+- eventId:
+  - 2088241
+  - 2089936
   start: 2026-12-30T22:11:00Z
   stop: 2026-12-30T22:20:00Z
   title: Vijesti na engleskom jeziku
