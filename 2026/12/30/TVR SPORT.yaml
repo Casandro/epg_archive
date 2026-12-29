@@ -29,6 +29,7 @@
   - 2073493
   - 2074455
   - 2077059
+  - 2079789
   start: 2026-12-30T00:25:00Z
   stop: 2026-12-30T02:25:00Z
   title: Pastel
@@ -94,6 +95,7 @@
   - 2067002
   - 2073494
   - 2074456
+  - 2079790
   start: 2026-12-30T02:25:00Z
   stop: 2026-12-30T03:00:00Z
   title: Çikat n'Trip
@@ -168,6 +170,7 @@
   - 2073495
   - 2074457
   - 2077061
+  - 2079791
   start: 2026-12-30T03:00:00Z
   stop: 2026-12-30T04:30:00Z
   title: Reportazhe
@@ -293,6 +296,7 @@
   - 2073496
   - 2074458
   - 2077062
+  - 2079792
   start: 2026-12-30T04:30:00Z
   stop: 2026-12-30T05:10:00Z
   title: Muzike Top 10
@@ -365,6 +369,7 @@
   - 2073497
   - 2074459
   - 2077063
+  - 2079793
   start: 2026-12-30T05:10:00Z
   stop: 2026-12-30T05:40:00Z
   title: Muzike Top 10
@@ -394,7 +399,7 @@
   - '96'
 - eventId: 1906056
   start: 2026-12-30T06:00:00Z
-  stop: 2026-12-30T06:30:00Z
+  stop: 2026-12-30T08:05:00Z
   title: SPORTS REPLAY
   subtitle: ' '
   ageRating: 4
@@ -489,6 +494,7 @@
   - 2073498
   - 2074460
   - 2077064
+  - 2079803
   start: 2026-12-30T08:05:00Z
   stop: 2026-12-30T10:00:00Z
   title: Programi i mëngjesit
@@ -562,7 +568,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 2077065
+- eventId:
+  - 2077065
+  - 2079811
   start: 2026-12-30T10:00:00Z
   stop: 2026-12-30T11:10:00Z
   title: Daily Click
@@ -659,6 +667,7 @@
   - 2073500
   - 2074462
   - 2077066
+  - 2079812
   start: 2026-12-30T11:15:00Z
   stop: 2026-12-30T11:35:00Z
   title: Muzikë argëtuese
@@ -697,6 +706,7 @@
   - 2073501
   - 2074463
   - 2077067
+  - 2079813
   start: 2026-12-30T11:35:00Z
   stop: 2026-12-30T12:15:00Z
   title: Farewell Letter
@@ -735,6 +745,7 @@
   - 2073502
   - 2074423
   - 2077068
+  - 2079814
   start: 2026-12-30T12:15:00Z
   stop: 2026-12-30T13:35:00Z
   title: Reportazhe
@@ -804,6 +815,7 @@
   - 2073503
   - 2074424
   - 2077069
+  - 2079815
   start: 2026-12-30T13:35:00Z
   stop: 2026-12-30T13:55:00Z
   title: Promo
@@ -821,7 +833,7 @@
   - '160'
 - eventId: 1906063
   start: 2026-12-30T14:00:00Z
-  stop: 2026-12-30T14:10:00Z
+  stop: 2026-12-30T14:20:00Z
   title: JURNAL SPORT
   subtitle: ' Transmisiune directa '
   ageRating: 4
@@ -885,6 +897,7 @@
   - 2073504
   - 2074425
   - 2077070
+  - 2079816
   start: 2026-12-30T14:20:00Z
   stop: 2026-12-30T14:30:00Z
   title: Promo
@@ -922,6 +935,7 @@
   - 2073505
   - 2074426
   - 2077071
+  - 2079817
   start: 2026-12-30T14:30:00Z
   stop: 2026-12-30T15:00:00Z
   title: Reportazhe
@@ -939,7 +953,7 @@
   - '160'
 - eventId: 1906066
   start: 2026-12-30T16:00:00Z
-  stop: 2026-12-30T16:10:00Z
+  stop: 2026-12-30T16:55:00Z
   title: JURNAL SPORT
   subtitle: ' Transmisiune directa '
   ageRating: 4
@@ -1003,7 +1017,7 @@
   - '32'
 - eventId: 1906070
   start: 2026-12-30T18:00:00Z
-  stop: 2026-12-30T19:00:00Z
+  stop: 2026-12-30T18:10:00Z
   title: CAMPION LA MICROFON
   subtitle: ' *Mihai Nesu '
   ageRating: 4
@@ -1038,6 +1052,7 @@
   - 2067011
   - 2073506
   - 2077072
+  - 2079818
   start: 2026-12-30T18:10:00Z
   stop: 2026-12-30T18:20:00Z
   title: 10 minuta
@@ -1074,6 +1089,7 @@
   - 2067012
   - 2073507
   - 2077073
+  - 2079819
   start: 2026-12-30T18:20:00Z
   stop: 2026-12-30T18:30:00Z
   title: Promo
@@ -1110,6 +1126,7 @@
   - 2067013
   - 2073508
   - 2077074
+  - 2079820
   start: 2026-12-30T18:30:00Z
   stop: 2026-12-30T19:00:00Z
   title: Live News MK
@@ -1122,7 +1139,7 @@
   - 2041485
   - 2051045
   start: 2026-12-30T19:00:00Z
-  stop: 2026-12-31T01:50:00Z
+  stop: 2026-12-30T19:45:00Z
   title: Farewell Letter
   subtitle: 'Actor: System.Linq.Enumerable+WhereSelectEnumerableIterator''2[MediaPress.Exporter.Common.V2.Model.ExportPerson,System.String]'
   ageRating: 4
@@ -1157,6 +1174,7 @@
   - 2067014
   - 2073509
   - 2077075
+  - 2079821
   start: 2026-12-30T19:45:00Z
   stop: 2026-12-30T20:30:00Z
   title: Firefly
@@ -1193,6 +1211,7 @@
   - 2067015
   - 2073510
   - 2077076
+  - 2079822
   start: 2026-12-30T20:30:00Z
   stop: 2026-12-30T21:55:00Z
   title: Film artistik
@@ -1229,6 +1248,7 @@
   - 2067016
   - 2073636
   - 2077077
+  - 2079823
   start: 2026-12-30T21:55:00Z
   stop: 2026-12-30T22:00:00Z
   title: Promo
@@ -1265,6 +1285,7 @@
   - 2067017
   - 2073637
   - 2077078
+  - 2079824
   start: 2026-12-30T22:00:00Z
   stop: 2026-12-30T22:20:00Z
   title: Live News MK
@@ -1301,6 +1322,7 @@
   - 2067018
   - 2073638
   - 2077079
+  - 2079825
   start: 2026-12-30T22:20:00Z
   stop: 2026-12-30T23:05:00Z
   title: Farewell Letter
@@ -1337,6 +1359,7 @@
   - 2067019
   - 2073639
   - 2077080
+  - 2079826
   start: 2026-12-30T23:05:00Z
   stop: 2026-12-31T00:25:00Z
   title: Click Plus
