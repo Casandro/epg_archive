@@ -177,6 +177,8 @@
   stop: 2026-12-29T07:35:00Z
   title: Aurelija i Stašići - Oj pastiri, čudo novo
   description: Aurelija i Stašići - Oj pastiri, čudo novo
+  subtitle: Aurelija i Stašići - Oj pastiri, čudo novo.
+  ageRating: 4
 - eventId: 1920817
   start: 2026-12-29T07:35:00Z
   stop: 2026-12-29T08:00:00Z
@@ -195,11 +197,16 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 2062091
+- eventId:
+  - 2062091
+  - 2074254
   start: 2026-12-29T08:01:00Z
   stop: 2026-12-29T08:10:00Z
   title: Živa riječ
-  subtitle: Religijski
+  subtitle: Dnevna emisija, kratkog formata, koju vodi i uređuje duhovnik Laudato TV-a, p. Ivan Raljušić, CPPS, pratit će svakoga dana ohrabrujućim mislima odabrani citat nedjeljnog Evanđelja. Emisija će se...
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1920819
   start: 2026-12-29T08:10:00Z
   stop: 2026-12-29T08:35:00Z
@@ -226,6 +233,14 @@
   title: U zemlji prve Ljubavi
   subtitle: Dokumentarni
   description: Postoje putovanja koja se gledaju. I putovanja koja se pamte. Gdje kamen čuva korake, a tišina govori više od riječi. Pridružite nam se na hrvatskom hodočašću u Svetu Zemlju - na putu kroz Nazaret, Galileju, Betlehem i Jeruzalem. U zemlji gdje je Isus živio, učio i činio čudesa... i ostavio trag koji i danas mijenja čovjeka. Od trenutaka svjetla i radosti - do trenutaka kušnje, križa... i nade koja pobjeđuje.
+- eventId: 2074255
+  start: 2026-12-29T08:36:00Z
+  stop: 2026-12-29T10:21:00Z
+  title: U zemlji prve Ljubavi
+  subtitle: Postoje putovanja koja se gledaju. I putovanja koja se pamte. Gdje kamen čuva korake, a tišina govori više od riječi.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 1920451
   start: 2026-12-29T10:21:00Z
   stop: 2026-12-29T11:00:00Z
@@ -253,6 +268,14 @@
   description: |-
     Božićni koncert 'Oj, Djetešce moje drago', Komorni zbor Ivan Filipović, Karlovac 2021.
     Božićni koncert 'Oj djetešce moje drago' izvodi Komorni zbor Ivan Filipović. Koncert je održan u Nacionalnom svetištu sv. Josipa u Karlovcu, a zborom ravna dirigent Goran Jerković. U programu se u izvode djela skladatelja Giovannia Pierluigia da Palestrine 'Alma Redemptoris Mater', Johna Henryja Hopkinsa 'We Three Kings', Josepha Leopolda Edler von Eyblera 'Omnes de Saba Venient' te hrvatske i engleske tradicionalne božićne pjesme. Navedena djela izvode se u a capella izvedbi te uz orgulje i pratnju klavira.
+- eventId: 2074311
+  start: 2026-12-29T10:22:00Z
+  stop: 2026-12-29T11:00:00Z
+  title: Božićni koncert 'Oj, Djetešce moje drago',.
+  subtitle: Božićni koncert "Oj djetešce moje drago" izvodi Komorni zbor Ivan Filipović. Koncert je održan u Nacionalnom svetištu sv. Josipa u Karlovcu, a zborom ravna dirigent Goran Jerković.
+  ageRating: 4
+  genre:
+  - '112'
 - eventId: 1920452
   start: 2026-12-29T11:00:00Z
   stop: 2026-12-29T11:03:00Z
@@ -296,6 +319,14 @@
   title: Babičini recepti, Babičini recepti
   subtitle: Kulinarski
   description: Ekipa odlazi u najveće marijansko svetište u Hrvatskoj, Mariju Bistricu, gdje ih čeka Ljiljana Cesar sa suprugom Stjepanom. Zamjesit će lopare i pokazati kako se priprema masle te ispeći sve u krušnoj peći. Ljiljana će predstaviti i kako se izrađuju i ukrašavaju tradicionalne drvene igračke, a susjeda Brankica će peći licitare. Na koncu će raditi najfinije medenjake čija priprema traje gotovo tri dana.
+- eventId: 2074312
+  start: 2026-12-29T11:31:00Z
+  stop: 2026-12-29T11:59:00Z
+  title: Babičini recepti
+  subtitle: Ekipa odlazi u najveće marijansko svetište u Hrvatskoj, Mariju Bistricu, gdje ih čeka Ljiljana Cesar sa suprugom Stjepanom.
+  ageRating: 4
+  genre:
+  - '128'
 - eventId: 2061916
   start: 2026-12-29T11:59:00Z
   stop: 2026-12-29T12:00:00Z
@@ -321,11 +352,16 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 2062040
+- eventId:
+  - 2062040
+  - 2074313
   start: 2026-12-29T13:10:00Z
   stop: 2026-12-29T14:00:00Z
   title: Izdvojeno
-  subtitle: Religijski
+  subtitle: Emisija "Izdvojeno" pet dana u tjednu donosi aktualne teme iz života Crkve, priča neispričane priče o ljudima, zajednicama i brojnim drugim primjerima koji potiču na dobro i u čovjeku bude nadu.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 2001899
   start: 2026-12-29T14:00:00Z
   stop: 2026-12-29T14:14:00Z
@@ -360,10 +396,24 @@
   description: Upoznajmo Nadu Paladu, udovicu i majku osmero djece -- petoro na zemlji i troje na nebu. Ženu čiju svakodnevicu nosi snaga molitve i povjerenje u silinu Duha Svetoga, koji je prati i podupire kroz sve životne kušnje. Njezina gesla, ,,Sve mogu u Onome koji me jača i ,,Nositi križ s ljubavlju, postala su temelj njezina hoda i izvor nadahnuća mnogima. Otkrivamo snagu majke koja je svoj život predala Gospodinu i svjedoči kako se i najteži križevi mogu nositi s vjerom, predanjem i ljubavlju.
 - eventId: 2002452
   start: 2026-12-29T17:03:00Z
-  stop: 2026-12-29T18:00:00Z
+  stop: 2026-12-29T17:57:00Z
   title: In Familia Dei
   subtitle: Upoznajmo Nadu Paladu, udovicu i majku osmero djece - petoro na zemlji i troje na nebu.
   description: Upoznajmo Nadu Paladu, udovicu i majku osmero djece -- petoro na zemlji i troje na nebu. Ženu čiju svakodnevicu nosi snaga molitve i povjerenje u silinu Duha Svetoga, koji je prati i podupire kroz sve životne kušnje. Njezina gesla, ,,Sve mogu u Onome koji me jača i ,,Nositi križ s ljubavlju, postala su temelj njezina hoda i izvor nadahnuća mnogima. Otkrivamo snagu majke koja je svoj život predala Gospodinu i svjedoči kako se i najteži križevi mogu nositi s vjerom, predanjem i ljubavlju.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId: 2074314
+  start: 2026-12-29T17:57:00Z
+  stop: 2026-12-29T17:59:00Z
+  title: Matija Antolić i zbor Hrid - O, kakva to svetlost
+  subtitle: Glazbeni videospot pjesme "O, kakva to svetlost" u izvedbi Matije Antolića i zbora Hrid.
+  ageRating: 4
+- eventId: 2074315
+  start: 2026-12-29T17:59:00Z
+  stop: 2026-12-29T19:04:00Z
+  title: 'Sveta Misa: Sveti Duh, Zagreb'
+  subtitle: Uživo - prijenos svete Mise na Laudato televiziji.
   ageRating: 4
   genre:
   - '160'
@@ -375,15 +425,33 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 2074316
+  start: 2026-12-29T19:04:00Z
+  stop: 2026-12-29T19:06:00Z
+  title: Ženska klapa Ćakulone - Kad je vrime od Božića
+  subtitle: Glazbeni videospot pjesme "Kad je vrime od Božića" u izvedbi Ženske klape Ćakulone.
+  ageRating: 4
+- eventId: 2074317
+  start: 2026-12-29T19:06:00Z
+  stop: 2026-12-29T19:10:00Z
+  title: Klapa Bunari - Preveliku radost navišćujem vama
+  subtitle: Klapa Bunari - Preveliku radost navišćujem vama.
+  ageRating: 4
 - eventId: 1920466
   start: 2026-12-29T19:10:00Z
-  stop: 2026-12-29T20:00:00Z
+  stop: 2026-12-29T19:56:00Z
   title: Izdvojeno
   subtitle: Iza svakog svjetla koje obasjava zagrebačke žive jaslice stoji jedna životna priča. Priča o padu, tami ovisnosti i besmisla, ali i o novom rođenju, nadi i pobjedi života.
   description: Iza svakog svjetla koje obasjava zagrebačke žive jaslice stoji jedna životna priča. Priča o padu, tami ovisnosti i besmisla, ali i o novom rođenju, nadi i pobjedi života. Kako nastaje predstava koja svake godine okuplja tisuće obitelji? Što se događa iza kulisa muške i ženske bratovštine dok se grade scenografija, strpljenje i zajedništvo? U emisiji ,,Izdvojeno ugostit ćemo članove zajednice Cenacolo.Kako su doživljavali Božić nekada, a što im on znači danas dok drugima donose poruku nade? Saznajte kako izgledaju njihovi osobni putovi oporavka, što je najteže, a što najljepše u Zajednici te kako susret s publikom i djecom daje snagu za svaki novi korak.
   ageRating: 4
   genre:
   - '160'
+- eventId: 2074318
+  start: 2026-12-29T19:56:00Z
+  stop: 2026-12-29T20:00:00Z
+  title: Jacques Houdek i Aurelia Stašić - Pastorala
+  subtitle: Glazbeni videospot pjesme "Pastorala" u izvedbi Jacquesa Houdeka i Aurelije Stašić.
+  ageRating: 4
 - eventId: 1920467
   start: 2026-12-29T20:00:00Z
   stop: 2026-12-29T20:25:00Z
@@ -405,12 +473,20 @@
   - '160'
 - eventId: 1920833
   start: 2026-12-29T21:00:00Z
-  stop: 2026-12-29T21:20:00Z
+  stop: 2026-12-29T21:19:00Z
   title: Egzamen - ispit svjesnosti
   subtitle: Donosimo emisiju "Egzamen- ispit svjesnosti" posvećenu vjeri i religioznosti.
   ageRating: 4
   genre:
   - '160'
+- eventId: 2074319
+  start: 2026-12-29T21:19:00Z
+  stop: 2026-12-29T22:25:00Z
+  title: Koncert - Božić u Međugorju 2021.
+  subtitle: U produkciji Informativnog centra Mir Međugorje, donosimo vam Božićni koncert pod nazivom 'Božić u Međugorju'.
+  ageRating: 4
+  genre:
+  - '112'
 - eventId: 1920834
   start: 2026-12-29T21:20:00Z
   stop: 2026-12-29T22:30:00Z
@@ -420,6 +496,12 @@
   ageRating: 4
   genre:
   - '112'
+- eventId: 2074320
+  start: 2026-12-29T22:25:00Z
+  stop: 2026-12-29T22:30:00Z
+  title: Rikard Kraguljac - Zdravo, Marijo!
+  subtitle: Rikard Kraguljac - Zdravo, Marijo!
+  ageRating: 4
 - eventId: 1920835
   start: 2026-12-29T22:30:00Z
   stop: 2026-12-29T22:31:00Z
@@ -434,12 +516,18 @@
   - 2032182
   - 2034752
   start: 2026-12-29T22:31:00Z
-  stop: 2026-12-29T23:02:00Z
+  stop: 2026-12-29T22:55:00Z
   title: Krunica
   subtitle: Molimo zajedno molitvu krunice Blažene Djevice Marije.
   ageRating: 4
   genre:
   - '160'
+- eventId: 2074321
+  start: 2026-12-29T22:55:00Z
+  stop: 2026-12-29T23:02:00Z
+  title: Emanuel - Jedna od nas
+  subtitle: Emanuel - Jedna od nas.
+  ageRating: 4
 - eventId: 1920836
   start: 2026-12-29T23:02:00Z
   stop: 2026-12-29T23:10:00Z
