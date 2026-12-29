@@ -176,7 +176,9 @@
   episodeUri: crid://onid-70/5002828654559
   genre:
   - '48'
-- eventId: 2084674
+- eventId:
+  - 2084674
+  - 2085567
   start: 2026-12-29T08:00:00Z
   stop: 2026-12-29T08:30:00Z
   title: NEWS LIVE
@@ -207,3 +209,23 @@
   episodeUri: crid://onid-70/5002828654484
   genre:
   - '128'
+- eventId: 2085568
+  start: 2026-12-29T08:30:00Z
+  stop: 2026-12-29T09:00:00Z
+  title: AL JAZEERA EXPLAINS
+  subtitle: |-
+    Mag.
+    Socit - 2026.
+    Society magazine.
+  description: |-
+    Mag.
+    Socit - 2026.
+    Society magazine.
+    From Khamenei's succession to the Strait
+    of Hormuz, Al Jazeera explains how Iran
+    turns political architecture and
+    geography into power.
+  genre:
+  - '64'
+  widescreen: true
+  subtitled: true
