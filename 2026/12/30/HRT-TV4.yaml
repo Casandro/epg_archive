@@ -443,14 +443,16 @@
   - '32'
 - eventId: 2038219
   start: 2026-12-30T06:10:00Z
-  stop: 2026-12-30T06:15:00Z
+  stop: 2026-12-30T06:14:00Z
   title: Poslovne vijesti
   subtitle: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
   description: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
   ageRating: 4
   genre:
   - '32'
-- eventId: 2100161
+- eventId:
+  - 2100161
+  - 2100706
   start: 2026-12-30T06:14:00Z
   stop: 2026-12-30T06:21:00Z
   title: Vijesti iz kulture
@@ -468,7 +470,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 2100162
+- eventId:
+  - 2100162
+  - 2100707
   start: 2026-12-30T06:21:00Z
   stop: 2026-12-30T06:23:00Z
   title: Vrijeme RH danas
@@ -533,14 +537,16 @@
   - '160'
 - eventId: 2038227
   start: 2026-12-30T07:00:00Z
-  stop: 2026-12-30T07:30:00Z
+  stop: 2026-12-30T07:05:00Z
   title: Vijesti
   subtitle: Kratki pregled vijesti iz Hrvatske i svijeta.
   description: Kratki pregled vijesti iz Hrvatske i svijeta.
   ageRating: 4
   genre:
   - '32'
-- eventId: 2100163
+- eventId:
+  - 2100163
+  - 2100708
   start: 2026-12-30T07:05:00Z
   stop: 2026-12-30T07:30:00Z
   title: A sada Vlada
@@ -692,14 +698,16 @@
   - '160'
 - eventId: 2038244
   start: 2026-12-30T09:42:00Z
-  stop: 2026-12-30T09:47:00Z
+  stop: 2026-12-30T09:46:00Z
   title: Poslovne vijesti
   subtitle: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
   description: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
   ageRating: 4
   genre:
   - '32'
-- eventId: 2100164
+- eventId:
+  - 2100164
+  - 2100709
   start: 2026-12-30T09:46:00Z
   stop: 2026-12-30T09:58:00Z
   title: 'Studio 4: Znanost'
@@ -818,7 +826,7 @@
   - '32'
 - eventId: 2038257
   start: 2026-12-30T11:20:00Z
-  stop: 2026-12-30T11:30:00Z
+  stop: 2026-12-30T11:28:00Z
   title: 'Studio 4: Kultura'
   subtitle: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja.
   description: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života. Prvi, najbrži i najrelevantniji - Studio 4.
@@ -834,6 +842,7 @@
   - 2099140
   - 2099409
   - 2100165
+  - 2100710
   start: 2026-12-30T11:28:00Z
   stop: 2026-12-30T11:30:00Z
   title: Bez komentara
@@ -1144,14 +1153,16 @@
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 2038274
   start: 2026-12-30T16:45:00Z
-  stop: 2026-12-30T16:50:00Z
+  stop: 2026-12-30T16:49:00Z
   title: Poslovne vijesti
   subtitle: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
   ageRating: 4
   genre:
   - '32'
   description: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
-- eventId: 2100166
+- eventId:
+  - 2100166
+  - 2100711
   start: 2026-12-30T16:49:00Z
   stop: 2026-12-30T16:56:00Z
   title: 'Studio 4: Sport'
@@ -1169,7 +1180,9 @@
   genre:
   - '160'
   description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
-- eventId: 2100167
+- eventId:
+  - 2100167
+  - 2100712
   start: 2026-12-30T16:56:00Z
   stop: 2026-12-30T17:01:00Z
   title: Bez komentara
@@ -1408,6 +1421,7 @@
   - 2099142
   - 2099411
   - 2100168
+  - 2100713
   start: 2026-12-30T21:38:00Z
   stop: 2026-12-30T21:47:00Z
   title: 'DW: Shift'
@@ -1446,6 +1460,7 @@
   - 2099143
   - 2099412
   - 2100169
+  - 2100714
   start: 2026-12-30T21:51:00Z
   stop: 2026-12-30T22:10:00Z
   title: 'Studio 4: U fokusu'
@@ -1484,6 +1499,7 @@
   - 2099144
   - 2099413
   - 2100170
+  - 2100715
   start: 2026-12-30T22:11:00Z
   stop: 2026-12-30T22:20:00Z
   title: Vijesti na engleskom jeziku
