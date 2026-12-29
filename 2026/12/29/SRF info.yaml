@@ -176,6 +176,11 @@
   widescreen: true
   subtitled: true
   hd: true
+  description: |-
+    Bomben auf Havanna
+    Angst vor Aids
+    Kinder als Regierungssache
+    Schweiz 2026
 - eventId: 1868938
   start: 2026-12-29T03:10:00Z
   stop: 2026-12-29T03:15:00Z
@@ -216,6 +221,11 @@
   widescreen: true
   subtitled: true
   hd: true
+  description: |-
+    Bomben auf Havanna
+    Angst vor Aids
+    Kinder als Regierungssache
+    Schweiz 2026
 - eventId: 1868942
   start: 2026-12-29T03:50:00Z
   stop: 2026-12-29T03:55:00Z
@@ -256,6 +266,11 @@
   widescreen: true
   subtitled: true
   hd: true
+  description: |-
+    Bomben auf Havanna
+    Angst vor Aids
+    Kinder als Regierungssache
+    Schweiz 2026
 - eventId: 1868946
   start: 2026-12-29T04:30:00Z
   stop: 2026-12-29T04:35:00Z
@@ -301,7 +316,7 @@
   hd: true
 - eventId: 1872557
   start: 2026-12-29T04:55:00Z
-  stop: 2026-12-29T05:00:00Z
+  stop: 2026-12-29T05:05:00Z
   title: Telesguard
   description: |-
     Wer und was bewegt den Kanton Graubünden und die rätoromanische Schweiz? Den Überblick bietet die tägliche Informationssendung «Telesguard» mit Beiträgen, Nachrichtenblöcken und Livereportagen von aktuellen Schauplätzen in den Regionen. Lokal und regional zuhause.
@@ -332,6 +347,15 @@
   genre:
   - '64'
   widescreen: true
+  hd: true
+- eventId: 2080952
+  start: 2026-12-29T05:05:00Z
+  stop: 2026-12-29T05:25:00Z
+  title: Schweiz aktuell
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
   hd: true
 - eventId: 1872559
   start: 2026-12-29T05:10:00Z
@@ -458,7 +482,7 @@
   hd: true
 - eventId: 1872570
   start: 2026-12-29T06:45:00Z
-  stop: 2026-12-29T07:10:00Z
+  stop: 2026-12-29T06:50:00Z
   title: Schweiz aktuell
   subtitle: Die Sportnews des Tages
   description: |-
@@ -469,7 +493,9 @@
   widescreen: true
   hd: true
   subtitled: true
-- eventId: 1872571
+- eventId:
+  - 1872571
+  - 2080955
   start: 2026-12-29T06:50:00Z
   stop: 2026-12-29T07:10:00Z
   title: Schweiz aktuell
@@ -534,6 +560,19 @@
   hd: true
 - eventId: 1872577
   start: 2026-12-29T08:05:00Z
+  stop: 2026-12-29T08:10:00Z
+  title: Schweiz aktuell
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+  subtitle: Die Sportnews des Tages
+  description: |-
+    Aktionen, Reaktionen, Emotionen - der «Sportflash» bringt das Sportgeschehen aus aller Welt in wenigen Minuten auf den Punkt. Immer mit den wichtigsten News und den besten Bildern des Tages.
+    Schweiz 2026
+- eventId: 2080956
+  start: 2026-12-29T08:10:00Z
   stop: 2026-12-29T08:30:00Z
   title: Schweiz aktuell
   genre:
@@ -543,6 +582,17 @@
   hd: true
 - eventId: 1872578
   start: 2026-12-29T08:30:00Z
+  stop: 2026-12-29T09:00:00Z
+  title: rec. Reportage in Gebärdensprache
+  subtitle: Queer in der Freikirche - Bleiben oder gehen?
+  description: |-
+    In konservativen Freikirchen gelten queere Identitäten häufig als unmoralisch. Menschen, die sich outen, erleben innerhalb der Glaubensgemeinschaft oft Ablehnung. Gibt es Hoffnung auf Veränderung?
+    Schweiz 2025
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2080957
+  start: 2026-12-29T08:35:00Z
   stop: 2026-12-29T09:00:00Z
   title: rec. Reportage in Gebärdensprache
   subtitle: Queer in der Freikirche - Bleiben oder gehen?
@@ -563,6 +613,17 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 2080958
+  start: 2026-12-29T09:05:00Z
+  stop: 2026-12-29T09:25:00Z
+  title: rec. Reportage in Gebärdensprache
+  subtitle: Vintage im Trend - Warum wollen Junge wie Boomer leben?
+  description: |-
+    Plattenspieler statt Spotify, Analogkamera statt iPhone-Bilder, Brockenhaus statt Fast Fashion: Immer mehr junge Menschen leben bewusst retro. Warum zieht es ausgerechnet die Digital-Natives ins Gestern zurück - und was finden sie dort, was ihnen im Heute fehlt?
+    Schweiz 2025
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1874375
   start: 2026-12-29T09:25:00Z
   stop: 2026-12-29T10:00:00Z
@@ -574,8 +635,32 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 2080959
+  start: 2026-12-29T09:30:00Z
+  stop: 2026-12-29T10:00:00Z
+  title: rec. in Gebärdensprache
+  subtitle: Challenge Dufourspitze - In 9 Monaten vom Couchpotato zur Extremsportlerin
+  description: |-
+    Reporterin Manuela Morgenthaler beschreibt sich selbst als Couchpotato. Doch das soll sich ändern. Mit 35 Jahren will sie wissen, ob sie es mit genügend Vorbereitung und Unterstützung von ihrer Schwester auf den höchsten Gipfel der Schweiz schafft.
+    Schweiz 2024
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1874376
   start: 2026-12-29T10:00:00Z
+  stop: 2026-12-29T11:00:00Z
+  title: Sternstunde Religion
+  subtitle: Reise ins Licht
+  description: |-
+    Nahtoderfahrungen faszinieren. Doch was geschieht dabei genau? Ein Schweizer Dokumentarfilm kombiniert wissenschaftliche Expertise mit persönlichen Berichten, stellt Fragen nach dem Sinn des Lebens, nach den Begegnungen mit Verstorbenen und dem berühmten Licht, das viele sehen, die «drüben» waren.
+    Schweiz 2025
+  genre:
+  - '112'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2080960
+  start: 2026-12-29T10:05:00Z
   stop: 2026-12-29T11:00:00Z
   title: Sternstunde Religion
   subtitle: Reise ins Licht
@@ -600,8 +685,33 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 2080961
+  start: 2026-12-29T11:05:00Z
+  stop: 2026-12-29T12:00:00Z
+  title: Sternstunde Philosophie
+  subtitle: Spinoza - Atheist oder Religionsgründer?
+  description: |-
+    Auch 350 Jahre nach seinem Tod wird Spinoza kontrovers diskutiert. Stiftete der schärfste Kritiker des Monotheismus in Wahrheit einen neuen Gottesglauben?
+    Schweiz 2026
+  genre:
+  - '112'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1880955
   start: 2026-12-29T12:00:00Z
+  stop: 2026-12-29T13:00:00Z
+  title: Sternstunde Kunst
+  subtitle: A Fox Under a Pink Moon
+  description: |-
+    Der Independent Festivalknüller 2026. Die 17-jährige Soraya aus Afghanistan kreiert düstere Werke, in denen ein Fuchs unter dem Mond die Hauptrolle spielt.
+    Frankreich 2025
+  genre:
+  - '112'
+  widescreen: true
+  hd: true
+- eventId: 2080962
+  start: 2026-12-29T12:05:00Z
   stop: 2026-12-29T13:00:00Z
   title: Sternstunde Kunst
   subtitle: A Fox Under a Pink Moon

@@ -151,7 +151,7 @@
   hd: true
 - eventId: 1960738
   start: 2026-12-30T05:25:00Z
-  stop: 2026-12-30T06:00:00Z
+  stop: 2026-12-30T05:40:00Z
   title: Couleurs locales
   description: (Rediffusion) 2026 (3/11) (Suisse Romande-2026)
   genre:
@@ -159,7 +159,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 1960739
+- eventId:
+  - 1960739
+  - 2080963
   start: 2026-12-30T05:40:00Z
   stop: 2026-12-30T08:45:00Z
   title: RTS Info
