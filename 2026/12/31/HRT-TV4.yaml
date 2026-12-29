@@ -243,7 +243,7 @@
   description: Vijesti na španjolskom jeziku namijenjene turistima u Hrvatskoj.
 - eventId: 2069840
   start: 2026-12-31T05:08:00Z
-  stop: 2026-12-31T05:16:00Z
+  stop: 2026-12-31T05:09:00Z
   title: Vijesti na engleskom jeziku
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   ageRating: 4
@@ -257,6 +257,7 @@
   - 2091312
   - 2091901
   - 2092178
+  - 2095467
   start: 2026-12-31T05:09:00Z
   stop: 2026-12-31T05:17:00Z
   title: Vijesti na engleskom jeziku
@@ -290,7 +291,9 @@
   genre:
   - '160'
   description: Kratki pregled aktualnosti iz svijeta znanosti.
-- eventId: 2089786
+- eventId:
+  - 2089786
+  - 2095468
   start: 2026-12-31T05:17:00Z
   stop: 2026-12-31T05:27:00Z
   title: 'Studio 4: Znanost'
@@ -324,6 +327,7 @@
   - 2091314
   - 2091903
   - 2092180
+  - 2095469
   start: 2026-12-31T05:28:00Z
   stop: 2026-12-31T05:57:00Z
   title: Otvoreno
