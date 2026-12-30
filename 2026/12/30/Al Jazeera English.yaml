@@ -418,7 +418,9 @@
   episodeUri: crid://onid-70/5002828654562
   genre:
   - '32'
-- eventId: 2129237
+- eventId:
+  - 2129237
+  - 2129761
   start: 2026-12-30T16:00:00Z
   stop: 2026-12-30T16:30:00Z
   title: News Live
@@ -469,3 +471,12 @@
   - '64'
   widescreen: true
   subtitled: true
+- eventId: 2129760
+  start: 2026-12-30T16:30:00Z
+  stop: 2026-12-30T17:00:00Z
+  title: Dying Earth
+  subtitle: (Ep 6/s1) Documentary, Spain, 2024.
+  description: A look at the environmental challenges for those fighting to save the vital eco-systems of Costa Rica's oceans.
+  episodeUri: crid://onid-70/500288581720
+  genre:
+  - '145'
