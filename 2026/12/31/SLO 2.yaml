@@ -16,13 +16,15 @@
   - '96'
 - eventId: 2069767
   start: 2026-12-31T05:00:00Z
-  stop: 2026-12-31T06:35:00Z
+  stop: 2026-12-31T06:30:00Z
   title: Napovedujemo
   subtitle: Napovednik programa.
   ageRating: 4
   genre:
   - '160'
-- eventId: 2069768
+- eventId:
+  - 2069768
+  - 2125767
   start: 2026-12-31T06:30:00Z
   stop: 2026-12-31T07:00:00Z
   title: Na lepše
@@ -40,7 +42,7 @@
   - '160'
 - eventId: 2069769
   start: 2026-12-31T07:00:00Z
-  stop: 2026-12-31T07:25:00Z
+  stop: 2026-12-31T07:20:00Z
   title: Luka in Lučka
   subtitle: Katja, Luka in Lučka se žogajo. Gredo se petelinčka in seveda je Katja tista, ki je ne odnese najbolje. Ko se znajde na tleh, jo reši Tom in jo odpelje na pijačo.
   ageRating: 4
@@ -54,11 +56,27 @@
   ageRating: 4
   genre:
   - '128'
+- eventId: 2125768
+  start: 2026-12-31T07:20:00Z
+  stop: 2026-12-31T08:20:00Z
+  title: Knjiga o džungli
+  subtitle: Mavgli, Balu, Bagira, Šir kan ... čarobna imena, ki jih poznajo otroci po vsem svetu, odkar je pred stoletjem izšla nesmrtna klasika Rudyarda Kiplinga Knjiga o džungli.
+  ageRating: 4
+  genre:
+  - '128'
 - eventId: 2108198
   start: 2026-12-31T07:25:00Z
   stop: 2026-12-31T08:25:00Z
   title: Knjiga o džungli
   subtitle: Mavgli, Balu, Bagira, Šir kan ... čarobna imena, ki jih poznajo otroci po vsem svetu, odkar je pred stoletjem izšla nesmrtna klasika Rudyarda Kiplinga Knjiga o džungli.
+  ageRating: 4
+  genre:
+  - '128'
+- eventId: 2125769
+  start: 2026-12-31T08:20:00Z
+  stop: 2026-12-31T08:30:00Z
+  title: Brina
+  subtitle: Mami se odpravi na zabavo za dojenčke, oči pa prevzame vlogo Brinine in Binkine varuške. Večer je in kmalu bo treba iti spat.
   ageRating: 4
   genre:
   - '128'
@@ -80,13 +98,15 @@
   - '80'
 - eventId: 2069773
   start: 2026-12-31T08:45:00Z
-  stop: 2026-12-31T09:00:00Z
+  stop: 2026-12-31T08:55:00Z
   title: Vplivnice
   subtitle: Dekleta se odločijo s svojim kanalom tudi kaj zaslužiti, a ne vedo, kje začeti. Sklenejo posneti oglas, vendar Lili zaradi učenja pri snemanju ne sodeluje.
   ageRating: 4
   genre:
   - '80'
-- eventId: 2069774
+- eventId:
+  - 2069774
+  - 2125770
   start: 2026-12-31T08:55:00Z
   stop: 2026-12-31T09:10:00Z
   title: Binglanje
@@ -106,7 +126,7 @@
   start: 2026-12-31T09:10:00Z
   stop: 2026-12-31T10:25:00Z
   title: Dobro jutro
-  subtitle: Oddaja Dobro jutro je oddaja gledalcev. S svojimi svetovalnimi, izobraževalnimi, razvedrilnimi in informativnimi vsebinami sledimo željam gledalcev vseh starostnih skupin.
+  subtitle: Na zadnji dan v letu nas bodo prebujali mariborski jutranjiki, ki bodo z dopisniki, Goranom Obradovićem na terenu in gosti v studiu preverili, kje in kako se bo danes silvestrovalo na Štajerskem,.
   ageRating: 4
   genre:
   - '32'

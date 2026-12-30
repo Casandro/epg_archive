@@ -88,10 +88,11 @@
   subtitled: true
   hd: true
   audiodesc: true
+  subtitle: Horrortrip
 - eventId: 1534698
   start: 2027-01-08T06:10:00Z
   stop: 2027-01-08T06:35:00Z
-  title: Schloss Einstein (1091)
+  title: Schloss Einstein (1091/1130)
   widescreen: true
   subtitled: true
   hd: true
@@ -100,7 +101,7 @@
 - eventId: 1534699
   start: 2027-01-08T06:35:00Z
   stop: 2027-01-08T07:00:00Z
-  title: Schloss Einstein (1092)
+  title: Schloss Einstein (1092/1130)
   widescreen: true
   subtitled: true
   hd: true
@@ -183,6 +184,8 @@
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '112'
 - eventId: 1534775
   start: 2027-01-08T11:25:00Z
   stop: 2027-01-08T12:10:00Z
@@ -192,6 +195,7 @@
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 6
 - eventId: 1534854
   start: 2027-01-08T12:10:00Z
   stop: 2027-01-08T13:00:00Z
@@ -201,6 +205,7 @@
   subtitled: true
   hd: true
   audiodesc: true
+  ageRating: 12
 - eventId: 1534855
   start: 2027-01-08T13:00:00Z
   stop: 2027-01-08T13:30:00Z
@@ -209,6 +214,8 @@
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '112'
 - eventId: 1534856
   start: 2027-01-08T13:30:00Z
   stop: 2027-01-08T14:00:00Z
@@ -226,6 +233,8 @@
   subtitled: true
   hd: true
   audiodesc: true
+  genre:
+  - '144'
 - eventId: 1534921
   start: 2027-01-08T15:00:00Z
   stop: 2027-01-08T15:15:00Z
@@ -340,7 +349,7 @@
   start: 2027-01-08T23:00:00Z
   stop: 2027-01-09T00:15:00Z
   title: Inas Nacht
-  subtitle: Mit Ina Müller
+  subtitle: 'Moderation: Ina Müller'
   widescreen: true
   subtitled: true
   hd: true

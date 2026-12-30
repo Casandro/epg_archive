@@ -29,6 +29,7 @@
   - 2079848
   - 2094939
   - 2116440
+  - 2126254
   start: 2026-12-31T01:05:00Z
   stop: 2026-12-31T01:20:00Z
   title: Teleshopping
@@ -38,6 +39,7 @@
   - 2079849
   - 2094940
   - 2116441
+  - 2126255
   start: 2026-12-31T01:20:00Z
   stop: 2026-12-31T01:45:00Z
   title: 'Schulmädchen-Report 6: Was Eltern gern vertuschen möchten'
@@ -51,6 +53,13 @@
   - 2116442
   start: 2026-12-31T01:45:00Z
   stop: 2026-12-31T03:05:00Z
+  title: Die nackte Gräfin
+  subtitle: Die nackte Gräfin
+  description: 'Anatol Graf Manesse-Manconi verkörpert eiskalte Eleganz und teuren, herzlosen Stil. Er ist unfähig zur Liebe und nutzt Sex wie ein einsamer Diktator, beherrschend über die Lust seiner Frau Verena. Ein einfaches Mädchen wird zur Göttin der Triebe, Objekt der Begierde, des Neids und der Verachtung der Grafen-Gäste. Jeder Gast repräsentiert eine Todsünde: Hochmut, Hass, Völlerei, Wollust, Trägheit, Geiz, Neid. Doch ein Unglück geschieht: Der Mechaniker Toni wird ermordet. Doch von wem? Ge 1970'
+  ageRating: 18
+- eventId: 2126256
+  start: 2026-12-31T01:45:00Z
+  stop: 2026-12-31T03:00:00Z
   title: Die nackte Gräfin
   subtitle: Die nackte Gräfin
   description: 'Anatol Graf Manesse-Manconi verkörpert eiskalte Eleganz und teuren, herzlosen Stil. Er ist unfähig zur Liebe und nutzt Sex wie ein einsamer Diktator, beherrschend über die Lust seiner Frau Verena. Ein einfaches Mädchen wird zur Göttin der Triebe, Objekt der Begierde, des Neids und der Verachtung der Grafen-Gäste. Jeder Gast repräsentiert eine Todsünde: Hochmut, Hass, Völlerei, Wollust, Trägheit, Geiz, Neid. Doch ein Unglück geschieht: Der Mechaniker Toni wird ermordet. Doch von wem? Ge 1970'
@@ -76,6 +85,7 @@
   - 2079854
   - 2094951
   - 2116142
+  - 2126257
   start: 2026-12-31T03:05:00Z
   stop: 2026-12-31T03:20:00Z
   title: Teleshopping
@@ -85,6 +95,7 @@
   - 2079855
   - 2094952
   - 2116143
+  - 2126258
   start: 2026-12-31T03:20:00Z
   stop: 2026-12-31T03:35:00Z
   title: 'Schulmädchen-Report 7: Doch das Herz muss dabei sein'
@@ -96,6 +107,7 @@
   - 2079856
   - 2094953
   - 2116144
+  - 2126259
   start: 2026-12-31T03:35:00Z
   stop: 2026-12-31T05:00:00Z
   title: Die Nichte der O.
@@ -141,12 +153,16 @@
   description: In dieser Stunde erwarten Sie diverse Highlights.
   genre:
   - '166'
-- eventId: 2059549
+- eventId:
+  - 2059549
+  - 2126260
   start: 2026-12-31T06:05:00Z
   stop: 2026-12-31T06:25:00Z
   title: Teleshopping
   subtitle: Teleshopping
-- eventId: 2116149
+- eventId:
+  - 2116149
+  - 2126261
   start: 2026-12-31T06:25:00Z
   stop: 2026-12-31T11:00:00Z
   title: Teleshopping
@@ -185,7 +201,7 @@
   - '166'
 - eventId: 2059568
   start: 2026-12-31T11:00:00Z
-  stop: 2026-12-31T12:00:00Z
+  stop: 2026-12-31T13:00:00Z
   title: Ich kauf mir lieber einen Tirolerhut
   subtitle: 1-2-3.tv Programmvorschau 31.12.2026, 12-13 Uhr
   description: 'Um die finanzielle Lage ihres Vaters zu verbessern, plant Evelyn den Export von Tiroler Hüten nach Deutschland anzukurbeln. Allerdings gestaltet sich der Verkauf schwierig. Doch mit einer cleveren Idee gelingt es ihr, den Absatz anzufeuern: Schönheitsköniginnen sollen die Hüte präsentieren. Doch nicht jeder ist von diesem Konzept überzeugt. Ge 1965'
@@ -201,7 +217,7 @@
   - '166'
 - eventId: 2059588
   start: 2026-12-31T13:00:00Z
-  stop: 2026-12-31T14:00:00Z
+  stop: 2026-12-31T16:25:00Z
   title: Jutta Niedhardt Cosmetics
   subtitle: 1-2-3.tv Programmvorschau 31.12.2026, 14-15 Uhr
   description: In dieser Stunde erwarten Sie diverse Highlights.
@@ -231,7 +247,9 @@
   description: In dieser Stunde erwarten Sie diverse Highlights.
   genre:
   - '166'
-- eventId: 2059606
+- eventId:
+  - 2059606
+  - 2126272
   start: 2026-12-31T16:25:00Z
   stop: 2026-12-31T17:35:00Z
   title: Peter Orloff - Das Beste
@@ -250,6 +268,11 @@
   stop: 2026-12-31T18:05:00Z
   title: Teleshopping
   subtitle: Teleshopping
+- eventId: 2126273
+  start: 2026-12-31T17:35:00Z
+  stop: 2026-12-31T18:00:00Z
+  title: Teleshopping
+  subtitle: Teleshopping
 - eventId: 2123856
   start: 2026-12-31T18:00:00Z
   stop: 2026-12-31T19:00:00Z
@@ -258,13 +281,17 @@
   description: In dieser Stunde erwarten Sie diverse Highlights.
   genre:
   - '166'
-- eventId: 2059624
+- eventId:
+  - 2059624
+  - 2126276
   start: 2026-12-31T18:05:00Z
   stop: 2026-12-31T18:40:00Z
   title: Danke - Ralph Siegel
   subtitle: Danke - Ralph Siegel
   description: Am 04. Dezember 2026 ist Ralph Siegel gestorben - wir ehren den großen Komponisten, Produzenten und Verleger. Moderator Michael Niekammer erinnert an die Welterfolge von "Mr. ESC", zeigt noch einmal die schönsten Musik-Hits und berichtet von den zauberhaften Anekdoten mit Musik-Genie Ralph Siegel. Ge 2026
-- eventId: 2059625
+- eventId:
+  - 2059625
+  - 2126277
   start: 2026-12-31T18:40:00Z
   stop: 2026-12-31T19:15:00Z
   title: Teleshopping
@@ -280,6 +307,12 @@
 - eventId: 2059626
   start: 2026-12-31T19:15:00Z
   stop: 2026-12-31T21:05:00Z
+  title: Schlager Total
+  subtitle: Schlager Total
+  description: Neugierig auf die Schlager-Total-Tournee 2027? Michael Niekammer hat die Top-Acts der Show eingeladen und bietet einen Blick hinter die Kulissen des großen Star-Aufgebots und der spektakulären Bühnen-Technik. Freuen Sie sich auf Bata Illic, Judith und Mel, Gaby Baginsky, Ilka Wolf, Karsten Walter und Robin Leon und schnuppern Sie schon mal Konzert-Luft für DAS Event 2027! Noch unentschlossen? Nach dieser Sendung nicht mehr - also, einschalten, mitsingen und am besten gleich Karten sichern! Ge 2026
+- eventId: 2126278
+  start: 2026-12-31T19:15:00Z
+  stop: 2026-12-31T21:00:00Z
   title: Schlager Total
   subtitle: Schlager Total
   description: Neugierig auf die Schlager-Total-Tournee 2027? Michael Niekammer hat die Top-Acts der Show eingeladen und bietet einen Blick hinter die Kulissen des großen Star-Aufgebots und der spektakulären Bühnen-Technik. Freuen Sie sich auf Bata Illic, Judith und Mel, Gaby Baginsky, Ilka Wolf, Karsten Walter und Robin Leon und schnuppern Sie schon mal Konzert-Luft für DAS Event 2027! Noch unentschlossen? Nach dieser Sendung nicht mehr - also, einschalten, mitsingen und am besten gleich Karten sichern! Ge 2026
@@ -299,7 +332,9 @@
   description: In dieser Stunde erwarten Sie diverse Highlights.
   genre:
   - '166'
-- eventId: 2116152
+- eventId:
+  - 2116152
+  - 2126280
   start: 2026-12-31T21:05:00Z
   stop: 2026-12-31T21:40:00Z
   title: Teleshopping
@@ -309,7 +344,9 @@
   stop: 2026-12-31T23:15:00Z
   title: Teleshopping
   subtitle: Teleshopping
-- eventId: 2116153
+- eventId:
+  - 2116153
+  - 2126281
   start: 2026-12-31T21:40:00Z
   stop: 2026-12-31T22:20:00Z
   title: Schlager Gold - Freddy Quinn
@@ -323,7 +360,9 @@
   description: In dieser Stunde erwarten Sie diverse Highlights.
   genre:
   - '166'
-- eventId: 2116154
+- eventId:
+  - 2116154
+  - 2126282
   start: 2026-12-31T22:20:00Z
   stop: 2026-12-31T23:15:00Z
   title: Teleshopping
