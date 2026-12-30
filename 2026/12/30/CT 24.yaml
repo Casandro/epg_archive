@@ -1513,6 +1513,7 @@
 - eventId:
   - 1890544
   - 1891940
+  - 2131838
   start: 2026-12-30T19:06:00Z
   stop: 2026-12-30T20:00:00Z
   title: Interview Speciál
@@ -1577,8 +1578,9 @@
 - eventId:
   - 1890545
   - 1891941
+  - 2130298
   start: 2026-12-30T20:00:00Z
-  stop: 2026-12-30T20:05:00Z
+  stop: 2026-12-30T20:04:00Z
   title: Zprávy
   description: |-
     HDTV
@@ -1590,17 +1592,6 @@
   subtitled: true
   hd: true
   audiodesc: true
-- eventId: 2130298
-  start: 2026-12-30T20:00:00Z
-  stop: 2026-12-30T20:04:00Z
-  title: Zprávy
-  description: |-
-    HDTV
-    Zvukový popis
-    Skryté titulky
-  genre:
-  - '32'
-  widescreen: true
 - eventId: 2130317
   start: 2026-12-30T20:04:00Z
   stop: 2026-12-30T20:31:30Z
@@ -1720,6 +1711,28 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 2132141
+  start: 2026-12-30T22:00:00Z
+  stop: 2026-12-30T22:31:00Z
+  title: Zprávy ve 23
+  subtitle: Nejdůležitější události dne v ČR i ve světě.
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '32'
+  widescreen: true
+- eventId: 2132142
+  start: 2026-12-30T22:31:00Z
+  stop: 2026-12-30T23:00:00Z
+  title: Interview ČT24
+  subtitle: 'Host: Vladimír Dzuro, bývalý vyšetřovatel mezinárodního tribunálu v Haagu. Moderuje: Tereza Willoughby.'
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '35'
+  widescreen: true
 - eventId:
   - 1890552
   - 1891956
@@ -1738,6 +1751,7 @@
 - eventId:
   - 1890553
   - 1891957
+  - 2132143
   start: 2026-12-30T23:00:00Z
   stop: 2026-12-30T23:10:00Z
   title: Zprávy
@@ -1765,6 +1779,30 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 2132144
+  start: 2026-12-30T23:10:00Z
+  stop: 2026-12-30T23:34:35Z
+  title: Události v regionech
+  subtitle: Hlavní regionální zpravodajská relace České televize. Souhrn nejdůležitějších událostí dne na jižní Moravě a ve Zlínském kraji.
+  description: |-
+    HDTV
+    Znakový jazyk
+    Skryté titulky
+  genre:
+  - '32'
+  widescreen: true
+- eventId: 2132145
+  start: 2026-12-30T23:34:35Z
+  stop: 2026-12-31T00:00:00Z
+  title: Události v regionech
+  subtitle: Hlavní regionální zpravodajská relace České televize. Souhrn nejdůležitějších událostí dne pro Moravskoslezský a Olomoucký kraj.
+  description: |-
+    HDTV
+    Znakový jazyk
+    Skryté titulky
+  genre:
+  - '32'
+  widescreen: true
 - eventId:
   - 1890555
   - 1891959
