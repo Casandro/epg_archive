@@ -151,7 +151,7 @@
   hd: true
 - eventId: 2056342
   start: 2026-12-31T05:05:00Z
-  stop: 2026-12-31T06:00:00Z
+  stop: 2026-12-31T05:30:00Z
   title: 19h30 - Signé
   description: (Rediffusion)  "Langue des signes"
   genre:
@@ -159,7 +159,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 2056343
+- eventId:
+  - 2056343
+  - 2114050
   start: 2026-12-31T05:30:00Z
   stop: 2026-12-31T08:45:00Z
   title: RTS Info

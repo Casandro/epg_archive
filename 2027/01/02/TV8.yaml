@@ -3,6 +3,7 @@
   - 2078576
   - 2085121
   - 2091996
+  - 2114447
   start: 2027-01-02T02:15:00Z
   stop: 2027-01-02T03:00:00Z
   title: Stirile TV8 cu Angela Gonta.
@@ -11,6 +12,7 @@
   - 2078578
   - 2085123
   - 2091999
+  - 2114448
   start: 2027-01-02T03:00:00Z
   stop: 2027-01-02T05:00:00Z
   title: Revelion de vis. Filmul Revelion 2026.
@@ -54,17 +56,21 @@
   ageRating: 12
 - eventId: 2063956
   start: 2027-01-02T05:00:00Z
-  stop: 2027-01-02T06:15:00Z
+  stop: 2027-01-02T06:00:00Z
   title: Stirile TV8 cu Angela Gonta.
   subtitle: Klenot TV
   ageRating: 12
   genre:
   - '32'
-- eventId: 2064007
+- eventId:
+  - 2064007
+  - 2114453
   start: 2027-01-02T06:00:00Z
   stop: 2027-01-02T06:15:00Z
   title: ZDG Reporter de Garda.
-- eventId: 2064008
+- eventId:
+  - 2064008
+  - 2114454
   start: 2027-01-02T06:15:00Z
   stop: 2027-01-02T06:30:00Z
   title: Teleshopping.
@@ -79,11 +85,15 @@
   subtitle: Teleshoppingové pásmo
   genre:
   - '32'
-- eventId: 2064009
+- eventId:
+  - 2064009
+  - 2114455
   start: 2027-01-02T06:30:00Z
   stop: 2027-01-02T07:30:00Z
   title: Iubeste viata. Confesiunile.
-- eventId: 2064010
+- eventId:
+  - 2064010
+  - 2114456
   start: 2027-01-02T07:30:00Z
   stop: 2027-01-02T08:00:00Z
   title: Magazin la tine acasa.
@@ -109,7 +119,7 @@
   description: Nazrite do Vašej budúcnosti a nezostávajte v pochybnostiach. (2027)
 - eventId: 2064011
   start: 2027-01-02T08:00:00Z
-  stop: 2027-01-02T09:40:00Z
+  stop: 2027-01-02T12:00:00Z
   title: Program Artistic Special.
   subtitle: Nazrite do Vašej budúcnosti a nezostávajte v pochybnostiach.
   ageRating: 12
@@ -158,7 +168,7 @@
   description: Nazrite do Vašej budúcnosti a nezostávajte v pochybnostiach. (2027)
 - eventId: 2063960
   start: 2027-01-02T12:00:00Z
-  stop: 2027-01-02T13:50:00Z
+  stop: 2027-01-02T17:00:00Z
   title: Т/с "В чём вина Фатмагюль?".
   subtitle: Nazrite do Vašej budúcnosti a nezostávajte v pochybnostiach.
   ageRating: 12
@@ -196,15 +206,21 @@
   subtitle: Teleshoppingové pásmo
   genre:
   - '32'
-- eventId: 2063967
+- eventId:
+  - 2063967
+  - 2114449
   start: 2027-01-02T17:00:00Z
   stop: 2027-01-02T17:30:00Z
   title: Stiri de week-end.
-- eventId: 2063968
+- eventId:
+  - 2063968
+  - 2114450
   start: 2027-01-02T17:30:00Z
   stop: 2027-01-02T18:00:00Z
   title: Dosarele X Sinteza.
-- eventId: 2063970
+- eventId:
+  - 2063970
+  - 2114451
   start: 2027-01-02T18:00:00Z
   stop: 2027-01-02T20:00:00Z
   title: Duelul generatiilor - Show de Revelion.
@@ -218,7 +234,9 @@
   subtitle: Klenot TV
   genre:
   - '32'
-- eventId: 2063971
+- eventId:
+  - 2063971
+  - 2114452
   start: 2027-01-02T20:00:00Z
   stop: 2027-01-02T23:00:00Z
   title: Program Artistic Special.
