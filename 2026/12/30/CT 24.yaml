@@ -687,7 +687,7 @@
   - 1890515
   - 1893229
   start: 2026-12-30T11:30:00Z
-  stop: 2026-12-30T11:33:00Z
+  stop: 2026-12-30T11:33:10Z
   title: Zprávy
   description: |-
     HDTV
@@ -712,7 +712,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 2120173
+- eventId:
+  - 2120173
+  - 2120818
   start: 2026-12-30T11:33:10Z
   stop: 2026-12-30T12:00:00Z
   title: Studio ČT24
@@ -770,6 +772,7 @@
 - eventId:
   - 1890520
   - 1893249
+  - 2120998
   start: 2026-12-30T12:33:00Z
   stop: 2026-12-30T13:00:00Z
   title: Studio ČT24
