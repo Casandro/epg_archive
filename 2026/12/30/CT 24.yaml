@@ -184,7 +184,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 2107227
+- eventId:
+  - 2107227
+  - 2109061
   start: 2026-12-30T01:34:01Z
   stop: 2026-12-30T02:00:01Z
   title: 'Z metropole Speciál: Lidé od Čertovky'
@@ -210,7 +212,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 2107228
+- eventId:
+  - 2107228
+  - 2109072
   start: 2026-12-30T02:00:01Z
   stop: 2026-12-30T02:09:59Z
   title: Zprávy
@@ -237,6 +241,18 @@
 - eventId: 2107229
   start: 2026-12-30T02:09:59Z
   stop: 2026-12-30T02:35:10Z
+  title: Události v regionech
+  subtitle: Hlavní regionální zpravodajská relace České televize. Souhrn nejdůležitějších událostí dne na jižní Moravě a ve Zlínském kraji.
+  description: |-
+    HDTV
+    Znakový jazyk
+    Skryté titulky
+  genre:
+  - '32'
+  widescreen: true
+- eventId: 2109169
+  start: 2026-12-30T02:09:59Z
+  stop: 2026-12-30T02:35:08Z
   title: Události v regionech
   subtitle: Hlavní regionální zpravodajská relace České televize. Souhrn nejdůležitějších událostí dne na jižní Moravě a ve Zlínském kraji.
   description: |-
@@ -292,7 +308,9 @@
   genre:
   - '32'
   widescreen: true
-- eventId: 2107230
+- eventId:
+  - 2107230
+  - 2109170
   start: 2026-12-30T02:35:10Z
   stop: 2026-12-30T03:00:00Z
   title: Události v regionech
