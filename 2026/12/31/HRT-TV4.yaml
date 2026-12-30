@@ -1055,6 +1055,7 @@
   - 2132511
   - 2133075
   - 2133273
+  - 2133672
   start: 2026-12-31T16:05:00Z
   stop: 2026-12-31T16:13:00Z
   title: 'Studio 4: Znanost'
@@ -1089,6 +1090,7 @@
   - 2132512
   - 2133076
   - 2133274
+  - 2133673
   start: 2026-12-31T16:14:00Z
   stop: 2026-12-31T16:15:00Z
   title: Vrijeme Europa danas
@@ -1151,6 +1153,7 @@
   - 2132513
   - 2133077
   - 2133275
+  - 2133674
   start: 2026-12-31T16:20:00Z
   stop: 2026-12-31T16:40:00Z
   title: 'Studio 4: Jutarnji intervju'
@@ -1196,6 +1199,7 @@
   - 2132514
   - 2133078
   - 2133276
+  - 2133675
   start: 2026-12-31T16:40:00Z
   stop: 2026-12-31T16:45:00Z
   title: Poslovne vijesti
@@ -1235,6 +1239,7 @@
   - 2132515
   - 2133079
   - 2133277
+  - 2133676
   start: 2026-12-31T16:45:00Z
   stop: 2026-12-31T16:50:00Z
   title: 'Studio 4: Sport'
@@ -1274,6 +1279,7 @@
   - 2132516
   - 2133080
   - 2133278
+  - 2133677
   start: 2026-12-31T16:50:00Z
   stop: 2026-12-31T16:57:00Z
   title: Bez komentara
@@ -1322,6 +1328,7 @@
   - 2132517
   - 2133081
   - 2133279
+  - 2133678
   start: 2026-12-31T16:59:00Z
   stop: 2026-12-31T17:19:00Z
   title: 'Studio 4: Zelena linija'
@@ -1375,6 +1382,7 @@
   - 2132518
   - 2133082
   - 2133280
+  - 2133679
   start: 2026-12-31T17:19:00Z
   stop: 2026-12-31T17:26:00Z
   title: '#REPORTAŽE'
@@ -1427,6 +1435,7 @@
   - 2132519
   - 2133083
   - 2133281
+  - 2133680
   start: 2026-12-31T17:26:00Z
   stop: 2026-12-31T17:30:00Z
   title: Bez komentara
@@ -1521,6 +1530,7 @@
   - 2132520
   - 2133084
   - 2133282
+  - 2133681
   start: 2026-12-31T18:58:00Z
   stop: 2026-12-31T18:59:00Z
   title: HAK - promet info
@@ -1581,6 +1591,7 @@
   - 2132521
   - 2133085
   - 2133283
+  - 2133682
   start: 2026-12-31T19:03:00Z
   stop: 2026-12-31T19:28:00Z
   title: 'Agenda: Svijet'
@@ -1610,6 +1621,7 @@
   - 2132522
   - 2133086
   - 2133284
+  - 2133683
   start: 2026-12-31T19:28:00Z
   stop: 2026-12-31T19:55:00Z
   title: Global 3000
@@ -1652,6 +1664,7 @@
   - 2132523
   - 2133087
   - 2133285
+  - 2133684
   start: 2026-12-31T19:55:00Z
   stop: 2026-12-31T20:00:00Z
   title: Meteo 2026.
@@ -1689,6 +1702,7 @@
   - 2132524
   - 2133088
   - 2133286
+  - 2133685
   start: 2026-12-31T20:00:00Z
   stop: 2026-12-31T20:47:00Z
   title: Pregled dana
@@ -1714,7 +1728,7 @@
   description: Pregled sadržaja iz zemlje i svijeta prikazanih u emisiji Studio 4. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života.
 - eventId: 2069939
   start: 2026-12-31T20:47:00Z
-  stop: 2026-12-31T21:15:00Z
+  stop: 2026-12-31T21:14:00Z
   title: Druga strana
   subtitle: Tjedna emisija o gospodarstvu koja govori o onome što drugi prešućuju. Je li sve onakvo kakvim se na prvi pogled čini?
   ageRating: 4
@@ -1760,7 +1774,9 @@
   genre:
   - '128'
   description: Emisija Deutsche Wellea o europskom načinu života, donosi zanimljivosti iz europskih gradova.
-- eventId: 2133089
+- eventId:
+  - 2133089
+  - 2133686
   start: 2026-12-31T21:15:00Z
   stop: 2026-12-31T21:42:00Z
   title: 'DW: Sutrašnjica danas'
@@ -1807,7 +1823,9 @@
   genre:
   - '160'
   description: Tjednih 20 zelenih minuta razgovora o svim aspektima zaštite okoliša, prirode i održivog razvoja.
-- eventId: 2133090
+- eventId:
+  - 2133090
+  - 2133687
   start: 2026-12-31T21:43:00Z
   stop: 2026-12-31T22:02:00Z
   title: 'Studio 4: Zelena linija'
@@ -1855,6 +1873,7 @@
   - 2132527
   - 2133091
   - 2133289
+  - 2133688
   start: 2026-12-31T22:03:00Z
   stop: 2026-12-31T22:08:00Z
   title: '#REPORTAŽE'
@@ -1894,6 +1913,7 @@
   - 2132528
   - 2133092
   - 2133290
+  - 2133689
   start: 2026-12-31T22:08:00Z
   stop: 2026-12-31T22:10:00Z
   title: Bez komentara

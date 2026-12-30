@@ -657,7 +657,9 @@
   episodeUri: crid://onid-70/5002828654552
   genre:
   - '32'
-- eventId: 2133202
+- eventId:
+  - 2133202
+  - 2133664
   start: 2026-12-30T22:00:00Z
   stop: 2026-12-30T22:30:00Z
   title: News Live
@@ -666,3 +668,12 @@
   episodeUri: crid://onid-70/5002828654546
   genre:
   - '48'
+- eventId: 2133663
+  start: 2026-12-30T22:30:00Z
+  stop: 2026-12-30T23:00:00Z
+  title: People & Power
+  subtitle: (/s2026) Documentary, United Kingdom, 2026.
+  description: 'Pervasive, persistent, and poisonous: How one American company helped pollute the world with Forever Chemicals.'
+  episodeUri: crid://onid-70/5002825459254
+  genre:
+  - '129'
