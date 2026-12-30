@@ -29,6 +29,7 @@
   - 2101797
   - 2107331
   - 2108870
+  - 2110923
   start: 2026-12-31T00:25:00Z
   stop: 2026-12-31T02:25:00Z
   title: Pastel
@@ -129,7 +130,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 2099918
+- eventId:
+  - 2099918
+  - 2110924
   start: 2026-12-31T02:25:00Z
   stop: 2026-12-31T02:55:00Z
   title: Çikat n'Trip
@@ -209,6 +212,7 @@
   - 2101799
   - 2107092
   - 2108872
+  - 2110925
   start: 2026-12-31T03:00:00Z
   stop: 2026-12-31T04:30:00Z
   title: Reportazhe
@@ -325,6 +329,7 @@
   - 2101800
   - 2107093
   - 2108873
+  - 2110926
   start: 2026-12-31T04:30:00Z
   stop: 2026-12-31T05:30:00Z
   title: Muzike Top 10
@@ -389,6 +394,7 @@
   - 2101801
   - 2107094
   - 2108874
+  - 2110927
   start: 2026-12-31T05:30:00Z
   stop: 2026-12-31T06:00:00Z
   title: Muzikë për fëmijë
@@ -426,6 +432,7 @@
   - 2101802
   - 2107095
   - 2108875
+  - 2110928
   start: 2026-12-31T06:00:00Z
   stop: 2026-12-31T08:05:00Z
   title: Pastel
@@ -517,6 +524,7 @@
   - 2101803
   - 2107096
   - 2108876
+  - 2110929
   start: 2026-12-31T08:05:00Z
   stop: 2026-12-31T10:00:00Z
   title: Programi i mëngjesit
@@ -587,7 +595,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 2099924
+- eventId:
+  - 2099924
+  - 2110930
   start: 2026-12-31T10:00:00Z
   stop: 2026-12-31T11:10:00Z
   title: Daily Click
@@ -706,6 +716,7 @@
   - 2101805
   - 2107372
   - 2108878
+  - 2110931
   start: 2026-12-31T11:15:00Z
   stop: 2026-12-31T11:35:00Z
   title: Çka ka me honger
@@ -749,7 +760,9 @@
   ageRating: 4
   genre:
   - '128'
-- eventId: 2099926
+- eventId:
+  - 2099926
+  - 2110932
   start: 2026-12-31T11:35:00Z
   stop: 2026-12-31T13:30:00Z
   title: Farewell Letter
@@ -868,6 +881,7 @@
   - 2101807
   - 2107333
   - 2108880
+  - 2110933
   start: 2026-12-31T13:35:00Z
   stop: 2026-12-31T14:00:00Z
   title: Reportazhe
@@ -940,6 +954,7 @@
   - 2101808
   - 2107334
   - 2108881
+  - 2110934
   start: 2026-12-31T14:20:00Z
   stop: 2026-12-31T14:30:00Z
   title: Promo
@@ -977,6 +992,7 @@
   - 2101809
   - 2107335
   - 2108882
+  - 2110935
   start: 2026-12-31T14:30:00Z
   stop: 2026-12-31T15:00:00Z
   title: Reportazhe
@@ -1093,6 +1109,7 @@
   - 2101810
   - 2107097
   - 2108883
+  - 2110936
   start: 2026-12-31T18:30:00Z
   stop: 2026-12-31T19:00:00Z
   title: Live News MK
@@ -1164,6 +1181,14 @@
   ageRating: 4
   genre:
   - '128'
+- eventId: 2110937
+  start: 2026-12-31T19:00:00Z
+  stop: 2026-12-31T19:42:00Z
+  title: Farewell Letter
+  subtitle: 'Actor: System.Linq.Enumerable+WhereSelectEnumerableIterator''2[MediaPress.Exporter.Common.V2.Model.ExportPerson,System.String]'
+  ageRating: 4
+  genre:
+  - '128'
 - eventId:
   - 2087750
   - 2089758
@@ -1207,6 +1232,7 @@
   - 2101812
   - 2107099
   - 2108885
+  - 2110938
   start: 2026-12-31T19:45:00Z
   stop: 2026-12-31T20:30:00Z
   title: Firefly
@@ -1243,6 +1269,7 @@
   - 2101813
   - 2107100
   - 2108886
+  - 2110939
   start: 2026-12-31T20:30:00Z
   stop: 2026-12-31T21:55:00Z
   title: Film artistik
@@ -1330,6 +1357,7 @@
   - 2101814
   - 2107101
   - 2108887
+  - 2110940
   start: 2026-12-31T21:55:00Z
   stop: 2026-12-31T22:00:00Z
   title: Promo
@@ -1367,6 +1395,7 @@
   - 2101815
   - 2107102
   - 2108888
+  - 2110941
   start: 2026-12-31T22:00:00Z
   stop: 2026-12-31T22:20:00Z
   title: Live News MK
@@ -1437,6 +1466,14 @@
   ageRating: 4
   genre:
   - '128'
+- eventId: 2110942
+  start: 2026-12-31T22:20:00Z
+  stop: 2026-12-31T23:00:00Z
+  title: Farewell Letter
+  subtitle: 'Actor: System.Linq.Enumerable+WhereSelectEnumerableIterator''2[MediaPress.Exporter.Common.V2.Model.ExportPerson,System.String]'
+  ageRating: 4
+  genre:
+  - '128'
 - eventId:
   - 1906100
   - 2070780
@@ -1493,6 +1530,7 @@
   - 2101817
   - 2107104
   - 2108890
+  - 2110943
   start: 2026-12-31T23:05:00Z
   stop: 2027-01-01T00:25:00Z
   title: Click Plus
