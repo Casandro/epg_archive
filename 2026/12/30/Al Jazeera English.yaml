@@ -668,7 +668,9 @@
   episodeUri: crid://onid-70/5002828654546
   genre:
   - '48'
-- eventId: 2133663
+- eventId:
+  - 2133663
+  - 2133992
   start: 2026-12-30T22:30:00Z
   stop: 2026-12-30T23:00:00Z
   title: People & Power
@@ -677,3 +679,12 @@
   episodeUri: crid://onid-70/5002825459254
   genre:
   - '129'
+- eventId: 2133991
+  start: 2026-12-30T23:00:00Z
+  stop: 2026-12-30T23:30:00Z
+  title: News Live
+  subtitle: (/s2026) News, 2026.
+  description: Up-to-date news and analysis from around the world.
+  episodeUri: crid://onid-70/5002828654620
+  genre:
+  - '48'
