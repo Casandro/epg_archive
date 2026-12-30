@@ -298,14 +298,16 @@
   ageRating: 11
 - eventId: 2012774
   start: 2027-01-03T05:35:00Z
-  stop: 2027-01-03T06:00:00Z
+  stop: 2027-01-03T06:05:00Z
   title: South Park
   subtitle: Tegridy Farms S22 E04. Butters verkauft E-Zigaretten und Zubehör an der Schule. Randy zieht mit seiner Familie aufs Land und versucht sich als Farmer.
   description: Butters verkauft E-Zigaretten und Zubehör an der Schule. Randy zieht mit seiner Familie aufs Land und versucht sich als Farmer.
   genre:
   - '48'
   ageRating: 15
-- eventId: 2012783
+- eventId:
+  - 2012783
+  - 2127113
   start: 2027-01-03T06:05:00Z
   stop: 2027-01-03T06:30:00Z
   title: South Park
@@ -314,14 +316,6 @@
   genre:
   - '48'
   ageRating: 14
-- eventId: 2127113
-  start: 2027-01-03T06:05:00Z
-  stop: 2027-01-03T06:25:00Z
-  title: South Park
-  subtitle: Die Roller S22 E05. Die Kinder wollen die neuste Revolution in Sachen Mobilität nutzen, um so viel Halloween-Süßigkeiten wie noch nie zu sammeln.
-  ageRating: 14
-  genre:
-  - '16'
 - eventId:
   - 2012784
   - 2127114
@@ -452,7 +446,7 @@
   ageRating: 12
 - eventId: 2012804
   start: 2027-01-03T11:35:00Z
-  stop: 2027-01-03T11:55:00Z
+  stop: 2027-01-03T12:00:00Z
   title: Malcolm mittendrin
   subtitle: 'Hallo, Baby! S04 E21. Es ist endlich so weit: Bei Lois haben die Wehen eingesetzt. Obwohl die Familie längst einen Rettungswagen bestellt hat, wollen die dringend benötigten Sanitäter einfach nicht auftauchen.'
   description: 'Es ist endlich so weit: Bei Lois haben die Wehen eingesetzt. Obwohl die Familie längst einen Rettungswagen bestellt hat, wollen die dringend benötigten Sanitäter einfach nicht auftauchen.'
@@ -488,7 +482,9 @@
   genre:
   - '51'
   ageRating: 12
-- eventId: 2012815
+- eventId:
+  - 2012815
+  - 2127125
   start: 2027-01-03T13:20:00Z
   stop: 2027-01-03T13:40:00Z
   title: Modern Family
@@ -497,15 +493,9 @@
   genre:
   - '51'
   ageRating: 9
-- eventId: 2127125
-  start: 2027-01-03T13:20:00Z
-  stop: 2027-01-03T13:35:00Z
-  title: Modern Family
-  subtitle: Wir sind das Frischfleisch? S04 E11. Jay freut sich, Silvester in einem großartigen Hotel in Palm Springs zu verbringen. Doch als sich das Hotel als Enttäuschung herausstellt, machen alle ihr eigenes Ding und lassen Jay im Stich.
-  ageRating: 9
-  genre:
-  - '20'
-- eventId: 2012816
+- eventId:
+  - 2012816
+  - 2127126
   start: 2027-01-03T13:40:00Z
   stop: 2027-01-03T14:00:00Z
   title: Modern Family
@@ -514,14 +504,6 @@
   genre:
   - '51'
   ageRating: 6
-- eventId: 2127126
-  start: 2027-01-03T13:40:00Z
-  stop: 2027-01-03T13:55:00Z
-  title: Modern Family
-  subtitle: Ausrutscher auf dem Schnee-Ball S08 E09. Der Winterball sorgt für Aufregung. Die Organisatoren Manny und Luke haben ihr Budget gnadenlos überzogen.
-  ageRating: 6
-  genre:
-  - '20'
 - eventId:
   - 2012817
   - 2127127
@@ -657,7 +639,7 @@
   ageRating: 12
 - eventId: 2012837
   start: 2027-01-03T19:30:00Z
-  stop: 2027-01-03T19:55:00Z
+  stop: 2027-01-03T20:00:00Z
   title: 'Star Trek: Lower Decks'
   subtitle: Wo die lust'gen Quellen liegen S02 E07. Mariner und Boimler stranden auf einem unbewohnten Planeten mit einem fühlenden Computer. Auf der Cerritos muss Lt.
   description: Mariner und Boimler stranden auf einem unbewohnten Planeten mit einem fühlenden Computer. Auf der Cerritos muss Lt. Commander Billups seine Fähigkeiten als Ingenieur unter Beweis stellen.
@@ -752,14 +734,16 @@
   ageRating: 11
 - eventId: 2012846
   start: 2027-01-03T23:25:00Z
-  stop: 2027-01-03T23:45:00Z
+  stop: 2027-01-03T23:50:00Z
   title: Rick and Morty
   subtitle: Der fantastische Mr. Meeseeks S01 E05. Zur Lösung der familiären Probleme schlägt Rick ein Abenteuer mit Morty als Anführer vor. Klingt gut, auf keinen Fall verpassen!
   description: Zur Lösung der familiären Probleme schlägt Rick ein Abenteuer mit Morty als Anführer vor. Klingt gut, auf keinen Fall verpassen!
   genre:
   - '48'
   ageRating: 12
-- eventId: 2012847
+- eventId:
+  - 2012847
+  - 2127142
   start: 2027-01-03T23:50:00Z
   stop: 2027-01-04T00:15:00Z
   title: Rick and Morty
@@ -768,11 +752,3 @@
   genre:
   - '48'
   ageRating: 12
-- eventId: 2127142
-  start: 2027-01-03T23:50:00Z
-  stop: 2027-01-04T00:10:00Z
-  title: Rick and Morty
-  subtitle: Rick Potion No. 9 S01 E06. Rick will Morty helfen, das Mädchen seiner Träume für sich zu gewinnen. Es geht zur Sache.
-  ageRating: 12
-  genre:
-  - '16'
