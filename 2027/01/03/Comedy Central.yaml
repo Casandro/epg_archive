@@ -298,7 +298,7 @@
   ageRating: 11
 - eventId: 2012774
   start: 2027-01-03T05:35:00Z
-  stop: 2027-01-03T06:05:00Z
+  stop: 2027-01-03T06:00:00Z
   title: South Park
   subtitle: Tegridy Farms S22 E04. Butters verkauft E-Zigaretten und Zubehör an der Schule. Randy zieht mit seiner Familie aufs Land und versucht sich als Farmer.
   description: Butters verkauft E-Zigaretten und Zubehör an der Schule. Randy zieht mit seiner Familie aufs Land und versucht sich als Farmer.
@@ -314,7 +314,17 @@
   genre:
   - '48'
   ageRating: 14
-- eventId: 2012784
+- eventId: 2127113
+  start: 2027-01-03T06:05:00Z
+  stop: 2027-01-03T06:25:00Z
+  title: South Park
+  subtitle: Die Roller S22 E05. Die Kinder wollen die neuste Revolution in Sachen Mobilität nutzen, um so viel Halloween-Süßigkeiten wie noch nie zu sammeln.
+  ageRating: 14
+  genre:
+  - '16'
+- eventId:
+  - 2012784
+  - 2127114
   start: 2027-01-03T06:30:00Z
   stop: 2027-01-03T07:00:00Z
   title: South Park
@@ -323,7 +333,9 @@
   genre:
   - '48'
   ageRating: 14
-- eventId: 2012785
+- eventId:
+  - 2012785
+  - 2127115
   start: 2027-01-03T07:00:00Z
   stop: 2027-01-03T07:25:00Z
   title: South Park
@@ -332,7 +344,9 @@
   genre:
   - '48'
   ageRating: 11
-- eventId: 2012786
+- eventId:
+  - 2012786
+  - 2127116
   start: 2027-01-03T07:25:00Z
   stop: 2027-01-03T07:50:00Z
   title: Bob's Burgers
@@ -341,7 +355,9 @@
   genre:
   - '48'
   ageRating: 10
-- eventId: 2012787
+- eventId:
+  - 2012787
+  - 2127117
   start: 2027-01-03T07:50:00Z
   stop: 2027-01-03T08:20:00Z
   title: Bob's Burgers
@@ -350,7 +366,9 @@
   genre:
   - '48'
   ageRating: 10
-- eventId: 2012788
+- eventId:
+  - 2012788
+  - 2127118
   start: 2027-01-03T08:20:00Z
   stop: 2027-01-03T08:45:00Z
   title: Bob's Burgers
@@ -359,7 +377,9 @@
   genre:
   - '48'
   ageRating: 10
-- eventId: 2012789
+- eventId:
+  - 2012789
+  - 2127119
   start: 2027-01-03T08:45:00Z
   stop: 2027-01-03T09:05:00Z
   title: Bob's Burgers
@@ -368,7 +388,9 @@
   genre:
   - '48'
   ageRating: 10
-- eventId: 2012798
+- eventId:
+  - 2012798
+  - 2127120
   start: 2027-01-03T09:05:00Z
   stop: 2027-01-03T09:30:00Z
   title: Bob's Burgers
@@ -377,7 +399,9 @@
   genre:
   - '48'
   ageRating: 10
-- eventId: 2012799
+- eventId:
+  - 2012799
+  - 2127121
   start: 2027-01-03T09:30:00Z
   stop: 2027-01-03T10:00:00Z
   title: American Dad!
@@ -404,7 +428,9 @@
   genre:
   - '48'
   ageRating: 11
-- eventId: 2012802
+- eventId:
+  - 2012802
+  - 2127122
   start: 2027-01-03T10:45:00Z
   stop: 2027-01-03T11:05:00Z
   title: American Dad!
@@ -413,7 +439,9 @@
   genre:
   - '48'
   ageRating: 11
-- eventId: 2012803
+- eventId:
+  - 2012803
+  - 2127123
   start: 2027-01-03T11:05:00Z
   stop: 2027-01-03T11:35:00Z
   title: Malcolm mittendrin
@@ -424,14 +452,16 @@
   ageRating: 12
 - eventId: 2012804
   start: 2027-01-03T11:35:00Z
-  stop: 2027-01-03T12:00:00Z
+  stop: 2027-01-03T11:55:00Z
   title: Malcolm mittendrin
   subtitle: 'Hallo, Baby! S04 E21. Es ist endlich so weit: Bei Lois haben die Wehen eingesetzt. Obwohl die Familie längst einen Rettungswagen bestellt hat, wollen die dringend benötigten Sanitäter einfach nicht auftauchen.'
   description: 'Es ist endlich so weit: Bei Lois haben die Wehen eingesetzt. Obwohl die Familie längst einen Rettungswagen bestellt hat, wollen die dringend benötigten Sanitäter einfach nicht auftauchen.'
   genre:
   - '51'
   ageRating: 12
-- eventId: 2012812
+- eventId:
+  - 2012812
+  - 2127124
   start: 2027-01-03T12:00:00Z
   stop: 2027-01-03T12:25:00Z
   title: Malcolm mittendrin
@@ -467,6 +497,14 @@
   genre:
   - '51'
   ageRating: 9
+- eventId: 2127125
+  start: 2027-01-03T13:20:00Z
+  stop: 2027-01-03T13:35:00Z
+  title: Modern Family
+  subtitle: Wir sind das Frischfleisch? S04 E11. Jay freut sich, Silvester in einem großartigen Hotel in Palm Springs zu verbringen. Doch als sich das Hotel als Enttäuschung herausstellt, machen alle ihr eigenes Ding und lassen Jay im Stich.
+  ageRating: 9
+  genre:
+  - '20'
 - eventId: 2012816
   start: 2027-01-03T13:40:00Z
   stop: 2027-01-03T14:00:00Z
@@ -476,7 +514,17 @@
   genre:
   - '51'
   ageRating: 6
-- eventId: 2012817
+- eventId: 2127126
+  start: 2027-01-03T13:40:00Z
+  stop: 2027-01-03T13:55:00Z
+  title: Modern Family
+  subtitle: Ausrutscher auf dem Schnee-Ball S08 E09. Der Winterball sorgt für Aufregung. Die Organisatoren Manny und Luke haben ihr Budget gnadenlos überzogen.
+  ageRating: 6
+  genre:
+  - '20'
+- eventId:
+  - 2012817
+  - 2127127
   start: 2027-01-03T14:00:00Z
   stop: 2027-01-03T14:30:00Z
   title: Modern Family
@@ -485,7 +533,9 @@
   genre:
   - '51'
   ageRating: 6
-- eventId: 2012818
+- eventId:
+  - 2012818
+  - 2127128
   start: 2027-01-03T14:30:00Z
   stop: 2027-01-03T14:55:00Z
   title: Modern Family
@@ -494,7 +544,9 @@
   genre:
   - '51'
   ageRating: 6
-- eventId: 2012819
+- eventId:
+  - 2012819
+  - 2127129
   start: 2027-01-03T14:55:00Z
   stop: 2027-01-03T15:20:00Z
   title: Modern Family
@@ -503,7 +555,9 @@
   genre:
   - '51'
   ageRating: 6
-- eventId: 2012827
+- eventId:
+  - 2012827
+  - 2127130
   start: 2027-01-03T15:20:00Z
   stop: 2027-01-03T15:50:00Z
   title: American Dad!
@@ -512,7 +566,9 @@
   genre:
   - '48'
   ageRating: 6
-- eventId: 2012828
+- eventId:
+  - 2012828
+  - 2127131
   start: 2027-01-03T15:50:00Z
   stop: 2027-01-03T16:10:00Z
   title: American Dad!
@@ -521,7 +577,9 @@
   genre:
   - '48'
   ageRating: 11
-- eventId: 2012829
+- eventId:
+  - 2012829
+  - 2127132
   start: 2027-01-03T16:10:00Z
   stop: 2027-01-03T16:35:00Z
   title: American Dad!
@@ -530,7 +588,9 @@
   genre:
   - '48'
   ageRating: 6
-- eventId: 2012830
+- eventId:
+  - 2012830
+  - 2127133
   start: 2027-01-03T16:35:00Z
   stop: 2027-01-03T17:00:00Z
   title: American Dad!
@@ -575,7 +635,9 @@
   genre:
   - '48'
   ageRating: 10
-- eventId: 2012835
+- eventId:
+  - 2012835
+  - 2127134
   start: 2027-01-03T18:35:00Z
   stop: 2027-01-03T19:00:00Z
   title: Bob's Burgers
@@ -595,14 +657,16 @@
   ageRating: 12
 - eventId: 2012837
   start: 2027-01-03T19:30:00Z
-  stop: 2027-01-03T20:00:00Z
+  stop: 2027-01-03T19:55:00Z
   title: 'Star Trek: Lower Decks'
   subtitle: Wo die lust'gen Quellen liegen S02 E07. Mariner und Boimler stranden auf einem unbewohnten Planeten mit einem fühlenden Computer. Auf der Cerritos muss Lt.
   description: Mariner und Boimler stranden auf einem unbewohnten Planeten mit einem fühlenden Computer. Auf der Cerritos muss Lt. Commander Billups seine Fähigkeiten als Ingenieur unter Beweis stellen.
   genre:
   - '51'
   ageRating: 12
-- eventId: 2012838
+- eventId:
+  - 2012838
+  - 2127135
   start: 2027-01-03T20:00:00Z
   stop: 2027-01-03T20:30:00Z
   title: American Dad!
@@ -611,7 +675,9 @@
   genre:
   - '48'
   ageRating: 11
-- eventId: 2012839
+- eventId:
+  - 2012839
+  - 2127136
   start: 2027-01-03T20:30:00Z
   stop: 2027-01-03T21:00:00Z
   title: American Dad!
@@ -620,7 +686,9 @@
   genre:
   - '48'
   ageRating: 11
-- eventId: 2012840
+- eventId:
+  - 2012840
+  - 2127137
   start: 2027-01-03T21:00:00Z
   stop: 2027-01-03T21:25:00Z
   title: South Park
@@ -629,7 +697,9 @@
   genre:
   - '48'
   ageRating: 15
-- eventId: 2012841
+- eventId:
+  - 2012841
+  - 2127138
   start: 2027-01-03T21:25:00Z
   stop: 2027-01-03T21:50:00Z
   title: South Park
@@ -638,7 +708,9 @@
   genre:
   - '48'
   ageRating: 12
-- eventId: 2012842
+- eventId:
+  - 2012842
+  - 2127139
   start: 2027-01-03T21:50:00Z
   stop: 2027-01-03T22:10:00Z
   title: South Park
@@ -647,7 +719,9 @@
   genre:
   - '48'
   ageRating: 15
-- eventId: 2012843
+- eventId:
+  - 2012843
+  - 2127140
   start: 2027-01-03T22:10:00Z
   stop: 2027-01-03T22:35:00Z
   title: Solar Opposites
@@ -656,7 +730,9 @@
   ageRating: 16
   genre:
   - '16'
-- eventId: 2012844
+- eventId:
+  - 2012844
+  - 2127141
   start: 2027-01-03T22:35:00Z
   stop: 2027-01-03T23:00:00Z
   title: Solar Opposites
@@ -676,7 +752,7 @@
   ageRating: 11
 - eventId: 2012846
   start: 2027-01-03T23:25:00Z
-  stop: 2027-01-03T23:50:00Z
+  stop: 2027-01-03T23:45:00Z
   title: Rick and Morty
   subtitle: Der fantastische Mr. Meeseeks S01 E05. Zur Lösung der familiären Probleme schlägt Rick ein Abenteuer mit Morty als Anführer vor. Klingt gut, auf keinen Fall verpassen!
   description: Zur Lösung der familiären Probleme schlägt Rick ein Abenteuer mit Morty als Anführer vor. Klingt gut, auf keinen Fall verpassen!
@@ -692,3 +768,11 @@
   genre:
   - '48'
   ageRating: 12
+- eventId: 2127142
+  start: 2027-01-03T23:50:00Z
+  stop: 2027-01-04T00:10:00Z
+  title: Rick and Morty
+  subtitle: Rick Potion No. 9 S01 E06. Rick will Morty helfen, das Mädchen seiner Träume für sich zu gewinnen. Es geht zur Sache.
+  ageRating: 12
+  genre:
+  - '16'
