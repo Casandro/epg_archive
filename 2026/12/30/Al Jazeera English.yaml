@@ -230,6 +230,7 @@
 - eventId:
   - 2118252
   - 2118468
+  - 2119410
   start: 2026-12-30T07:00:00Z
   stop: 2026-12-30T08:00:00Z
   title: NEWSHOUR
@@ -258,3 +259,24 @@
   episodeUri: crid://onid-70/5002828654542
   genre:
   - '48'
+- eventId: 2119411
+  start: 2026-12-30T08:00:00Z
+  stop: 2026-12-30T08:30:00Z
+  title: NEWS LIVE
+  subtitle: |-
+    Journal - 2026.
+    News.
+  description: |-
+    Journal - 2026.
+    News.
+    Live global news coverage bringing you
+    the latest headlines, breaking stories,
+    and in-depth reports from Asia, Africa,
+    the Middle East, Europe, and the
+    Americas.
+    Stay informed with live, breaking, and
+    in-depth coverage from across the globe.
+  genre:
+  - '144'
+  widescreen: true
+  subtitled: true
