@@ -1,6 +1,7 @@
 - eventId:
   - 2038186
   - 2101285
+  - 2101883
   start: 2026-12-30T00:06:00Z
   stop: 2026-12-30T00:59:00Z
   title: Dnevnik 2
@@ -35,7 +36,7 @@
   - '32'
 - eventId: 2038189
   start: 2026-12-30T01:02:00Z
-  stop: 2026-12-30T01:03:00Z
+  stop: 2026-12-30T01:04:00Z
   title: Vrijeme svijet danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
@@ -57,7 +58,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 2101286
+- eventId:
+  - 2101286
+  - 2101884
   start: 2026-12-30T01:04:00Z
   stop: 2026-12-30T01:06:00Z
   title: Bez komentara
@@ -76,6 +79,7 @@
   - 2100287
   - 2100488
   - 2101287
+  - 2101885
   start: 2026-12-30T01:06:00Z
   stop: 2026-12-30T01:26:00Z
   title: 'Studio 4: Intervju'
@@ -114,6 +118,7 @@
   - 2100289
   - 2100490
   - 2101288
+  - 2101886
   start: 2026-12-30T01:28:00Z
   stop: 2026-12-30T01:51:00Z
   title: Regionalni dnevnik
@@ -160,7 +165,7 @@
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 2038195
   start: 2026-12-30T01:55:00Z
-  stop: 2026-12-30T01:59:00Z
+  stop: 2026-12-30T02:00:00Z
   title: Poslovne vijesti
   subtitle: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
   description: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
@@ -176,6 +181,7 @@
 - eventId:
   - 2038196
   - 2101289
+  - 2101887
   start: 2026-12-30T02:00:00Z
   stop: 2026-12-30T02:10:00Z
   title: Vijesti flash
@@ -195,7 +201,7 @@
   - '32'
 - eventId: 2038198
   start: 2026-12-30T02:18:00Z
-  stop: 2026-12-30T02:26:00Z
+  stop: 2026-12-30T02:20:00Z
   title: 'Bez komentara: New York - prosvjed protiv napada na Kubu'
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
@@ -205,6 +211,7 @@
 - eventId:
   - 2038199
   - 2101290
+  - 2101888
   start: 2026-12-30T02:20:00Z
   stop: 2026-12-30T02:28:00Z
   title: Vijesti na španjolskom jeziku
@@ -228,7 +235,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 2101291
+- eventId:
+  - 2101291
+  - 2101889
   start: 2026-12-30T02:28:00Z
   stop: 2026-12-30T02:31:00Z
   title: Bez komentara
@@ -259,6 +268,14 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 2101890
+  start: 2026-12-30T02:31:00Z
+  stop: 2026-12-30T02:50:00Z
+  title: Sportske minute
+  subtitle: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 2101860
   start: 2026-12-30T02:50:00Z
   stop: 2026-12-30T02:53:00Z
@@ -274,7 +291,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 2101293
+- eventId:
+  - 2101293
+  - 2101891
   start: 2026-12-30T02:51:00Z
   stop: 2026-12-30T02:54:00Z
   title: '#REPORTAŽE'
@@ -297,7 +316,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 2101294
+- eventId:
+  - 2101294
+  - 2101892
   start: 2026-12-30T02:54:00Z
   stop: 2026-12-30T02:58:00Z
   title: Bez komentara
@@ -324,6 +345,14 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 2101893
+  start: 2026-12-30T02:58:00Z
+  stop: 2026-12-30T03:41:00Z
+  title: Pregled dana
+  subtitle: Pregled sadržaja iz zemlje i svijeta prikazanih u emisiji Studio 4. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 2101862
   start: 2026-12-30T03:41:00Z
   stop: 2026-12-30T03:52:00Z
@@ -333,6 +362,7 @@
 - eventId:
   - 2038205
   - 2101296
+  - 2101894
   start: 2026-12-30T03:43:00Z
   stop: 2026-12-30T03:53:00Z
   title: Vijesti flash
@@ -350,6 +380,7 @@
 - eventId:
   - 2038206
   - 2101297
+  - 2101895
   start: 2026-12-30T03:53:00Z
   stop: 2026-12-30T04:00:00Z
   title: Vijesti iz kulture
@@ -369,7 +400,7 @@
   - '32'
 - eventId: 2038208
   start: 2026-12-30T04:53:00Z
-  stop: 2026-12-30T04:55:00Z
+  stop: 2026-12-30T04:54:00Z
   title: Vrijeme RH danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
@@ -379,6 +410,7 @@
 - eventId:
   - 2038209
   - 2101298
+  - 2101896
   start: 2026-12-30T04:54:00Z
   stop: 2026-12-30T04:56:00Z
   title: Vrijeme Europa danas
@@ -413,7 +445,7 @@
   - '160'
 - eventId: 2038212
   start: 2026-12-30T05:00:00Z
-  stop: 2026-12-30T05:09:00Z
+  stop: 2026-12-30T05:08:00Z
   title: Vijesti na španjolskom jeziku
   subtitle: Vijesti na španjolskom jeziku namijenjene turistima u Hrvatskoj.
   description: Vijesti na španjolskom jeziku namijenjene turistima u Hrvatskoj.
@@ -429,7 +461,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 2101299
+- eventId:
+  - 2101299
+  - 2101897
   start: 2026-12-30T05:08:00Z
   stop: 2026-12-30T05:10:00Z
   title: Bez komentara
@@ -446,6 +480,7 @@
 - eventId:
   - 2038214
   - 2101300
+  - 2101898
   start: 2026-12-30T05:10:00Z
   stop: 2026-12-30T05:18:00Z
   title: Vijesti na engleskom jeziku
@@ -463,6 +498,7 @@
 - eventId:
   - 2038215
   - 2101301
+  - 2101899
   start: 2026-12-30T05:18:00Z
   stop: 2026-12-30T05:24:00Z
   title: 'Studio 4: Znanost'
@@ -487,6 +523,7 @@
   - 2088234
   - 2089930
   - 2101302
+  - 2101900
   start: 2026-12-30T05:24:00Z
   stop: 2026-12-30T05:54:00Z
   title: Otvoreno
@@ -579,6 +616,7 @@
   - 2088235
   - 2089931
   - 2101303
+  - 2101901
   start: 2026-12-30T05:54:00Z
   stop: 2026-12-30T06:00:00Z
   title: Bez komentara
@@ -620,7 +658,7 @@
   - '32'
 - eventId: 2038219
   start: 2026-12-30T06:10:00Z
-  stop: 2026-12-30T06:14:00Z
+  stop: 2026-12-30T06:15:00Z
   title: Poslovne vijesti
   subtitle: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
   description: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
@@ -642,6 +680,7 @@
   - 2100493
   - 2100760
   - 2101304
+  - 2101902
   start: 2026-12-30T06:15:00Z
   stop: 2026-12-30T06:22:00Z
   title: Vijesti iz kulture
@@ -665,6 +704,7 @@
   - 2100494
   - 2100761
   - 2101305
+  - 2101903
   start: 2026-12-30T06:22:00Z
   stop: 2026-12-30T06:23:00Z
   title: Vrijeme RH danas
@@ -720,7 +760,7 @@
   - '160'
 - eventId: 2038227
   start: 2026-12-30T07:00:00Z
-  stop: 2026-12-30T07:05:00Z
+  stop: 2026-12-30T07:30:00Z
   title: Vijesti
   subtitle: Kratki pregled vijesti iz Hrvatske i svijeta.
   description: Kratki pregled vijesti iz Hrvatske i svijeta.
@@ -882,7 +922,7 @@
   - '160'
 - eventId: 2038244
   start: 2026-12-30T09:42:00Z
-  stop: 2026-12-30T09:46:00Z
+  stop: 2026-12-30T09:47:00Z
   title: Poslovne vijesti
   subtitle: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
   description: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
@@ -904,6 +944,7 @@
   - 2100495
   - 2100762
   - 2101306
+  - 2101904
   start: 2026-12-30T09:47:00Z
   stop: 2026-12-30T09:58:00Z
   title: 'Studio 4: Znanost'
@@ -1013,7 +1054,7 @@
   - '32'
 - eventId: 2038257
   start: 2026-12-30T11:20:00Z
-  stop: 2026-12-30T11:28:00Z
+  stop: 2026-12-30T11:30:00Z
   title: 'Studio 4: Kultura'
   subtitle: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja.
   description: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života. Prvi, najbrži i najrelevantniji - Studio 4.
@@ -1341,7 +1382,7 @@
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 2038274
   start: 2026-12-30T16:45:00Z
-  stop: 2026-12-30T16:49:00Z
+  stop: 2026-12-30T16:50:00Z
   title: Poslovne vijesti
   subtitle: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
   ageRating: 4
@@ -1363,6 +1404,7 @@
   - 2100496
   - 2100763
   - 2101307
+  - 2101905
   start: 2026-12-30T16:50:00Z
   stop: 2026-12-30T16:59:00Z
   title: 'Studio 4: Sport'
@@ -1412,6 +1454,7 @@
   - 2100497
   - 2100764
   - 2101308
+  - 2101906
   start: 2026-12-30T16:59:00Z
   stop: 2026-12-30T17:01:00Z
   title: Bez komentara
@@ -1599,6 +1642,7 @@
   - 2100498
   - 2100765
   - 2101309
+  - 2101907
   start: 2026-12-30T21:35:00Z
   stop: 2026-12-30T21:47:00Z
   title: 'DW: Shift'
@@ -1641,6 +1685,7 @@
   - 2100499
   - 2100766
   - 2101310
+  - 2101908
   start: 2026-12-30T21:47:00Z
   stop: 2026-12-30T22:10:00Z
   title: 'Studio 4: U fokusu'
@@ -1683,6 +1728,7 @@
   - 2100500
   - 2100767
   - 2101311
+  - 2101909
   start: 2026-12-30T22:10:00Z
   stop: 2026-12-30T22:20:00Z
   title: Vijesti na engleskom jeziku
