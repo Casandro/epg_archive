@@ -163,6 +163,7 @@
 - eventId:
   - 2104142
   - 2122546
+  - 2123217
   start: 2027-01-01T02:57:00Z
   stop: 2027-01-01T03:42:00Z
   title: Pregled dana
@@ -180,6 +181,7 @@
 - eventId:
   - 2104145
   - 2122547
+  - 2123218
   start: 2027-01-01T03:42:00Z
   stop: 2027-01-01T03:52:00Z
   title: Vijesti flash
@@ -197,6 +199,7 @@
 - eventId:
   - 2104146
   - 2122548
+  - 2123219
   start: 2027-01-01T03:52:00Z
   stop: 2027-01-01T03:57:00Z
   title: Meteo 2026.
@@ -213,6 +216,7 @@
 - eventId:
   - 2104147
   - 2122549
+  - 2123220
   start: 2027-01-01T03:57:00Z
   stop: 2027-01-01T04:00:00Z
   title: Bez komentara
@@ -311,6 +315,7 @@
 - eventId:
   - 2104157
   - 2122550
+  - 2123221
   start: 2027-01-01T05:20:00Z
   stop: 2027-01-01T05:28:00Z
   title: 'Studio 4: Znanost'
@@ -339,6 +344,14 @@
   ageRating: 4
   genre:
   - '32'
+- eventId: 2123222
+  start: 2027-01-01T05:30:00Z
+  stop: 2027-01-01T05:51:00Z
+  title: Regionalni dnevnik
+  subtitle: Ekipe HTV-a iz svih hrvatskih županija donose najzanimljivije aktualne događaje i priče iz cijele zemlje, a tu je i detaljna regionalna vremenska prognoza.
+  ageRating: 4
+  genre:
+  - '32'
 - eventId: 2120674
   start: 2027-01-01T05:51:00Z
   stop: 2027-01-01T05:56:00Z
@@ -353,7 +366,9 @@
   ageRating: 4
   genre:
   - '32'
-- eventId: 2122552
+- eventId:
+  - 2122552
+  - 2123223
   start: 2027-01-01T05:53:00Z
   stop: 2027-01-01T06:00:00Z
   title: Meteo 2026.

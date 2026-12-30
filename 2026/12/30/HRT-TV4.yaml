@@ -1317,6 +1317,12 @@
   genre:
   - '32'
   description: Kratki pregled vijesti iz Hrvatske i svijeta.
+- eventId: 2123173
+  start: 2026-12-30T12:29:00Z
+  stop: 2026-12-30T12:30:00Z
+  title: Vrijeme Europa danas
+  subtitle: ' '
+  description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 40 mjesta u Europi - do 18 sati za taj dan, poslije za idući.
 - eventId: 2036325
   start: 2026-12-30T12:30:00Z
   stop: 2026-12-30T12:31:00Z
@@ -1536,6 +1542,7 @@
 - eventId:
   - 2038267
   - 2122511
+  - 2122815
   start: 2026-12-30T15:55:00Z
   stop: 2026-12-30T16:03:00Z
   title: 'Studio 4: Kultura'
@@ -1553,7 +1560,9 @@
   genre:
   - '160'
   description: Kratki pregled aktualnosti iz svijeta znanosti.
-- eventId: 2122512
+- eventId:
+  - 2122512
+  - 2122816
   start: 2026-12-30T16:03:00Z
   stop: 2026-12-30T16:13:00Z
   title: 'Studio 4: Znanost'
@@ -1579,6 +1588,7 @@
 - eventId:
   - 2038270
   - 2122513
+  - 2122817
   start: 2026-12-30T16:15:00Z
   stop: 2026-12-30T16:17:00Z
   title: Vrijeme Europa danas
@@ -1602,7 +1612,9 @@
   genre:
   - '32'
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
-- eventId: 2122514
+- eventId:
+  - 2122514
+  - 2122818
   start: 2026-12-30T16:17:00Z
   stop: 2026-12-30T16:22:00Z
   title: Vrijeme Svijet danas
@@ -1627,6 +1639,7 @@
 - eventId:
   - 2038272
   - 2122515
+  - 2122819
   start: 2026-12-30T16:22:00Z
   stop: 2026-12-30T16:42:00Z
   title: 'Studio 4: Jutarnji intervju'
@@ -1661,6 +1674,7 @@
   - 2038273
   - 2118756
   - 2122516
+  - 2122820
   start: 2026-12-30T16:42:00Z
   stop: 2026-12-30T16:45:00Z
   title: Bez komentara
@@ -1689,6 +1703,7 @@
 - eventId:
   - 2118757
   - 2122517
+  - 2122821
   start: 2026-12-30T16:45:00Z
   stop: 2026-12-30T16:50:00Z
   title: Poslovne vijesti
@@ -1732,6 +1747,7 @@
   - 2117038
   - 2118758
   - 2122518
+  - 2122822
   start: 2026-12-30T16:50:00Z
   stop: 2026-12-30T16:57:00Z
   title: 'Studio 4: Sport'
@@ -1767,6 +1783,7 @@
   - 2117039
   - 2118759
   - 2122519
+  - 2122823
   start: 2026-12-30T16:57:00Z
   stop: 2026-12-30T17:01:00Z
   title: Bez komentara
@@ -1814,6 +1831,7 @@
 - eventId:
   - 2038277
   - 2122520
+  - 2122824
   start: 2026-12-30T17:01:00Z
   stop: 2026-12-30T17:21:00Z
   title: 'Studio 4: U fokusu'
@@ -1850,6 +1868,7 @@
 - eventId:
   - 2118761
   - 2122521
+  - 2122825
   start: 2026-12-30T17:21:00Z
   stop: 2026-12-30T17:26:00Z
   title: '#REPORTAŽE'
@@ -1869,6 +1888,7 @@
   - 2038279
   - 2118762
   - 2122522
+  - 2122826
   start: 2026-12-30T17:26:00Z
   stop: 2026-12-30T17:30:00Z
   title: Bez komentara
@@ -1943,6 +1963,7 @@
 - eventId:
   - 2038287
   - 2122523
+  - 2122827
   start: 2026-12-30T18:55:00Z
   stop: 2026-12-30T18:59:00Z
   title: Vrijeme Svijet sutra
@@ -1981,6 +2002,7 @@
   - 2038290
   - 2118763
   - 2122524
+  - 2122828
   start: 2026-12-30T19:05:00Z
   stop: 2026-12-30T19:30:00Z
   title: Druga strana
@@ -2004,7 +2026,9 @@
   genre:
   - '160'
   description: Emisija u kojoj svake srijede o najvažnijim odlukama, temama iz djelokruga Vlade i potezima uživo govore članovi Vlade Republike Hrvatske. Ovisno o aktualnim temama koje određuju i goste, emisiju uređuju i vode urednice i urednici Informativnog programa Hrvatskog radija.
-- eventId: 2122525
+- eventId:
+  - 2122525
+  - 2122829
   start: 2026-12-30T19:30:00Z
   stop: 2026-12-30T19:57:00Z
   title: A sada Vlada
@@ -2024,6 +2048,7 @@
   - 2038292
   - 2118764
   - 2122526
+  - 2122830
   start: 2026-12-30T19:57:00Z
   stop: 2026-12-30T20:00:00Z
   title: Bez komentara
@@ -2035,6 +2060,7 @@
 - eventId:
   - 2038293
   - 2122527
+  - 2122831
   start: 2026-12-30T20:00:00Z
   stop: 2026-12-30T20:45:00Z
   title: Pregled dana
@@ -2058,7 +2084,9 @@
   genre:
   - '160'
   description: Gošća emisije ministrica je kulture i medija Nina Obuljen Koržinek. Godinu na izmaku u hrvatskoj kulturi obilježili su veliki projekti obnove kulturne baštine, ponovno otvaranje važnih kulturnih ustanova, među kojima su Muzej Mimara i palača Hrvatske akademije znanosti i umjetnosti, te novi programi kojima se kultura nastoji učiniti dostupnijom građanima. Gotovo 16.000 mladih aktiviralo je Kulturnu iskaznicu, a u nacionalnoj kampanji poticanja čitanja sudjelovalo je gotovo 120.000 djece. Što je ostvareno u 2026. i što nas u hrvatskoj kulturi očekuje u 2027. godini? Kada će svoja vrata ponovno otvoriti Umjetnički paviljon, Hrvatski glazbeni zavod i druge važne kulturne ustanove? Kako razvijati kulturne navike novih naraštaja, osnažiti suvremeno umjetničko stvaralaštvo i afirmirati hrvatsku kulturu u međunarodnom prostoru? Razgovarat ćemo o postignućima, izazovima i strateškim prioritetima hrvatske kulturne i medijske politike.
-- eventId: 2122528
+- eventId:
+  - 2122528
+  - 2122832
   start: 2026-12-30T20:45:00Z
   stop: 2026-12-30T21:38:00Z
   title: Romano Bolković - 1 na 1
@@ -2111,11 +2139,15 @@
   - 2100168
   - 2100713
   - 2101877
+  - 2122833
   start: 2026-12-30T21:38:00Z
   stop: 2026-12-30T21:47:00Z
   title: 'DW: Shift'
-  subtitle: ' '
+  subtitle: Emisija Deutsche Wellea donosi odgovore na pitanje kako živjeti u digitalno doba.
   description: Emisija Deutsche Wellea donosi odgovore na pitanje kako živjeti u digitalno doba.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 2108225
   - 2122529
@@ -2180,6 +2212,7 @@
 - eventId:
   - 2108226
   - 2122530
+  - 2123201
   start: 2026-12-30T21:51:00Z
   stop: 2026-12-30T22:11:00Z
   title: 'Studio 4: U fokusu'
@@ -2235,6 +2268,7 @@
   - 2101879
   - 2108227
   - 2122531
+  - 2123202
   start: 2026-12-30T22:11:00Z
   stop: 2026-12-30T22:20:00Z
   title: Vijesti na engleskom jeziku
@@ -2276,7 +2310,9 @@
   genre:
   - '160'
   description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
-- eventId: 2122532
+- eventId:
+  - 2122532
+  - 2123203
   start: 2026-12-30T22:50:00Z
   stop: 2026-12-30T22:55:00Z
   title: '#REPORTAŽE'

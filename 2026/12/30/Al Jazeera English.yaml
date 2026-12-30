@@ -345,7 +345,9 @@
   episodeUri: crid://onid-70/5002828654555
   genre:
   - '48'
-- eventId: 2122485
+- eventId:
+  - 2122485
+  - 2123122
   start: 2026-12-30T12:00:00Z
   stop: 2026-12-30T13:00:00Z
   title: Al Jazeera World
@@ -354,3 +356,12 @@
   episodeUri: crid://onid-70/5002813203728
   genre:
   - '129'
+- eventId: 2123121
+  start: 2026-12-30T13:00:00Z
+  stop: 2026-12-30T14:00:00Z
+  title: 'NEWSHOUR: The World Now'
+  subtitle: (/s2026) News, 2026.
+  description: A fast-paced, live global news show capturing the latest developments as they unfold.
+  episodeUri: crid://onid-70/5002828654558
+  genre:
+  - '32'
