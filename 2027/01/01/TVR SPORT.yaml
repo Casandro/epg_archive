@@ -18,6 +18,7 @@
   - 2100359
   - 2101180
   - 2101430
+  - 2105982
   start: 2027-01-01T00:00:00Z
   stop: 2027-01-01T01:00:00Z
   title: Anul Nadia
@@ -30,12 +31,16 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1906102
+- eventId:
+  - 1906102
+  - 2105983
   start: 2027-01-01T01:00:00Z
   stop: 2027-01-01T02:00:00Z
   title: LEGENDELE GIMNASTICII ROMANESTI
   subtitle: '  Ep 5   (Reluare)'
-- eventId: 1906103
+- eventId:
+  - 1906103
+  - 2105984
   start: 2027-01-01T02:00:00Z
   stop: 2027-01-01T03:40:00Z
   title: CANOTAJ
@@ -64,17 +69,23 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1906104
+- eventId:
+  - 1906104
+  - 2105985
   start: 2027-01-01T03:40:00Z
   stop: 2027-01-01T03:55:00Z
   title: Fillere
   subtitle: ' '
-- eventId: 1906105
+- eventId:
+  - 1906105
+  - 2105986
   start: 2027-01-01T03:55:00Z
   stop: 2027-01-01T04:00:00Z
   title: Imnul României
   subtitle: ' '
-- eventId: 1906106
+- eventId:
+  - 1906106
+  - 2105987
   start: 2027-01-01T04:00:00Z
   stop: 2027-01-01T05:00:00Z
   title: CAMPION LA MICROFON
@@ -92,6 +103,11 @@
   stop: 2027-01-01T05:35:00Z
   title: CANOTAJ
   subtitle: ' *CM CANOTAJ AMSTERDAM '
+- eventId: 2105988
+  start: 2027-01-01T05:00:00Z
+  stop: 2027-01-01T05:30:00Z
+  title: CANOTAJ
+  subtitle: ' *CM CANOTAJ AMSTERDAM '
 - eventId: 2104901
   start: 2027-01-01T05:30:00Z
   stop: 2027-01-01T06:00:00Z
@@ -105,6 +121,11 @@
   stop: 2027-01-01T06:05:00Z
   title: SPORTS REPLAY
   subtitle: ' 2EP'
+- eventId: 2105989
+  start: 2027-01-01T05:35:00Z
+  stop: 2027-01-01T06:00:00Z
+  title: SPORTS REPLAY
+  subtitle: '  '
 - eventId: 2104903
   start: 2027-01-01T06:00:00Z
   stop: 2027-01-01T08:05:00Z
@@ -113,7 +134,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 2086021
+- eventId:
+  - 2086021
+  - 2105990
   start: 2027-01-01T06:05:00Z
   stop: 2027-01-01T06:35:00Z
   title: GENERATIA FIT
@@ -123,7 +146,9 @@
   stop: 2027-01-01T07:00:00Z
   title: GENERATIA FIT
   subtitle: '  * PremieraEp.23'
-- eventId: 2086022
+- eventId:
+  - 2086022
+  - 2105991
   start: 2027-01-01T06:35:00Z
   stop: 2027-01-01T08:50:00Z
   title: JOCURILE OLIMPICE DE IARNA MILANO CORTINA 2026
@@ -141,7 +166,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 2086023
+- eventId:
+  - 2086023
+  - 2105992
   start: 2027-01-01T08:50:00Z
   stop: 2027-01-01T11:00:00Z
   title: JOCURILE OLIMPICE DE IARNA MILANO CORTINA 2026
@@ -159,12 +186,16 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1906112
+- eventId:
+  - 1906112
+  - 2105993
   start: 2027-01-01T11:00:00Z
   stop: 2027-01-01T11:09:00Z
   title: JURNAL SPORT
   subtitle: ' Transmisiune directa '
-- eventId: 1906113
+- eventId:
+  - 1906113
+  - 2105994
   start: 2027-01-01T11:09:00Z
   stop: 2027-01-01T12:07:00Z
   title: CALARIE
@@ -188,6 +219,11 @@
   stop: 2027-01-01T14:00:00Z
   title: CALARIE
   subtitle: '  '
+- eventId: 2105995
+  start: 2027-01-01T12:07:00Z
+  stop: 2027-01-01T13:55:00Z
+  title: CALARIE
+  subtitle: '  '
 - eventId: 2105307
   start: 2027-01-01T12:15:00Z
   stop: 2027-01-01T13:55:00Z
@@ -204,7 +240,7 @@
   - '160'
 - eventId: 1906115
   start: 2027-01-01T14:00:00Z
-  stop: 2027-01-01T14:20:00Z
+  stop: 2027-01-01T14:10:00Z
   title: JURNAL SPORT
   subtitle: ' Transmisiune directa '
   ageRating: 4
@@ -214,6 +250,11 @@
   start: 2027-01-01T14:10:00Z
   stop: 2027-01-01T15:00:00Z
   title: TOTUL DESPRE FOTBAL
+  subtitle: ' *MAGAZIN RUGBY *   (Reluare)'
+- eventId: 2105996
+  start: 2027-01-01T14:10:00Z
+  stop: 2027-01-01T15:00:00Z
+  title: STADION
   subtitle: ' *MAGAZIN RUGBY *   (Reluare)'
 - eventId: 2105309
   start: 2027-01-01T14:20:00Z
@@ -233,20 +274,22 @@
   - '160'
 - eventId: 1906117
   start: 2027-01-01T15:00:00Z
-  stop: 2027-01-01T16:00:00Z
+  stop: 2027-01-01T15:30:00Z
   title: Preferenca Muzikore
   subtitle: '  '
   ageRating: 4
   genre:
   - '160'
-- eventId: 1906118
+- eventId:
+  - 1906118
+  - 2105997
   start: 2027-01-01T15:30:00Z
   stop: 2027-01-01T16:00:00Z
   title: RETROSPORT
   subtitle: '  Arhiva TVR'
 - eventId: 1906119
   start: 2027-01-01T16:00:00Z
-  stop: 2027-01-01T16:55:00Z
+  stop: 2027-01-01T16:10:00Z
   title: JURNAL SPORT
   subtitle: ' Transmisiune directa '
   ageRating: 4
@@ -257,6 +300,11 @@
   stop: 2027-01-01T17:00:00Z
   title: LEGENDELE GIMNASTICII ROMANESTI
   subtitle: '  '
+- eventId: 2105998
+  start: 2027-01-01T16:10:00Z
+  stop: 2027-01-01T16:55:00Z
+  title: LEGENDELE GIMNASTICII ROMANESTI
+  subtitle: '  '
 - eventId: 2105745
   start: 2027-01-01T16:55:00Z
   stop: 2027-01-01T22:55:00Z
@@ -265,22 +313,30 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 1906121
+- eventId:
+  - 1906121
+  - 2105999
   start: 2027-01-01T17:00:00Z
   stop: 2027-01-01T17:30:00Z
   title: ISTORIA JOCURILOR MEDITERANEENE
   subtitle: '  * PremieraEp.4'
-- eventId: 1906122
+- eventId:
+  - 1906122
+  - 2106000
   start: 2027-01-01T17:30:00Z
   stop: 2027-01-01T18:00:00Z
   title: REBELII FOTBALULUI
   subtitle: ' (LES REBELLES DU FOOT, Franţa, 2014) * PremieraRealizatori: Gilles Perez, Gilles RofCu participarea lui Eric CantonaEp. 3: Cristiano Lucarelli O serie documentară care reafirmă valorile sportului, prin intermediul a zece pove'
-- eventId: 1906123
+- eventId:
+  - 1906123
+  - 2106001
   start: 2027-01-01T18:00:00Z
   stop: 2027-01-01T19:00:00Z
   title: TVR 70
   subtitle: '  * PremieraEp.4'
-- eventId: 1906124
+- eventId:
+  - 1906124
+  - 2106002
   start: 2027-01-01T19:00:00Z
   stop: 2027-01-01T21:20:00Z
   title: JOCURILE OLIMPICE DE IARNA MILANO CORTINA 2026
@@ -290,7 +346,9 @@
   stop: 2027-01-01T23:00:00Z
   title: JOCURILE OLIMPICE DE IARNA MILANO CORTINA 2026
   subtitle: '  '
-- eventId: 2086024
+- eventId:
+  - 2086024
+  - 2106003
   start: 2027-01-01T21:20:00Z
   stop: 2027-01-01T23:35:00Z
   title: JOCURILE OLIMPICE DE IARNA MILANO CORTINA 2026
@@ -308,7 +366,9 @@
   stop: 2027-01-02T01:00:00Z
   title: JOCURILE OLIMPICE DE IARNA MILANO CORTINA 2026
   subtitle: ' *HOCHEISUA-DANAEMARCAComentator: Emil Hossu Longin   (Reluare)'
-- eventId: 2086025
+- eventId:
+  - 2086025
+  - 2106004
   start: 2027-01-01T23:35:00Z
   stop: 2027-01-02T01:55:00Z
   title: JOCURILE OLIMPICE DE IARNA MILANO CORTINA 2026
