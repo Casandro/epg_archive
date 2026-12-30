@@ -6,9 +6,17 @@
   ageRating: 4
   genre:
   - '96'
+- eventId: 2108174
+  start: 2026-12-31T00:40:00Z
+  stop: 2026-12-31T05:00:00Z
+  title: Videonoč
+  subtitle: V okviru Videonoči si boste lahko ogledali široko ponudbo slovenskih glasbenih videospotov vseh zvrsti. Z njimi noč ne bo tako dolga ...
+  ageRating: 4
+  genre:
+  - '96'
 - eventId: 2069767
   start: 2026-12-31T05:00:00Z
-  stop: 2026-12-31T06:30:00Z
+  stop: 2026-12-31T06:35:00Z
   title: Napovedujemo
   subtitle: Napovednik programa.
   ageRating: 4
@@ -22,9 +30,17 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 2108197
+  start: 2026-12-31T06:35:00Z
+  stop: 2026-12-31T07:00:00Z
+  title: Na lepše
+  subtitle: Obiskali smo Rezijo, kjer teče najbolj zahodna meja slovenskega etničnega ozemlja. Kdo so brusači, ki so njega dni te odmaknjene doline popeljali v svet?
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 2069769
   start: 2026-12-31T07:00:00Z
-  stop: 2026-12-31T07:20:00Z
+  stop: 2026-12-31T07:25:00Z
   title: Luka in Lučka
   subtitle: Katja, Luka in Lučka se žogajo. Gredo se petelinčka in seveda je Katja tista, ki je ne odnese najbolje. Ko se znajde na tleh, jo reši Tom in jo odpelje na pijačo.
   ageRating: 4
@@ -32,6 +48,14 @@
   - '128'
 - eventId: 2069770
   start: 2026-12-31T07:20:00Z
+  stop: 2026-12-31T08:25:00Z
+  title: Knjiga o džungli
+  subtitle: Mavgli, Balu, Bagira, Šir kan ... čarobna imena, ki jih poznajo otroci po vsem svetu, odkar je pred stoletjem izšla nesmrtna klasika Rudyarda Kiplinga Knjiga o džungli.
+  ageRating: 4
+  genre:
+  - '128'
+- eventId: 2108198
+  start: 2026-12-31T07:25:00Z
   stop: 2026-12-31T08:25:00Z
   title: Knjiga o džungli
   subtitle: Mavgli, Balu, Bagira, Šir kan ... čarobna imena, ki jih poznajo otroci po vsem svetu, odkar je pred stoletjem izšla nesmrtna klasika Rudyarda Kiplinga Knjiga o džungli.
@@ -136,12 +160,20 @@
   - '64'
 - eventId: 2069789
   start: 2026-12-31T15:25:00Z
-  stop: 2026-12-31T17:15:00Z
+  stop: 2026-12-31T16:50:00Z
   title: Kvalifikacije
   subtitle: Novoletna turneja v smučarskih skokih je eno najprestižnejših tekmovanj, ki že od leta 1952 navdušuje ljubitelje tega športa.
   ageRating: 4
   genre:
   - '64'
+- eventId: 2108201
+  start: 2026-12-31T16:50:00Z
+  stop: 2026-12-31T17:15:00Z
+  title: Himalajski vrhovi treh Slovenk
+  subtitle: Dokumentarna pripoved treh Slovenk, ki so odločno zakorakale v zgodovino svetovnega himalajizma. Slovenski himalajizem je pričel pisati svojo bogato zgodbo v šestdesetih letih prejšnjega stoletja.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 2069790
   start: 2026-12-31T17:10:00Z
   stop: 2026-12-31T18:00:00Z
@@ -176,13 +208,15 @@
   - '16'
 - eventId: 2069800
   start: 2026-12-31T20:05:00Z
-  stop: 2026-12-31T20:20:00Z
+  stop: 2026-12-31T20:15:00Z
   title: Televizorka
   subtitle: Kaj je zaznamovalo svetovno in domačo kinematografijo v letu 2026? V pogovoru s filmskim kritikom Maticem Majcnom, s katerim bomo pod drobnogled vzeli največje kinematografske uspešnice in avtorske.
   ageRating: 4
   genre:
   - '160'
-- eventId: 2069801
+- eventId:
+  - 2069801
+  - 2108202
   start: 2026-12-31T20:15:00Z
   stop: 2026-12-31T22:55:00Z
   title: Iztrebljevalec 2049

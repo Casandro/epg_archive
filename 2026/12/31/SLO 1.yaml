@@ -1,6 +1,6 @@
 - eventId: 2074375
   start: 2026-12-31T00:05:00Z
-  stop: 2026-12-31T04:45:00Z
+  stop: 2026-12-31T04:40:00Z
   title: Napovedujemo
   subtitle: Napovednik programa.
   ageRating: 4
@@ -14,6 +14,14 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 2108149
+  start: 2026-12-31T04:40:00Z
+  stop: 2026-12-31T05:15:00Z
+  title: Odmevi
+  subtitle: Odmevi vsak delavnik ob 22.10 ponudijo sveže večerne novice ter analize najpomembnejših dogodkov dneva.
+  ageRating: 4
+  genre:
+  - '32'
 - eventId: 2069723
   start: 2026-12-31T04:45:00Z
   stop: 2026-12-31T05:15:00Z
@@ -24,7 +32,7 @@
   - '32'
 - eventId: 2069724
   start: 2026-12-31T05:15:00Z
-  stop: 2026-12-31T05:20:00Z
+  stop: 2026-12-31T05:25:00Z
   title: Kultura
   subtitle: Kultura je kratka aktualna informativna oddaja o kulturi in umetnosti, v kateri se praviloma izpostavljajo osrednji dogodki dneva. V njej najdejo prostor tudi mednarodne novice in problemske teme.
   ageRating: 4
@@ -38,7 +46,9 @@
   ageRating: 4
   genre:
   - '32'
-- eventId: 2069725
+- eventId:
+  - 2069725
+  - 2108150
   start: 2026-12-31T05:25:00Z
   stop: 2026-12-31T05:30:00Z
   title: Šport
@@ -120,7 +130,7 @@
   - '160'
 - eventId: 2069735
   start: 2026-12-31T10:05:00Z
-  stop: 2026-12-31T10:35:00Z
+  stop: 2026-12-31T10:40:00Z
   title: Vem!
   subtitle: V zabavnem kvizu trije tekmovalci odgovarjajo na enostavna vprašanja. Rešitev je zmeraj črka, ki se izpiše v križanki. Naslednja naloga je rešiti gesla v tej skrivnostni križanki.
   ageRating: 4
@@ -132,7 +142,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 2069736
+- eventId:
+  - 2069736
+  - 2108151
   start: 2026-12-31T10:40:00Z
   stop: 2026-12-31T10:55:00Z
   title: Televizijsko prodajno okno
@@ -174,7 +186,7 @@
   - '32'
 - eventId: 2069741
   start: 2026-12-31T12:20:00Z
-  stop: 2026-12-31T12:30:00Z
+  stop: 2026-12-31T12:35:00Z
   title: Šport
   subtitle: 'Prvi pregled športnega dogajanja v dnevu je namenjen svežim športnim novicam: v oddajo strnemo najpomembnejše rezultate in dogodke prejšnjega večera, noči in jutra.'
   ageRating: 4
@@ -188,7 +200,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 2069742
+- eventId:
+  - 2069742
+  - 2108152
   start: 2026-12-31T12:35:00Z
   stop: 2026-12-31T13:30:00Z
   title: 'Kameleoni: Beatlesi nekdanje Jugoslavije'
@@ -222,7 +236,7 @@
   - '160'
 - eventId: 2074379
   start: 2026-12-31T14:45:00Z
-  stop: 2026-12-31T14:50:00Z
+  stop: 2026-12-31T14:55:00Z
   title: Tako zraste
   subtitle: Tako zraste ... je animirana serija skozi katero otroci spoznavajo različne živalske vrste in njihov življenjski cikel. V vsaki epizodi lahko spremljamo in opazujemo žival od rojstva, do odraslosti.
   ageRating: 4
@@ -236,7 +250,9 @@
   ageRating: 4
   genre:
   - '128'
-- eventId: 2069747
+- eventId:
+  - 2069747
+  - 2108153
   start: 2026-12-31T14:55:00Z
   stop: 2026-12-31T15:00:00Z
   title: Pokec
@@ -254,12 +270,20 @@
   - '16'
 - eventId: 2069749
   start: 2026-12-31T15:25:00Z
-  stop: 2026-12-31T15:55:00Z
+  stop: 2026-12-31T15:50:00Z
   title: Polž na potepu na kitovem repu
   subtitle: Pridružite se polžku, ki na kitovem repu potuje okrog sveta. Drznega polžka in kita grbavca druži nenavadno prijateljstvo.
   ageRating: 4
   genre:
   - '16'
+- eventId: 2108154
+  start: 2026-12-31T15:50:00Z
+  stop: 2026-12-31T15:55:00Z
+  title: Zdravnica Mica
+  subtitle: Vam črke kdaj povzročajo preglavice? Zdravnica Mica in Tinko pokažeta, kako lahko zaradi motnje v možganih zamenjujemo črke in imamo težave pri branju.
+  ageRating: 4
+  genre:
+  - '128'
 - eventId: 2069750
   start: 2026-12-31T15:55:00Z
   stop: 2026-12-31T16:00:00Z
@@ -286,6 +310,14 @@
   - '32'
 - eventId: 2069753
   start: 2026-12-31T16:30:00Z
+  stop: 2026-12-31T16:35:00Z
+  title: 'Kačar: Med vetrom in kamnom'
+  subtitle: Drugi pregled športnega dogajanja v dnevu je strnjen povzetek najzanimivejših in najpomembnejših športnih novic - v ospredju so rezultati in izjave tekmovalcev ter tudi napovedi športnih dogodkov,.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId: 2108155
+  start: 2026-12-31T16:35:00Z
   stop: 2026-12-31T16:50:00Z
   title: 'Kačar: Med vetrom in kamnom'
   subtitle: Kačar je posebna vrsta orla, ki se hrani skoraj izključno s plazilci, najpogosteje kačami.

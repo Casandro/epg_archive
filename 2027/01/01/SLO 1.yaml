@@ -104,6 +104,14 @@
   - '32'
 - eventId: 2104002
   start: 2027-01-01T12:45:00Z
+  stop: 2027-01-01T12:50:00Z
+  title: Prvi dnevnik
+  subtitle: V Prvem dnevniku ob 13.00 se lahko vsak dan v letu hitro in učinkovito seznanite z vsemi najpomembnejšimi novicami iz domovine in sveta.
+  ageRating: 4
+  genre:
+  - '32'
+- eventId: 2108156
+  start: 2027-01-01T12:50:00Z
   stop: 2027-01-01T13:05:00Z
   title: Prvi dnevnik
   subtitle: V Prvem dnevniku ob 13.00 se lahko vsak dan v letu hitro in učinkovito seznanite z vsemi najpomembnejšimi novicami iz domovine in sveta.
@@ -192,9 +200,17 @@
   - '32'
 - eventId: 2104013
   start: 2027-01-01T16:15:00Z
-  stop: 2027-01-01T16:50:00Z
+  stop: 2027-01-01T16:40:00Z
   title: Na vrtu
   subtitle: Prvi januar je začetek novega koledarskega obdobja, ob tem se še spominjamo, kako zanimivo in uspešno je bilo pravkar minulo leto.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId: 2108157
+  start: 2027-01-01T16:40:00Z
+  stop: 2027-01-01T16:50:00Z
+  title: 50 knjig, ki so nas napisale
+  subtitle: V seriji 50 knjig, ki so nas napisale, iščemo knjigo, ki nas je najbolj zaznamovala, ki nas je konstituirala kot narod, ki nas je skratka napisala. Nas je napisal Pedenjped, ki je nadomestil Cicibana?
   ageRating: 4
   genre:
   - '160'
@@ -270,12 +286,20 @@
   - '32'
 - eventId: 2104023
   start: 2027-01-01T21:15:00Z
-  stop: 2027-01-01T21:30:00Z
+  stop: 2027-01-01T21:25:00Z
   title: Poročila
   subtitle: V Poročilih se lahko hitro in učinkovito seznanite z vsemi najpomembnejšimi novicami iz domovine in sveta.
   ageRating: 4
   genre:
   - '32'
+- eventId: 2108158
+  start: 2027-01-01T21:25:00Z
+  stop: 2027-01-01T23:25:00Z
+  title: Težko leto
+  subtitle: Ustvarjalca huronskih uspešnic Prijatelja in Samba se vračata z duhovito in aktualno komedijo o dveh bonvivantih, ki se znajdeta med okoljskimi aktivisti.
+  ageRating: 4
+  genre:
+  - '16'
 - eventId: 2104024
   start: 2027-01-01T21:30:00Z
   stop: 2027-01-01T23:35:00Z
@@ -284,6 +308,14 @@
   ageRating: 4
   genre:
   - '16'
+- eventId: 2108159
+  start: 2027-01-01T23:25:00Z
+  stop: 2027-01-01T23:50:00Z
+  title: Dnevnik Slovencev v Italiji
+  subtitle: Dnevnik Slovencev v Italiji je informativna oddaja, v kateri novinarji poročajo predvsem o dnevnih dogodkih med Slovenci v Italiji.
+  ageRating: 4
+  genre:
+  - '32'
 - eventId: 2104025
   start: 2027-01-01T23:35:00Z
   stop: 2027-01-02T00:00:00Z
@@ -292,3 +324,11 @@
   ageRating: 4
   genre:
   - '32'
+- eventId: 2108160
+  start: 2027-01-01T23:50:00Z
+  stop: 2027-01-02T00:00:00Z
+  title: Napovedujemo
+  subtitle: Napovednik programa.
+  ageRating: 4
+  genre:
+  - '160'
