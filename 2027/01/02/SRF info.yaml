@@ -430,8 +430,29 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 2124116
+  start: 2027-01-02T15:45:00Z
+  stop: 2027-01-02T16:05:00Z
+  title: GESUNDHEITHEUTE - Die Gesundheitssendung mit Dr. Jeanne Fürst
+  subtitle: Hilfe gegen Schnarchen und Schlafapnoe
+  description: |-
+    Die Sendung begleitet zwei Männer, die bereits zahlreiche Massnahmen gegen ihr Schnarchen ausprobiert haben, zu einer Untersuchung. Zudem stellt sie verschiedene Behandlungsmöglichkeiten gegen die risikoreiche Schlafapnoe vor und zeigt, welche Behandlungen gegen Schnarchen wirken und welche nicht.
+    Schweiz 2026
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 2013858
   start: 2027-01-02T16:05:00Z
+  stop: 2027-01-02T17:00:00Z
+  title: BILANZ Standpunkte
+  subtitle: '2027: Jahr der grossen Weichenstellungen'
+  description: |-
+    Grosse Nervosität prägte das ablaufende Jahr - und auch im neuen Jahr steht die Schweizer Wirtschaft vor erheblichen Herausforderungen.
+    Schweiz 2026
+  widescreen: true
+  hd: true
+- eventId: 2124117
+  start: 2027-01-02T16:10:00Z
   stop: 2027-01-02T17:00:00Z
   title: BILANZ Standpunkte
   subtitle: '2027: Jahr der grossen Weichenstellungen'
@@ -570,12 +591,21 @@
   hd: true
 - eventId: 2013877
   start: 2027-01-02T19:05:00Z
-  stop: 2027-01-02T19:50:00Z
+  stop: 2027-01-02T19:40:00Z
   title: Hoch hinaus
   subtitle: Vom tiefsten zum höchsten Punkt der Schweiz
   description: |-
     Sechs Personen aus allen Landesteilen der Schweiz sind unterwegs auf ihrem grossen Abenteuer - von den Brissago-Inseln im Lago Maggiore bis zur Dufourspitze in zehn Tagen. Insgesamt gilt es 207 Kilometer und 4443 Höhenmeter zu bewältigen.
     Schweiz 2026
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2124135
+  start: 2027-01-02T19:40:00Z
+  stop: 2027-01-02T20:20:00Z
+  title: Hoch hinaus
+  subtitle: Vom tiefsten zum höchsten Punkt der Schweiz
+  description: "Sechs Personen aus allen Landesteilen der Schweiz, unterwegs vom tiefsten zum höchsten Punkt der Schweiz. Das Team rückt immer näher zusammen. Carmen und Victoria sinnieren über ihre Lebensträume, und eine Mountainbikeabfahrt bringt die Gruppe an ihre Grenzen. \nSchweiz 2026"
   widescreen: true
   subtitled: true
   hd: true
@@ -599,6 +629,16 @@
   - '64'
   widescreen: true
   hd: true
+- eventId: 2124136
+  start: 2027-01-02T20:25:00Z
+  stop: 2027-01-02T20:45:00Z
+  title: Tagesschau
+  subtitle: Hauptausgabe WE
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 2013880
   start: 2027-01-02T20:31:00Z
   stop: 2027-01-02T21:10:00Z
@@ -609,6 +649,37 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 2124137
+  start: 2027-01-02T20:45:00Z
+  stop: 2027-01-02T20:50:00Z
+  title: Meteo
+  subtitle: Abendausgabe
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2124138
+  start: 2027-01-02T20:50:00Z
+  stop: 2027-01-02T20:55:00Z
+  title: Sportflash
+  subtitle: Die Sportnews des Tages
+  description: Schweiz 2027
+  genre:
+  - '64'
+  widescreen: true
+  hd: true
+- eventId: 2124139
+  start: 2027-01-02T20:55:00Z
+  stop: 2027-01-02T21:40:00Z
+  title: Hoch hinaus
+  subtitle: Vom tiefsten zum höchsten Punkt der Schweiz
+  description: |-
+    Fünf Tage nach ihrem Start auf den Brissago-Inseln steht die Gruppe vor ihrer ersten grossen Herausforderung im Hochgebirge - dem Allalinhorn mit 4027 Metern. Für die Bergführer ein Test, ob alle technisch und mental stark genug sind, um auch die Dufourspitze zu meistern.
+    Schweiz 2026
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 2013885
   start: 2027-01-02T21:10:00Z
   stop: 2027-01-02T22:20:00Z
@@ -616,6 +687,47 @@
   subtitle: Hauptausgabe WE
   genre:
   - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2124153
+  start: 2027-01-02T21:40:00Z
+  stop: 2027-01-02T22:00:00Z
+  title: Tagesschau
+  subtitle: Hauptausgabe WE
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2124154
+  start: 2027-01-02T22:00:00Z
+  stop: 2027-01-02T22:05:00Z
+  title: Meteo
+  subtitle: Abendausgabe
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2124155
+  start: 2027-01-02T22:05:00Z
+  stop: 2027-01-02T22:15:00Z
+  title: Sportheute
+  subtitle: Der Sport des Tages
+  description: Schweiz 2027
+  genre:
+  - '64'
+  widescreen: true
+  hd: true
+- eventId: 2124156
+  start: 2027-01-02T22:15:00Z
+  stop: 2027-01-02T23:00:00Z
+  title: Hoch hinaus
+  subtitle: Vom tiefsten zum höchsten Punkt der Schweiz
+  description: |-
+    In zehn Tagen vom tiefsten bis zum höchsten Punkt der Schweiz - von den Brissago-Inseln bis zur Dufourspitze. Das Ziel scheint zum Greifen nah, doch eine Schlechtwetterfront lässt es wieder in weite Ferne rücken.  Aber eine Chance gibt es noch.
+    Schweiz 2026
   widescreen: true
   subtitled: true
   hd: true
@@ -650,6 +762,35 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 2124157
+  start: 2027-01-02T23:00:00Z
+  stop: 2027-01-02T23:10:00Z
+  title: Tagesschau
+  subtitle: Spätausgabe
+  genre:
+  - '32'
+  widescreen: true
+  hd: true
+- eventId: 2124158
+  start: 2027-01-02T23:10:00Z
+  stop: 2027-01-02T23:15:00Z
+  title: Meteo
+  subtitle: Abendausgabe
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2124159
+  start: 2027-01-02T23:15:00Z
+  stop: 2027-01-02T23:25:00Z
+  title: Sportheute
+  subtitle: Der Sport des Tages
+  description: Schweiz 2027
+  genre:
+  - '64'
+  widescreen: true
+  hd: true
 - eventId: 2013889
   start: 2027-01-02T23:20:00Z
   stop: 2027-01-02T23:30:00Z
@@ -658,6 +799,17 @@
   genre:
   - '32'
   widescreen: true
+  hd: true
+- eventId: 2124160
+  start: 2027-01-02T23:25:00Z
+  stop: 2027-01-02T23:45:00Z
+  title: GESUNDHEITHEUTE - Die Gesundheitssendung mit Dr. Jeanne Fürst
+  subtitle: 'Überlebenswunder: Wie Menschen Extremsituationen meistern'
+  description: |-
+    In der ersten Sendung des Jahres geht es um Menschen, die Extremsituationen überlebt haben: ein Schiffsunglück, einen Felssturz in den Bergen und einen Herzstillstand auf dem Fussballplatz. Wie haben sie das geschafft? Was hat ihnen geholfen, das Erlebte zu überwinden? Und wie leben sie heute damit?
+    Schweiz 2027
+  widescreen: true
+  subtitled: true
   hd: true
 - eventId: 2013890
   start: 2027-01-02T23:30:00Z
@@ -689,4 +841,13 @@
     Schweiz 2027
   widescreen: true
   subtitled: true
+  hd: true
+- eventId: 2124161
+  start: 2027-01-02T23:50:00Z
+  stop: 2027-01-03T00:00:00Z
+  title: Tagesschau
+  subtitle: Spätausgabe
+  genre:
+  - '32'
+  widescreen: true
   hd: true
