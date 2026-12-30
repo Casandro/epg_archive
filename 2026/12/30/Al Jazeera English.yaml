@@ -645,7 +645,9 @@
   episodeUri: crid://onid-70/500285503916
   genre:
   - '129'
-- eventId: 2132427
+- eventId:
+  - 2132427
+  - 2133210
   start: 2026-12-30T21:00:00Z
   stop: 2026-12-30T22:00:00Z
   title: Newshour
@@ -654,3 +656,12 @@
   episodeUri: crid://onid-70/5002828654552
   genre:
   - '32'
+- eventId: 2133202
+  start: 2026-12-30T22:00:00Z
+  stop: 2026-12-30T22:30:00Z
+  title: News Live
+  subtitle: (/s2026) News, 2026.
+  description: Up-to-date news and analysis from around the world.
+  episodeUri: crid://onid-70/5002828654546
+  genre:
+  - '48'
