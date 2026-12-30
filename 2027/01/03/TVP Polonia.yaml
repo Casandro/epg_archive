@@ -14,11 +14,16 @@
   - '36'
 - eventId: 2089409
   start: 2027-01-03T01:00:00Z
-  stop: 2027-01-03T01:04:00Z
+  stop: 2027-01-03T01:05:00Z
   title: Sport
   description: Codzienny serwis sportowy.
 - eventId: 2089410
   start: 2027-01-03T01:04:00Z
+  stop: 2027-01-03T01:10:00Z
+  title: Pogoda
+  description: Prognoza pogody.
+- eventId: 2120765
+  start: 2027-01-03T01:05:00Z
   stop: 2027-01-03T01:10:00Z
   title: Pogoda
   description: Prognoza pogody.
@@ -53,6 +58,7 @@
   ageRating: 12
   genre:
   - '50'
+  description: Najlepsze archiwalne skecze przygotowane w nowej oprawie graficznej. Najlepsze skecze ostatniego dwudziestolecia w wykonaniu gwiazd polskiego kabaretu.
 - eventId: 2089441
   start: 2027-01-03T04:05:00Z
   stop: 2027-01-03T05:00:00Z
@@ -255,9 +261,15 @@
   - '20'
 - eventId: 2089565
   start: 2027-01-03T22:25:00Z
-  stop: 2027-01-03T23:40:00Z
+  stop: 2027-01-03T23:25:00Z
   title: COMA RE - START - koncert
   description: Po kilkuletniej ciszy, COMA powraca z rozmachem - zespół zagrał największy koncert w swojej historii w rodzinnym mieście - Łodzi. RE - START to nie tylko muzyczne wydarzenie, ale pełnoprawne widowisko multimedialne.
+  ageRating: 12
+- eventId: 2120766
+  start: 2027-01-03T23:25:00Z
+  stop: 2027-01-03T23:40:00Z
+  title: Tylko jeden skecz - "Wizyta rodziców" - Kabaret Moralnego Niepokoju
+  description: '"Tylko jeden skecz" - program montażowy, w którym prezentujemy znane i lubiane skecze. W programie skecz: "Wizyta rodziców" w wykonaniu Kabaretu Moralnego Niepokoju.'
   ageRating: 12
 - eventId: 2089566
   start: 2027-01-03T23:40:00Z
