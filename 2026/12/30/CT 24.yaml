@@ -1592,7 +1592,9 @@
   subtitled: true
   hd: true
   audiodesc: true
-- eventId: 2130317
+- eventId:
+  - 2130317
+  - 2132256
   start: 2026-12-30T20:04:00Z
   stop: 2026-12-30T20:31:30Z
   title: Zranitelní na ulici
@@ -1623,7 +1625,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 2131493
+- eventId:
+  - 2131493
+  - 2132257
   start: 2026-12-30T20:31:30Z
   stop: 2026-12-30T21:00:00Z
   title: Objektiv
@@ -1699,19 +1703,7 @@
 - eventId:
   - 1890551
   - 1891955
-  start: 2026-12-30T22:00:00Z
-  stop: 2026-12-30T22:32:00Z
-  title: Zprávy ve 23
-  subtitle: Nejdůležitější události dne v ČR i ve světě.
-  description: |-
-    HDTV
-    Skryté titulky
-  genre:
-  - '32'
-  widescreen: true
-  subtitled: true
-  hd: true
-- eventId: 2132141
+  - 2132141
   start: 2026-12-30T22:00:00Z
   stop: 2026-12-30T22:31:00Z
   title: Zprávy ve 23
@@ -1722,7 +1714,11 @@
   genre:
   - '32'
   widescreen: true
-- eventId: 2132142
+  subtitled: true
+  hd: true
+- eventId:
+  - 2132142
+  - 2132258
   start: 2026-12-30T22:31:00Z
   stop: 2026-12-30T23:00:00Z
   title: Interview ČT24
@@ -1766,20 +1762,7 @@
 - eventId:
   - 1890554
   - 1891958
-  start: 2026-12-30T23:10:00Z
-  stop: 2026-12-30T23:35:00Z
-  title: Události v regionech
-  subtitle: Hlavní regionální zpravodajská relace České televize. Souhrn nejdůležitějších událostí dne na jižní Moravě a ve Zlínském kraji.
-  description: |-
-    HDTV
-    Znakový jazyk
-    Skryté titulky
-  genre:
-  - '32'
-  widescreen: true
-  subtitled: true
-  hd: true
-- eventId: 2132144
+  - 2132144
   start: 2026-12-30T23:10:00Z
   stop: 2026-12-30T23:34:35Z
   title: Události v regionech
@@ -1791,7 +1774,11 @@
   genre:
   - '32'
   widescreen: true
-- eventId: 2132145
+  subtitled: true
+  hd: true
+- eventId:
+  - 2132145
+  - 2132259
   start: 2026-12-30T23:34:35Z
   stop: 2026-12-31T00:00:00Z
   title: Události v regionech
