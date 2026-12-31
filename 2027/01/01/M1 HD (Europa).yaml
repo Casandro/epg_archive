@@ -27,7 +27,7 @@
   ageRating: 12
 - eventId: 1989467
   start: 2027-01-01T02:15:00Z
-  stop: 2027-01-01T02:30:00Z
+  stop: 2027-01-01T02:35:00Z
   title: Duna anzix
   subtitle: '(magyar ism. sor., 45. rész, 2011) (HD) - Kiűzetés a Paradicsomból - Séta a "legújabb" Osrován Ada Kalek szellemével - A 60 részes lírai, szubjektív filmsorozat a Duna folyam... '
   description: 'útját járja be fekete-erdei forrásától fekete-tengeri torkolatáig. A Duna útja során számos nemzettel találkozik, melyek sorsát évezredek óta a nagy folyó formálja. Sorozatunk célja bemutatni azokat a kincseket, melyek e páratlan folyam útját keresztezik, s kiemelni a Duna azon értékeit, melyek talán napjainkban elfelejtődtek. A fenséges folyó múltjában vájkálva, azt jelenével illusztrálva, azt reméljük, talán a jövőjéért is tehetünk valamit. Szeretnénk ugyanis, ha valaki _ éljen bárhol is a Duna-medencében _ mindig kimondhatná, "a mi Dunánk".  rendező:  Pozderka Ivett'
@@ -64,7 +64,7 @@
   - 1989238
   - 2125644
   start: 2027-01-01T03:00:00Z
-  stop: 2027-01-01T03:45:00Z
+  stop: 2027-01-01T03:50:00Z
   title: Életút
   subtitle: '(magyar dokumentumf., 2. rész, 2006) - Szabó Gyula - A riportfilmsorozat Szabó Gyuláról szóló részében a színész életútja elevenedik meg a nézők előtt Alföldi Róbert kérdései... '
   description: 'nyomán. rendező:  Péter Klára'
@@ -362,12 +362,14 @@
   - '64'
 - eventId: 1988728
   start: 2027-01-01T19:15:00Z
-  stop: 2027-01-01T19:20:00Z
+  stop: 2027-01-01T19:18:00Z
   title: Időjárás-jelentés
   subtitle: '(magyar hírműsor, 2027) '
   genre:
   - '128'
-- eventId: 1988729
+- eventId:
+  - 1988729
+  - 2160110
   start: 2027-01-01T19:18:00Z
   stop: 2027-01-01T19:20:00Z
   title: Hójelentés
@@ -376,7 +378,16 @@
   - '32'
 - eventId: 1988730
   start: 2027-01-01T19:20:00Z
-  stop: 2027-01-01T20:30:00Z
+  stop: 2027-01-01T19:35:00Z
+  title: Magyar Péter miniszterelnök újévi köszöntője
+  subtitle: '(magyar tévéfilm sor., 4. rész, 1986)  1837. Nyúzó főbíró szemet vet Viola jobbágy feleségére. Viola felesége védelmére kel, megöl egy pandúrt. 1842. Taksony megyében... '
+  description: 'tisztújításra készülnek. Réty alispán fő ellenfelének Tengelyi Jónás jegyzőt tartják, az alispán ifjúkori barátját. Tengelyi lánya, Vilma és Réty fia, Ákos szeretik egymást. Vilma védelmébe veszi a bujdosásra kényszerített Viola feleségét és kisfiát. Viola véletlenül kihallgatja Rétyné és Macskaházy ügyvéd beszélgetését. Rétyné, férje tudta nélkül, Macskaházy tanácsára elhatározza, hogy ellopja Tengelyi nemesi levelét, hogy a jegyző ne tudjon szavazni a választáson. Tengelyi a választás előtti napon vitába keveredik a főispánnal is.  rendező:  Zsurzs Éva szereplő(k): Tengelyi jegyző: Kozák András Vilma, a lányuk: Orosz Helga Ákos: Lippai László Czifra: Sárközy Zoltán Viola: Juhász Jácint'
+  ageRating: 12
+  genre:
+  - '16'
+- eventId: 2160111
+  start: 2027-01-01T19:35:00Z
+  stop: 2027-01-01T20:45:00Z
   title: A falu jegyzője
   subtitle: '(magyar tévéfilm sor., 4. rész, 1986)  1837. Nyúzó főbíró szemet vet Viola jobbágy feleségére. Viola felesége védelmére kel, megöl egy pandúrt. 1842. Taksony megyében... '
   description: 'tisztújításra készülnek. Réty alispán fő ellenfelének Tengelyi Jónás jegyzőt tartják, az alispán ifjúkori barátját. Tengelyi lánya, Vilma és Réty fia, Ákos szeretik egymást. Vilma védelmébe veszi a bujdosásra kényszerített Viola feleségét és kisfiát. Viola véletlenül kihallgatja Rétyné és Macskaházy ügyvéd beszélgetését. Rétyné, férje tudta nélkül, Macskaházy tanácsára elhatározza, hogy ellopja Tengelyi nemesi levelét, hogy a jegyző ne tudjon szavazni a választáson. Tengelyi a választás előtti napon vitába keveredik a főispánnal is.  rendező:  Zsurzs Éva szereplő(k): Tengelyi jegyző: Kozák András Vilma, a lányuk: Orosz Helga Ákos: Lippai László Czifra: Sárközy Zoltán Viola: Juhász Jácint'
@@ -392,9 +403,27 @@
   ageRating: 12
   genre:
   - '144'
+- eventId: 2160112
+  start: 2027-01-01T20:45:00Z
+  stop: 2027-01-01T21:15:00Z
+  title: Itt az élet, vedd már észre! - Gondolatok az...
+  subtitle: '(magyar dokumentumf., 2023) (HD)  Nem csak iskola! Szuperhősképző, élettér, lehetőség, gyógyító közeg. A 30 éves Addetur Baptista Gimnázium tanárainak, diákjainak gondolatai az... '
+  description: életről, szerelemről, empátiáról, kreativitásról, művészetről.
+  ageRating: 12
+  genre:
+  - '144'
 - eventId: 1988771
   start: 2027-01-01T21:00:00Z
   stop: 2027-01-01T21:25:00Z
+  title: Tálentum
+  subtitle: '(magyar ism. sor., 2004) - Hencze Tamás festőművész - Portréfilmsorozat magyar színészekről, költőkről, fizikusokról, agykutatókról. Ismerjék meg hazánk nagy tudósait és művészeit. '
+  description: 'rendező:  András Ferenc'
+  ageRating: 12
+  genre:
+  - '112'
+- eventId: 2160114
+  start: 2027-01-01T21:15:00Z
+  stop: 2027-01-01T21:40:00Z
   title: Tálentum
   subtitle: '(magyar ism. sor., 2004) - Hencze Tamás festőművész - Portréfilmsorozat magyar színészekről, költőkről, fizikusokról, agykutatókról. Ismerjék meg hazánk nagy tudósait és művészeit. '
   description: 'rendező:  András Ferenc'
@@ -424,9 +453,41 @@
   ageRating: 12
   genre:
   - '48'
+- eventId: 2160115
+  start: 2027-01-01T21:40:00Z
+  stop: 2027-01-01T21:43:00Z
+  title: Időjárás-jelentés
+  subtitle: '(magyar hírműsor, 2027) '
+  genre:
+  - '128'
+- eventId: 2160116
+  start: 2027-01-01T21:43:00Z
+  stop: 2027-01-01T21:45:00Z
+  title: Hójelentés
+  subtitle: '(magyar magazinműsor, 2026) '
+  genre:
+  - '32'
+- eventId: 2160117
+  start: 2027-01-01T21:45:00Z
+  stop: 2027-01-01T22:40:00Z
+  title: Bruhaha
+  subtitle: '(magyar komédia, 7. rész, 2000) - Kabaré a köbön - Vidorka professzor, a két lábon járó hülyeséggyűjtemény ezúttal is alaposan megmozgatja a nézők rekeszizmait. '
+  description: 'rendező:  Szilágyi András'
+  ageRating: 12
+  genre:
+  - '48'
 - eventId: 1988775
   start: 2027-01-01T22:25:00Z
   stop: 2027-01-01T23:15:00Z
+  title: Bruhaha
+  subtitle: '(magyar komédia, 8. rész, 2000) - Kabaré a köbön - Vidorka professzor, a két lábon járó hülyeséggyűjtemény ezúttal is alaposan megmozgatja a nézők rekeszizmait. '
+  description: 'rendező:  Szilágyi András'
+  ageRating: 12
+  genre:
+  - '48'
+- eventId: 2160118
+  start: 2027-01-01T22:40:00Z
+  stop: 2027-01-01T23:30:00Z
   title: Bruhaha
   subtitle: '(magyar komédia, 8. rész, 2000) - Kabaré a köbön - Vidorka professzor, a két lábon járó hülyeséggyűjtemény ezúttal is alaposan megmozgatja a nézők rekeszizmait. '
   description: 'rendező:  Szilágyi András'
@@ -450,7 +511,7 @@
   - '80'
 - eventId: 2013912
   start: 2027-01-01T23:40:00Z
-  stop: 2027-01-01T23:45:00Z
+  stop: 2027-01-01T23:50:00Z
   title: Vízipók-csodapók
   subtitle: '(magyar anim. sor., III./8. rész, 1987) (HD) - A párbaj - A sorozat főszereplői Vízipók és a Keresztespók. Vízipók otthona a vízalatti Kristálypalota. Legjobb barátaik az algaszedő... '
   description: 'vízicsigák, Katica, kis hangyák, méhecske, hátonúszó poloska, Nünüke és az ormányosbogár. Kalandjaik során még találkoznak Csíbor bácsival, Rák apóval, kecskebékával, hőscincérrel, tegzesekkel és egyéb lakóival a rovarvilágnak.Vízipók barátunk a szárazföldi pókoktól eltérően nem a szobák sarkaiban vagy a fák és bokrok rejtekében szövögeti hálóját, hanem a vízalatti légvárában trónol. Csodálkozik is ezen legjobb barátja, a kicsit mindig morgós és folyton-folyvást hitetlenkedő Keresztespók. De kapcsolatuk segítségével megtapasztalja, hogy attól, hogy valaki más, mint ő, még lehet igazán "rendes" pók.  rendező:  József Haui, Szabó Szabolcs szereplő(k): Vizipók: Pathó István Keresztespók: Harkányi Endre Géczy Dorottya Felföldi Anikó Móricz Ildikó'
@@ -458,6 +519,14 @@
   - '80'
 - eventId: 2013913
   start: 2027-01-01T23:45:00Z
+  stop: 2027-01-01T23:55:00Z
+  title: Leó és Fred
+  subtitle: '(magyar gyerekműsor, 1986) - Bújócska - Az epizódok egy utazócirkusz nagyon barátságos és kedves világát mutatják be. A bájos történet szereplői: Leó, az oroszlán, és Fred, az ő... '
+  description: 'idomára. rendező:  Tóth Pál'
+  genre:
+  - '80'
+- eventId: 2160119
+  start: 2027-01-01T23:50:00Z
   stop: 2027-01-01T23:55:00Z
   title: Leó és Fred
   subtitle: '(magyar gyerekműsor, 1986) - Bújócska - Az epizódok egy utazócirkusz nagyon barátságos és kedves világát mutatják be. A bájos történet szereplői: Leó, az oroszlán, és Fred, az ő... '
