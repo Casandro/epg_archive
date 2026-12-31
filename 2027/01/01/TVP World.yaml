@@ -217,9 +217,16 @@
   - '149'
 - eventId: 2089174
   start: 2027-01-01T09:00:00Z
-  stop: 2027-01-01T09:50:00Z
+  stop: 2027-01-01T09:15:00Z
   title: World News
   description: The flagship news programme of TVP World, created for Poles living abroad and for foreigners looking for information about Poland. The show includes information on politics, economy, culture, history, science, new technologies, sport.
+  genre:
+  - '149'
+- eventId: 2151842
+  start: 2027-01-01T09:15:00Z
+  stop: 2027-01-01T09:50:00Z
+  title: '80 years after WW2: Dangerous Ideas Reawaken'
+  ageRating: 12
   genre:
   - '149'
 - eventId: 2089175
@@ -228,11 +235,15 @@
   title: Weather
 - eventId: 2089176
   start: 2027-01-01T10:00:00Z
-  stop: 2027-01-01T10:15:00Z
+  stop: 2027-01-01T10:10:00Z
   title: World News
   description: The flagship news programme of TVP World, created for Poles living abroad and for foreigners looking for information about Poland. The show includes information on politics, economy, culture, history, science, new technologies, sport.
   genre:
   - '149'
+- eventId: 2151843
+  start: 2027-01-01T10:10:00Z
+  stop: 2027-01-01T10:15:00Z
+  title: Weather
 - eventId: 2089177
   start: 2027-01-01T10:15:00Z
   stop: 2027-01-01T10:30:00Z
@@ -307,9 +318,15 @@
   - '34'
 - eventId: 2089191
   start: 2027-01-01T12:40:00Z
-  stop: 2027-01-01T12:55:00Z
+  stop: 2027-01-01T12:50:00Z
   title: World News Flash
   description: Summary of the most important information. The programme provides the most important information in an accessible way.
+  genre:
+  - '149'
+- eventId: 2151853
+  start: 2027-01-01T12:50:00Z
+  stop: 2027-01-01T12:55:00Z
+  title: World News Online
   genre:
   - '149'
 - eventId: 2089192
@@ -318,11 +335,16 @@
   title: Weather
 - eventId: 2089193
   start: 2027-01-01T13:00:00Z
-  stop: 2027-01-01T14:00:00Z
+  stop: 2027-01-01T13:10:00Z
   title: World News Flash
   description: Summary of the most important information. The programme provides the most important information in an accessible way.
   genre:
   - '149'
+- eventId: 2151854
+  start: 2027-01-01T13:10:00Z
+  stop: 2027-01-01T14:00:00Z
+  title: Power Scramble - Power Scramble ep. 1
+  ageRating: 12
 - eventId: 2089194
   start: 2027-01-01T14:00:00Z
   stop: 2027-01-01T14:15:00Z
@@ -457,6 +479,7 @@
   title: TVP World Special Report
   genre:
   - '36'
+  ageRating: 12
 - eventId: 2089225
   start: 2027-01-01T19:40:00Z
   stop: 2027-01-01T19:45:00Z
@@ -470,11 +493,17 @@
   - '23'
 - eventId: 2089227
   start: 2027-01-01T20:00:00Z
-  stop: 2027-01-01T20:30:00Z
+  stop: 2027-01-01T20:15:00Z
   title: World News
   description: The flagship news programme of TVP World, created for Poles living abroad and for foreigners looking for information about Poland. The show includes information on politics, economy, culture, history, science, new technologies, sport.
   genre:
   - '149'
+- eventId: 2151856
+  start: 2027-01-01T20:15:00Z
+  stop: 2027-01-01T20:30:00Z
+  title: World Talks
+  genre:
+  - '34'
 - eventId: 2089228
   start: 2027-01-01T20:30:00Z
   stop: 2027-01-01T20:35:00Z
@@ -566,6 +595,7 @@
   title: TVP World Special Report
   genre:
   - '36'
+  ageRating: 12
 - eventId: 2089245
   start: 2027-01-01T23:40:00Z
   stop: 2027-01-01T23:45:00Z

@@ -60,8 +60,16 @@
   title: TVP World Special Report
   genre:
   - '36'
+  ageRating: 12
 - eventId: 2089264
   start: 2027-01-02T02:40:00Z
+  stop: 2027-01-02T02:43:00Z
+  title: Pulse of Culture - ep. 440
+  ageRating: 12
+  genre:
+  - '34'
+- eventId: 2151756
+  start: 2027-01-02T02:43:00Z
   stop: 2027-01-02T02:55:00Z
   title: Pulse of Culture - ep. 440
   ageRating: 12
@@ -87,7 +95,7 @@
 - eventId: 2089273
   start: 2027-01-02T03:40:00Z
   stop: 2027-01-02T03:55:00Z
-  title: World News German
+  title: World Talks - Rozmowa Wybrana
   genre:
   - '149'
 - eventId: 2089274
@@ -121,10 +129,15 @@
   title: Weather
 - eventId: 2089279
   start: 2027-01-02T05:32:00Z
-  stop: 2027-01-02T05:45:00Z
+  stop: 2027-01-02T05:40:00Z
   title: TVP World Special Report
   genre:
   - '36'
+  ageRating: 12
+- eventId: 2151758
+  start: 2027-01-02T05:40:00Z
+  stop: 2027-01-02T05:45:00Z
+  title: Weather
 - eventId: 2089280
   start: 2027-01-02T05:45:00Z
   stop: 2027-01-02T06:00:00Z
@@ -147,8 +160,15 @@
   - '149'
 - eventId: 2089285
   start: 2027-01-02T06:35:00Z
+  stop: 2027-01-02T06:45:00Z
+  title: World News Flash
+  genre:
+  - '149'
+  description: Summary of the most important information. The programme provides the most important information in an accessible way.
+- eventId: 2151778
+  start: 2027-01-02T06:45:00Z
   stop: 2027-01-02T06:55:00Z
-  title: News in Depth
+  title: World Talks - Rozmowa Wybrana
   genre:
   - '149'
 - eventId: 2089286
@@ -284,6 +304,7 @@
   title: Break the Fake
   genre:
   - '149'
+  ageRating: 12
 - eventId: 2089311
   start: 2027-01-02T11:55:00Z
   stop: 2027-01-02T12:00:00Z
@@ -326,9 +347,10 @@
 - eventId: 2089322
   start: 2027-01-02T13:15:00Z
   stop: 2027-01-02T13:40:00Z
-  title: How We Got Here
+  title: How We Got Here - ep. 332
   genre:
   - '34'
+  ageRating: 12
 - eventId: 2089323
   start: 2027-01-02T13:40:00Z
   stop: 2027-01-02T13:45:00Z
@@ -371,11 +393,15 @@
   - '149'
 - eventId: 2089330
   start: 2027-01-02T14:40:00Z
-  stop: 2027-01-02T14:55:00Z
+  stop: 2027-01-02T14:50:00Z
   title: Picture Poland - ep. 1
   ageRating: 12
   genre:
   - '149'
+- eventId: 2151779
+  start: 2027-01-02T14:50:00Z
+  stop: 2027-01-02T15:00:00Z
+  title: Weather
 - eventId: 2089331
   start: 2027-01-02T14:55:00Z
   stop: 2027-01-02T15:00:00Z
@@ -589,6 +615,7 @@
   start: 2027-01-02T22:45:00Z
   stop: 2027-01-02T22:55:00Z
   title: Military mind
+  ageRating: 16
 - eventId: 2089402
   start: 2027-01-02T22:55:00Z
   stop: 2027-01-02T23:00:00Z

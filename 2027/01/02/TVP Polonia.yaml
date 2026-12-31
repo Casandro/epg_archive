@@ -6,7 +6,7 @@
   ageRating: 12
 - eventId: 2089248
   start: 2027-01-02T00:30:00Z
-  stop: 2027-01-02T01:05:00Z
+  stop: 2027-01-02T01:00:00Z
   title: Program informacyjny
   description: (N) Główne wydanie codziennego programu informacyjnego.
   genre:
@@ -18,6 +18,12 @@
   description: (N) "Pytanie dnia" to rozmowa i prośba o skomentowanie aktualnych wydarzeń dnia przez zaproszonego gościa. Emisja bezpośrednio po głównym wydaniu programu informacyjnego ma związek z charakterem problematyki poruszanej w każdym odcinku.
   genre:
   - '36'
+- eventId: 2151857
+  start: 2027-01-02T01:00:00Z
+  stop: 2027-01-02T01:05:00Z
+  title: Orędzie Prezesa Rady Ministrów Donalda Tuska
+  genre:
+  - '149'
 - eventId: 2089250
   start: 2027-01-02T01:05:00Z
   stop: 2027-01-02T01:10:00Z
@@ -38,12 +44,18 @@
   - '23'
 - eventId: 2089253
   start: 2027-01-02T02:10:00Z
-  stop: 2027-01-02T03:00:00Z
+  stop: 2027-01-02T03:05:00Z
   title: Jak minął dzień - 80. Urodziny Krzysztofa Krawczyka - cz. I
   description: W 2026 roku przypada 80. rocznica urodzin Krzysztofa Krawczyka. Z tej okazji Telewizja Polska wyemituje spektakl muzyczny oparty na ponadczasowych przebojach artysty. Podzielony jest on na sześć symbolicznych pór dnia - od poranka po noc.
   ageRating: 12
 - eventId: 2089266
   start: 2027-01-02T03:00:00Z
+  stop: 2027-01-02T04:00:00Z
+  title: Jak minął dzień - 80. Urodziny Krzysztofa Krawczyka - cz. II
+  description: W 2026 roku przypada 80. rocznica urodzin Krzysztofa Krawczyka. Z tej okazji Telewizja Polska wyemituje spektakl muzyczny oparty na ponadczasowych przebojach artysty. Podzielony jest on na sześć symbolicznych pór dnia - od poranka po noc.
+  ageRating: 12
+- eventId: 2151755
+  start: 2027-01-02T03:05:00Z
   stop: 2027-01-02T04:00:00Z
   title: Jak minął dzień - 80. Urodziny Krzysztofa Krawczyka - cz. II
   description: W 2026 roku przypada 80. rocznica urodzin Krzysztofa Krawczyka. Z tej okazji Telewizja Polska wyemituje spektakl muzyczny oparty na ponadczasowych przebojach artysty. Podzielony jest on na sześć symbolicznych pór dnia - od poranka po noc.
@@ -63,8 +75,10 @@
   start: 2027-01-02T04:55:00Z
   stop: 2027-01-02T05:00:00Z
   title: Tylko jeden skecz - "Czeska piosenka" - Kabaret Ani Mru Mru /4/
-  description: Pogram montażowy, w którym prezentujemy znane i lubiane skecze. W programie "Czeska piosenka" w wykonaniu Kabaretu Ani Mru Mru.
+  description: Fragment Gali Za zasługi dla Polski i Polaków poza granicami kraju - piosenka "Tańcz mój złoty" w wykonaniu zespołu Warszawska Orkiestra Sentymentalna.
   ageRating: 12
+  genre:
+  - '112'
 - eventId: 2089268
   start: 2027-01-02T05:00:00Z
   stop: 2027-01-02T05:25:00Z
