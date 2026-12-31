@@ -19,13 +19,20 @@
   start: 2027-01-03T03:30:00Z
   stop: 2027-01-03T05:00:00Z
   title: Alo, TV8.
-- eventId: 2023425
+- eventId:
+  - 2023425
+  - 2143016
   start: 2027-01-03T04:00:00Z
   stop: 2027-01-03T04:30:00Z
   title: Teleshoppingové pásmo
   ageRating: 12
   description: ' (2027)'
-- eventId: 2023426
+  subtitle: Teleshoppingové pásmo
+  genre:
+  - '32'
+- eventId:
+  - 2023426
+  - 2143017
   start: 2027-01-03T04:30:00Z
   stop: 2027-01-03T04:45:00Z
   title: Horoskopy
@@ -33,12 +40,18 @@
   genre:
   - '32'
   description: ' (2027)'
-- eventId: 2023427
+  subtitle: Horoskopy
+- eventId:
+  - 2023427
+  - 2143018
   start: 2027-01-03T04:45:00Z
   stop: 2027-01-03T05:00:00Z
   title: Teleshoppingové pásmo
   ageRating: 12
   description: ' (2027)'
+  subtitle: Teleshoppingové pásmo
+  genre:
+  - '32'
 - eventId: 2023428
   start: 2027-01-03T05:00:00Z
   stop: 2027-01-03T06:40:00Z
@@ -50,8 +63,12 @@
   description: Relácia, v ktorej sa dozviete ako riešiť problémy a nájsť zmysel života. (2027)
 - eventId: 2063980
   start: 2027-01-03T05:00:00Z
-  stop: 2027-01-03T05:30:00Z
+  stop: 2027-01-03T06:40:00Z
   title: Stiri de week-end.
+  subtitle: Relácia, v ktorej sa dozviete ako riešiť problémy a nájsť zmysel života.
+  ageRating: 12
+  genre:
+  - '128'
 - eventId: 2063981
   start: 2027-01-03T05:30:00Z
   stop: 2027-01-03T06:00:00Z
@@ -60,19 +77,31 @@
   start: 2027-01-03T06:00:00Z
   stop: 2027-01-03T09:00:00Z
   title: Program Artistic Special.
-- eventId: 2023429
+- eventId:
+  - 2023429
+  - 2143019
   start: 2027-01-03T06:40:00Z
   stop: 2027-01-03T07:30:00Z
   title: Teleshoppingové pásmo
   ageRating: 12
   description: ' (2027)'
-- eventId: 2023430
+  subtitle: Teleshoppingové pásmo
+  genre:
+  - '32'
+- eventId:
+  - 2023430
+  - 2143020
   start: 2027-01-03T07:30:00Z
   stop: 2027-01-03T07:45:00Z
   title: Teleshoppingové pásmo
   ageRating: 12
   description: ' (2027)'
-- eventId: 2023431
+  subtitle: Teleshoppingové pásmo
+  genre:
+  - '32'
+- eventId:
+  - 2023431
+  - 2143021
   start: 2027-01-03T07:45:00Z
   stop: 2027-01-03T08:00:00Z
   title: Horoskopy
@@ -80,7 +109,10 @@
   genre:
   - '32'
   description: ' (2027)'
-- eventId: 2023432
+  subtitle: Horoskopy
+- eventId:
+  - 2023432
+  - 2143022
   start: 2027-01-03T08:00:00Z
   stop: 2027-01-03T09:40:00Z
   title: Televeštiareň
@@ -93,13 +125,20 @@
   start: 2027-01-03T09:00:00Z
   stop: 2027-01-03T13:00:00Z
   title: Х/ф "С меня хватит".
-- eventId: 2023433
+- eventId:
+  - 2023433
+  - 2143023
   start: 2027-01-03T09:40:00Z
   stop: 2027-01-03T10:00:00Z
   title: Teleshoppingové pásmo
   ageRating: 12
   description: ' (2027)'
-- eventId: 2023434
+  subtitle: Teleshoppingové pásmo
+  genre:
+  - '32'
+- eventId:
+  - 2023434
+  - 2143024
   start: 2027-01-03T10:00:00Z
   stop: 2027-01-03T12:00:00Z
   title: Televeštiareň
@@ -108,7 +147,9 @@
   genre:
   - '32'
   description: Rýchle riešenie vašich problémov prostredníctvom telefonického veštenia v priamom prenose. (2027)
-- eventId: 2023447
+- eventId:
+  - 2023447
+  - 2143025
   start: 2027-01-03T12:00:00Z
   stop: 2027-01-03T13:00:00Z
   title: Televeštiareň
@@ -128,14 +169,20 @@
   description: Relácia zameraná na spojenie sa s iným svetom. Médium je spojovník medzi týmto svetom a svetom za jeho hranicami. Médium má schopnosť napojiť sa do duchovného sveta a prijímať a odovzdávať správy.  (2027)
 - eventId: 2064000
   start: 2027-01-03T13:00:00Z
-  stop: 2027-01-03T14:00:00Z
+  stop: 2027-01-03T14:45:00Z
   title: Program Artistic Special.
+  subtitle: 'Relácia zameraná na spojenie sa s iným svetom. Médium je spojovník medzi týmto svetom a svetom za jeho hranicami. Médium má schopnosť napojiť sa do duchovného sveta a prijímať a odovzdávať správy. '
+  ageRating: 12
+  genre:
+  - '128'
 - eventId: 2064001
   start: 2027-01-03T14:00:00Z
   stop: 2027-01-03T17:00:00Z
   title: Т/с "Запретная любовь".
   description: 'Мелодрама. Катя ждёт появления первенца, но отец ребёнка не хочет брать на себя ответственность и разрывает отношения. На пешеходном переходе её сбивает дорогостоящий джип. За рулём сидела Кристина - любимая девушка состоятельного предпринимателя Виктора, которая также находится в положении. Катя приходит в себя уже на больничной койке. Заведующий отделением Аркадий с презрением относится к девушке, потому что у неё нет средств на "добровольное пожертвование" для эскулапа. После родов Кате сообщают ужасную новость - ребёнок появился на свет уже мёртвым. Однако она не верит словам врачей. Кристина, родившая малыша в тот же день, не может кормить отпрыска грудью. Аркадий предлагает Кате временно заняться этим за солидное вознаграждение. Как только младенец оказывается в её руках, она принимает его за родного. Девушка испытывает материнские чувства к маленькому человечку, но не может доказать свою правоту юридически. Виктор узнаёт о том, что Кристина изменила ему с заведующим отделением. Он забирает младенца из больницы вместе с Катей, которой предлагает стать няней для своего сына. Она соглашается, чтобы быть рядом с ребёнком. Катя попадает в огромный особняк. Вместе с Виктором в нём живёт его сестра Маргарита с двумя взрослыми сыновьями Виталием и Германом. Племянники бизнесмена начинают проявлять интерес к няне. Но если Виталий смотрит на девушку исключительно в качестве объекта плотских утех, то Герман по-настоящему влюбляется в неё. Впрочем, и сам Виктор с симпатией поглядывает на Катю, ведь из неё может получиться хорошая мать для наследника. Маргарита же видит в молодой няне конкурентку в борьбе за богатство её брата. Виктор и Герман начинают добиваться благосклонности Кати. Маргарита вступает в заговор с главным конкурентом своего брата, чтобы взять под контроль его бизнес... Украина, 2016. Режиcсер: Игорь Забара. В ролях: Ольга Гришина, Алика Смехова, Дмитрий Мухин.'
-- eventId: 2023449
+- eventId:
+  - 2023449
+  - 2143026
   start: 2027-01-03T14:45:00Z
   stop: 2027-01-03T15:00:00Z
   title: Horoskopy
@@ -143,11 +190,14 @@
   genre:
   - '32'
   description: ' (2027)'
-- eventId: 2023436
+  subtitle: Horoskopy
+- eventId:
+  - 2023436
+  - 2143027
   start: 2027-01-03T15:00:00Z
   stop: 2027-01-03T18:45:00Z
   title: Médium
-  subtitle: Relácia zameraná na spojenie sa s iným svetom. Médium je spojovník medzi týmto svetom a svetom za jeho hranicami. Médium má schopnosť napojiť sa do duchovného sveta a prijímať a odovzdávať správy.
+  subtitle: 'Relácia zameraná na spojenie sa s iným svetom. Médium je spojovník medzi týmto svetom a svetom za jeho hranicami. Médium má schopnosť napojiť sa do duchovného sveta a prijímať a odovzdávať správy. '
   ageRating: 12
   genre:
   - '32'
@@ -160,12 +210,17 @@
   start: 2027-01-03T17:45:00Z
   stop: 2027-01-03T19:00:00Z
   title: Program Artistic Special.
-- eventId: 2023438
+- eventId:
+  - 2023438
+  - 2143028
   start: 2027-01-03T18:45:00Z
   stop: 2027-01-03T19:00:00Z
   title: Teleshoppingové pásmo
   ageRating: 12
   description: ' (2027)'
+  subtitle: Teleshoppingové pásmo
+  genre:
+  - '32'
 - eventId: 2023439
   start: 2027-01-03T19:00:00Z
   stop: 2027-01-03T20:45:00Z
@@ -177,8 +232,12 @@
   description: Relácia, v ktorej sa dozviete ako riešiť problémy a nájsť zmysel života. (2027)
 - eventId: 2063990
   start: 2027-01-03T19:00:00Z
-  stop: 2027-01-03T20:00:00Z
+  stop: 2027-01-03T20:45:00Z
   title: Iubeste viata. Confesiuni.
+  subtitle: Relácia, v ktorej sa dozviete ako riešiť problémy a nájsť zmysel života.
+  ageRating: 12
+  genre:
+  - '128'
 - eventId: 2063991
   start: 2027-01-03T20:00:00Z
   stop: 2027-01-03T20:30:00Z
@@ -187,7 +246,9 @@
   start: 2027-01-03T20:30:00Z
   stop: 2027-01-03T22:00:00Z
   title: A fost odata ca-n povesti... Revelion 2027.
-- eventId: 2023440
+- eventId:
+  - 2023440
+  - 2143029
   start: 2027-01-03T20:45:00Z
   stop: 2027-01-03T21:00:00Z
   title: Horoskopy
@@ -195,7 +256,10 @@
   genre:
   - '32'
   description: ' (2027)'
-- eventId: 2019898
+  subtitle: Horoskopy
+- eventId:
+  - 2019898
+  - 2143030
   start: 2027-01-03T21:00:00Z
   stop: 2027-01-03T23:00:00Z
   title: Ezoterická poradňa
@@ -212,12 +276,17 @@
   start: 2027-01-03T22:50:00Z
   stop: 2027-01-03T23:20:00Z
   title: Sinteza cu Natalia Ghetu.
-- eventId: 2051529
+- eventId:
+  - 2051529
+  - 2143031
   start: 2027-01-03T23:00:00Z
   stop: 2027-01-03T23:20:00Z
   title: Teleshoppingové pásmo
   ageRating: 12
   description: ' (2027)'
+  subtitle: Teleshoppingové pásmo
+  genre:
+  - '32'
 - eventId: 2051530
   start: 2027-01-03T23:20:00Z
   stop: 2027-01-04T04:00:00Z
@@ -227,5 +296,9 @@
   description: Šteklivé videá nielen pre pánov. (2024)
 - eventId: 2063997
   start: 2027-01-03T23:20:00Z
-  stop: 2027-01-04T00:00:00Z
+  stop: 2027-01-04T04:00:00Z
   title: Iubeste viata. Confesiuni.
+  subtitle: Nočné vysielanie pre pánov
+  ageRating: 18
+  genre:
+  - '24'
