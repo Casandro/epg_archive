@@ -125,6 +125,7 @@
   - 2138572
   - 2151264
   - 2151747
+  - 2152225
   start: 2027-01-02T02:39:00Z
   stop: 2027-01-02T02:40:00Z
   title: Bez komentara
@@ -145,6 +146,14 @@
   genre:
   - '160'
   description: Pregled sadržaja iz zemlje i svijeta prikazanih u emisiji Studio 4. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života.
+- eventId: 2152226
+  start: 2027-01-02T02:40:00Z
+  stop: 2027-01-02T03:21:00Z
+  title: Pregled dana
+  subtitle: Pregled sadržaja iz zemlje i svijeta prikazanih u emisiji Studio 4. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 2150651
   start: 2027-01-02T03:21:00Z
   stop: 2027-01-02T03:31:00Z
@@ -155,6 +164,7 @@
   - 2138576
   - 2151266
   - 2151749
+  - 2152227
   start: 2027-01-02T03:25:00Z
   stop: 2027-01-02T03:35:00Z
   title: Vijesti flash
@@ -181,6 +191,7 @@
 - eventId:
   - 2151267
   - 2151750
+  - 2152228
   start: 2027-01-02T03:35:00Z
   stop: 2027-01-02T04:00:00Z
   title: 'Agenda: Svijet'
@@ -192,6 +203,7 @@
   - 2138578
   - 2151268
   - 2151751
+  - 2152229
   start: 2027-01-02T04:00:00Z
   stop: 2027-01-02T04:53:00Z
   title: Dnevnik 2
@@ -243,6 +255,7 @@
   - 2138582
   - 2151269
   - 2151752
+  - 2152230
   start: 2027-01-02T04:57:00Z
   stop: 2027-01-02T05:00:00Z
   title: Bez komentara
@@ -563,7 +576,9 @@
   genre:
   - '160'
   description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
-- eventId: 2138809
+- eventId:
+  - 2138809
+  - 2152231
   start: 2027-01-02T09:42:00Z
   stop: 2027-01-02T09:47:00Z
   title: Poslovne vijesti
@@ -572,7 +587,9 @@
   genre:
   - '32'
   description: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
-- eventId: 2138810
+- eventId:
+  - 2138810
+  - 2152232
   start: 2027-01-02T09:47:00Z
   stop: 2027-01-02T09:57:00Z
   title: 'Studio 4: Znanost'
@@ -581,7 +598,9 @@
   genre:
   - '160'
   description: Kratki pregled aktualnosti iz svijeta znanosti.
-- eventId: 2138811
+- eventId:
+  - 2138811
+  - 2152233
   start: 2027-01-02T09:57:00Z
   stop: 2027-01-02T10:00:00Z
   title: Bez komentara
