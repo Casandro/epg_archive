@@ -27,7 +27,7 @@
   - '32'
 - eventId: 2104127
   start: 2027-01-01T01:02:00Z
-  stop: 2027-01-01T01:04:00Z
+  stop: 2027-01-01T01:26:00Z
   title: Vrijeme svijet danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
   description: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života. Prvi, najbrži i najrelevantniji - Studio 4.
@@ -105,6 +105,7 @@
   - 2161591
   - 2162512
   - 2163377
+  - 2163852
   start: 2027-01-01T01:27:00Z
   stop: 2027-01-01T01:33:00Z
   title: '#REPORTAŽE: Anabolički steroidi'
@@ -138,6 +139,7 @@
   - 2161592
   - 2162513
   - 2163378
+  - 2163853
   start: 2027-01-01T01:33:00Z
   stop: 2027-01-01T01:54:00Z
   title: Regionalni dnevnik
@@ -180,6 +182,7 @@
   - 2161593
   - 2162514
   - 2163379
+  - 2163854
   start: 2027-01-01T01:56:00Z
   stop: 2027-01-01T02:00:00Z
   title: Poslovne vijesti
@@ -692,7 +695,7 @@
   - 2134528
   - 2140718
   start: 2027-01-01T05:56:00Z
-  stop: 2027-01-01T06:00:00Z
+  stop: 2027-01-01T05:58:00Z
   title: Bez komentara
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
@@ -701,17 +704,23 @@
   - '160'
 - eventId: 2104162
   start: 2027-01-01T06:00:00Z
-  stop: 2027-01-01T06:10:00Z
+  stop: 2027-01-01T06:08:00Z
   title: Vijesti flash
   subtitle: Pregled najnovijih vijesti iz zemlje i svijeta u kratkoj i britkoj formi.
   description: Pregled najnovijih vijesti iz zemlje i svijeta u kratkoj i britkoj formi.
   ageRating: 4
   genre:
   - '32'
+- eventId: 2163857
+  start: 2027-01-01T06:08:00Z
+  stop: 2027-01-01T06:10:00Z
+  title: Vrijeme RH danas
+  subtitle: ' '
+  description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
 - eventId: 2104163
   start: 2027-01-01T06:10:00Z
   stop: 2027-01-01T06:11:00Z
-  title: Vrijeme RH danas
+  title: Vrijeme Europa danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
@@ -719,7 +728,7 @@
   - '32'
 - eventId: 2104164
   start: 2027-01-01T06:11:00Z
-  stop: 2027-01-01T06:12:00Z
+  stop: 2027-01-01T06:13:00Z
   title: Vrijeme Europa danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 40 mjesta u Europi - do 18 sati za taj dan, poslije za idući.
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 40 mjesta u Europi - do 18 sati za taj dan, poslije za idući.
@@ -735,6 +744,12 @@
   ageRating: 4
   genre:
   - '32'
+- eventId: 2163858
+  start: 2027-01-01T06:13:00Z
+  stop: 2027-01-01T06:28:00Z
+  title: 'DW: Shift'
+  subtitle: ' '
+  description: Emisija Deutsche Wellea donosi odgovore na pitanje kako živjeti u digitalno doba.
 - eventId: 2104166
   start: 2027-01-01T06:14:00Z
   stop: 2027-01-01T06:30:00Z
@@ -770,6 +785,12 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 2163859
+  start: 2027-01-01T06:28:00Z
+  stop: 2027-01-01T07:00:00Z
+  title: 'Agenda: Svijet, vanjskopolitički magazin'
+  subtitle: ' '
+  description: 'u posljednjoj ovogodišnjoj Agendi: Svijet donosimo pregled nekih od najvažnijih događaja i procesa u svijetu iz godine na izmaku i osvrte naših gostiju na njih. Od intervencije u Venezueli i napada na Iran, izbora u Mađarskoj, okolnosti rata u Ukrajini i na Bliskom istoku, u ovom izdanju slijedi polusatni izbor tema koje su zaokupljale našu pozornost u 2026. Urednik i voditelj: Danko Družijanić'
 - eventId:
   - 2150644
   - 2152497
@@ -964,8 +985,8 @@
   - '160'
 - eventId: 2104187
   start: 2027-01-01T09:42:00Z
-  stop: 2027-01-01T09:47:00Z
-  title: Poslovne vijesti
+  stop: 2027-01-01T09:51:00Z
+  title: 'Studio 4: Znanost'
   subtitle: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
   description: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
   ageRating: 4
@@ -980,6 +1001,12 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 2163860
+  start: 2027-01-01T09:51:00Z
+  stop: 2027-01-01T09:59:00Z
+  title: Studio 4
+  subtitle: ' '
+  description: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života. Prvi, najbrži i najrelevantniji - Studio 4.
 - eventId: 2104189
   start: 2027-01-01T09:56:00Z
   stop: 2027-01-01T10:00:00Z
@@ -989,6 +1016,12 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 2163861
+  start: 2027-01-01T09:59:00Z
+  stop: 2027-01-01T10:00:00Z
+  title: Bez komentara
+  subtitle: ' '
+  description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 2104190
   start: 2027-01-01T10:00:00Z
   stop: 2027-01-01T10:30:00Z
@@ -1452,13 +1485,19 @@
   - '32'
 - eventId: 2104220
   start: 2027-01-01T14:35:00Z
-  stop: 2027-01-01T15:00:00Z
+  stop: 2027-01-01T14:52:00Z
   title: 'Studio 4: Sportske minute'
   subtitle: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
   description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
   ageRating: 4
   genre:
   - '160'
+- eventId: 2163862
+  start: 2027-01-01T14:52:00Z
+  stop: 2027-01-01T15:00:00Z
+  title: Bez komentara
+  subtitle: ' '
+  description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 2104221
   start: 2027-01-01T15:00:00Z
   stop: 2027-01-01T15:15:00Z
@@ -1605,13 +1644,19 @@
   description: U emisiji Meteo 2026. vidjet ćemo neke iznimnije meteorološke događaje skoro pa rekordno tople 2026. godine. U njoj smo, osim novih temperaturnih ekstrema, imali i oborinskih - gdjekad uz obilne pljuskove i poplave, ali i suše te rekordno niske vodostaje. Naravno, bilo je i tuče, kasnog mraza i snijega, orkanskog vjetra čak i na kopnu, plavljenja riva...
 - eventId: 2104237
   start: 2027-01-01T17:08:00Z
-  stop: 2027-01-01T17:30:00Z
+  stop: 2027-01-01T17:25:00Z
   title: 'Studio 4: Sportske minute'
   subtitle: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
   ageRating: 4
   genre:
   - '160'
   description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
+- eventId: 2163863
+  start: 2027-01-01T17:25:00Z
+  stop: 2027-01-01T17:30:00Z
+  title: Bez komentara
+  subtitle: ' '
+  description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 2104238
   start: 2027-01-01T17:30:00Z
   stop: 2027-01-01T17:53:00Z
@@ -1757,7 +1802,7 @@
   stop: 2027-01-01T21:15:00Z
   title: 'Agenda: Svijet, vanjskopolitički magazin'
   subtitle: Tjedni vanjskopolitički magazin koji informira, približava i analizira svjetske događaje, procese, izazove i prijetnje.
-  description: Tjedni vanjskopolitički magazin koji informira, približava i analizira svjetske događaje, procese, izazove i prijetnje.
+  description: 'u posljednjoj ovogodišnjoj Agendi: Svijet donosimo pregled nekih od najvažnijih događaja i procesa u svijetu iz godine na izmaku i osvrte naših gostiju na njih. Od intervencije u Venezueli i napada na Iran, izbora u Mađarskoj, okolnosti rata u Ukrajini i na Bliskom istoku, u ovom izdanju slijedi polusatni izbor tema koje su zaokupljale našu pozornost u 2026. Urednik i voditelj: Danko Družijanić'
   ageRating: 4
   genre:
   - '160'
@@ -1823,6 +1868,12 @@
   ageRating: 4
   genre:
   - '128'
+- eventId: 2163864
+  start: 2027-01-01T21:16:00Z
+  stop: 2027-01-01T21:30:00Z
+  title: 'Manjinski mozaik: Veselje ti navješćujem'
+  subtitle: ' '
+  description: Nekad..ah, nekad je bilo toplije, ljepše. Bili smo siromašni, ali smo se Božiću veselili od srca. Tako govori Ružica Pop, članica Zajednice Mađara Grubišnog Polja. U kuhinji vodi glavnu riječ, mijesi i valja kolače i peciva, dok sa štednjaka miriši kompot za Badnji dan. U dvorištu Etno kuće sprema se pečenje. Okuplja se staro i mlado željno druženja i pjesme. Božić je ovdje obiteljsko slavlje, prilika da se sjete starih običaja i blagdanskih navada i sačuvaju za neka buduća pokoljenja.
 - eventId:
   - 2104257
   - 2151259
@@ -1854,6 +1905,12 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 2163865
+  start: 2027-01-01T21:31:00Z
+  stop: 2027-01-01T21:42:00Z
+  title: 'DW: Shift'
+  subtitle: ' '
+  description: Emisija Deutsche Wellea donosi odgovore na pitanje kako živjeti u digitalno doba.
 - eventId:
   - 2104258
   - 2151260
@@ -1885,6 +1942,12 @@
   ageRating: 4
   genre:
   - '32'
+- eventId: 2163866
+  start: 2027-01-01T21:43:00Z
+  stop: 2027-01-01T21:48:00Z
+  title: Meteo 2026.
+  subtitle: ' '
+  description: U emisiji Meteo 2026. vidjet ćemo neke iznimnije meteorološke događaje skoro pa rekordno tople 2026. godine. U njoj smo, osim novih temperaturnih ekstrema, imali i oborinskih - gdjekad uz obilne pljuskove i poplave, ali i suše te rekordno niske vodostaje. Naravno, bilo je i tuče, kasnog mraza i snijega, orkanskog vjetra čak i na kopnu, plavljenja riva...
 - eventId: 2104259
   start: 2027-01-01T21:44:00Z
   stop: 2027-01-01T22:04:00Z
@@ -1923,6 +1986,12 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 2163867
+  start: 2027-01-01T21:48:00Z
+  stop: 2027-01-01T22:06:00Z
+  title: 'Studio 4: Sportske minute'
+  subtitle: ' '
+  description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
 - eventId: 2104260
   start: 2027-01-01T22:04:00Z
   stop: 2027-01-01T22:08:00Z
@@ -1947,6 +2016,12 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 2163868
+  start: 2027-01-01T22:06:00Z
+  stop: 2027-01-01T22:10:00Z
+  title: Bez komentara
+  subtitle: ' '
+  description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId:
   - 2150650
   - 2152503
