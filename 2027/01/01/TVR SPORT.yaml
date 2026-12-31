@@ -40,6 +40,7 @@
   - 2147306
   - 2148633
   - 2154432
+  - 2155263
   start: 2027-01-01T00:00:00Z
   stop: 2027-01-01T01:00:00Z
   title: Anul Nadia
@@ -113,6 +114,7 @@
   - 2147307
   - 2148634
   - 2154433
+  - 2155264
   start: 2027-01-01T01:00:00Z
   stop: 2027-01-01T02:00:00Z
   title: LEGENDELE GIMNASTICII ROMANESTI
@@ -141,6 +143,7 @@
   - 2147308
   - 2148635
   - 2154434
+  - 2155265
   start: 2027-01-01T02:00:00Z
   stop: 2027-01-01T03:40:00Z
   title: CANOTAJ
@@ -304,6 +307,7 @@
   - 2147309
   - 2148636
   - 2154435
+  - 2155266
   start: 2027-01-01T03:40:00Z
   stop: 2027-01-01T03:55:00Z
   title: Fillere
@@ -332,6 +336,7 @@
   - 2147310
   - 2148637
   - 2154436
+  - 2155267
   start: 2027-01-01T03:55:00Z
   stop: 2027-01-01T04:00:00Z
   title: Imnul României
@@ -360,6 +365,7 @@
   - 2147311
   - 2148638
   - 2154437
+  - 2155268
   start: 2027-01-01T04:00:00Z
   stop: 2027-01-01T05:00:00Z
   title: CAMPION LA MICROFON
@@ -436,7 +442,9 @@
   stop: 2027-01-01T05:35:00Z
   title: CANOTAJ
   subtitle: ' *CM CANOTAJ AMSTERDAM '
-- eventId: 2154438
+- eventId:
+  - 2154438
+  - 2155269
   start: 2027-01-01T05:00:00Z
   stop: 2027-01-01T05:30:00Z
   title: CANOTAJ
@@ -513,7 +521,9 @@
   stop: 2027-01-01T06:05:00Z
   title: SPORTS REPLAY
   subtitle: ' 2EP'
-- eventId: 2154439
+- eventId:
+  - 2154439
+  - 2155270
   start: 2027-01-01T05:35:00Z
   stop: 2027-01-01T06:00:00Z
   title: SPORTS REPLAY
@@ -587,6 +597,7 @@
   - 2147314
   - 2148641
   - 2154440
+  - 2155271
   start: 2027-01-01T06:05:00Z
   stop: 2027-01-01T06:35:00Z
   title: GENERATIA FIT
@@ -620,6 +631,7 @@
   - 2147315
   - 2148642
   - 2154441
+  - 2155272
   start: 2027-01-01T06:35:00Z
   stop: 2027-01-01T08:50:00Z
   title: JOCURILE OLIMPICE DE IARNA MILANO CORTINA 2026
@@ -698,6 +710,7 @@
   - 2147316
   - 2148643
   - 2154442
+  - 2155273
   start: 2027-01-01T08:50:00Z
   stop: 2027-01-01T11:00:00Z
   title: JOCURILE OLIMPICE DE IARNA MILANO CORTINA 2026
@@ -776,6 +789,7 @@
   - 2147317
   - 2148644
   - 2154443
+  - 2155274
   start: 2027-01-01T11:00:00Z
   stop: 2027-01-01T11:09:00Z
   title: JURNAL SPORT
@@ -804,6 +818,7 @@
   - 2147318
   - 2148645
   - 2154444
+  - 2155275
   start: 2027-01-01T11:09:00Z
   stop: 2027-01-01T12:07:00Z
   title: CALARIE
@@ -924,6 +939,7 @@
   - 2147319
   - 2148646
   - 2154445
+  - 2155276
   start: 2027-01-01T12:07:00Z
   stop: 2027-01-01T13:55:00Z
   title: CALARIE
@@ -981,7 +997,7 @@
   - '160'
 - eventId: 1906115
   start: 2027-01-01T14:00:00Z
-  stop: 2027-01-01T14:20:00Z
+  stop: 2027-01-01T14:10:00Z
   title: JURNAL SPORT
   subtitle: ' Transmisiune directa '
   ageRating: 4
@@ -1015,6 +1031,7 @@
   - 2147320
   - 2148647
   - 2154446
+  - 2155277
   start: 2027-01-01T14:10:00Z
   stop: 2027-01-01T15:00:00Z
   title: STADION
@@ -1408,19 +1425,11 @@
   - 2151224
   - 2151671
   - 2152440
-  - 2153613
-  start: 2027-01-01T22:55:00Z
-  stop: 2027-01-02T03:00:00Z
-  title: Promo
-  subtitle: ' '
-  ageRating: 4
-  genre:
-  - '160'
-- eventId:
   - 2153100
+  - 2153613
   - 2154856
   start: 2027-01-01T22:55:00Z
-  stop: 2027-01-02T02:55:00Z
+  stop: 2027-01-02T03:00:00Z
   title: Promo
   subtitle: ' '
   ageRating: 4
