@@ -249,7 +249,7 @@
   hd: true
 - eventId: 2056348
   start: 2027-01-04T04:00:00Z
-  stop: 2027-01-04T04:15:00Z
+  stop: 2027-01-04T04:20:00Z
   title: Tagesschau
   subtitle: Der Sport des Tages
   genre:
@@ -298,7 +298,7 @@
   hd: true
 - eventId: 2056351
   start: 2027-01-04T04:30:00Z
-  stop: 2027-01-04T05:05:00Z
+  stop: 2027-01-04T05:15:00Z
   title: Tagesschau
   subtitle: Der Sport des Tages
   genre:
@@ -329,6 +329,16 @@
   subtitled: true
 - eventId: 2056354
   start: 2027-01-04T05:05:00Z
+  stop: 2027-01-04T05:55:00Z
+  title: Südostschweiz Standpunkte
+  subtitle: 'Für Julia kämpfen: zwischen Kinderdemenz und Hoffnung'
+  description: |-
+    Das seltene Sanfilippo-Syndrom nimmt Kindern mehr und mehr ihre erlernten Fähigkeiten. Daher wird die Krankheit auch als eine Art Kinderdemenz beschrieben. Julia aus Zizers lebt mit der Diagnose. Ihre Eltern kämpfen für sie und andere betroffene Kinder - nun gibt es einen Hoffnungsschimmer.
+    Schweiz 2027
+  widescreen: true
+  hd: true
+- eventId: 2147380
+  start: 2027-01-04T05:15:00Z
   stop: 2027-01-04T05:55:00Z
   title: Südostschweiz Standpunkte
   subtitle: 'Für Julia kämpfen: zwischen Kinderdemenz und Hoffnung'
@@ -751,11 +761,22 @@
   hd: true
 - eventId: 2080901
   start: 2027-01-04T20:00:00Z
-  stop: 2027-01-04T20:50:00Z
+  stop: 2027-01-04T20:45:00Z
   title: SRF DOK
   subtitle: Inside High Society St. Moritz
   description: |-
     St. Moritz als Inbegriff von Luxus und Jetset zieht insbesondere im Winter Gäste aus der ganzen Welt an. Besonderer Schauplatz: der gefrorene St. Moritzersee, auf dem sich während Wochen die Scharen tummeln. Die begehrten Austern und Krabben liefert der Engadiner Gastronom Antonio Walther.
+    Deutsche Schweiz 2026
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2147432
+  start: 2027-01-04T20:45:00Z
+  stop: 2027-01-04T21:30:00Z
+  title: SRF DOK
+  subtitle: Inside High Society St. Moritz
+  description: |-
+    St. Moritz als Inbegriff von Luxus und Jetset zieht insbesondere im Winter Gäste aus der ganzen Welt an. Besonderer Schauplatz: der gefrorene St. Moritzersee, auf dem sich während Wochen die Scharen tummeln. Am letzten der drei grossen Events wird beim Skijöring die Königin des Engadin erkoren.
     Deutsche Schweiz 2026
   widescreen: true
   subtitled: true
@@ -771,6 +792,15 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 2147434
+  start: 2027-01-04T21:30:00Z
+  stop: 2027-01-04T21:50:00Z
+  title: 10 vor 10
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 2080904
   start: 2027-01-04T21:40:00Z
   stop: 2027-01-04T22:05:00Z
@@ -780,10 +810,32 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 2147435
+  start: 2027-01-04T21:50:00Z
+  stop: 2027-01-04T21:55:00Z
+  title: Meteo
+  subtitle: Spätausgabe
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2147436
+  start: 2027-01-04T21:55:00Z
+  stop: 2027-01-04T22:05:00Z
+  title: Telesguard
+  description: |-
+    Was bewegt Graubünden und die rätoromanische Schweiz? «Telesguard» liefert Nachrichten, Reportagen und Liveberichte direkt aus den Regionen.
+    Schweiz 2027
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 2080905
   start: 2027-01-04T22:05:00Z
-  stop: 2027-01-04T22:10:00Z
-  title: Meteo
+  stop: 2027-01-04T22:20:00Z
+  title: Schweiz aktuell
   subtitle: Spätausgabe
   genre:
   - '32'
@@ -811,6 +863,24 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 2147437
+  start: 2027-01-04T22:25:00Z
+  stop: 2027-01-04T22:30:00Z
+  title: SRF Börse
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2147438
+  start: 2027-01-04T22:30:00Z
+  stop: 2027-01-04T22:55:00Z
+  title: 10 vor 10
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 2080908
   start: 2027-01-04T22:40:00Z
   stop: 2027-01-04T22:45:00Z
@@ -829,10 +899,39 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 2147439
+  start: 2027-01-04T22:55:00Z
+  stop: 2027-01-04T23:00:00Z
+  title: Meteo
+  subtitle: Spätausgabe
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2147440
+  start: 2027-01-04T23:00:00Z
+  stop: 2027-01-04T23:05:00Z
+  title: Sportflash
+  subtitle: Die Sportnews des Tages
+  description: Schweiz 2027
+  genre:
+  - '64'
+  widescreen: true
+  hd: true
+- eventId: 2147441
+  start: 2027-01-04T23:05:00Z
+  stop: 2027-01-04T23:10:00Z
+  title: Newsflash SRF 1
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 2080910
   start: 2027-01-04T23:10:00Z
-  stop: 2027-01-04T23:15:00Z
-  title: Meteo
+  stop: 2027-01-04T23:25:00Z
+  title: 10 vor 10
   subtitle: Spätausgabe
   genre:
   - '32'
@@ -867,10 +966,39 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 2147442
+  start: 2027-01-04T23:30:00Z
+  stop: 2027-01-04T23:35:00Z
+  title: Meteo
+  subtitle: Spätausgabe
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2147443
+  start: 2027-01-04T23:35:00Z
+  stop: 2027-01-04T23:40:00Z
+  title: Sportflash
+  subtitle: Die Sportnews des Tages
+  description: Schweiz 2027
+  genre:
+  - '64'
+  widescreen: true
+  hd: true
+- eventId: 2147444
+  start: 2027-01-04T23:40:00Z
+  stop: 2027-01-04T23:50:00Z
+  title: Newsflash SRF 1
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 2080914
   start: 2027-01-04T23:50:00Z
-  stop: 2027-01-04T23:55:00Z
-  title: Meteo
+  stop: 2027-01-05T00:05:00Z
+  title: 10 vor 10
   subtitle: Spätausgabe
   genre:
   - '32'

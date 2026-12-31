@@ -180,7 +180,7 @@
   hd: true
 - eventId: 2114178
   start: 2027-01-06T03:15:00Z
-  stop: 2027-01-06T03:20:00Z
+  stop: 2027-01-06T03:25:00Z
   title: Sportflash
   subtitle: Die Sportnews des Tages
   description: Schweiz 2027
@@ -199,6 +199,15 @@
   hd: true
 - eventId: 2114180
   start: 2027-01-06T03:25:00Z
+  stop: 2027-01-06T03:30:00Z
+  title: Newsflash SRF 1
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2147501
+  start: 2027-01-06T03:30:00Z
   stop: 2027-01-06T03:50:00Z
   title: 10 vor 10
   genre:
@@ -226,6 +235,7 @@
   - '64'
   widescreen: true
   hd: true
+  subtitled: true
 - eventId: 2119342
   start: 2027-01-06T04:00:00Z
   stop: 2027-01-06T04:05:00Z
@@ -235,8 +245,19 @@
   widescreen: true
   subtitled: true
   hd: true
+  subtitle: Die Sportnews des Tages
+  description: Schweiz 2027
 - eventId: 2119343
   start: 2027-01-06T04:05:00Z
+  stop: 2027-01-06T04:15:00Z
+  title: Newsflash SRF 1
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2147502
+  start: 2027-01-06T04:15:00Z
   stop: 2027-01-06T04:30:00Z
   title: 10 vor 10
   genre:
@@ -264,6 +285,7 @@
   - '64'
   widescreen: true
   hd: true
+  subtitled: true
 - eventId: 2119346
   start: 2027-01-06T04:40:00Z
   stop: 2027-01-06T04:50:00Z
@@ -496,6 +518,420 @@
     Schweiz 2027
   genre:
   - '144'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2147503
+  start: 2027-01-06T13:40:00Z
+  stop: 2027-01-06T13:45:00Z
+  title: Tagesschau kompakt
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2147504
+  start: 2027-01-06T13:45:00Z
+  stop: 2027-01-06T13:50:00Z
+  title: Meteo
+  subtitle: Mittagsausgabe
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2147505
+  start: 2027-01-06T13:50:00Z
+  stop: 2027-01-06T14:15:00Z
+  title: Tagesgespräch
+  description: |-
+    «Tagesgespräch» ist der tägliche News-Talk zu Themen aus Politik, Wirtschaft, Gesellschaft und Kultur. Bundesrät:innen, Politiker:innen, Expert:innen und weitere Persönlichkeiten analysieren aktuelle Ereignisse, ordnen ein und diskutieren relevante Entwicklungen in der Schweiz und international.
+    Schweiz 2027
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2147506
+  start: 2027-01-06T14:15:00Z
+  stop: 2027-01-06T14:20:00Z
+  title: Tagesschau kompakt
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2147507
+  start: 2027-01-06T14:20:00Z
+  stop: 2027-01-06T14:25:00Z
+  title: Meteo
+  subtitle: Mittagsausgabe
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2147508
+  start: 2027-01-06T14:25:00Z
+  stop: 2027-01-06T15:00:00Z
+  title: Eco Talk
+  subtitle: 'Neues Jahr, höhere Preise: Wie viel bleibt 2027 im Portemonnaie?'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2147511
+  start: 2027-01-06T15:00:00Z
+  stop: 2027-01-06T15:05:00Z
+  title: Tagesschau kompakt
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2147512
+  start: 2027-01-06T15:05:00Z
+  stop: 2027-01-06T15:10:00Z
+  title: Meteo
+  subtitle: Mittagsausgabe
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2147513
+  start: 2027-01-06T15:10:00Z
+  stop: 2027-01-06T15:45:00Z
+  title: Kassensturz
+  subtitle: Die Sendung über Konsum, Geld und Arbeit
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2147514
+  start: 2027-01-06T15:45:00Z
+  stop: 2027-01-06T15:50:00Z
+  title: Meteo
+  subtitle: Mittagsausgabe
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2147515
+  start: 2027-01-06T15:50:00Z
+  stop: 2027-01-06T17:00:00Z
+  title: Club
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2147516
+  start: 2027-01-06T17:00:00Z
+  stop: 2027-01-06T17:10:00Z
+  title: Telesguard
+  description: |-
+    Was bewegt Graubünden und die rätoromanische Schweiz? «Telesguard» liefert Nachrichten, Reportagen und Liveberichte direkt aus den Regionen.
+    Schweiz 2027
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2147517
+  start: 2027-01-06T17:10:00Z
+  stop: 2027-01-06T17:15:00Z
+  title: Tagesschau kompakt
+  subtitle: Vorabendausgabe
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2147518
+  start: 2027-01-06T17:15:00Z
+  stop: 2027-01-06T17:20:00Z
+  title: Meteo
+  subtitle: Vorabendausgabe
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2147519
+  start: 2027-01-06T17:20:00Z
+  stop: 2027-01-06T17:30:00Z
+  title: Telesguard
+  description: |-
+    Was bewegt Graubünden und die rätoromanische Schweiz? «Telesguard» liefert Nachrichten, Reportagen und Liveberichte direkt aus den Regionen.
+    Schweiz 2027
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2147520
+  start: 2027-01-06T17:30:00Z
+  stop: 2027-01-06T17:35:00Z
+  title: Tagesschau kompakt
+  subtitle: Vorabendausgabe
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2147521
+  start: 2027-01-06T17:35:00Z
+  stop: 2027-01-06T17:40:00Z
+  title: Meteo
+  subtitle: Vorabendausgabe
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2147522
+  start: 2027-01-06T17:40:00Z
+  stop: 2027-01-06T17:50:00Z
+  title: Telesguard
+  description: |-
+    Was bewegt Graubünden und die rätoromanische Schweiz? «Telesguard» liefert Nachrichten, Reportagen und Liveberichte direkt aus den Regionen.
+    Schweiz 2027
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2147523
+  start: 2027-01-06T17:50:00Z
+  stop: 2027-01-06T18:00:00Z
+  title: Meteo
+  subtitle: Vorabendausgabe
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2147526
+  start: 2027-01-06T18:00:00Z
+  stop: 2027-01-06T18:25:00Z
+  title: Schweiz aktuell in Gebärdensprache
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2147527
+  start: 2027-01-06T18:25:00Z
+  stop: 2027-01-06T18:30:00Z
+  title: SRF Börse in Gebärdensprache
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2147528
+  start: 2027-01-06T18:30:00Z
+  stop: 2027-01-06T18:55:00Z
+  title: Tagesschau in Gebärdensprache
+  subtitle: Hauptausgabe WT
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2147529
+  start: 2027-01-06T18:55:00Z
+  stop: 2027-01-06T19:05:00Z
+  title: Meteo in Gebärdensprache
+  subtitle: Abendausgabe
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2147530
+  start: 2027-01-06T19:05:00Z
+  stop: 2027-01-06T20:10:00Z
+  title: Sternstunde Philosophie
+  subtitle: Macht KI unsere Kultur kaputt?
+  description: |-
+    Wenn Maschinen für Menschen schreiben, komponieren, denken: Was verlernen wir dann selbst? Der Philosoph Richard David Precht warnt vor einer «kulturellen Demenz».
+    Schweiz 2027
+  genre:
+  - '112'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2147531
+  start: 2027-01-06T20:10:00Z
+  stop: 2027-01-06T21:00:00Z
+  title: Die Sport-Dokumentation
+  subtitle: '«Unsere Skihelden»: Didier Cuche - Wille und Perfektion'
+  description: |-
+    Kein Ausnahmetalent, aber eiserner Wille: Nach einem Kreuzbandriss mit über 30 wird Didier Cuche Weltmeister und König von Kitzbühel.
+    Schweiz 2026
+  genre:
+  - '64'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2147537
+  start: 2027-01-06T21:00:00Z
+  stop: 2027-01-06T21:05:00Z
+  title: Meteo
+  subtitle: Abendausgabe
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2147538
+  start: 2027-01-06T21:05:00Z
+  stop: 2027-01-06T21:10:00Z
+  title: SRF Börse
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2147539
+  start: 2027-01-06T21:10:00Z
+  stop: 2027-01-06T21:15:00Z
+  title: Sportflash
+  subtitle: Die Sportnews des Tages
+  description: Schweiz 2027
+  genre:
+  - '64'
+  widescreen: true
+  hd: true
+- eventId: 2147540
+  start: 2027-01-06T21:15:00Z
+  stop: 2027-01-06T21:35:00Z
+  title: Schweiz aktuell
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2147541
+  start: 2027-01-06T21:35:00Z
+  stop: 2027-01-06T21:40:00Z
+  title: Meteo
+  subtitle: Abendausgabe
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2147542
+  start: 2027-01-06T21:40:00Z
+  stop: 2027-01-06T21:45:00Z
+  title: SRF Börse
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2147543
+  start: 2027-01-06T21:45:00Z
+  stop: 2027-01-06T21:50:00Z
+  title: Sportflash
+  subtitle: Die Sportnews des Tages
+  description: Schweiz 2027
+  genre:
+  - '64'
+  widescreen: true
+  hd: true
+- eventId: 2147544
+  start: 2027-01-06T21:50:00Z
+  stop: 2027-01-06T22:15:00Z
+  title: 10 vor 10
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2147545
+  start: 2027-01-06T22:15:00Z
+  stop: 2027-01-06T22:20:00Z
+  title: Meteo
+  subtitle: Spätausgabe
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2147546
+  start: 2027-01-06T22:20:00Z
+  stop: 2027-01-06T22:30:00Z
+  title: Telesguard
+  description: |-
+    Was bewegt Graubünden und die rätoromanische Schweiz? «Telesguard» liefert Nachrichten, Reportagen und Liveberichte direkt aus den Regionen.
+    Schweiz 2027
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2147547
+  start: 2027-01-06T22:30:00Z
+  stop: 2027-01-06T22:50:00Z
+  title: Schweiz aktuell
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2147548
+  start: 2027-01-06T22:50:00Z
+  stop: 2027-01-06T22:55:00Z
+  title: SRF Börse
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2147549
+  start: 2027-01-06T22:55:00Z
+  stop: 2027-01-06T23:20:00Z
+  title: 10 vor 10
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2147550
+  start: 2027-01-06T23:20:00Z
+  stop: 2027-01-06T23:25:00Z
+  title: Meteo
+  subtitle: Spätausgabe
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2147551
+  start: 2027-01-06T23:25:00Z
+  stop: 2027-01-06T23:30:00Z
+  title: Sportflash
+  subtitle: Die Sportnews des Tages
+  description: Schweiz 2027
+  genre:
+  - '64'
+  widescreen: true
+  hd: true
+- eventId: 2147552
+  start: 2027-01-06T23:30:00Z
+  stop: 2027-01-06T23:55:00Z
+  title: 10 vor 10
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2147553
+  start: 2027-01-06T23:55:00Z
+  stop: 2027-01-07T00:00:00Z
+  title: Meteo
+  subtitle: Spätausgabe
+  genre:
+  - '32'
   widescreen: true
   subtitled: true
   hd: true

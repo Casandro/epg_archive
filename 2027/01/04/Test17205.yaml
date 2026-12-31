@@ -160,7 +160,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 2056356
+- eventId:
+  - 2056356
+  - 2147401
   start: 2027-01-04T06:00:00Z
   stop: 2027-01-04T09:00:00Z
   title: RTS Info
@@ -196,7 +198,7 @@
   start: 2027-01-04T11:25:00Z
   stop: 2027-01-04T12:10:00Z
   title: Cash
-  description: 'Cash est un quiz on the road qui permet à des concurrents, choisis au hasard, de pouvoir gagner 1000 francs avec 10 questions en 10 minutes. Cette semaine rendez-vous à la Foire de la Saint Martin à Payerne. Présentation : Garance La Fata (Suisse Romande-2026)'
+  description: 'Cash est un quiz on the road qui permet à des concurrents, choisis au hasard, de pouvoir gagner 1000 francs avec 10 questions en 10 minutes. Cette semaine rendez-vous à la Foire de la Saint Martin à Payerne. Présentation : Garance La Fata (Suisse Romande-2026)  "Audio description"'
   genre:
   - '48'
   widescreen: true
@@ -213,10 +215,21 @@
   hd: true
 - eventId: 2056370
   start: 2027-01-04T12:20:00Z
-  stop: 2027-01-04T12:25:00Z
+  stop: 2027-01-04T12:21:00Z
   title: Météo
   genre:
   - '33'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2147427
+  start: 2027-01-04T12:21:00Z
+  stop: 2027-01-04T12:55:00Z
+  title: RTS Info
+  subtitle: L'actualité en continu
+  description: En direct.
+  genre:
+  - '32'
   widescreen: true
   subtitled: true
   hd: true
@@ -294,6 +307,17 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 2147430
+  start: 2027-01-04T17:45:00Z
+  stop: 2027-01-04T18:30:00Z
+  title: RTS Info
+  subtitle: L'actualité en continu
+  description: En direct.
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 2080891
   start: 2027-01-04T18:30:00Z
   stop: 2027-01-04T18:55:00Z
@@ -346,9 +370,29 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 2147433
+  start: 2027-01-04T20:50:00Z
+  stop: 2027-01-04T22:30:00Z
+  title: Les suffragettes
+  description: Au début du siècle dernier, en Angleterre, des femmes de toutes conditions décident de se battre pour obtenir le droit de vote. Face à leurs revendications, les réactions du gouvernement sont de plus en plus brutales et les obligent à entrer dans la clandestinité pour une lutte de plus en plus radicale. Puisque les manifestations pacifiques n'ont rien donné, celles que l'on appelle les suffragettes finissent par avoir recours à la violence pour se faire entendre. (Grande-Bretagne-2015)
+  genre:
+  - '16'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 2080903
   start: 2027-01-04T22:30:00Z
   stop: 2027-01-05T00:15:00Z
+  title: Les barbouzes
+  description: A la mort du trafiquant d'armes Benarshah, Amaranthe, sa jolie veuve, est assasillie de propositions par divers personnages qui se disent tous proches du défunt, alors qu'en fait ils désirent uniquement s'accaparer son héritage constitué de brevets de fabrications d'armes absolues... (France-1964)
+  genre:
+  - '16'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2147583
+  start: 2027-01-04T22:35:00Z
+  stop: 2027-01-05T00:20:00Z
   title: Les barbouzes
   description: A la mort du trafiquant d'armes Benarshah, Amaranthe, sa jolie veuve, est assasillie de propositions par divers personnages qui se disent tous proches du défunt, alors qu'en fait ils désirent uniquement s'accaparer son héritage constitué de brevets de fabrications d'armes absolues... (France-1964)
   genre:
