@@ -166,6 +166,12 @@
   title: 'TELEMATIN 2 DU 05/01/2027 '
   subtitle: ' '
   ageRating: 7
+- eventId: 2147930
+  start: 2027-01-05T06:50:00Z
+  stop: 2027-01-05T07:10:00Z
+  title: 'TELEMATIN 2 DU 05/01/2027 '
+  subtitle: ' '
+  ageRating: 7
 - eventId: 2116896
   start: 2027-01-05T07:10:00Z
   stop: 2027-01-05T07:38:00Z
@@ -178,6 +184,12 @@
   title: 'TELEMATIN 3 DU 05/01/2027 '
   subtitle: ' '
   ageRating: 7
+- eventId: 2147931
+  start: 2027-01-05T07:11:00Z
+  stop: 2027-01-05T07:38:00Z
+  title: 'TELEMATIN 3 DU 05/01/2027 '
+  subtitle: ' '
+  ageRating: 7
 - eventId: 2081857
   start: 2027-01-05T07:37:00Z
   stop: 2027-01-05T07:47:00Z
@@ -186,7 +198,7 @@
   ageRating: 7
 - eventId: 2116897
   start: 2027-01-05T07:38:00Z
-  stop: 2027-01-05T07:46:00Z
+  stop: 2027-01-05T07:47:00Z
   title: 'L''INVITE TV5MONDE DU 04/01/2027 '
   subtitle: ' '
   ageRating: 7
@@ -196,7 +208,9 @@
   title: 'Valérie Ratagne, Auriane Bertrand '
   subtitle: ' '
   ageRating: 7
-- eventId: 2081858
+- eventId:
+  - 2081858
+  - 2147932
   start: 2027-01-05T07:47:00Z
   stop: 2027-01-05T08:00:00Z
   title: 'Valérie Ratagne, Auriane Bertrand '
@@ -326,6 +340,12 @@
   title: 'Le canapé '
   subtitle: ' '
   ageRating: 7
+- eventId: 2147933
+  start: 2027-01-05T11:39:00Z
+  stop: 2027-01-05T11:43:00Z
+  title: 'Le canapé '
+  subtitle: ' '
+  ageRating: 7
 - eventId: 2081868
   start: 2027-01-05T11:40:00Z
   stop: 2027-01-05T11:44:00Z
@@ -437,7 +457,7 @@
   ageRating: 7
 - eventId: 2116923
   start: 2027-01-05T15:45:00Z
-  stop: 2027-01-05T15:58:00Z
+  stop: 2027-01-05T15:57:00Z
   title: 'Mieux vaut tard que jamais '
   subtitle: ' '
   ageRating: 7
@@ -446,6 +466,13 @@
   stop: 2027-01-05T16:00:00Z
   title: 'Mieux vaut tard que jamais '
   subtitle: ' '
+  ageRating: 7
+- eventId: 2147938
+  start: 2027-01-05T15:57:00Z
+  stop: 2027-01-05T16:54:00Z
+  title: 'Les survivants de Crans-Montana '
+  subtitle: '1er janvier 2026, 1h30 du matin. Au Constellation, à Crans-Montana, la Saint-Sylvestre vire au cauchemar : un incendie emporte 41  '
+  description: "Les survivants de Crans-Montana\n\n1er janvier 2026, 1h30 du matin. Au Constellation, à Crans-Montana, la Saint-Sylvestre virait au cauchemar : un incendie emporte 41 personnes et en blesse 115 autres. Pendant des semaines, des jeunes victimes sont plongées dans le coma et luttent pour leur survie. Leurs parents nous avaient confié leur détresse ; leurs enfants, aujourd'hui sortis du coma, témoignent à leur tour. Jérémie, transféré à Lyon, a dû être réopéré des cordes vocales ; Farah va devoir subir de nouvelles opérations sur ses greffes. Tous deux tentent de retrouver une vie normale. Et puis il y a les très grands brûlés encore hospitalisés, comme Luka et Alan, qui entament leur lente reconstruction. Ils nous livrent un témoignage bouleversant, plein d'espoir et de résilience.\n\nPrésentation : François Roulet\n "
   ageRating: 7
 - eventId: 2116924
   start: 2027-01-05T15:58:00Z
@@ -604,8 +631,21 @@
   subtitle: 'Le patron d''un empire du luxe, Pierre Baldini, est sauvagement assassiné. Il était sur le point de déshériter sa fille unique ; ce '
   description: "Mortel karma\n\nLe patron d'un empire du luxe, Pierre Baldini, est sauvagement assassiné. Il était sur le point de déshériter sa fille unique ; celle-ci se retrouve dans le collimateur de la police. Gréco va devoir garder la tête froide dans cette affaire qui la replonge dans le passé.\n\nRéalisation : Christophe Douchand (saison 3, France, 2022)\nScénario : Éliane Montane et Thomas Mansuy, d'après d'Agatha Christie\nDistribution : Arthur Dupont (Max Beretta), Émilie Gavois-Kahn (Annie Gréco), Chloé Chaudoye (Rose Bellecour), Benoît Moret (Jacques Blum), Quentin Baillot (Servan Legoff), Nicolas Lumbreras (Bob), Lola Aubrière (Jade), Jérôme Pouly (Charles), Lukas Ionesco (Benji)\nGenre : policier\nPalmarès : prix du public de la série fiction du Festival de Luchon (2022) "
   ageRating: 7
+- eventId: 2147939
+  start: 2027-01-05T22:08:00Z
+  stop: 2027-01-05T22:10:00Z
+  title: 'METEO DU 05/01/27 '
+  subtitle: ' '
+  ageRating: 7
 - eventId: 2116935
   start: 2027-01-05T22:09:00Z
+  stop: 2027-01-05T23:37:00Z
+  title: 'Mortel karma '
+  subtitle: 'Le patron d''un empire du luxe, Pierre Baldini, est sauvagement assassiné. Il était sur le point de déshériter sa fille unique ; ce '
+  description: "Mortel karma\n\nLe patron d'un empire du luxe, Pierre Baldini, est sauvagement assassiné. Il était sur le point de déshériter sa fille unique ; celle-ci se retrouve dans le collimateur de la police. Gréco va devoir garder la tête froide dans cette affaire qui la replonge dans le passé.\n\nRéalisation : Christophe Douchand (saison 3, France, 2022)\nScénario : Éliane Montane et Thomas Mansuy, d'après d'Agatha Christie\nDistribution : Arthur Dupont (Max Beretta), Émilie Gavois-Kahn (Annie Gréco), Chloé Chaudoye (Rose Bellecour), Benoît Moret (Jacques Blum), Quentin Baillot (Servan Legoff), Nicolas Lumbreras (Bob), Lola Aubrière (Jade), Jérôme Pouly (Charles), Lukas Ionesco (Benji)\nGenre : policier\nPalmarès : prix du public de la série fiction du Festival de Luchon (2022) "
+  ageRating: 7
+- eventId: 2147940
+  start: 2027-01-05T22:10:00Z
   stop: 2027-01-05T23:37:00Z
   title: 'Mortel karma '
   subtitle: 'Le patron d''un empire du luxe, Pierre Baldini, est sauvagement assassiné. Il était sur le point de déshériter sa fille unique ; ce '
@@ -619,6 +659,12 @@
   ageRating: 7
 - eventId: 2116936
   start: 2027-01-05T23:37:00Z
+  stop: 2027-01-06T00:04:00Z
+  title: 'EDITION DU 05/01/2027 '
+  subtitle: ' '
+  ageRating: 7
+- eventId: 2147941
+  start: 2027-01-05T23:38:00Z
   stop: 2027-01-06T00:04:00Z
   title: 'EDITION DU 05/01/2027 '
   subtitle: ' '
