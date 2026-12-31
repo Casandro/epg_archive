@@ -63,7 +63,7 @@
   description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
 - eventId: 2138566
   start: 2027-01-02T01:44:00Z
-  stop: 2027-01-02T01:47:00Z
+  stop: 2027-01-02T01:50:00Z
   title: '#REPORTAŽE: Disleksija'
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   ageRating: 4
@@ -116,7 +116,7 @@
   description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
 - eventId: 2138571
   start: 2027-01-02T02:36:00Z
-  stop: 2027-01-02T03:21:00Z
+  stop: 2027-01-02T02:39:00Z
   title: '#REPORTAŽE: Disleksija'
   subtitle: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
   ageRating: 4
@@ -128,6 +128,7 @@
   - 2151264
   - 2151747
   - 2152225
+  - 2152861
   start: 2027-01-02T02:39:00Z
   stop: 2027-01-02T02:40:00Z
   title: Bez komentara
@@ -148,7 +149,9 @@
   genre:
   - '160'
   description: Pregled sadržaja iz zemlje i svijeta prikazanih u emisiji Studio 4. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života.
-- eventId: 2152226
+- eventId:
+  - 2152226
+  - 2152862
   start: 2027-01-02T02:40:00Z
   stop: 2027-01-02T03:21:00Z
   title: Pregled dana
@@ -169,6 +172,7 @@
   - 2151266
   - 2151749
   - 2152227
+  - 2152863
   start: 2027-01-02T03:25:00Z
   stop: 2027-01-02T03:35:00Z
   title: Vijesti flash
@@ -202,6 +206,7 @@
   - 2151267
   - 2151750
   - 2152228
+  - 2152864
   start: 2027-01-02T03:35:00Z
   stop: 2027-01-02T04:00:00Z
   title: 'Agenda: Svijet'
@@ -214,6 +219,7 @@
   - 2151268
   - 2151751
   - 2152229
+  - 2152865
   start: 2027-01-02T04:00:00Z
   stop: 2027-01-02T04:53:00Z
   title: Dnevnik 2
@@ -250,7 +256,7 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
 - eventId: 2138581
   start: 2027-01-02T04:55:00Z
-  stop: 2027-01-02T04:56:00Z
+  stop: 2027-01-02T04:57:00Z
   title: Vrijeme Svijet danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
@@ -270,6 +276,7 @@
   - 2151269
   - 2151752
   - 2152230
+  - 2152866
   start: 2027-01-02T04:57:00Z
   stop: 2027-01-02T05:00:00Z
   title: Bez komentara
@@ -351,7 +358,7 @@
   description: Ekipe HTV-a iz svih hrvatskih županija donose najzanimljivije aktualne događaje i priče iz cijele zemlje, a tu je i detaljna regionalna vremenska prognoza.
 - eventId: 2138590
   start: 2027-01-02T05:55:00Z
-  stop: 2027-01-02T05:58:00Z
+  stop: 2027-01-02T06:00:00Z
   title: Bez komentara
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   ageRating: 4
@@ -585,7 +592,7 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
 - eventId: 2138808
   start: 2027-01-02T09:35:00Z
-  stop: 2027-01-02T09:40:00Z
+  stop: 2027-01-02T09:42:00Z
   title: 'Studio 4: Sport'
   subtitle: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
   ageRating: 4
@@ -601,6 +608,7 @@
 - eventId:
   - 2138809
   - 2152231
+  - 2152867
   start: 2027-01-02T09:42:00Z
   stop: 2027-01-02T09:47:00Z
   title: Poslovne vijesti
@@ -618,6 +626,7 @@
 - eventId:
   - 2138810
   - 2152232
+  - 2152868
   start: 2027-01-02T09:47:00Z
   stop: 2027-01-02T09:57:00Z
   title: 'Studio 4: Znanost'
@@ -635,6 +644,7 @@
 - eventId:
   - 2138811
   - 2152233
+  - 2152869
   start: 2027-01-02T09:57:00Z
   stop: 2027-01-02T10:00:00Z
   title: Bez komentara
