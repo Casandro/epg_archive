@@ -34,7 +34,9 @@
   ageRating: 4
   genre:
   - '32'
-- eventId: 2104128
+- eventId:
+  - 2104128
+  - 2154369
   start: 2027-01-01T01:04:00Z
   stop: 2027-01-01T01:06:00Z
   title: Bez komentara
@@ -43,7 +45,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 2104129
+- eventId:
+  - 2104129
+  - 2154370
   start: 2027-01-01T01:06:00Z
   stop: 2027-01-01T01:26:00Z
   title: 'Studio 4: Intervju'
@@ -61,7 +65,17 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 2104131
+- eventId: 2154371
+  start: 2027-01-01T01:26:00Z
+  stop: 2027-01-01T01:31:00Z
+  title: '#REPORTAŽE'
+  subtitle: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId:
+  - 2104131
+  - 2154372
   start: 2027-01-01T01:31:00Z
   stop: 2027-01-01T01:54:00Z
   title: Regionalni dnevnik
@@ -79,7 +93,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 2104133
+- eventId:
+  - 2104133
+  - 2154373
   start: 2027-01-01T01:55:00Z
   stop: 2027-01-01T02:00:00Z
   title: Poslovne vijesti
@@ -358,6 +374,7 @@
   - 2152850
   - 2152981
   - 2153647
+  - 2154374
   start: 2027-01-01T03:58:00Z
   stop: 2027-01-01T04:00:00Z
   title: Bez komentara
@@ -659,6 +676,7 @@
 - eventId:
   - 2152215
   - 2152851
+  - 2154375
   start: 2027-01-01T06:19:00Z
   stop: 2027-01-01T06:30:00Z
   title: 'DW: Shift'
@@ -690,6 +708,7 @@
   - 2152852
   - 2152983
   - 2153649
+  - 2154376
   start: 2027-01-01T06:35:00Z
   stop: 2027-01-01T07:00:00Z
   title: 'Agenda: Svijet'
@@ -969,7 +988,7 @@
   - '32'
 - eventId: 2104200
   start: 2027-01-01T11:20:00Z
-  stop: 2027-01-01T11:28:00Z
+  stop: 2027-01-01T11:30:00Z
   title: 'Studio 4: Kultura'
   subtitle: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja.
   description: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života. Prvi, najbrži i najrelevantniji - Studio 4.
@@ -1627,7 +1646,7 @@
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 2104254
   start: 2027-01-01T20:00:00Z
-  stop: 2027-01-01T20:47:00Z
+  stop: 2027-01-01T20:45:00Z
   title: Pregled dana
   subtitle: Pregled sadržaja iz zemlje i svijeta prikazanih u emisiji Studio 4. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja.
   ageRating: 4
@@ -1640,7 +1659,9 @@
   title: 'Agenda: Svijet, vanjskopolitički magazin'
   subtitle: ' '
   description: Tjedni vanjskopolitički magazin koji informira, približava i analizira svjetske događaje, procese, izazove i prijetnje.
-- eventId: 2152498
+- eventId:
+  - 2152498
+  - 2154315
   start: 2027-01-01T20:45:00Z
   stop: 2027-01-01T21:12:00Z
   title: 'Agenda: Svijet, vanjskopolitički magazin'
@@ -1698,7 +1719,9 @@
   title: 'Manjinski mozaik: Veselje ti navješćujem'
   subtitle: ' '
   description: Nekad..ah, nekad je bilo toplije, ljepše. Bili smo siromašni, ali smo se Božiću veselili od srca. Tako govori Ružica Pop, članica Zajednice Mađara Grubišnog Polja. U kuhinji vodi glavnu riječ, mijesi i valja kolače i peciva, dok sa štednjaka miriši kompot za Badnji dan. U dvorištu Etno kuće sprema se pečenje. Okuplja se staro i mlado željno druženja i pjesme. Božić je ovdje obiteljsko slavlje, prilika da se sjete starih običaja i blagdanskih navada i sačuvaju za neka buduća pokoljenja.
-- eventId: 2152499
+- eventId:
+  - 2152499
+  - 2154316
   start: 2027-01-01T21:15:00Z
   stop: 2027-01-01T21:27:00Z
   title: 'Manjinski mozaik: Veselje ti navješćujem'
@@ -1726,7 +1749,9 @@
   title: 'DW: Shift'
   subtitle: ' '
   description: Emisija Deutsche Wellea donosi odgovore na pitanje kako živjeti u digitalno doba.
-- eventId: 2152500
+- eventId:
+  - 2152500
+  - 2154317
   start: 2027-01-01T21:30:00Z
   stop: 2027-01-01T21:39:00Z
   title: 'DW: Shift'
@@ -1751,6 +1776,7 @@
 - eventId:
   - 2150648
   - 2152501
+  - 2154318
   start: 2027-01-01T21:42:00Z
   stop: 2027-01-01T21:47:00Z
   title: Meteo 2026.
@@ -1785,7 +1811,9 @@
   title: 'Studio 4: Sportske minute'
   subtitle: ' '
   description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
-- eventId: 2152502
+- eventId:
+  - 2152502
+  - 2154319
   start: 2027-01-01T21:47:00Z
   stop: 2027-01-01T22:04:00Z
   title: 'Studio 4: Sportske minute'
@@ -1817,6 +1845,7 @@
 - eventId:
   - 2150650
   - 2152503
+  - 2154320
   start: 2027-01-01T22:07:00Z
   stop: 2027-01-01T22:10:00Z
   title: Bez komentara

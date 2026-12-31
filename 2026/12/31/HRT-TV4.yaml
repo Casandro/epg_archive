@@ -1254,6 +1254,7 @@
   - 2152836
   - 2152967
   - 2153633
+  - 2154350
   start: 2026-12-31T12:35:00Z
   stop: 2026-12-31T12:55:00Z
   title: Studio 4
@@ -1267,6 +1268,7 @@
   - 2152837
   - 2152968
   - 2153634
+  - 2154351
   start: 2026-12-31T12:55:00Z
   stop: 2026-12-31T13:00:00Z
   title: Bez komentara
@@ -1316,6 +1318,7 @@
   - 2152838
   - 2152969
   - 2153635
+  - 2154352
   start: 2026-12-31T13:31:00Z
   stop: 2026-12-31T13:33:00Z
   title: Vrijeme Europa danas
@@ -1344,6 +1347,7 @@
   - 2152839
   - 2152970
   - 2153636
+  - 2154353
   start: 2026-12-31T13:35:00Z
   stop: 2026-12-31T13:55:00Z
   title: Studio 4
@@ -1357,6 +1361,7 @@
   - 2152840
   - 2152971
   - 2153637
+  - 2154354
   start: 2026-12-31T13:55:00Z
   stop: 2026-12-31T14:00:00Z
   title: Bez komentara
@@ -1481,7 +1486,7 @@
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 2069909
   start: 2026-12-31T15:30:00Z
-  stop: 2026-12-31T15:55:00Z
+  stop: 2026-12-31T15:54:00Z
   title: Druga strana
   subtitle: 'Apsolutno svi hrvatski mediji objavili su "radosnu vijest" da je HNB kupio 513 kilograma zlata. Službeno objašnjenje: "da bi smanjili investicijske rizike i osigurali stabilnije prinose".'
   ageRating: 4
@@ -1523,6 +1528,7 @@
   - 2152841
   - 2152972
   - 2153638
+  - 2154355
   start: 2026-12-31T15:55:00Z
   stop: 2026-12-31T16:03:00Z
   title: 'Studio 4: Kultura'
@@ -1559,6 +1565,7 @@
   - 2152842
   - 2152973
   - 2153639
+  - 2154356
   start: 2026-12-31T16:03:00Z
   stop: 2026-12-31T16:13:00Z
   title: 'Studio 4: Znanost'
@@ -1840,6 +1847,7 @@
   - 2152843
   - 2152974
   - 2153640
+  - 2154357
   start: 2026-12-31T16:48:00Z
   stop: 2026-12-31T16:53:00Z
   title: 'Studio 4: Sport'
@@ -1907,6 +1915,7 @@
   - 2152844
   - 2152975
   - 2153641
+  - 2154358
   start: 2026-12-31T16:53:00Z
   stop: 2026-12-31T16:57:00Z
   title: Bez komentara
@@ -2214,6 +2223,7 @@
   - 2151731
   - 2152976
   - 2153642
+  - 2154359
   start: 2026-12-31T19:00:00Z
   stop: 2026-12-31T19:30:00Z
   title: 'Agenda: Svijet'
@@ -2462,7 +2472,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 2069939
+- eventId:
+  - 2069939
+  - 2154360
   start: 2026-12-31T20:47:00Z
   stop: 2026-12-31T21:14:00Z
   title: Druga strana
@@ -2484,6 +2496,7 @@
   - 2133167
   - 2134519
   - 2140709
+  - 2154361
   start: 2026-12-31T21:14:00Z
   stop: 2026-12-31T21:42:00Z
   title: 'DW: Sutrašnjica danas'
@@ -2542,6 +2555,7 @@
   - 2133168
   - 2134520
   - 2140710
+  - 2154362
   start: 2026-12-31T21:42:00Z
   stop: 2026-12-31T22:02:00Z
   title: 'Studio 4: Zelena linija'
@@ -2608,6 +2622,14 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 2154363
+  start: 2026-12-31T22:02:00Z
+  stop: 2026-12-31T22:07:00Z
+  title: '#REPORTAŽE'
+  subtitle: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 2069947
   start: 2026-12-31T22:03:00Z
   stop: 2026-12-31T22:08:00Z
@@ -2658,6 +2680,7 @@
   - 2133170
   - 2134522
   - 2140712
+  - 2154364
   start: 2026-12-31T22:07:00Z
   stop: 2026-12-31T22:10:00Z
   title: Bez komentara
@@ -2714,7 +2737,9 @@
   genre:
   - '32'
   description: Vijesti na španjolskom jeziku namijenjene turistima u Hrvatskoj.
-- eventId: 2069951
+- eventId:
+  - 2069951
+  - 2154365
   start: 2026-12-31T22:30:00Z
   stop: 2026-12-31T22:50:00Z
   title: 'Studio 4: Jutarnji intervju'
@@ -2732,7 +2757,17 @@
   genre:
   - '160'
   description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
-- eventId: 2069953
+- eventId: 2154366
+  start: 2026-12-31T22:50:00Z
+  stop: 2026-12-31T22:56:00Z
+  title: '#REPORTAŽE'
+  subtitle: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId:
+  - 2069953
+  - 2154367
   start: 2026-12-31T22:56:00Z
   stop: 2026-12-31T23:00:00Z
   title: Bez komentara
@@ -2786,6 +2821,7 @@
   - 2152849
   - 2152980
   - 2153646
+  - 2154368
   start: 2026-12-31T23:15:00Z
   stop: 2026-12-31T23:17:00Z
   title: Bez komentara
