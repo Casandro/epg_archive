@@ -45,6 +45,7 @@
   - 2162596
   - 2163399
   - 2164093
+  - 2164469
   start: 2027-01-01T01:04:00Z
   stop: 2027-01-01T01:06:00Z
   title: Bez komentara
@@ -64,6 +65,7 @@
   - 2162597
   - 2163400
   - 2164094
+  - 2164470
   start: 2027-01-01T01:06:00Z
   stop: 2027-01-01T01:26:00Z
   title: 'Studio 4: Intervju'
@@ -91,6 +93,7 @@
   - 2162598
   - 2163401
   - 2164095
+  - 2164471
   start: 2027-01-01T01:26:00Z
   stop: 2027-01-01T01:31:00Z
   title: '#REPORTAŽE'
@@ -125,6 +128,7 @@
   - 2162599
   - 2163402
   - 2164096
+  - 2164472
   start: 2027-01-01T01:31:00Z
   stop: 2027-01-01T01:54:00Z
   title: Regionalni dnevnik
@@ -169,6 +173,7 @@
   - 2162600
   - 2163403
   - 2164097
+  - 2164473
   start: 2027-01-01T01:55:00Z
   stop: 2027-01-01T02:00:00Z
   title: Poslovne vijesti
@@ -749,7 +754,9 @@
   ageRating: 4
   genre:
   - '32'
-- eventId: 2164126
+- eventId:
+  - 2164126
+  - 2164474
   start: 2027-01-01T06:12:00Z
   stop: 2027-01-01T06:14:00Z
   title: Vrijeme Svijet danas
@@ -772,7 +779,9 @@
   ageRating: 4
   genre:
   - '32'
-- eventId: 2164127
+- eventId:
+  - 2164127
+  - 2164475
   start: 2027-01-01T06:14:00Z
   stop: 2027-01-01T06:28:00Z
   title: 'DW: Shift'
@@ -826,7 +835,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 2164128
+- eventId:
+  - 2164128
+  - 2164476
   start: 2027-01-01T06:30:00Z
   stop: 2027-01-01T07:00:00Z
   title: 'Agenda: Svijet'
@@ -1024,6 +1035,7 @@
 - eventId:
   - 2104188
   - 2164102
+  - 2164477
   start: 2027-01-01T09:47:00Z
   stop: 2027-01-01T09:56:00Z
   title: 'Studio 4: Znanost'
@@ -1041,6 +1053,7 @@
 - eventId:
   - 2104189
   - 2164103
+  - 2164478
   start: 2027-01-01T09:56:00Z
   stop: 2027-01-01T10:00:00Z
   title: Bez komentara
@@ -1518,7 +1531,7 @@
   - '32'
 - eventId: 2104220
   start: 2027-01-01T14:35:00Z
-  stop: 2027-01-01T14:52:00Z
+  stop: 2027-01-01T15:00:00Z
   title: 'Studio 4: Sportske minute'
   subtitle: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
   description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
@@ -1901,6 +1914,14 @@
   ageRating: 4
   genre:
   - '128'
+- eventId: 2164479
+  start: 2027-01-01T21:15:00Z
+  stop: 2027-01-01T21:30:00Z
+  title: Manjinski mozaik
+  subtitle: Nekad..ah, nekad je bilo toplije, ljepše. Bili smo siromašni, ali smo se Božiću veselili od srca. Tako govori Ružica Pop, članica Zajednice Mađara Grubišnog Polja.
+  ageRating: 4
+  genre:
+  - '128'
 - eventId: 2163864
   start: 2027-01-01T21:16:00Z
   stop: 2027-01-01T21:30:00Z
@@ -1930,6 +1951,7 @@
   - 2154317
   - 2155229
   - 2156520
+  - 2164480
   start: 2027-01-01T21:30:00Z
   stop: 2027-01-01T21:42:00Z
   title: 'DW: Shift'
@@ -1967,6 +1989,7 @@
   - 2154318
   - 2155230
   - 2156521
+  - 2164481
   start: 2027-01-01T21:42:00Z
   stop: 2027-01-01T21:47:00Z
   title: Meteo 2026.
@@ -2019,6 +2042,14 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 2164482
+  start: 2027-01-01T21:47:00Z
+  stop: 2027-01-01T22:06:00Z
+  title: Sportske minute
+  subtitle: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 2163867
   start: 2027-01-01T21:48:00Z
   stop: 2027-01-01T22:06:00Z
@@ -2061,6 +2092,7 @@
   - 2154320
   - 2155232
   - 2156523
+  - 2164483
   start: 2027-01-01T22:07:00Z
   stop: 2027-01-01T22:10:00Z
   title: Bez komentara
