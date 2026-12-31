@@ -1457,7 +1457,7 @@
   description: Kratki pregled vijesti iz Hrvatske i svijeta.
 - eventId: 2069904
   start: 2026-12-31T15:15:00Z
-  stop: 2026-12-31T15:20:00Z
+  stop: 2026-12-31T15:21:00Z
   title: 'Studio 4: Sport'
   subtitle: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
   ageRating: 4
@@ -1483,7 +1483,7 @@
   ageRating: 4
   genre:
   - '32'
-  description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 40 mjesta u Europi - do 18 sati za taj dan, poslije za idući.
+  description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
 - eventId: 2069907
   start: 2026-12-31T15:22:00Z
   stop: 2026-12-31T15:24:00Z
@@ -1495,16 +1495,22 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
 - eventId: 2069908
   start: 2026-12-31T15:24:00Z
-  stop: 2026-12-31T15:30:00Z
-  title: Bez komentara
+  stop: 2026-12-31T15:26:00Z
+  title: Vrijeme svijet danas
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   ageRating: 4
   genre:
   - '160'
+  description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
+- eventId: 2158528
+  start: 2026-12-31T15:26:00Z
+  stop: 2026-12-31T15:30:00Z
+  title: Bez komentara
+  subtitle: ' '
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 2069909
   start: 2026-12-31T15:30:00Z
-  stop: 2026-12-31T15:55:00Z
+  stop: 2026-12-31T15:54:00Z
   title: Druga strana
   subtitle: 'Apsolutno svi hrvatski mediji objavili su "radosnu vijest" da je HNB kupio 513 kilograma zlata. Službeno objašnjenje: "da bi smanjili investicijske rizike i osigurali stabilnije prinose".'
   ageRating: 4
@@ -1521,6 +1527,7 @@
   - 2154514
   - 2155209
   - 2156500
+  - 2158529
   start: 2026-12-31T15:54:00Z
   stop: 2026-12-31T16:02:00Z
   title: 'Studio 4: Kultura'
@@ -1569,6 +1576,7 @@
   - 2154515
   - 2155210
   - 2156501
+  - 2158530
   start: 2026-12-31T16:02:00Z
   stop: 2026-12-31T16:13:00Z
   title: 'Studio 4: Znanost'
@@ -1857,7 +1865,7 @@
   - 2155211
   - 2156502
   start: 2026-12-31T16:47:00Z
-  stop: 2026-12-31T16:52:00Z
+  stop: 2026-12-31T16:53:00Z
   title: 'Studio 4: Sport'
   subtitle: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
   description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
@@ -1959,6 +1967,7 @@
   - 2153641
   - 2154358
   - 2154605
+  - 2158531
   start: 2026-12-31T16:53:00Z
   stop: 2026-12-31T16:57:00Z
   title: Bez komentara
@@ -2401,6 +2410,7 @@
   - 2131576
   - 2132200
   - 2133164
+  - 2158532
   start: 2026-12-31T19:30:00Z
   stop: 2026-12-31T19:55:00Z
   title: 'DW: Global Us'
@@ -2462,6 +2472,7 @@
   - 2152847
   - 2152978
   - 2153644
+  - 2158533
   start: 2026-12-31T19:56:00Z
   stop: 2026-12-31T20:01:00Z
   title: Meteo 2026.
@@ -2516,6 +2527,7 @@
   - 2152848
   - 2152979
   - 2153645
+  - 2158534
   start: 2026-12-31T20:01:00Z
   stop: 2026-12-31T20:47:00Z
   title: Pregled dana
@@ -2541,6 +2553,7 @@
   - 2154519
   - 2155214
   - 2156505
+  - 2158535
   start: 2026-12-31T20:48:00Z
   stop: 2026-12-31T21:14:00Z
   title: Druga strana
@@ -2604,6 +2617,7 @@
   - 2154520
   - 2155215
   - 2156506
+  - 2158536
   start: 2026-12-31T21:15:00Z
   stop: 2026-12-31T21:42:00Z
   title: 'DW: Sutrašnjica danas'
@@ -2670,6 +2684,7 @@
   - 2154521
   - 2155216
   - 2156507
+  - 2158537
   start: 2026-12-31T21:43:00Z
   stop: 2026-12-31T22:02:00Z
   title: 'Studio 4: Zelena linija'
@@ -2715,6 +2730,7 @@
   - 2154522
   - 2155217
   - 2156508
+  - 2158538
   start: 2026-12-31T22:03:00Z
   stop: 2026-12-31T22:08:00Z
   title: '#REPORTAŽE: Anabolički steroidi'
@@ -2800,6 +2816,7 @@
   - 2154523
   - 2155218
   - 2156509
+  - 2158539
   start: 2026-12-31T22:08:00Z
   stop: 2026-12-31T22:10:00Z
   title: Bez komentara
@@ -2819,7 +2836,7 @@
   description: Vijesti na engleskom jeziku namijenjene turistima u Hrvatskoj.
 - eventId: 2069950
   start: 2026-12-31T22:20:00Z
-  stop: 2026-12-31T22:30:00Z
+  stop: 2026-12-31T22:28:00Z
   title: Vijesti na španjolskom jeziku
   subtitle: Vijesti na španjolskom jeziku namijenjene turistima u Hrvatskoj.
   ageRating: 4
@@ -2830,6 +2847,7 @@
   - 2154524
   - 2155219
   - 2156510
+  - 2158540
   start: 2026-12-31T22:28:00Z
   stop: 2026-12-31T22:50:00Z
   title: 'Studio 4: Jutarnji intervju'
@@ -2872,6 +2890,7 @@
   - 2154525
   - 2155220
   - 2156511
+  - 2158541
   start: 2026-12-31T22:53:00Z
   stop: 2026-12-31T23:00:00Z
   title: '#REPORTAŽE: Ivana Perić'
