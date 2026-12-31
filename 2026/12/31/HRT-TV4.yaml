@@ -1242,7 +1242,7 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 40 mjesta u Europi - do 18 sati za taj dan, poslije za idući.
 - eventId: 2069889
   start: 2026-12-31T12:33:00Z
-  stop: 2026-12-31T12:35:00Z
+  stop: 2026-12-31T12:55:00Z
   title: Vrijeme Svijet danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
@@ -1277,7 +1277,9 @@
   genre:
   - '160'
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
-- eventId: 2152482
+- eventId:
+  - 2152482
+  - 2154511
   start: 2026-12-31T12:58:00Z
   stop: 2026-12-31T13:00:00Z
   title: 'Bez komentara: Kina - Spektakl s 5000 dronova'
@@ -1306,7 +1308,7 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 40 mjesta u Europi - do 18 sati za taj dan, poslije za idući.
 - eventId: 2069893
   start: 2026-12-31T13:30:00Z
-  stop: 2026-12-31T13:31:00Z
+  stop: 2026-12-31T13:32:00Z
   title: Vrijeme svijet danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
@@ -1327,7 +1329,9 @@
   genre:
   - '32'
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 40 mjesta u Europi - do 18 sati za taj dan, poslije za idući.
-- eventId: 2152485
+- eventId:
+  - 2152485
+  - 2154512
   start: 2026-12-31T13:32:00Z
   stop: 2026-12-31T13:33:00Z
   title: 'Bez komentara: Kuba - Mir, nada i blagostanje u 2027.'
@@ -1335,7 +1339,7 @@
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 2069895
   start: 2026-12-31T13:33:00Z
-  stop: 2026-12-31T13:35:00Z
+  stop: 2026-12-31T13:55:00Z
   title: Vrijeme Svijet danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
@@ -1370,7 +1374,9 @@
   genre:
   - '160'
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
-- eventId: 2152486
+- eventId:
+  - 2152486
+  - 2154513
   start: 2026-12-31T13:59:00Z
   stop: 2026-12-31T14:00:00Z
   title: 'Bez komentara: Kina - Zaleđeni slap Hukou'
@@ -1500,6 +1506,7 @@
   - 2142865
   - 2148463
   - 2152487
+  - 2154514
   start: 2026-12-31T15:54:00Z
   stop: 2026-12-31T16:02:00Z
   title: 'Studio 4: Kultura'
@@ -1543,6 +1550,7 @@
   - 2142866
   - 2148464
   - 2152488
+  - 2154515
   start: 2026-12-31T16:02:00Z
   stop: 2026-12-31T16:13:00Z
   title: 'Studio 4: Znanost'
@@ -1781,7 +1789,7 @@
   - 2134512
   - 2140702
   start: 2026-12-31T16:43:00Z
-  stop: 2026-12-31T16:48:00Z
+  stop: 2026-12-31T16:47:00Z
   title: Poslovne vijesti
   subtitle: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
   description: Novosti i zanimljivosti iz gospodarstva, marketinga, trgovine i s burze.
@@ -1825,6 +1833,7 @@
   - 2142867
   - 2148465
   - 2152489
+  - 2154516
   start: 2026-12-31T16:47:00Z
   stop: 2026-12-31T16:52:00Z
   title: 'Studio 4: Sport'
@@ -1893,6 +1902,7 @@
   - 2142868
   - 2148466
   - 2152490
+  - 2154517
   start: 2026-12-31T16:52:00Z
   stop: 2026-12-31T16:57:00Z
   title: Bez komentara
@@ -2152,7 +2162,7 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 40 mjesta u Europi - do 18 sati za taj dan, poslije za idući.
 - eventId: 2069932
   start: 2026-12-31T18:55:00Z
-  stop: 2026-12-31T18:59:00Z
+  stop: 2026-12-31T18:58:00Z
   title: Vrijeme Svijet sutra
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
@@ -2178,6 +2188,7 @@
   - 2142869
   - 2148467
   - 2152491
+  - 2154518
   start: 2026-12-31T18:58:00Z
   stop: 2026-12-31T18:59:00Z
   title: HAK - promet info
@@ -2188,13 +2199,13 @@
   description: Aktualne informacije o cestovnom i trajektnom prometu, uz javljanja iz Hrvatskog autokluba.
 - eventId: 2069934
   start: 2026-12-31T18:59:00Z
-  stop: 2026-12-31T19:00:00Z
+  stop: 2026-12-31T19:30:00Z
   title: 'Agenda: Svijet, vanjskopolitički magazin'
   subtitle: Aktualne informacije o cestovnom i trajektnom prometu, uz javljanja iz Hrvatskog autokluba.
   ageRating: 4
   genre:
   - '160'
-  description: Tjedni vanjskopolitički magazin koji informira, približava i analizira svjetske događaje, procese, izazove i prijetnje.
+  description: 'u posljednjoj ovogodišnjoj Agendi: Svijet donosimo pregled nekih od najvažnijih događaja i procesa u svijetu iz godine na izmaku i osvrte naših gostiju na njih. Od intervencije u Venezueli i napada na Iran, izbora u Mađarskoj, okolnosti rata u Ukrajini i na Bliskom istoku, u ovom izdanju slijedi polusatni izbor tema koje su zaokupljale našu pozornost u 2026. Urednik i voditelj: Danko Družijanić'
 - eventId:
   - 2123403
   - 2123683
@@ -2324,11 +2335,20 @@
 - eventId:
   - 2123404
   - 2123684
+  - 2141445
+  - 2146867
+  - 2151249
+  - 2151732
+  - 2152977
+  - 2153643
   start: 2026-12-31T19:30:00Z
   stop: 2026-12-31T19:56:00Z
   title: 'DW: Global Us'
-  subtitle: ' '
+  subtitle: Osam milijardi ljudi živi na Zemlji i povezani smo bolje no što je to bilo ikada prije. Nove ideje o tome kako to najbolje iskoristiti, donosi Global Us.
   description: Osam milijardi ljudi živi na Zemlji i povezani smo bolje no što je to bilo ikada prije. Nove ideje o tome kako to najbolje iskoristiti, donosi Global Us.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 2128263
   - 2129207
@@ -2342,20 +2362,6 @@
   title: 'DW: Global Us'
   subtitle: ' '
   description: Osam milijardi ljudi živi na Zemlji i povezani smo bolje no što je to bilo ikada prije. Nove ideje o tome kako to najbolje iskoristiti, donosi Global Us.
-- eventId:
-  - 2141445
-  - 2146867
-  - 2151249
-  - 2151732
-  - 2152977
-  - 2153643
-  start: 2026-12-31T19:30:00Z
-  stop: 2026-12-31T19:56:00Z
-  title: Global 3000
-  subtitle: Osam milijardi ljudi živi na Zemlji i povezani smo bolje no što je to bilo ikada prije. Nove ideje o tome kako to najbolje iskoristiti, donosi Global Us.
-  ageRating: 4
-  genre:
-  - '160'
 - eventId:
   - 2152210
   - 2152846
@@ -2483,6 +2489,12 @@
   genre:
   - '160'
   description: 'Apsolutno svi hrvatski mediji objavili su "radosnu vijest" da je HNB kupio 513 kilograma zlata. Službeno objašnjenje: "da bi smanjili investicijske rizike i osigurali stabilnije prinose". Vrijednost transakcije iznosi mršavih 57,4 milijuna dolara, uz palindromsku cijenu koju je lako zapamtiti - 3773 dolara za uncu. Zasad su ga pohranili u Londonu, dok ne izgrade novi sef u Zagrebu. Navodno. Prosječni Hrvat s medijalnom plaćom ne može ni zamisliti kolika je to gomila zlata niti koliko je značajno "ulaganje" od više od 50 milijuna eura. No, ovih 500 kila medijski je puno zanimljivije od 1,75 tona koje je HNB kupio 2022. godine. Zapravo, prije četiri godine to i nije bila neka vijest. Ali svi se sjećaju da je Rohatinski prodao 13 tona hrvatskog zlata 2001. Odakle ova fascinacija zlatom i državnim transakcijama? Jer, ako niste znali, boljestojeći hrvatski građani sami su pojedinačno kupili višestruko više investicijskog zlata od središnje banke! Ili da apsolutno sve države bivše Jugoslavije imaju višestruko veće zlatne rezerve? Srbija otprilike deset puta više od Hrvatske, BiH šest puta više, a dvostruko manja Slovenija osam puta više... Kad bismo se u relativnim omjerima uspoređivali s deset puta većom Poljskom, koja ima 700 tona zlatnih rezervi, Hrvatskoj za dostizanje ekvivalentne razine prema broju stanovnika nedostaje još 69,5 tona. Koliko su hrvatski građani (pojedinci) anticipirali odluku HNB-a, najbolje govori podatak da su oni sami u posljednje dvije godine kupili 16 puta više investicijskog zlata od HNB-a. I za kraj, jedan paradoks. Od početka godine cijena zlata pada, a središnje banke kupuju ga sve više. Zašto je tome tako, objašnjava Vladimir Potočki, ekonomski analitičar i stručnjak za tržište plemenitih metala.'
+- eventId: 2154519
+  start: 2026-12-31T20:48:00Z
+  stop: 2026-12-31T21:14:00Z
+  title: Druga strana
+  subtitle: ' '
+  description: 'Apsolutno svi hrvatski mediji objavili su "radosnu vijest" da je HNB kupio 513 kilograma zlata. Službeno objašnjenje: "da bi smanjili investicijske rizike i osigurali stabilnije prinose". Vrijednost transakcije iznosi mršavih 57,4 milijuna dolara, uz palindromsku cijenu koju je lako zapamtiti - 3773 dolara za uncu. Zasad su ga pohranili u Londonu, dok ne izgrade novi sef u Zagrebu. Navodno. Prosječni Hrvat s medijalnom plaćom ne može ni zamisliti kolika je to gomila zlata niti koliko je značajno "ulaganje" od više od 50 milijuna eura. No, ovih 500 kila medijski je puno zanimljivije od 1,75 tona koje je HNB kupio 2022. godine. Zapravo, prije četiri godine to i nije bila neka vijest. Ali svi se sjećaju da je Rohatinski prodao 13 tona hrvatskog zlata 2001. Odakle ova fascinacija zlatom i državnim transakcijama? Jer, ako niste znali, boljestojeći hrvatski građani sami su pojedinačno kupili višestruko više investicijskog zlata od središnje banke! Ili da apsolutno sve države bivše Jugoslavije imaju višestruko veće zlatne rezerve? Srbija otprilike deset puta više od Hrvatske, BiH šest puta više, a dvostruko manja Slovenija osam puta više... Kad bismo se u relativnim omjerima uspoređivali s deset puta većom Poljskom, koja ima 700 tona zlatnih rezervi, Hrvatskoj za dostizanje ekvivalentne razine prema broju stanovnika nedostaje još 69,5 tona. Koliko su hrvatski građani (pojedinci) anticipirali odluku HNB-a, najbolje govori podatak da su oni sami u posljednje dvije godine kupili 16 puta više investicijskog zlata od HNB-a. I za kraj, jedan paradoks. Od početka godine cijena zlata pada, a središnje banke kupuju ga sve više. Zašto je tome tako, objašnjava Vladimir Potočki, ekonomski analitičar i stručnjak za tržište plemenitih metala.'
 - eventId:
   - 2120666
   - 2123407
@@ -2534,7 +2546,9 @@
   genre:
   - '128'
   description: Emisija Deutsche Wellea o europskom načinu života, donosi zanimljivosti iz europskih gradova.
-- eventId: 2139418
+- eventId:
+  - 2139418
+  - 2154520
   start: 2026-12-31T21:15:00Z
   stop: 2026-12-31T21:42:00Z
   title: 'DW: Sutrašnjica danas'
@@ -2542,6 +2556,7 @@
   ageRating: 4
   genre:
   - '128'
+  description: Emisija Deutsche Wellea o europskom načinu života, donosi zanimljivosti iz europskih gradova.
 - eventId:
   - 2120667
   - 2123408
@@ -2593,7 +2608,9 @@
   genre:
   - '160'
   description: Tjednih 20 zelenih minuta razgovora o svim aspektima zaštite okoliša, prirode i održivog razvoja.
-- eventId: 2139419
+- eventId:
+  - 2139419
+  - 2154521
   start: 2026-12-31T21:43:00Z
   stop: 2026-12-31T22:02:00Z
   title: 'Studio 4: Zelena linija'
@@ -2601,6 +2618,7 @@
   ageRating: 4
   genre:
   - '160'
+  description: Tjednih 20 zelenih minuta razgovora o svim aspektima zaštite okoliša, prirode i održivog razvoja.
 - eventId:
   - 2120668
   - 2123409
@@ -2630,7 +2648,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 2069947
+- eventId:
+  - 2069947
+  - 2154522
   start: 2026-12-31T22:03:00Z
   stop: 2026-12-31T22:08:00Z
   title: '#REPORTAŽE: Anabolički steroidi'
@@ -2711,6 +2731,7 @@
   - 2138743
   - 2139421
   - 2139942
+  - 2154523
   start: 2026-12-31T22:08:00Z
   stop: 2026-12-31T22:10:00Z
   title: Bez komentara
@@ -2730,13 +2751,19 @@
   description: Vijesti na engleskom jeziku namijenjene turistima u Hrvatskoj.
 - eventId: 2069950
   start: 2026-12-31T22:20:00Z
-  stop: 2026-12-31T22:30:00Z
+  stop: 2026-12-31T22:28:00Z
   title: Vijesti na španjolskom jeziku
   subtitle: Vijesti na španjolskom jeziku namijenjene turistima u Hrvatskoj.
   ageRating: 4
   genre:
   - '32'
   description: Vijesti na španjolskom jeziku namijenjene turistima u Hrvatskoj.
+- eventId: 2154524
+  start: 2026-12-31T22:28:00Z
+  stop: 2026-12-31T22:50:00Z
+  title: 'Studio 4: Jutarnji intervju'
+  subtitle: ' '
+  description: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života. Prvi, najbrži i najrelevantniji - Studio 4.
 - eventId:
   - 2069951
   - 2154365
@@ -2765,6 +2792,12 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 2154525
+  start: 2026-12-31T22:53:00Z
+  stop: 2026-12-31T23:00:00Z
+  title: '#REPORTAŽE: Ivana Perić'
+  subtitle: ' '
+  description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
 - eventId:
   - 2069953
   - 2154367
@@ -2787,7 +2820,7 @@
   description: Pregled najnovijih vijesti iz zemlje i svijeta u kratkoj i britkoj formi.
 - eventId: 2069955
   start: 2026-12-31T23:10:00Z
-  stop: 2026-12-31T23:15:00Z
+  stop: 2026-12-31T23:14:00Z
   title: Meteo 2026.
   subtitle: U emisiji Meteo 2026. vidjet ćemo neke iznimnije meteorološke događaje skoro pa rekordno tople 2026. godine.
   ageRating: 4
@@ -2801,6 +2834,7 @@
   - 2142873
   - 2148471
   - 2152495
+  - 2154526
   start: 2026-12-31T23:14:00Z
   stop: 2026-12-31T23:17:00Z
   title: Bez komentara
