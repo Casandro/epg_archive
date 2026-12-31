@@ -178,6 +178,7 @@
   - 2133291
   - 2133841
   - 2134882
+  - 2138745
   start: 2027-01-01T02:57:00Z
   stop: 2027-01-01T03:42:00Z
   title: Pregled dana
@@ -227,6 +228,7 @@
   - 2133292
   - 2133842
   - 2134883
+  - 2138748
   start: 2027-01-01T03:42:00Z
   stop: 2027-01-01T03:52:00Z
   title: Vijesti flash
@@ -270,6 +272,7 @@
   - 2133293
   - 2133843
   - 2134884
+  - 2138749
   start: 2027-01-01T03:52:00Z
   stop: 2027-01-01T03:57:00Z
   title: Meteo 2026.
@@ -439,6 +442,7 @@
   - 2133295
   - 2133845
   - 2134885
+  - 2138750
   start: 2027-01-01T05:20:00Z
   stop: 2027-01-01T05:28:00Z
   title: 'Studio 4: Znanost'
@@ -473,6 +477,7 @@
   - 2133296
   - 2133846
   - 2134886
+  - 2138751
   start: 2027-01-01T05:30:00Z
   stop: 2027-01-01T05:53:00Z
   title: Regionalni dnevnik
@@ -523,6 +528,7 @@
   - 2133297
   - 2133847
   - 2134887
+  - 2138752
   start: 2027-01-01T05:53:00Z
   stop: 2027-01-01T06:00:00Z
   title: Meteo 2026.
@@ -934,7 +940,9 @@
   ageRating: 4
   genre:
   - '32'
-- eventId: 2104205
+- eventId:
+  - 2104205
+  - 2138753
   start: 2027-01-01T12:30:00Z
   stop: 2027-01-01T12:31:00Z
   title: Vrijeme RH danas
@@ -943,7 +951,9 @@
   ageRating: 4
   genre:
   - '32'
-- eventId: 2104206
+- eventId:
+  - 2104206
+  - 2138754
   start: 2027-01-01T12:31:00Z
   stop: 2027-01-01T12:33:00Z
   title: Vrijeme Europa danas
@@ -961,7 +971,17 @@
   ageRating: 4
   genre:
   - '32'
-- eventId: 2104208
+- eventId: 2138755
+  start: 2027-01-01T12:33:00Z
+  stop: 2027-01-01T12:35:00Z
+  title: Vrijeme Svijet danas
+  subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
+  ageRating: 4
+  genre:
+  - '32'
+- eventId:
+  - 2104208
+  - 2138756
   start: 2027-01-01T12:35:00Z
   stop: 2027-01-01T12:55:00Z
   title: Studio 4
@@ -970,7 +990,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 2104209
+- eventId:
+  - 2104209
+  - 2138757
   start: 2027-01-01T12:55:00Z
   stop: 2027-01-01T13:00:00Z
   title: Bez komentara
@@ -988,6 +1010,20 @@
   ageRating: 4
   genre:
   - '32'
+- eventId: 2138758
+  start: 2027-01-01T13:00:00Z
+  stop: 2027-01-01T13:27:00Z
+  title: Vijesti
+  subtitle: Kratki pregled vijesti iz Hrvatske i svijeta.
+  ageRating: 4
+  genre:
+  - '32'
+- eventId: 2138558
+  start: 2027-01-01T13:27:00Z
+  stop: 2027-01-01T13:30:00Z
+  title: Bez komentara
+  subtitle: ' '
+  description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 2104211
   start: 2027-01-01T13:30:00Z
   stop: 2027-01-01T13:31:00Z
@@ -997,7 +1033,9 @@
   ageRating: 4
   genre:
   - '32'
-- eventId: 2104212
+- eventId:
+  - 2104212
+  - 2138759
   start: 2027-01-01T13:31:00Z
   stop: 2027-01-01T13:33:00Z
   title: Vrijeme Europa danas
@@ -1015,7 +1053,17 @@
   ageRating: 4
   genre:
   - '32'
-- eventId: 2104214
+- eventId: 2138760
+  start: 2027-01-01T13:33:00Z
+  stop: 2027-01-01T13:35:00Z
+  title: Vrijeme Svijet danas
+  subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
+  ageRating: 4
+  genre:
+  - '32'
+- eventId:
+  - 2104214
+  - 2138761
   start: 2027-01-01T13:35:00Z
   stop: 2027-01-01T13:55:00Z
   title: Studio 4
