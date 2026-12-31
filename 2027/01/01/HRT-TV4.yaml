@@ -179,6 +179,7 @@
   - 2133841
   - 2134882
   - 2138745
+  - 2139423
   start: 2027-01-01T02:57:00Z
   stop: 2027-01-01T03:42:00Z
   title: Pregled dana
@@ -229,6 +230,7 @@
   - 2133842
   - 2134883
   - 2138748
+  - 2139425
   start: 2027-01-01T03:42:00Z
   stop: 2027-01-01T03:52:00Z
   title: Vijesti flash
@@ -273,6 +275,7 @@
   - 2133843
   - 2134884
   - 2138749
+  - 2139426
   start: 2027-01-01T03:52:00Z
   stop: 2027-01-01T03:57:00Z
   title: Meteo 2026.
@@ -443,6 +446,7 @@
   - 2133845
   - 2134885
   - 2138750
+  - 2139427
   start: 2027-01-01T05:20:00Z
   stop: 2027-01-01T05:28:00Z
   title: 'Studio 4: Znanost'
@@ -483,6 +487,14 @@
   title: Regionalni dnevnik
   subtitle: Ekipe HTV-a iz svih hrvatskih županija donose najzanimljivije aktualne događaje i priče iz cijele zemlje, a tu je i detaljna regionalna vremenska prognoza.
   description: Ekipe HTV-a iz svih hrvatskih županija donose najzanimljivije aktualne događaje i priče iz cijele zemlje, a tu je i detaljna regionalna vremenska prognoza.
+  ageRating: 4
+  genre:
+  - '32'
+- eventId: 2139428
+  start: 2027-01-01T05:30:00Z
+  stop: 2027-01-01T05:51:00Z
+  title: Regionalni dnevnik
+  subtitle: Ekipe HTV-a iz svih hrvatskih županija donose najzanimljivije aktualne događaje i priče iz cijele zemlje, a tu je i detaljna regionalna vremenska prognoza.
   ageRating: 4
   genre:
   - '32'
@@ -529,6 +541,7 @@
   - 2133847
   - 2134887
   - 2138752
+  - 2139429
   start: 2027-01-01T05:53:00Z
   stop: 2027-01-01T06:00:00Z
   title: Meteo 2026.
@@ -943,6 +956,7 @@
 - eventId:
   - 2104205
   - 2138753
+  - 2139431
   start: 2027-01-01T12:30:00Z
   stop: 2027-01-01T12:31:00Z
   title: Vrijeme RH danas
@@ -954,6 +968,7 @@
 - eventId:
   - 2104206
   - 2138754
+  - 2139432
   start: 2027-01-01T12:31:00Z
   stop: 2027-01-01T12:33:00Z
   title: Vrijeme Europa danas
@@ -971,7 +986,9 @@
   ageRating: 4
   genre:
   - '32'
-- eventId: 2138755
+- eventId:
+  - 2138755
+  - 2139433
   start: 2027-01-01T12:33:00Z
   stop: 2027-01-01T12:35:00Z
   title: Vrijeme Svijet danas
@@ -990,9 +1007,18 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 2139434
+  start: 2027-01-01T12:35:00Z
+  stop: 2027-01-01T12:50:00Z
+  title: Studio 4
+  subtitle: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 2104209
   - 2138757
+  - 2139435
   start: 2027-01-01T12:55:00Z
   stop: 2027-01-01T13:00:00Z
   title: Bez komentara
@@ -1010,7 +1036,9 @@
   ageRating: 4
   genre:
   - '32'
-- eventId: 2138758
+- eventId:
+  - 2138758
+  - 2139436
   start: 2027-01-01T13:00:00Z
   stop: 2027-01-01T13:27:00Z
   title: Vijesti
@@ -1036,6 +1064,7 @@
 - eventId:
   - 2104212
   - 2138759
+  - 2139437
   start: 2027-01-01T13:31:00Z
   stop: 2027-01-01T13:33:00Z
   title: Vrijeme Europa danas
@@ -1053,7 +1082,9 @@
   ageRating: 4
   genre:
   - '32'
-- eventId: 2138760
+- eventId:
+  - 2138760
+  - 2139438
   start: 2027-01-01T13:33:00Z
   stop: 2027-01-01T13:35:00Z
   title: Vrijeme Svijet danas
@@ -1064,6 +1095,7 @@
 - eventId:
   - 2104214
   - 2138761
+  - 2139439
   start: 2027-01-01T13:35:00Z
   stop: 2027-01-01T13:55:00Z
   title: Studio 4
