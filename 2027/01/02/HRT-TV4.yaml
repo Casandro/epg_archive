@@ -63,7 +63,7 @@
   description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
 - eventId: 2138566
   start: 2027-01-02T01:44:00Z
-  stop: 2027-01-02T01:47:00Z
+  stop: 2027-01-02T01:50:00Z
   title: '#REPORTAŽE: Disleksija'
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   ageRating: 4
@@ -114,14 +114,16 @@
   description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
 - eventId: 2138571
   start: 2027-01-02T02:36:00Z
-  stop: 2027-01-02T03:21:00Z
+  stop: 2027-01-02T02:39:00Z
   title: '#REPORTAŽE: Disleksija'
   subtitle: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
   ageRating: 4
   genre:
   - '160'
   description: Pregled sadržaja iz zemlje i svijeta prikazanih u emisiji Studio 4. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života.
-- eventId: 2138572
+- eventId:
+  - 2138572
+  - 2151264
   start: 2027-01-02T02:39:00Z
   stop: 2027-01-02T02:40:00Z
   title: Bez komentara
@@ -139,13 +141,23 @@
   genre:
   - '160'
   description: Pregled sadržaja iz zemlje i svijeta prikazanih u emisiji Studio 4. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života.
+- eventId: 2151265
+  start: 2027-01-02T02:40:00Z
+  stop: 2027-01-02T03:21:00Z
+  title: Pregled dana
+  subtitle: Pregled sadržaja iz zemlje i svijeta prikazanih u emisiji Studio 4. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 2150651
   start: 2027-01-02T03:21:00Z
   stop: 2027-01-02T03:31:00Z
   title: Vijesti flash
   subtitle: ' '
   description: Pregled najnovijih vijesti iz zemlje i svijeta u kratkoj i britkoj formi.
-- eventId: 2138576
+- eventId:
+  - 2138576
+  - 2151266
   start: 2027-01-02T03:25:00Z
   stop: 2027-01-02T03:35:00Z
   title: Vijesti flash
@@ -169,7 +181,17 @@
   genre:
   - '160'
   description: Tjedni vanjskopolitički magazin koji informira, približava i analizira svjetske događaje, procese, izazove i prijetnje.
-- eventId: 2138578
+- eventId: 2151267
+  start: 2027-01-02T03:35:00Z
+  stop: 2027-01-02T04:00:00Z
+  title: 'Agenda: Svijet'
+  subtitle: Tjedni vanjskopolitički magazin koji informira, približava i analizira svjetske događaje, procese, izazove i prijetnje.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId:
+  - 2138578
+  - 2151268
   start: 2027-01-02T04:00:00Z
   stop: 2027-01-02T04:53:00Z
   title: Dnevnik 2
@@ -204,7 +226,7 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
 - eventId: 2138581
   start: 2027-01-02T04:55:00Z
-  stop: 2027-01-02T04:56:00Z
+  stop: 2027-01-02T04:57:00Z
   title: Vrijeme Svijet danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
@@ -217,7 +239,9 @@
   title: Vrijeme svijet danas
   subtitle: ' '
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
-- eventId: 2138582
+- eventId:
+  - 2138582
+  - 2151269
   start: 2027-01-02T04:57:00Z
   stop: 2027-01-02T05:00:00Z
   title: Bez komentara
@@ -297,7 +321,7 @@
   description: Ekipe HTV-a iz svih hrvatskih županija donose najzanimljivije aktualne događaje i priče iz cijele zemlje, a tu je i detaljna regionalna vremenska prognoza.
 - eventId: 2138590
   start: 2027-01-02T05:55:00Z
-  stop: 2027-01-02T05:58:00Z
+  stop: 2027-01-02T06:00:00Z
   title: Bez komentara
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   ageRating: 4
