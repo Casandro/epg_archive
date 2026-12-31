@@ -276,12 +276,23 @@
   hd: true
 - eventId: 1974370
   start: 2027-01-01T12:45:00Z
-  stop: 2027-01-01T15:00:00Z
+  stop: 2027-01-01T13:00:00Z
   title: RTS Info
   subtitle: L'actualité en continu
   description: En direct.
   genre:
   - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2167448
+  start: 2027-01-01T13:00:00Z
+  stop: 2027-01-01T14:20:00Z
+  title: Ski nordique
+  subtitle: Tour de Ski
+  description: Sprint  En différé des Rousses (FRA)
+  genre:
+  - '64'
   widescreen: true
   subtitled: true
   hd: true
@@ -293,6 +304,17 @@
   description: En direct. Sprint  En direct des Rousses (FRA)
   genre:
   - '64'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2167449
+  start: 2027-01-01T14:20:00Z
+  stop: 2027-01-01T15:25:00Z
+  title: RTS Info
+  subtitle: L'actualité en continu
+  description: En direct.
+  genre:
+  - '32'
   widescreen: true
   subtitled: true
   hd: true
