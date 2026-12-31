@@ -1464,7 +1464,9 @@
   genre:
   - '160'
   description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
-- eventId: 2069905
+- eventId:
+  - 2069905
+  - 2157549
   start: 2026-12-31T15:20:00Z
   stop: 2026-12-31T15:21:00Z
   title: Vrijeme RH danas
@@ -1549,6 +1551,7 @@
   - 2153638
   - 2154355
   - 2154602
+  - 2157550
   start: 2026-12-31T15:55:00Z
   stop: 2026-12-31T16:03:00Z
   title: 'Studio 4: Kultura'
@@ -1590,6 +1593,7 @@
   - 2153639
   - 2154356
   - 2154603
+  - 2157551
   start: 2026-12-31T16:03:00Z
   stop: 2026-12-31T16:13:00Z
   title: 'Studio 4: Znanost'
@@ -1855,8 +1859,11 @@
   start: 2026-12-31T16:47:00Z
   stop: 2026-12-31T16:52:00Z
   title: 'Studio 4: Sport'
-  subtitle: ' '
+  subtitle: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
   description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 2120661
   - 2123398
@@ -1924,11 +1931,15 @@
   - 2154517
   - 2155212
   - 2156503
+  - 2157552
   start: 2026-12-31T16:52:00Z
   stop: 2026-12-31T16:57:00Z
   title: Bez komentara
-  subtitle: ' '
+  subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 2120662
   - 2123399
@@ -2223,9 +2234,9 @@
   description: Aktualne informacije o cestovnom i trajektnom prometu, uz javljanja iz Hrvatskog autokluba.
 - eventId: 2069934
   start: 2026-12-31T18:59:00Z
-  stop: 2026-12-31T19:30:00Z
+  stop: 2026-12-31T19:29:00Z
   title: 'Agenda: Svijet, vanjskopolitički magazin'
-  subtitle: Aktualne informacije o cestovnom i trajektnom prometu, uz javljanja iz Hrvatskog autokluba.
+  subtitle: Tjedni vanjskopolitički magazin koji informira, približava i analizira svjetske događaje, procese, izazove i prijetnje.
   ageRating: 4
   genre:
   - '160'
@@ -2357,6 +2368,14 @@
   title: 'DW: Global Us'
   subtitle: ' '
   description: Osam milijardi ljudi živi na Zemlji i povezani smo bolje no što je to bilo ikada prije. Nove ideje o tome kako to najbolje iskoristiti, donosi Global Us.
+- eventId: 2157561
+  start: 2026-12-31T19:29:00Z
+  stop: 2026-12-31T19:55:00Z
+  title: Global 3000
+  subtitle: Osam milijardi ljudi živi na Zemlji i povezani smo bolje no što je to bilo ikada prije. Nove ideje o tome kako to najbolje iskoristiti, donosi Global Us.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 2123404
   - 2123684
@@ -2416,6 +2435,7 @@
   - 2142871
   - 2148469
   - 2152493
+  - 2157562
   start: 2026-12-31T19:55:00Z
   stop: 2026-12-31T20:00:00Z
   title: Meteo 2026.
@@ -2469,6 +2489,7 @@
   - 2142872
   - 2148470
   - 2152494
+  - 2157563
   start: 2026-12-31T20:00:00Z
   stop: 2026-12-31T20:47:00Z
   title: Pregled dana
@@ -2507,6 +2528,7 @@
   - 2069939
   - 2154360
   - 2154607
+  - 2157564
   start: 2026-12-31T20:47:00Z
   stop: 2026-12-31T21:14:00Z
   title: Druga strana
@@ -2539,6 +2561,7 @@
   - 2140709
   - 2154361
   - 2154608
+  - 2157565
   start: 2026-12-31T21:14:00Z
   stop: 2026-12-31T21:42:00Z
   title: 'DW: Sutrašnjica danas'
@@ -2604,6 +2627,7 @@
   - 2140710
   - 2154362
   - 2154609
+  - 2157566
   start: 2026-12-31T21:42:00Z
   stop: 2026-12-31T22:02:00Z
   title: 'Studio 4: Zelena linija'
@@ -2678,6 +2702,7 @@
 - eventId:
   - 2154363
   - 2154610
+  - 2157567
   start: 2026-12-31T22:02:00Z
   stop: 2026-12-31T22:07:00Z
   title: '#REPORTAŽE'
@@ -2741,6 +2766,7 @@
   - 2140712
   - 2154364
   - 2154611
+  - 2157568
   start: 2026-12-31T22:07:00Z
   stop: 2026-12-31T22:10:00Z
   title: Bez komentara
@@ -2793,7 +2819,7 @@
   description: Vijesti na engleskom jeziku namijenjene turistima u Hrvatskoj.
 - eventId: 2069950
   start: 2026-12-31T22:20:00Z
-  stop: 2026-12-31T22:28:00Z
+  stop: 2026-12-31T22:30:00Z
   title: Vijesti na španjolskom jeziku
   subtitle: Vijesti na španjolskom jeziku namijenjene turistima u Hrvatskoj.
   ageRating: 4
@@ -2813,6 +2839,7 @@
   - 2069951
   - 2154365
   - 2154612
+  - 2157569
   start: 2026-12-31T22:30:00Z
   stop: 2026-12-31T22:50:00Z
   title: 'Studio 4: Jutarnji intervju'
@@ -2833,6 +2860,7 @@
 - eventId:
   - 2154366
   - 2154613
+  - 2157570
   start: 2026-12-31T22:50:00Z
   stop: 2026-12-31T22:56:00Z
   title: '#REPORTAŽE'
@@ -2853,6 +2881,7 @@
   - 2069953
   - 2154367
   - 2154614
+  - 2157571
   start: 2026-12-31T22:56:00Z
   stop: 2026-12-31T23:00:00Z
   title: Bez komentara
@@ -2892,8 +2921,11 @@
   start: 2026-12-31T23:14:00Z
   stop: 2026-12-31T23:17:00Z
   title: Bez komentara
-  subtitle: ' '
+  subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId:
   - 2069956
   - 2134156
