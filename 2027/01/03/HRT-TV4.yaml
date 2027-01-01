@@ -306,7 +306,7 @@
   - '160'
 - eventId: 2172889
   start: 2027-01-03T05:56:00Z
-  stop: 2027-01-03T06:00:00Z
+  stop: 2027-01-03T05:58:00Z
   title: Bez komentara
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
@@ -378,7 +378,7 @@
   - '160'
 - eventId: 2172897
   start: 2027-01-03T06:31:00Z
-  stop: 2027-01-03T06:56:00Z
+  stop: 2027-01-03T06:55:00Z
   title: Treća dob
   subtitle: Tjedna emisija o svim izazovima starije dobi - zdravlju, odnosu prema starosti i starenju, potrebama, pravima, modelima socijalne skrbi i usluga, mirovinskom osiguranju, stjecanju novih znanja i.
   description: Tjedna emisija o svim izazovima starije dobi - zdravlju, odnosu prema starosti i starenju, potrebama, pravima, modelima socijalne skrbi i usluga, mirovinskom osiguranju, stjecanju novih znanja i vještina, sportu, rekreaciji, zabavi.
@@ -388,6 +388,7 @@
 - eventId:
   - 2173481
   - 2174857
+  - 2176817
   start: 2027-01-03T06:55:00Z
   stop: 2027-01-03T07:00:00Z
   title: Bez komentara
@@ -549,7 +550,7 @@
   - '32'
 - eventId: 2172915
   start: 2027-01-03T09:35:00Z
-  stop: 2027-01-03T09:45:00Z
+  stop: 2027-01-03T09:42:00Z
   title: 'Studio 4: Sport'
   subtitle: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
   description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
@@ -559,6 +560,7 @@
 - eventId:
   - 2173482
   - 2174858
+  - 2176818
   start: 2027-01-03T09:42:00Z
   stop: 2027-01-03T09:47:00Z
   title: Poslovne vijesti
@@ -577,6 +579,7 @@
 - eventId:
   - 2173483
   - 2174859
+  - 2176819
   start: 2027-01-03T09:47:00Z
   stop: 2027-01-03T09:56:00Z
   title: 'Studio 4: Znanost'
@@ -595,6 +598,7 @@
 - eventId:
   - 2173484
   - 2174860
+  - 2176820
   start: 2027-01-03T09:56:00Z
   stop: 2027-01-03T10:00:00Z
   title: Bez komentara
@@ -847,9 +851,17 @@
   - '32'
 - eventId: 2172947
   start: 2027-01-03T14:35:00Z
-  stop: 2027-01-03T15:00:00Z
+  stop: 2027-01-03T14:55:00Z
   title: 'Studio 4: U fokusu'
   subtitle: U fokusu razgovaramo o temama koje zaokupljaju život.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId: 2176821
+  start: 2027-01-03T14:55:00Z
+  stop: 2027-01-03T15:00:00Z
+  title: Bez komentara
+  subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   ageRating: 4
   genre:
   - '160'
@@ -871,7 +883,7 @@
   - '160'
 - eventId: 2172950
   start: 2027-01-03T15:22:00Z
-  stop: 2027-01-03T15:25:00Z
+  stop: 2027-01-03T15:26:00Z
   title: Bez komentara
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   ageRating: 4
@@ -885,11 +897,27 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 2176822
+  start: 2027-01-03T15:26:00Z
+  stop: 2027-01-03T15:51:00Z
+  title: Potrošački kod
+  subtitle: Cijene taksi-usluga posljednjih su mjeseci sve češće tema nezadovoljstva građana.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 2172952
   start: 2027-01-03T15:50:00Z
   stop: 2027-01-03T16:35:00Z
   title: Prizma - multinacionalni magazin
   subtitle: Multinacionalni magazin, donosi aktualnosti o manjinama i ljudskim pravima.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId: 2176823
+  start: 2027-01-03T15:51:00Z
+  stop: 2027-01-03T16:35:00Z
+  title: Prizma - multinacionalni magazin
+  subtitle: Na početku godine prisjetili smo se nekih priloga koji su obilježili prošlu godinu.
   ageRating: 4
   genre:
   - '160'
@@ -985,7 +1013,7 @@
   start: 2027-01-03T19:00:00Z
   stop: 2027-01-03T20:00:00Z
   title: Nedjeljom u 2
-  subtitle: Tjedna emisija u kojoj urednik razgovara s gostom iz svijeta politike, znanosti, kulture i gospodarstva.
+  subtitle: Dokumentarni film "Kad je ono Nedjeljom u 2?" prikazujemo ove nedjelje u redovitom terminu emisije, a u drugom dijelu prisjetit ćemo se nekih od najvažnijih gostiju koji su obilježili prošlu sezonu.
   ageRating: 4
   genre:
   - '160'
@@ -1007,9 +1035,17 @@
   - '128'
 - eventId: 2172970
   start: 2027-01-03T21:00:00Z
-  stop: 2027-01-03T21:45:00Z
+  stop: 2027-01-03T21:44:00Z
   title: Prizma - multinacionalni magazin
-  subtitle: Multinacionalni magazin, donosi aktualnosti o manjinama i ljudskim pravima.
+  subtitle: Na početku godine prisjetili smo se nekih priloga koji su obilježili prošlu godinu.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId: 2176824
+  start: 2027-01-03T21:44:00Z
+  stop: 2027-01-03T22:04:00Z
+  title: 'Studio 4: U fokusu'
+  subtitle: U fokusu razgovaramo o temama koje zaokupljaju život.
   ageRating: 4
   genre:
   - '160'
@@ -1021,11 +1057,27 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 2176825
+  start: 2027-01-03T22:04:00Z
+  stop: 2027-01-03T22:07:00Z
+  title: '#REPORTAŽE'
+  subtitle: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 2172972
   start: 2027-01-03T22:05:00Z
   stop: 2027-01-03T22:08:00Z
   title: '#REPORTAŽE'
   subtitle: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId: 2176826
+  start: 2027-01-03T22:07:00Z
+  stop: 2027-01-03T22:10:00Z
+  title: Bez komentara
+  subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   ageRating: 4
   genre:
   - '160'
