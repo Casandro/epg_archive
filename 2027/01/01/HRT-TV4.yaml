@@ -2485,7 +2485,7 @@
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId: 2104254
   start: 2027-01-01T20:00:00Z
-  stop: 2027-01-01T20:46:00Z
+  stop: 2027-01-01T20:45:00Z
   title: Pregled dana
   subtitle: Pregled sadržaja iz zemlje i svijeta prikazanih u emisiji Studio 4. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja.
   ageRating: 4
@@ -2506,7 +2506,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 2202324
+- eventId:
+  - 2202324
+  - 2202687
   start: 2027-01-01T20:45:00Z
   stop: 2027-01-01T21:16:00Z
   title: 'Agenda: Svijet'
@@ -2622,7 +2624,9 @@
   title: 'Manjinski mozaik: Veselje ti navješćujem'
   subtitle: ' '
   description: Nekad..ah, nekad je bilo toplije, ljepše. Bili smo siromašni, ali smo se Božiću veselili od srca. Tako govori Ružica Pop, članica Zajednice Mađara Grubišnog Polja. U kuhinji vodi glavnu riječ, mijesi i valja kolače i peciva, dok sa štednjaka miriši kompot za Badnji dan. U dvorištu Etno kuće sprema se pečenje. Okuplja se staro i mlado željno druženja i pjesme. Božić je ovdje obiteljsko slavlje, prilika da se sjete starih običaja i blagdanskih navada i sačuvaju za neka buduća pokoljenja.
-- eventId: 2202325
+- eventId:
+  - 2202325
+  - 2202688
   start: 2027-01-01T21:16:00Z
   stop: 2027-01-01T21:31:00Z
   title: Manjinski mozaik
@@ -2686,6 +2690,7 @@
   - 2168169
   - 2176792
   - 2202326
+  - 2202689
   start: 2027-01-01T21:31:00Z
   stop: 2027-01-01T21:43:00Z
   title: 'DW: Shift'
@@ -2757,6 +2762,7 @@
   - 2173433
   - 2176793
   - 2202327
+  - 2202690
   start: 2027-01-01T21:43:00Z
   stop: 2027-01-01T21:48:00Z
   title: Meteo 2026.
@@ -2852,7 +2858,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 2202328
+- eventId:
+  - 2202328
+  - 2202691
   start: 2027-01-01T21:48:00Z
   stop: 2027-01-01T22:06:00Z
   title: Sportske minute
@@ -2899,6 +2907,7 @@
   - 2173435
   - 2176795
   - 2202329
+  - 2202692
   start: 2027-01-01T22:06:00Z
   stop: 2027-01-01T22:10:00Z
   title: Bez komentara
@@ -2975,7 +2984,7 @@
   description: Vijesti na španjolskom jeziku namijenjene turistima u Hrvatskoj.
 - eventId: 2104264
   start: 2027-01-01T22:30:00Z
-  stop: 2027-01-01T22:55:00Z
+  stop: 2027-01-01T22:50:00Z
   title: 'Studio 4: Jutarnji intervju'
   subtitle: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja.
   ageRating: 4
@@ -3001,6 +3010,7 @@
   - 2201197
   - 2201464
   - 2202330
+  - 2202693
   start: 2027-01-01T22:50:00Z
   stop: 2027-01-01T22:55:00Z
   title: '#REPORTAŽE'
@@ -3019,6 +3029,7 @@
   - 2201198
   - 2201465
   - 2202331
+  - 2202694
   start: 2027-01-01T22:55:00Z
   stop: 2027-01-01T23:00:00Z
   title: Bez komentara
