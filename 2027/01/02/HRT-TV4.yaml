@@ -15,7 +15,7 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
 - eventId: 2163869
   start: 2027-01-02T00:52:00Z
-  stop: 2027-01-02T00:53:00Z
+  stop: 2027-01-02T00:54:00Z
   title: Vrijeme Europa danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
@@ -163,6 +163,7 @@
   - 2200149
   - 2201649
   - 2202677
+  - 2202876
   start: 2027-01-02T01:17:00Z
   stop: 2027-01-02T01:39:00Z
   title: Regionalni dnevnik
@@ -210,6 +211,7 @@
   - 2200150
   - 2201650
   - 2202678
+  - 2202877
   start: 2027-01-02T01:40:00Z
   stop: 2027-01-02T01:44:00Z
   title: '#REPORTAŽE: Parapenjanje'
@@ -279,6 +281,7 @@
   - 2200151
   - 2201651
   - 2202679
+  - 2202878
   start: 2027-01-02T01:44:00Z
   stop: 2027-01-02T01:47:00Z
   title: '#REPORTAŽE: Disleksija'
@@ -362,7 +365,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 2202680
+- eventId:
+  - 2202680
+  - 2202879
   start: 2027-01-02T01:47:00Z
   stop: 2027-01-02T01:50:00Z
   title: 'Bez komentara: London, Velika Britanija - Vatromet obasjava grad dok se dočekuje 2027.'
@@ -406,7 +411,7 @@
   description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
 - eventId: 2163875
   start: 2027-01-02T02:33:00Z
-  stop: 2027-01-02T02:36:00Z
+  stop: 2027-01-02T03:19:00Z
   title: Bez komentara
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
   description: Pregled sadržaja iz zemlje i svijeta prikazanih u emisiji Studio 4. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života.
@@ -507,7 +512,9 @@
   title: Vijesti flash
   subtitle: ' '
   description: Pregled najnovijih vijesti iz zemlje i svijeta u kratkoj i britkoj formi.
-- eventId: 2202681
+- eventId:
+  - 2202681
+  - 2202880
   start: 2027-01-02T03:19:00Z
   stop: 2027-01-02T03:29:00Z
   title: Vijesti flash
@@ -566,7 +573,9 @@
   title: 'Agenda: Svijet, vanjskopolitički magazin'
   subtitle: ' '
   description: 'u posljednjoj ovogodišnjoj Agendi: Svijet donosimo pregled nekih od najvažnijih događaja i procesa u svijetu iz godine na izmaku i osvrte naših gostiju na njih. Od intervencije u Venezueli i napada na Iran, izbora u Mađarskoj, okolnosti rata u Ukrajini i na Bliskom istoku, u ovom izdanju slijedi polusatni izbor tema koje su zaokupljale našu pozornost u 2026. Urednik i voditelj: Danko Družijanić'
-- eventId: 2202682
+- eventId:
+  - 2202682
+  - 2202881
   start: 2027-01-02T03:29:00Z
   stop: 2027-01-02T04:00:00Z
   title: 'Agenda: Svijet, vanjskopolitički magazin'
@@ -661,6 +670,7 @@
   - 2200155
   - 2201655
   - 2202683
+  - 2202882
   start: 2027-01-02T04:00:00Z
   stop: 2027-01-02T04:52:00Z
   title: Dnevnik 2
@@ -741,7 +751,9 @@
   genre:
   - '32'
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
-- eventId: 2202684
+- eventId:
+  - 2202684
+  - 2202883
   start: 2027-01-02T04:53:00Z
   stop: 2027-01-02T04:55:00Z
   title: Vrijeme Europa danas
@@ -883,7 +895,7 @@
   - 2201475
   - 2201989
   start: 2027-01-02T04:57:00Z
-  stop: 2027-01-02T04:59:00Z
+  stop: 2027-01-02T05:00:00Z
   title: 'Bez komentara: Abu Dhabi, UAE - Dočekana 2027. uz puštanje ekološki prihvatljivih balona'
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
@@ -1024,7 +1036,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 2202685
+- eventId:
+  - 2202685
+  - 2202884
   start: 2027-01-02T05:56:00Z
   stop: 2027-01-02T05:59:00Z
   title: 'Bez komentara: London, Velika Britanija - Vatromet obasjava grad dok se dočekuje 2027.'
