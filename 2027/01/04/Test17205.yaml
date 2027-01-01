@@ -141,7 +141,7 @@
   hd: true
 - eventId: 2091542
   start: 2027-01-04T05:30:00Z
-  stop: 2027-01-04T06:00:00Z
+  stop: 2027-01-04T05:55:00Z
   title: 19h30 - Signé
   description: (Rediffusion)  "Langue des signes"
   genre:
@@ -149,7 +149,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 2091543
+- eventId:
+  - 2091543
+  - 2193967
   start: 2027-01-04T05:55:00Z
   stop: 2027-01-04T09:00:00Z
   title: RTS Info

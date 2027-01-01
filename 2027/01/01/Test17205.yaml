@@ -288,7 +288,7 @@
   hd: true
 - eventId: 2167448
   start: 2027-01-01T13:00:00Z
-  stop: 2027-01-01T14:20:00Z
+  stop: 2027-01-01T14:00:00Z
   title: Ski nordique
   subtitle: Tour de Ski
   description: Sprint  En différé des Rousses (FRA)
@@ -303,6 +303,28 @@
   title: Ski nordique
   subtitle: Tour de Ski
   description: En direct. Sprint  En direct des Rousses (FRA)
+  genre:
+  - '64'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2194004
+  start: 2027-01-01T14:00:00Z
+  stop: 2027-01-01T14:10:00Z
+  title: RTS Info
+  subtitle: L'actualité en continu
+  description: En direct.
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2194005
+  start: 2027-01-01T14:10:00Z
+  stop: 2027-01-01T16:15:00Z
+  title: Saut à ski
+  subtitle: Tournée des 4 tremplins
+  description: En direct. Grand tremplin Messieurs En direct de Garmisch-Partenkirchen (GER)
   genre:
   - '64'
   widescreen: true
@@ -338,6 +360,17 @@
   description: En direct. Grand tremplin Messieurs En direct de Garmisch-Partenkirchen (GER)
   genre:
   - '64'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2194006
+  start: 2027-01-01T16:15:00Z
+  stop: 2027-01-01T18:30:00Z
+  title: RTS Info
+  subtitle: L'actualité en continu
+  description: En direct.
+  genre:
+  - '32'
   widescreen: true
   subtitled: true
   hd: true
