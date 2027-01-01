@@ -445,7 +445,9 @@
   - '144'
   widescreen: true
   subtitled: true
-- eventId: 2202035
+- eventId:
+  - 2202035
+  - 2202746
   start: 2027-01-01T20:00:00Z
   stop: 2027-01-01T21:00:00Z
   title: AL JAZEERA WORLD
@@ -464,5 +466,26 @@
     the Strip.
   genre:
   - '67'
+  widescreen: true
+  subtitled: true
+- eventId: 2202747
+  start: 2027-01-01T21:00:00Z
+  stop: 2027-01-01T22:00:00Z
+  title: NEWSHOUR
+  subtitle: |-
+    Journal - 2027.
+    News.
+  description: |-
+    Journal - 2027.
+    News.
+    ''Newshour'' is an extensive 60-minute
+    television programme that shows all the
+    latest in global news and sport.
+    Find out everything you need to know
+    about current events from around the
+    globe with the help from various notable
+    presenters from Doha and London.
+  genre:
+  - '144'
   widescreen: true
   subtitled: true
