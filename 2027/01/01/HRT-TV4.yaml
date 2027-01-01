@@ -2244,14 +2244,16 @@
   description: Osam milijardi ljudi živi na Zemlji i povezani smo bolje no što je to bilo ikada prije. Nove ideje o tome kako to najbolje iskoristiti, donosi Global Us.
 - eventId: 2104233
   start: 2027-01-01T16:34:00Z
-  stop: 2027-01-01T17:00:00Z
+  stop: 2027-01-01T16:54:00Z
   title: 'Studio 4: Jutarnji intervju'
   subtitle: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja.
   ageRating: 4
   genre:
   - '160'
   description: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života. Prvi, najbrži i najrelevantniji - Studio 4.
-- eventId: 2104234
+- eventId:
+  - 2104234
+  - 2196611
   start: 2027-01-01T16:54:00Z
   stop: 2027-01-01T17:01:00Z
   title: 'Studio 4: Sport'
@@ -2266,7 +2268,9 @@
   title: 'Studio 4: Sport'
   subtitle: ' '
   description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
-- eventId: 2104235
+- eventId:
+  - 2104235
+  - 2196612
   start: 2027-01-01T17:01:00Z
   stop: 2027-01-01T17:03:00Z
   title: Bez komentara
@@ -2275,7 +2279,9 @@
   genre:
   - '160'
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
-- eventId: 2104236
+- eventId:
+  - 2104236
+  - 2196613
   start: 2027-01-01T17:03:00Z
   stop: 2027-01-01T17:08:00Z
   title: Meteo 2026.
@@ -2299,6 +2305,14 @@
   genre:
   - '160'
   description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
+- eventId: 2196614
+  start: 2027-01-01T17:08:00Z
+  stop: 2027-01-01T17:25:00Z
+  title: Sportske minute
+  subtitle: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 2195635
   start: 2027-01-01T17:10:00Z
   stop: 2027-01-01T17:25:00Z
@@ -2869,7 +2883,7 @@
   description: Vijesti na španjolskom jeziku namijenjene turistima u Hrvatskoj.
 - eventId: 2104264
   start: 2027-01-01T22:30:00Z
-  stop: 2027-01-01T22:58:00Z
+  stop: 2027-01-01T22:50:00Z
   title: 'Studio 4: Jutarnji intervju'
   subtitle: Najnoviji informativni sadržaji iz zemlje i svijeta. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja.
   ageRating: 4
@@ -2885,7 +2899,17 @@
   genre:
   - '160'
   description: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
-- eventId: 2104266
+- eventId: 2196615
+  start: 2027-01-01T22:50:00Z
+  stop: 2027-01-01T22:55:00Z
+  title: '#REPORTAŽE'
+  subtitle: Iz emisije Kod nas doma donosimo reportaže o zanimljivim temama.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId:
+  - 2104266
+  - 2196616
   start: 2027-01-01T22:55:00Z
   stop: 2027-01-01T23:00:00Z
   title: Bez komentara
