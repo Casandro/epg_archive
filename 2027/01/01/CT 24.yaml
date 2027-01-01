@@ -907,7 +907,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 2191095
+- eventId:
+  - 2191095
+  - 2192608
   start: 2027-01-01T12:10:01Z
   stop: 2027-01-01T13:00:00Z
   title: Studio ČT24
@@ -922,7 +924,7 @@
   - 1953313
   - 1955938
   start: 2027-01-01T13:00:00Z
-  stop: 2027-01-01T13:03:00Z
+  stop: 2027-01-01T13:05:11Z
   title: Zprávy
   description: |-
     HDTV
@@ -949,7 +951,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 2191335
+- eventId:
+  - 2191335
+  - 2192609
   start: 2027-01-01T13:05:11Z
   stop: 2027-01-01T14:00:00Z
   title: Studio ČT24
@@ -976,6 +980,17 @@
   subtitled: true
   hd: true
   audiodesc: true
+- eventId: 2192628
+  start: 2027-01-01T14:01:11Z
+  stop: 2027-01-01T14:07:21Z
+  title: Zprávy
+  description: |-
+    HDTV
+    Zvukový popis
+    Skryté titulky
+  genre:
+  - '32'
+  widescreen: true
 - eventId:
   - 1953316
   - 1955941
@@ -991,6 +1006,17 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 2192629
+  start: 2027-01-01T14:07:21Z
+  stop: 2027-01-01T15:00:00Z
+  title: Studio ČT24
+  subtitle: Aktuální rozhovory na aktuální témata v ČR i ve světě. Možnost přerušení vysílání v důsledku přímých přenosů z významných akcí.
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '35'
+  widescreen: true
 - eventId:
   - 1953404
   - 1955942
