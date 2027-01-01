@@ -83,7 +83,9 @@
   episodeUri: crid://onid-70/5002825459254
   genre:
   - '129'
-- eventId: 2184428
+- eventId:
+  - 2184428
+  - 2185566
   start: 2027-01-01T04:00:00Z
   stop: 2027-01-01T04:30:00Z
   title: News Live
@@ -91,6 +93,16 @@
   description: News Live is a rolling news programme from Al Jazeera Media Network delivering up-to-the-minute coverage of breaking stories from around the world. Anchored by experienced journalists and supported by correspondents across continents, it brings viewers live reports, expert interviews, and on-the-ground updates as events unfold. From major political developments and conflicts to business, climate, and human interest stories, the programme keeps audiences informed with accurate, timely, and comprehensive global news coverage. (2027)
   genre:
   - '33'
+  episodeUri: crid://onid-70/5002828654659
+- eventId: 2185562
+  start: 2027-01-01T04:30:00Z
+  stop: 2027-01-01T05:00:00Z
+  title: Dying Earth
+  subtitle: (Ep 6/s1) Documentary, Spain, 2024.
+  description: A look at the environmental challenges for those fighting to save the vital eco-systems of Costa Rica's oceans.
+  episodeUri: crid://onid-70/500288581720
+  genre:
+  - '145'
 - eventId: 2151624
   start: 2027-01-01T05:00:00Z
   stop: 2027-01-02T05:00:00Z
