@@ -28,6 +28,7 @@
   - 2118791
   - 2156666
   - 2180954
+  - 2196062
   start: 2027-01-02T01:05:00Z
   stop: 2027-01-02T01:20:00Z
   title: Teleshopping
@@ -36,6 +37,7 @@
   - 2118792
   - 2156667
   - 2180955
+  - 2196063
   start: 2027-01-02T01:20:00Z
   stop: 2027-01-02T01:45:00Z
   title: Schlager Gold - Amigos
@@ -47,6 +49,12 @@
   - 2180956
   start: 2027-01-02T01:45:00Z
   stop: 2027-01-02T03:05:00Z
+  title: Ohne Krimi geht die Mimi nie ins Bett
+  subtitle: Ohne Krimi geht die Mimi nie ins Bett
+  description: Michael Lutz und seine Freundin Barbara verbringen zum dritten Mal hintereinander ihren Urlaub auf einer idyllischen Insel im Mittelmeer. Doch Michaels Leidenschaft fürs Angeln lässt ihn Barbara vernachlässigen. Frustriert über seine unempathische Prioritätensetzung verlässt sie ihn und begegnet einem Herrn Keyser, der eben mit seiner Tochter und deren Freund auf der Insel angekommen ist. Komödienklassiker von 1962 mit Karin Dor, Trude Herr und Edith Hancke. Ös 1962
+- eventId: 2196064
+  start: 2027-01-02T01:45:00Z
+  stop: 2027-01-02T03:00:00Z
   title: Ohne Krimi geht die Mimi nie ins Bett
   subtitle: Ohne Krimi geht die Mimi nie ins Bett
   description: Michael Lutz und seine Freundin Barbara verbringen zum dritten Mal hintereinander ihren Urlaub auf einer idyllischen Insel im Mittelmeer. Doch Michaels Leidenschaft fürs Angeln lässt ihn Barbara vernachlässigen. Frustriert über seine unempathische Prioritätensetzung verlässt sie ihn und begegnet einem Herrn Keyser, der eben mit seiner Tochter und deren Freund auf der Insel angekommen ist. Komödienklassiker von 1962 mit Karin Dor, Trude Herr und Edith Hancke. Ös 1962
@@ -70,6 +78,7 @@
   - 2118851
   - 2156669
   - 2180957
+  - 2196065
   start: 2027-01-02T03:05:00Z
   stop: 2027-01-02T03:20:00Z
   title: Teleshopping
@@ -78,6 +87,7 @@
   - 2118852
   - 2156670
   - 2180958
+  - 2196066
   start: 2027-01-02T03:20:00Z
   stop: 2027-01-02T04:30:00Z
   title: Unvergessene Legenden - Die Flippers
@@ -105,6 +115,7 @@
   - 2118853
   - 2156671
   - 2180959
+  - 2196067
   start: 2027-01-02T04:30:00Z
   stop: 2027-01-02T05:00:00Z
   title: Teleshopping
@@ -130,7 +141,9 @@
   description: In dieser Stunde erwarten Sie diverse Highlights.
   genre:
   - '166'
-- eventId: 2145737
+- eventId:
+  - 2145737
+  - 2196069
   start: 2027-01-02T06:05:00Z
   stop: 2027-01-02T11:00:00Z
   title: Teleshopping
@@ -169,7 +182,7 @@
   - '166'
 - eventId: 2118976
   start: 2027-01-02T11:00:00Z
-  stop: 2027-01-02T12:00:00Z
+  stop: 2027-01-02T13:00:00Z
   title: Crazy - total verrückt
   subtitle: 1-2-3.tv Programmvorschau 02.01.2027, 12-13 Uhr
   description: Der lebenslustige Robert Wagner erhielt regelmäßig Geld von seinem reichen Onkel Bill aus Südamerika für sein angebliches Medizinstudium, eine eigene Klinik und seine Hochzeit. Doch er ist weder Arzt noch verheiratet. Als der Onkel überraschend seinen Besuch ankündigt, versucht Robert mit seinem Freund Alex, ihm eine erfundene Klinik und Ehefrau zu präsentieren. Doch der Onkel durchschaut bald den Schwindel. Ge 1973
@@ -185,7 +198,7 @@
   - '166'
 - eventId: 2119042
   start: 2027-01-02T13:00:00Z
-  stop: 2027-01-02T14:00:00Z
+  stop: 2027-01-02T16:25:00Z
   title: Teleshopping
   subtitle: 1-2-3.tv Programmvorschau 02.01.2027, 14-15 Uhr
   description: In dieser Stunde erwarten Sie diverse Highlights.
@@ -215,7 +228,9 @@
   description: In dieser Stunde erwarten Sie diverse Highlights.
   genre:
   - '166'
-- eventId: 2119103
+- eventId:
+  - 2119103
+  - 2196072
   start: 2027-01-02T16:25:00Z
   stop: 2027-01-02T17:35:00Z
   title: Unvergessene Legenden - Summer of Love
@@ -234,6 +249,11 @@
   stop: 2027-01-02T18:05:00Z
   title: Teleshopping
   subtitle: Teleshopping
+- eventId: 2196073
+  start: 2027-01-02T17:35:00Z
+  stop: 2027-01-02T18:00:00Z
+  title: Teleshopping
+  subtitle: Teleshopping
 - eventId: 2194564
   start: 2027-01-02T18:00:00Z
   stop: 2027-01-02T19:00:00Z
@@ -242,13 +262,17 @@
   description: In dieser Stunde erwarten Sie diverse Highlights.
   genre:
   - '166'
-- eventId: 2119161
+- eventId:
+  - 2119161
+  - 2196074
   start: 2027-01-02T18:05:00Z
   stop: 2027-01-02T18:40:00Z
   title: Das große Rudy-Giovannini-Wunschkonzert
   subtitle: Das große Rudy-Giovannini-Wunschkonzert
   description: Die beliebtesten Wunsch-Hits des Tenors aus Südtirol, Rudy Giovannini, werden in dieser Sendung erfüllt. Mit strahlenden Tönen, die Rudy mit Leichtigkeit auch ohne technische Unterstützung singt, begeistert er seit über 20 Jahren seine Fans in ganz Europa. Aber auch Rudys große Liebe, mit leisen zärtlichen Tönen, mit Herz und Gefühl Emotionen zu wecken, kommt in dieser Sendung nicht zu kurz. Erfahren Sie viel Wissenswertes über Privates sowie die Karriere des Ausnahme-Interpreten Rudy Giovannini. Ge 2021
-- eventId: 2119162
+- eventId:
+  - 2119162
+  - 2196075
   start: 2027-01-02T18:40:00Z
   stop: 2027-01-02T19:15:00Z
   title: Teleshopping
@@ -261,7 +285,9 @@
   description: In dieser Stunde erwarten Sie diverse Highlights.
   genre:
   - '166'
-- eventId: 2119163
+- eventId:
+  - 2119163
+  - 2196076
   start: 2027-01-02T19:15:00Z
   stop: 2027-01-02T21:15:00Z
   title: Die Superbullen
@@ -283,7 +309,9 @@
   description: In dieser Stunde erwarten Sie diverse Highlights.
   genre:
   - '166'
-- eventId: 2119214
+- eventId:
+  - 2119214
+  - 2196080
   start: 2027-01-02T21:15:00Z
   stop: 2027-01-02T23:15:00Z
   title: Teleshopping
