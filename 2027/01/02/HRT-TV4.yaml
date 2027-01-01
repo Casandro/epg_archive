@@ -138,6 +138,7 @@
   - 2168953
   - 2174386
   - 2175037
+  - 2195637
   start: 2027-01-02T01:17:00Z
   stop: 2027-01-02T01:39:00Z
   title: Regionalni dnevnik
@@ -145,6 +146,7 @@
   ageRating: 4
   genre:
   - '32'
+  description: Ekipe HTV-a iz svih hrvatskih županija donose najzanimljivije aktualne događaje i priče iz cijele zemlje, a tu je i detaljna regionalna vremenska prognoza.
 - eventId:
   - 2163872
   - 2164956
@@ -161,7 +163,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 2138565
+- eventId:
+  - 2138565
+  - 2195638
   start: 2027-01-02T01:40:00Z
   stop: 2027-01-02T01:44:00Z
   title: '#REPORTAŽE: Parapenjanje'
@@ -205,7 +209,9 @@
   ageRating: 4
   genre:
   - '160'
-- eventId: 2138566
+- eventId:
+  - 2138566
+  - 2195639
   start: 2027-01-02T01:44:00Z
   stop: 2027-01-02T01:47:00Z
   title: '#REPORTAŽE: Disleksija'
@@ -266,6 +272,7 @@
   - 2174389
   - 2175040
   - 2176123
+  - 2195640
   start: 2027-01-02T01:47:00Z
   stop: 2027-01-02T01:50:00Z
   title: Bez komentara
@@ -312,10 +319,10 @@
   description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
 - eventId: 2163875
   start: 2027-01-02T02:33:00Z
-  stop: 2027-01-02T02:36:00Z
+  stop: 2027-01-02T03:18:00Z
   title: Bez komentara
   subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
-  description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
+  description: Pregled sadržaja iz zemlje i svijeta prikazanih u emisiji Studio 4. Prijenosi, javljanja uživo, analize i razgovori s gostima iz svih područja javnog djelovanja. Politika, kultura, sport i aktualnosti iz društvenog života.
   ageRating: 4
   genre:
   - '160'
@@ -370,6 +377,12 @@
   ageRating: 4
   genre:
   - '160'
+- eventId: 2195641
+  start: 2027-01-02T03:18:00Z
+  stop: 2027-01-02T03:28:00Z
+  title: Vijesti flash
+  subtitle: ' '
+  description: Pregled najnovijih vijesti iz zemlje i svijeta u kratkoj i britkoj formi.
 - eventId:
   - 2150651
   - 2152505
@@ -402,6 +415,12 @@
   genre:
   - '32'
   description: Pregled najnovijih vijesti iz zemlje i svijeta u kratkoj i britkoj formi.
+- eventId: 2195642
+  start: 2027-01-02T03:28:00Z
+  stop: 2027-01-02T04:00:00Z
+  title: 'Agenda: Svijet, vanjskopolitički magazin'
+  subtitle: ' '
+  description: 'u posljednjoj ovogodišnjoj Agendi: Svijet donosimo pregled nekih od najvažnijih događaja i procesa u svijetu iz godine na izmaku i osvrte naših gostiju na njih. Od intervencije u Venezueli i napada na Iran, izbora u Mađarskoj, okolnosti rata u Ukrajini i na Bliskom istoku, u ovom izdanju slijedi polusatni izbor tema koje su zaokupljale našu pozornost u 2026. Urednik i voditelj: Danko Družijanić'
 - eventId:
   - 2150652
   - 2152506
@@ -459,6 +478,12 @@
   genre:
   - '32'
   description: Najvažnije vijesti iz zemlje i svijeta, brojne reportaže, gostovanja istaknutih stručnjaka i komentatora u Dnevniku 2, u najgledanijoj informativnoj emisiji HTV-a. Uz sportske aktualnosti pogledajte i detaljnu vremensku prognozu za sljedeće dane.
+- eventId: 2195643
+  start: 2027-01-02T04:00:00Z
+  stop: 2027-01-02T04:52:00Z
+  title: Dnevnik 2
+  subtitle: ' '
+  description: Najvažnije vijesti iz zemlje i svijeta, brojne reportaže, gostovanja istaknutih stručnjaka i komentatora u Dnevniku 2, u najgledanijoj informativnoj emisiji HTV-a. Uz sportske aktualnosti pogledajte i detaljnu vremensku prognozu za sljedeće dane.
 - eventId:
   - 2150653
   - 2152507
@@ -501,10 +526,16 @@
   ageRating: 4
   genre:
   - '32'
+- eventId: 2195644
+  start: 2027-01-02T04:52:00Z
+  stop: 2027-01-02T04:53:00Z
+  title: Vrijeme RH danas
+  subtitle: ' '
+  description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
 - eventId: 2138579
   start: 2027-01-02T04:53:00Z
   stop: 2027-01-02T04:54:00Z
-  title: Vrijeme RH danas
+  title: Vrijeme Europa danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
   genre:
@@ -512,7 +543,7 @@
   description: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
 - eventId: 2138580
   start: 2027-01-02T04:54:00Z
-  stop: 2027-01-02T04:55:00Z
+  stop: 2027-01-02T04:56:00Z
   title: Vrijeme Europa danas
   subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 55 mjesta u Hrvatskoj - do 18 sati za taj dan, poslije za idući.
   ageRating: 4
@@ -562,6 +593,12 @@
   ageRating: 4
   genre:
   - '32'
+- eventId: 2195645
+  start: 2027-01-02T04:56:00Z
+  stop: 2027-01-02T05:00:00Z
+  title: Bez komentara
+  subtitle: ' '
+  description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
 - eventId:
   - 2138582
   - 2151269
