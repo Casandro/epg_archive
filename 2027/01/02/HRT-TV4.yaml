@@ -28,6 +28,7 @@
   - 2202695
   - 2203519
   - 2204074
+  - 2204343
   start: 2027-01-02T00:53:00Z
   stop: 2027-01-02T00:54:00Z
   title: Vrijeme Europa danas
@@ -131,6 +132,7 @@
   - 2202696
   - 2203520
   - 2204075
+  - 2204344
   start: 2027-01-02T01:16:00Z
   stop: 2027-01-02T01:39:00Z
   title: Regionalni dnevnik
@@ -202,6 +204,7 @@
   - 2202697
   - 2203521
   - 2204076
+  - 2204345
   start: 2027-01-02T01:39:00Z
   stop: 2027-01-02T01:43:00Z
   title: '#REPORTAŽE'
@@ -275,6 +278,7 @@
   - 2202698
   - 2203522
   - 2204077
+  - 2204346
   start: 2027-01-02T01:43:00Z
   stop: 2027-01-02T01:46:00Z
   title: '#REPORTAŽE'
@@ -339,6 +343,7 @@
   - 2202699
   - 2203523
   - 2204078
+  - 2204347
   start: 2027-01-02T01:46:00Z
   stop: 2027-01-02T01:50:00Z
   title: Bez komentara
@@ -404,7 +409,9 @@
   genre:
   - '32'
   description: Vijesti na engleskom jeziku namijenjene turistima u Hrvatskoj.
-- eventId: 2138569
+- eventId:
+  - 2138569
+  - 2204348
   start: 2027-01-02T02:08:00Z
   stop: 2027-01-02T02:16:00Z
   title: Vijesti na španjolskom jeziku
@@ -422,7 +429,17 @@
   genre:
   - '160'
   description: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
-- eventId: 2163875
+- eventId: 2204349
+  start: 2027-01-02T02:16:00Z
+  stop: 2027-01-02T02:33:00Z
+  title: Sportske minute
+  subtitle: Aktualne sportske teme i aktualni sportski trenutak provjerite u studijskim razgovorima s poznatim sportašima, trenerima i djelatnicima iz svijeta sporta.
+  ageRating: 4
+  genre:
+  - '160'
+- eventId:
+  - 2163875
+  - 2204350
   start: 2027-01-02T02:33:00Z
   stop: 2027-01-02T02:36:00Z
   title: Bez komentara
@@ -452,6 +469,7 @@
   - 2202700
   - 2203524
   - 2204079
+  - 2204351
   start: 2027-01-02T02:36:00Z
   stop: 2027-01-02T03:21:00Z
   title: Pregled dana
@@ -620,6 +638,7 @@
   - 2202702
   - 2203526
   - 2204081
+  - 2204352
   start: 2027-01-02T03:31:00Z
   stop: 2027-01-02T04:02:00Z
   title: 'Agenda: Svijet'
@@ -739,6 +758,7 @@
   - 2202703
   - 2203527
   - 2204082
+  - 2204353
   start: 2027-01-02T04:02:00Z
   stop: 2027-01-02T04:52:00Z
   title: Dnevnik 2
@@ -915,6 +935,14 @@
   genre:
   - '32'
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
+- eventId: 2204354
+  start: 2027-01-02T04:57:00Z
+  stop: 2027-01-02T04:59:00Z
+  title: Vrijeme Svijet danas
+  subtitle: Slikovna prognoza prevladavajućeg ili značajnog vremena i najviše dnevne temperature zraka za 42 grada u svijetu - do 18 sati za taj dan, poslije za idući.
+  ageRating: 4
+  genre:
+  - '32'
 - eventId:
   - 2150655
   - 2152509
@@ -961,6 +989,7 @@
   - 2202705
   - 2203529
   - 2204084
+  - 2204355
   start: 2027-01-02T04:59:00Z
   stop: 2027-01-02T05:00:00Z
   title: Bez komentara
@@ -987,6 +1016,14 @@
   genre:
   - '160'
   description: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
+- eventId: 2204356
+  start: 2027-01-02T05:08:00Z
+  stop: 2027-01-02T05:10:00Z
+  title: Bez komentara
+  subtitle: Aktualnosti i zanimljivosti iz Hrvatske i svijeta bez dodatnih komentara.
+  ageRating: 4
+  genre:
+  - '160'
 - eventId: 2138585
   start: 2027-01-02T05:10:00Z
   stop: 2027-01-02T05:18:00Z
