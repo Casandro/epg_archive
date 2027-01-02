@@ -284,6 +284,17 @@
   genre:
   - '35'
   widescreen: true
+- eventId: 2218040
+  start: 2027-01-02T03:30:04Z
+  stop: 2027-01-02T03:53:12Z
+  title: Když záleží na štěstí
+  subtitle: Příběhy čtyř rodin se čtyřmi vzácnými nemocemi. Dokument ČT24 o dostupnosti léčby a zdravotní péče.
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '35'
+  widescreen: true
 - eventId:
   - 1979303
   - 1982083
@@ -326,7 +337,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 2217306
+- eventId:
+  - 2217306
+  - 2218062
   start: 2027-01-02T04:00:00Z
   stop: 2027-01-02T04:08:00Z
   title: Zprávy
@@ -1300,6 +1313,7 @@
   - 2214248
   - 2214793
   - 2217127
+  - 2218064
   start: 2027-01-02T21:05:00Z
   stop: 2027-01-02T22:00:00Z
   title: 'Historie.cs: Vztahy NATO Rusko'
