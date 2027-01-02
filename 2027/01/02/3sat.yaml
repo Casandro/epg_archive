@@ -626,7 +626,9 @@
 
     Im Binnenland liegen tiefe Wälder und hügelige Heide, an den Küsten zerklüftete Steilhänge mit bizarren Felsformationen, dazwischen karibisch anmutende Strände mit weißem Sand. Kein Ort ist weiter als 80 Kilometer von der Küste entfernt.
     HD-Produktion
-- eventId: 2204873
+- eventId:
+  - 2204873
+  - 2218711
   start: 2027-01-02T13:03:00Z
   stop: 2027-01-02T14:33:00Z
   title: Die Bretagne - Frankreichs rauer Westen
@@ -640,9 +642,11 @@
   - '112'
   widescreen: true
   subtitled: true
-- eventId: 2218711
-  start: 2027-01-02T13:03:00Z
-  stop: 2027-01-02T14:30:00Z
+  hd: true
+  audiodesc: true
+- eventId: 2230602
+  start: 2027-01-02T13:06:00Z
+  stop: 2027-01-02T14:36:00Z
   title: Die Bretagne - Frankreichs rauer Westen
   subtitle: Film von Elke Bille
   description: |-
@@ -654,8 +658,6 @@
   - '112'
   widescreen: true
   subtitled: true
-  hd: true
-  audiodesc: true
 - eventId:
   - 1554307
   - 1561533
@@ -692,6 +694,20 @@
   subtitled: true
   hd: true
   audiodesc: true
+- eventId: 2230339
+  start: 2027-01-02T14:36:00Z
+  stop: 2027-01-02T15:00:00Z
+  title: Reisezeit - Traumhafte Ziele
+  subtitle: Languedoc-Roussillon
+  description: |-
+    "Reisezeit" führt diesmal in den Süden Frankreichs - in die Region Languedoc-Roussillon. Montpellier ist Hauptort der Region und wird heutzutage als "Boomtown" bezeichnet.
+
+    Doch schon im 13. Jahrhundert war Montpellier eine wichtige Handelsstadt. Mitten im "Land der Katharer" thront die Abtei von Fontfroide wie ein Fels in der Brandung. Der mächtige Bau war eine der wichtigsten Bastionen im Kampf gegen die Katharer.
+    HD-Produktion
+  genre:
+  - '112'
+  widescreen: true
+  subtitled: true
 - eventId:
   - 1554352
   - 1561547

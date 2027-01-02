@@ -663,6 +663,17 @@
   genre:
   - '35'
   widescreen: true
+- eventId: 2230923
+  start: 2027-01-02T13:16:43Z
+  stop: 2027-01-02T13:56:43Z
+  title: Studio ČT24
+  subtitle: Aktuální zpravodajství v politice, ekonomice, kultuře i sportu, komentáře, analýzy, specializované informace o životě lidí v jiných světadílech.
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '35'
+  widescreen: true
 - eventId:
   - 1979318
   - 1986236
@@ -699,7 +710,7 @@
   - 1979320
   - 1986238
   start: 2027-01-02T15:00:00Z
-  stop: 2027-01-02T15:05:10Z
+  stop: 2027-01-02T15:03:00Z
   title: Zprávy
   subtitle: Nejdůležitější události dne v ČR i ve světě.
   description: |-
@@ -716,6 +727,7 @@
   - 1979321
   - 1986239
   - 2229747
+  - 2230591
   start: 2027-01-02T15:03:00Z
   stop: 2027-01-02T16:00:00Z
   title: Studio ČT24
@@ -772,6 +784,17 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 2230640
+  start: 2027-01-02T16:04:50Z
+  stop: 2027-01-02T16:55:00Z
+  title: Studio ČT24
+  subtitle: Aktuální rozhovory na aktuální témata v ČR i ve světě. Možnost přerušení vysílání v důsledku přímých přenosů z významných akcí.
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '35'
+  widescreen: true
 - eventId:
   - 1979324
   - 1986242
@@ -900,7 +923,26 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 2229759
+- eventId:
+  - 2230592
+  - 2230941
+  start: 2027-01-02T19:08:05Z
+  stop: 2027-01-02T19:13:05Z
+  title: Zprávy
+  description: |-
+    HDTV
+    Zvukový popis
+    Skryté titulky
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+  audiodesc: true
+- eventId:
+  - 2229759
+  - 2230593
+  - 2230942
   start: 2027-01-02T19:13:05Z
   stop: 2027-01-02T19:39:14Z
   title: Archiv ČT24
@@ -913,7 +955,10 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 2229760
+- eventId:
+  - 2229760
+  - 2230594
+  - 2230943
   start: 2027-01-02T19:39:14Z
   stop: 2027-01-02T20:05:14Z
   title: Z metropole
@@ -979,22 +1024,11 @@
 - eventId:
   - 1979342
   - 1981730
-  start: 2027-01-02T21:00:00Z
-  stop: 2027-01-02T21:05:00Z
-  title: Zprávy
-  description: |-
-    HDTV
-    Skryté titulky
-  genre:
-  - '32'
-  widescreen: true
-  subtitled: true
-  hd: true
-- eventId:
   - 2130430
   - 2229753
+  - 2230595
   start: 2027-01-02T21:00:00Z
-  stop: 2027-01-02T21:06:55Z
+  stop: 2027-01-02T21:05:00Z
   title: Zprávy
   description: |-
     HDTV
@@ -1488,6 +1522,19 @@
     Skryté titulky
   genre:
   - '151'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2230326
+  start: 2027-01-02T21:05:00Z
+  stop: 2027-01-02T22:00:00Z
+  title: Hyde Park Civilizace
+  subtitle: Věda a současná civilizace. Interaktivní pořad - prostor pro vaše otázky a komentáře.
+  description: |-
+    HDTV
+    Skryté titulky
+  genre:
+  - '36'
   widescreen: true
   subtitled: true
   hd: true
