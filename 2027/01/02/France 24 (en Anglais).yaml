@@ -479,7 +479,9 @@
   description: 'Chaque jour, le point sur l''actualitØ sportive, de la Ligue des champions, Ω la NBA, en passant par le tennis, le cyclisme ou encore le cricket.  '
   genre:
   - '47'
-- eventId: 2224923
+- eventId:
+  - 2224923
+  - 2225003
   start: 2027-01-02T09:52:00Z
   stop: 2027-01-02T10:00:00Z
   title: FOCUS (FRANCE 24 ENG)
@@ -505,6 +507,17 @@
   start: 2027-01-02T10:00:00Z
   stop: 2027-01-02T10:10:00Z
   title: 'PARIS DIRECT : LE JOURNAL'
-  description: 'Un tour complet de l''actualitØ en direct : breaking news, sujets chauds, grandes tendances culture, santØ, tech, environnement,.  '
+  description: |-
+    Journal - 2027.
+    Journal.
+    Soyez au courant et retrouvez toutes les
+    informations sur le sujet politique, sur
+    l'conomie, la socit, la culture et la
+    sant.
   genre:
   - '47'
+  subtitle: |-
+    Journal - 2027.
+    Journal.
+  widescreen: true
+  subtitled: true
