@@ -131,7 +131,7 @@
   hd: true
 - eventId: 2091621
   start: 2027-01-02T02:10:00Z
-  stop: 2027-01-02T03:00:00Z
+  stop: 2027-01-02T02:15:00Z
   title: Mit dem Postauto durch die Schweiz
   subtitle: Durchs mystische Val Müstair nach Südtirol
   description: |-
@@ -141,6 +141,18 @@
   widescreen: true
   subtitled: true
   hd: true
+  genre:
+  - '32'
+- eventId: 2211943
+  start: 2027-01-02T02:15:00Z
+  stop: 2027-01-02T02:20:00Z
+  title: Sportflash
+  subtitle: Die Sportnews des Tages
+  description: Schweiz 2027
+  genre:
+  - '64'
+  widescreen: true
+  hd: true
 - eventId: 1992082
   start: 2027-01-02T02:20:00Z
   stop: 2027-01-02T02:25:00Z
@@ -149,6 +161,18 @@
   genre:
   - '32'
   widescreen: true
+  hd: true
+- eventId: 2211944
+  start: 2027-01-02T02:20:00Z
+  stop: 2027-01-02T03:00:00Z
+  title: Mit dem Postauto durch die Schweiz
+  subtitle: Durchs mystische Val Müstair nach Südtirol
+  description: |-
+    Die Engadin-Meran-Linie führt durch zwei Länder, sie verbindet die Schweiz mit Italien. Erst schiebt sich das Postauto über den Ofenpass, an den östlichsten Zipfel der Schweiz, dann geht es durch das mystische Val Müstair, bevor man das Ziel, den Bahnhof von Mals, im mediterranen Südtirol erreicht.
+
+    Deutsche Schweiz 2022
+  widescreen: true
+  subtitled: true
   hd: true
 - eventId: 1992083
   start: 2027-01-02T02:25:00Z
@@ -181,6 +205,15 @@
   - '32'
   widescreen: true
   hd: true
+- eventId: 2211945
+  start: 2027-01-02T03:05:00Z
+  stop: 2027-01-02T03:15:00Z
+  title: Tagesschau
+  subtitle: Spätausgabe
+  genre:
+  - '32'
+  widescreen: true
+  hd: true
 - eventId: 2091630
   start: 2027-01-02T03:10:00Z
   stop: 2027-01-02T03:15:00Z
@@ -202,6 +235,19 @@
   description: Schweiz 2027
 - eventId: 2091631
   start: 2027-01-02T03:20:00Z
+  stop: 2027-01-02T03:25:00Z
+  title: Mit dem Postauto durch die Schweiz
+  subtitle: Im Steilanstieg auf die Griesalp
+  description: |-
+    Die letzten zwei Kilometer auf die Griesalp BE haben es in sich: Mit 28 Prozent Steigung schlängelt sich die Serpentinenstrecke in engen Kehren nach oben. Manchmal bleiben zwischen Kleinbus und Felswänden nur 10 Zentimeter Platz: Es ist die steilste und anspruchsvollste Postautostrecke Europas.
+    Deutsche Schweiz 2022
+  widescreen: true
+  subtitled: true
+  hd: true
+  genre:
+  - '64'
+- eventId: 2211946
+  start: 2027-01-02T03:25:00Z
   stop: 2027-01-02T04:10:00Z
   title: Mit dem Postauto durch die Schweiz
   subtitle: Im Steilanstieg auf die Griesalp
@@ -250,6 +296,15 @@
   - '32'
   widescreen: true
   hd: true
+- eventId: 2211947
+  start: 2027-01-02T04:15:00Z
+  stop: 2027-01-02T04:25:00Z
+  title: Tagesschau
+  subtitle: Spätausgabe
+  genre:
+  - '32'
+  widescreen: true
+  hd: true
 - eventId: 2091633
   start: 2027-01-02T04:20:00Z
   stop: 2027-01-02T04:25:00Z
@@ -261,7 +316,7 @@
   hd: true
 - eventId: 1992053
   start: 2027-01-02T04:25:00Z
-  stop: 2027-01-02T04:55:00Z
+  stop: 2027-01-02T04:30:00Z
   title: Tagesschau
   subtitle: Die Sportnews des Tages
   genre:
@@ -269,7 +324,28 @@
   widescreen: true
   hd: true
   description: Schweiz 2027
-- eventId: 1992054
+- eventId: 2211948
+  start: 2027-01-02T04:30:00Z
+  stop: 2027-01-02T04:35:00Z
+  title: Sportflash
+  subtitle: Die Sportnews des Tages
+  description: Schweiz 2027
+  genre:
+  - '64'
+  widescreen: true
+  hd: true
+- eventId: 2211949
+  start: 2027-01-02T04:35:00Z
+  stop: 2027-01-02T04:40:00Z
+  title: Tagesschau
+  subtitle: Spätausgabe
+  genre:
+  - '32'
+  widescreen: true
+  hd: true
+- eventId:
+  - 1992054
+  - 2211950
   start: 2027-01-02T04:40:00Z
   stop: 2027-01-02T04:45:00Z
   title: Meteo
@@ -288,6 +364,30 @@
   - '64'
   widescreen: true
   hd: true
+- eventId: 2211951
+  start: 2027-01-02T04:45:00Z
+  stop: 2027-01-02T04:50:00Z
+  title: Sportflash
+  subtitle: Die Sportnews des Tages
+  description: Schweiz 2027
+  genre:
+  - '64'
+  widescreen: true
+  hd: true
+- eventId: 2211952
+  start: 2027-01-02T04:50:00Z
+  stop: 2027-01-02T05:25:00Z
+  title: Einstein
+  subtitle: Typisch! Schweizer Reichtum, deutsche Autoliebe
+  description: |-
+    Wer stimmt für ein deutsches Tempolimit? Wie viele Millionäre trifft man in der Schweiz? Wer trägt die meisten Titel in Österreich? Einstein checkt Länderklischees.
+
+    Schweiz 2026
+  genre:
+  - '144'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 1992056
   start: 2027-01-02T04:55:00Z
   stop: 2027-01-02T05:30:00Z
@@ -299,6 +399,17 @@
     Schweiz 2026
   genre:
   - '144'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2211953
+  start: 2027-01-02T05:25:00Z
+  stop: 2027-01-02T07:00:00Z
+  title: Auf und davon
+  subtitle: Schweizer Auswanderer - Costa Rica, Frankreich, Colorado | Das Update 2026
+  description: "Ein Leben unter Palmen in Costa Rica, auf einem Campingplatz im Herzen Frankreichs und im Wilden Westen: Für diese Träume haben Schweizer Auswanderinnen und Auswanderer ihre Heimat hinter sich gelassen. «Auf und davon» besucht sie ein Jahr später erneut. Haben sie ihr Glück gefunden? \nSchweiz 2027"
+  genre:
+  - '48'
   widescreen: true
   subtitled: true
   hd: true
@@ -419,6 +530,19 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 2211955
+  start: 2027-01-02T14:45:00Z
+  stop: 2027-01-02T15:45:00Z
+  title: Sternstunde Philosophie
+  subtitle: Spinoza - Atheist oder Religionsgründer?
+  description: |-
+    Auch 350 Jahre nach seinem Tod wird Spinoza kontrovers diskutiert. Stiftete der schärfste Kritiker des Monotheismus in Wahrheit einen neuen Gottesglauben?
+    Schweiz 2026
+  genre:
+  - '112'
+  widescreen: true
+  subtitled: true
+  hd: true
 - eventId: 2013857
   start: 2027-01-02T15:40:00Z
   stop: 2027-01-02T16:05:00Z
@@ -512,7 +636,7 @@
   hd: true
 - eventId: 2013864
   start: 2027-01-02T17:30:00Z
-  stop: 2027-01-02T18:00:00Z
+  stop: 2027-01-02T17:50:00Z
   title: FENSTER ZUM SONNTAG - Magazin
   subtitle: Hunger nach mehr
   description: |-
@@ -520,9 +644,9 @@
     Schweiz 2027
   widescreen: true
   hd: true
-- eventId: 2013870
-  start: 2027-01-02T18:00:00Z
-  stop: 2027-01-02T18:05:00Z
+- eventId: 2211958
+  start: 2027-01-02T17:50:00Z
+  stop: 2027-01-02T17:55:00Z
   title: Tagesschau
   subtitle: Vorabendausgabe
   genre:
@@ -530,6 +654,27 @@
   widescreen: true
   subtitled: true
   hd: true
+- eventId: 2211959
+  start: 2027-01-02T17:55:00Z
+  stop: 2027-01-02T18:00:00Z
+  title: Meteo
+  subtitle: Vorabendausgabe
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2013870
+  start: 2027-01-02T18:00:00Z
+  stop: 2027-01-02T18:10:00Z
+  title: Tagesschau
+  subtitle: L'enviern en quater animaziuns
+  genre:
+  - '32'
+  widescreen: true
+  subtitled: true
+  hd: true
+  description: |-
+    Temp d'enviern è temp d'aventuras! Nus declerain co ch'implants d'enviern funcziuneschan, pertge ch'ils egliers da sulegl èn impurtants ed anc bler dapli.
+    Schweiz 2027
 - eventId: 2013871
   start: 2027-01-02T18:05:00Z
   stop: 2027-01-02T18:10:00Z
@@ -540,7 +685,7 @@
   hd: true
 - eventId: 2013872
   start: 2027-01-02T18:10:00Z
-  stop: 2027-01-02T18:20:00Z
+  stop: 2027-01-02T18:15:00Z
   title: Minisguard
   subtitle: L'enviern en quater animaziuns
   description: |-
@@ -548,6 +693,14 @@
     Schweiz 2027
   genre:
   - '80'
+  widescreen: true
+  subtitled: true
+  hd: true
+- eventId: 2211956
+  start: 2027-01-02T18:15:00Z
+  stop: 2027-01-02T18:25:00Z
+  title: Meteo
+  subtitle: Vorabendausgabe
   widescreen: true
   subtitled: true
   hd: true
