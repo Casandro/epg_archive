@@ -371,11 +371,20 @@
   - '144'
   widescreen: true
   subtitled: true
-- eventId: 2223545
+- eventId:
+  - 2223545
+  - 2223661
   start: 2027-01-02T08:45:00Z
   stop: 2027-01-02T08:52:00Z
   title: FOCUS
   description: 'Tous les jours, France 24 propose un tour du monde avec des reportages rØalisØs par ses correspondants, sur les faits marquants de la semaine.  '
+  genre:
+  - '47'
+- eventId: 2223659
+  start: 2027-01-02T08:52:00Z
+  stop: 2027-01-02T09:00:00Z
+  title: CHRONIQUE SPORTS
+  description: 'Chaque jour, le point sur l''actualitØ sportive, de la Ligue des champions, Ω la NBA, en passant par le tennis, le cyclisme ou encore le cricket.  '
   genre:
   - '47'
 - eventId: 2223594
