@@ -699,7 +699,7 @@
   - 1979320
   - 1986238
   start: 2027-01-02T15:00:00Z
-  stop: 2027-01-02T15:03:00Z
+  stop: 2027-01-02T15:05:10Z
   title: Zprávy
   subtitle: Nejdůležitější události dne v ČR i ve světě.
   description: |-
@@ -727,7 +727,9 @@
   widescreen: true
   subtitled: true
   hd: true
-- eventId: 2228399
+- eventId:
+  - 2228399
+  - 2228801
   start: 2027-01-02T15:05:10Z
   stop: 2027-01-02T16:00:00Z
   title: Studio ČT24
@@ -1444,6 +1446,7 @@
   - 2227864
   - 2227935
   - 2228515
+  - 2229148
   start: 2027-01-02T21:05:00Z
   stop: 2027-01-02T22:00:00Z
   title: 'Historie.cs: Vztahy NATO Rusko'
