@@ -470,7 +470,9 @@
   - '64'
   widescreen: true
   subtitled: true
-- eventId: 2224861
+- eventId:
+  - 2224861
+  - 2224991
   start: 2027-01-02T09:50:00Z
   stop: 2027-01-02T10:00:00Z
   title: CHRONIQUE SPORTS
@@ -499,3 +501,10 @@
   - '111'
   widescreen: true
   subtitled: true
+- eventId: 2224995
+  start: 2027-01-02T10:00:00Z
+  stop: 2027-01-02T10:10:00Z
+  title: 'PARIS DIRECT : LE JOURNAL'
+  description: 'Un tour complet de l''actualitØ en direct : breaking news, sujets chauds, grandes tendances culture, santØ, tech, environnement,.  '
+  genre:
+  - '47'
