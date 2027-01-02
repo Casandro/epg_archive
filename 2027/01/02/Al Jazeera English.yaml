@@ -261,7 +261,9 @@
   - '144'
   widescreen: true
   subtitled: true
-- eventId: 2222143
+- eventId:
+  - 2222143
+  - 2222574
   start: 2027-01-02T08:00:00Z
   stop: 2027-01-02T08:30:00Z
   title: News Live
@@ -270,3 +272,12 @@
   episodeUri: crid://onid-70/5002828654755
   genre:
   - '48'
+- eventId: 2222579
+  start: 2027-01-02T08:30:00Z
+  stop: 2027-01-02T09:00:00Z
+  title: Counting the Cost
+  subtitle: (Ep 70/s2027) What's next for the global economy in 2027?
+  description: What's next for the global economy in 2027?
+  episodeUri: crid://onid-70/5002829526739
+  genre:
+  - '128'
