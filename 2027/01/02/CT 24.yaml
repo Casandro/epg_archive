@@ -849,8 +849,9 @@
 - eventId:
   - 1979325
   - 1986243
+  - 2237246
   start: 2027-01-02T17:00:00Z
-  stop: 2027-01-02T17:27:50Z
+  stop: 2027-01-02T17:27:31Z
   title: Zprávy
   description: |-
     HDTV
@@ -873,17 +874,6 @@
   genre:
   - '32'
   widescreen: true
-- eventId: 2237246
-  start: 2027-01-02T17:00:00Z
-  stop: 2027-01-02T17:27:31Z
-  title: Zprávy
-  description: |-
-    HDTV
-    Zvukový popis
-    Skryté titulky
-  genre:
-  - '32'
-  widescreen: true
 - eventId: 2234566
   start: 2027-01-02T17:27:30Z
   stop: 2027-01-02T17:55:00Z
@@ -895,7 +885,9 @@
   genre:
   - '35'
   widescreen: true
-- eventId: 2237264
+- eventId:
+  - 2237264
+  - 2237585
   start: 2027-01-02T17:27:31Z
   stop: 2027-01-02T17:55:00Z
   title: Interview ČT24
