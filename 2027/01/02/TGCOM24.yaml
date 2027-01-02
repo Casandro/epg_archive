@@ -75,12 +75,16 @@
   stop: 2027-01-02T17:30:00Z
   title: DIRETTA TGCOM24
   description: DIRETTA TGCOM24
-- eventId: 2201220
+- eventId:
+  - 2201220
+  - 2210489
   start: 2027-01-02T17:30:00Z
   stop: 2027-01-02T17:58:00Z
   title: STUDIO APERTO
   description: STUDIO APERTO
-- eventId: 2201221
+- eventId:
+  - 2201221
+  - 2210490
   start: 2027-01-02T17:58:00Z
   stop: 2027-01-02T18:54:00Z
   title: TG4
@@ -100,3 +104,8 @@
   stop: 2027-01-02T23:00:00Z
   title: DIRETTA TGCOM24
   description: DIRETTA TGCOM24
+- eventId: 2210491
+  start: 2027-01-02T23:00:00Z
+  stop: 2027-01-03T05:00:00Z
+  title: TGCOM24
+  description: TGCOM24
